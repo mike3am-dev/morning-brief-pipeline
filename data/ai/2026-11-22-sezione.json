@@ -1,0 +1,111 @@
+{
+ "ai": [
+  {
+   "id": "riemann-stanford-dimostrazione-umana",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "thread": "riemann-claude",
+   "title": "Riemann, dopo la dimostrazione con Claude arriva quella tutta umana di Masullo, e ha già dei problemi",
+   "sintesi": "Poche ore dopo l'annuncio di Levent Alpöge, Stanford ha pubblicato una dimostrazione scritta senza AI da Alessandro Masullo; otto ore dopo segnalavano già dei punti deboli.",
+   "note": "Ieri il matematico di Anthropic Levent Alpöge ha detto di aver dimostrato con Claude l'ipotesi di Riemann generalizzata: la prova è solo in Lean, in 14 pacchetti, e stampata supererebbe le 250.000 pagine. Lo stesso giorno Ravi Vakil, presidente dell'American Mathematical Society, ha pubblicato la bozza di Masullo, 940 pagine a cui lavora da 12 anni secondo Latent Space, rivista per mesi da Brian Conrad. Otto ore dopo Vakil ha aggiornato il post: diverse persone gli avevano segnalato problemi, trovati anche con l'aiuto di modelli AI. Elliot Glazer conferma che l'enunciato formalizzato da Alpöge è quello giusto e stima il rischio di un errore in Lean ben sotto l'1%.",
+   "link": "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nasdaq-settimana-anthropic-nvidia",
+   "lab": "anthropic",
+   "kind": "affari",
+   "thread": "anthropic-ipo",
+   "title": "Il Nasdaq 100 chiude la settimana peggiore dalla pandemia, e Anthropic perde il 9,1% il giorno dopo il debutto",
+   "sintesi": "Venerdì il Nasdaq 100 ha perso il 5,6% e nella settimana il 10,4%; Nvidia è scesa del 14% e Anthropic del 9,1%, bruciando quasi tutto il guadagno del primo giorno.",
+   "note": "Secondo il Financial Times l'indice è ora il 20% sotto il picco di ottobre, in territorio da mercato orso. Nvidia ha pagato le notizie di una revisione dei suoi conti da parte della SEC, e l'indice dei semiconduttori ha perso il 10,7%, con Sandisk, Micron e Broadcom. Giovedì Anthropic aveva aperto a 111,50 dollari, contro gli 83 del prezzo della IPO.",
+   "link": "https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nvidia-contesto-lungo-note",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Per i ricercatori di Nvidia le finestre di contesto enormi sono spesso uno spreco",
+   "sintesi": "Nelle prove dei ricercatori di Nvidia riassunti periodici e ricerche mirate per parole chiave hanno dato quasi sempre gli stessi risultati del contesto intero, a una frazione del costo.",
+   "note": "La finestra di contesto è la memoria di lavoro del modello: GPT-4 nel marzo 2023 ne aveva 8.192 token, oggi i modelli di punta arrivano a circa un milione. Secondo il gruppo di Nvidia usarla tutta è lento, caro e soggetto a errori. Il lavoro propone anche una nuova classe di modelli che ragiona su brevi appunti invece che su un contesto lungo.",
+   "link": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "bytedance-axion-tre-fasi",
+   "lab": "aperti",
+   "kind": "ricerca",
+   "title": "Bytedance addestra l'agente Axion 1.0 in tre fasi sole, e pubblica modello, dati e codice",
+   "sintesi": "Axion 1.0, di Bytedance e di alcune università americane, si avvicina nei test ai modelli commerciali di OpenAI e Anthropic dopo appena tre fasi di addestramento.",
+   "note": "Il lavoro contesta l'abitudine di impilare una fase di addestramento sull'altra, al punto che non si capisce più quale serva. Secondo gli autori il guadagno viene dalla cura dei dati, non dal numero dei passaggi. Modello, dati e codice sono liberi.",
+   "link": "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "shortical-aki-avni-volto",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "L'attore Aki Avni cede il suo volto in versione AI alla startup di microdrammi Shortical",
+   "sintesi": "Shortical, nata a gennaio, ha presentato a Los Angeles «Inevitable», una serie generata con l'AI in cui recita il volto in licenza dell'attore israeliano Aki Avni.",
+   "note": "Shortical produce telenovele da due minuti a episodio, con i primi 7-10 gratis e poi un abbonamento. Ora la sua home è piena di contenuti generati, che costano molto meno delle riprese dal vero. In Cina la licenza del volto è già diffusa; TechCrunch ha chiesto a esperti cosa succederebbe se prendesse piede a Hollywood.",
+   "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "inkling-2-mini-mac",
+   "lab": "aperti",
+   "kind": "demo",
+   "thread": "inkling-2",
+   "title": "Inkling 2 Mini, il modello aperto che ripete i suoi strati per pensare, gira su un Mac da 32 GB",
+   "note": "Thinking Machines ha pubblicato con licenza Apache 2.0 un modello da 26,4 miliardi di parametri che passa tre volte su 12 dei suoi 24 strati: ragiona più a lungo senza scrivere più testo. Legge testo e immagini, ha un milione di token di contesto e fa il 48,2% su DeepSWE v1.1, primo fra i modelli aperti sotto i 100 miliardi. Artificial Analysis lo mette alla pari di Qwen3.8 27B, a circa un sesto del costo e quattro volte più veloce.",
+   "apple": "Gira in locale sui Mac con almeno 32 GB di memoria.",
+   "prova": "Aprilo nel Tinker Playground, o scarica i pesi da Hugging Face su un Mac con 32 GB.",
+   "passi": [
+    "Apri il Tinker Playground di Thinking Machines",
+    "Scegli Inkling 2 Mini",
+    "Dagli un problema di codice vero",
+    "Per il Mac: scarica i pesi da Hugging Face"
+   ],
+   "strumento": "Tinker Playground, Hugging Face",
+   "link": "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "openai-prompt-risposta-finale",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "Il prompt di OpenAI perché GPT-6.2 scriva una risposta finale che si legge da sola",
+   "note": "OpenAI ha pubblicato nella documentazione dei prompt pronti per GPT-6.2 Astra e Sol, contro le risposte troppo brevi, le domande inutili e i troppi test quando programmano. Astra scrive già più corto dei modelli precedenti, quindi un «be concise» rischia di stringere troppo. Nei compiti lunghi il modello si porta nella risposta le abbreviazioni del ragionamento: il prompt qui sotto lo obbliga a riscriverla per chi legge.",
+   "prova": "Incolla il paragrafo nelle istruzioni di sistema e togli «be concise».",
+   "passi": [
+    "Apri le istruzioni di sistema del tuo progetto",
+    "Togli «be concise» o simili",
+    "Incolla il paragrafo di OpenAI",
+    "Riprova un compito lungo e confronta la risposta"
+   ],
+   "prompt": "Treat your final answer as the user's first look at your work, and not as a continuation of intermediate commentary. The final answer must always be fully self-contained: users should never need to read earlier commentary updates for context, since they are collapsed when the final answer is shown to the user. Write the final answer and all other human-facing material anew for the intended reader.",
+   "prompt_lingua": "en",
+   "strumento": "GPT-6.2 Astra o Sol, via API",
+   "link": "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "muru-dumpleton-rust",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "L'autore di mod_wsgi riscrive con l'AI il suo server Python, in Rust, e racconta ogni passo",
+   "note": "Graham Dumpleton ha creato mod_wsgi vent'anni fa; Muru è il suo nuovo server in Rust, scritto con l'aiuto dell'AI, per far girare app Python ASGI e WSGI in sviluppo e in produzione. Dal 4 novembre ha pubblicato 18 articoli sul lavoro, dalla HTTPS in locale a Kubernetes alla barra di tracciamento, e Simon Willison li ha raccolti. «Deciding what isn't good enough yet is still down to me», scrive Dumpleton.",
+   "prova": "Leggi «AI as a lifestyle choice» e poi il primo sguardo a Muru, dal diario di Dumpleton.",
+   "passi": [
+    "Apri il post di Simon Willison su Muru",
+    "Leggi «AI as a lifestyle choice» dell'11 novembre",
+    "Passa a «A first look at Muru» del 5 novembre"
+   ],
+   "strumento": "Rust, con un assistente AI",
+   "link": "https://simonwillison.net/2026/Nov/21/muru/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-11-22"
+}

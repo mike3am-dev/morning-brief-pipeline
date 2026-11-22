@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-22",
+  "title": "The Morning Brief – 22 novembre 2026",
+  "generated_at": "2026-11-22T06:30:00+01:00",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": [
+    "Anthropic cookbook: parse-error, nessuna data leggibile",
+    "Everyeye: html-not-feed, nessuna data leggibile",
+    "Interconnects: ultimo articolo 184.2h fa",
+    "One Useful Thing: ultimo articolo 297.5h fa",
+    "feed troncato BGR (redazionale): 20 voci, la più vecchia di 13.6h su una finestra di 26h",
+    "feed troncato Tom's Hardware IT (redazionale): 20 voci, la più vecchia di 13.7h su una finestra di 26h",
+    "feed troncato Engadget (larga): 20 voci, la più vecchia di 8.3h su una finestra di 26h",
+    "feed troncato Polygon (games): 10 voci, la più vecchia di 7.6h su una finestra di 26h",
+    "feed troncato VGC (games): 10 voci, la più vecchia di 13.2h su una finestra di 26h"
+  ],
+  "radar": [
+    {
+      "id": "tsmc-samsung-chip-consumer-export",
+      "topic": "catena-forniture",
+      "title": "Nuove regole USA sui chip: ora serve una licenza anche per i processori degli smartphone",
+      "note": "Secondo il Financial Times, TSMC e Samsung hanno comunicato ai clienti cinesi lo stop di alcune consegne: il Dipartimento del Commercio USA ha tolto le esenzioni che fino a oggi valevano per i chip non destinati all'intelligenza artificiale, compresi i SoC per smartphone sotto i 16 nanometri. Colpiti soprattutto i fornitori di Xiaomi, Oppo e Vivo; chi resta senza licenza dovrà tornare a processi più maturi (28-40 nm) o rivolgersi a fonderie cinesi.",
+      "link": "https://www.dday.it/redazione/59574/tsmc-e-samsung-fermano-la-produzione-per-alcuni-brand-cinesi-le-nuove-regole-usa-colpiscono-anche-i-chip-consumer",
+      "source": "DDay.it"
+    }
+  ],
+  "social": [],
+  "banco": [
+    {
+      "id": "samsung-notifiche-dynamic-island",
+      "kind": "curiosità",
+      "topic": "notifiche",
+      "title": "Samsung testa le notifiche live in stile Dynamic Island",
+      "orig": "Samsung testing Apple's Dynamic Island-style Live Notifications in One UI 9.5",
+      "note": "Samsung sta provando una versione ridisegnata delle Live Notifications di One UI 9.5: dal pillolone in alto a sinistra, con swipe verticale fra le app, passa al centro dello schermo con swipe orizzontale — più simile alla Dynamic Island di iPhone.",
+      "perche": "«Sì, Samsung sta lavorando a una versione delle notifiche attive più simile alla Dynamic Island di iPhone, al centro dello schermo. Per ora è in prova su One UI 9.5, non è ancora arrivata a tutti i telefoni.»",
+      "link": "https://www.gsmarena.com/samsung_redesigned_live_notifications_one_ui_9_5-news-75583.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "moto-tag-3-amazon",
+      "kind": "curiosità",
+      "topic": "tracker",
+      "title": "Il Moto Tag 3 di Motorola spunta su Amazon",
+      "orig": "Motorola Moto Tag 3 listed on Amazon",
+      "note": "Il terzo localizzatore Bluetooth di Motorola è apparso nei listini di Amazon UK (bianco) e Amazon Italia (blu indaco): il design sembra identico al Moto Tag 2 di gennaio.",
+      "perche": "«C'è già il terzo Moto Tag, il localizzatore Bluetooth di Motorola che fa da alternativa Android all'AirTag: è apparso su Amazon in Regno Unito e in Italia, ma a vederlo è identico al modello precedente.»",
+      "link": "https://www.gsmarena.com/motorola_moto_tag_3_features_design_amazon_listing-news-75585.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "honor-batteria-13500mah",
+      "kind": "curiosità",
+      "topic": "batteria",
+      "title": "Honor prepara un telefono con batteria da 13.500 mAh",
+      "orig": "Honor reportedly has a 13,500 mAh phone coming, and the Power3 isn't far behind",
+      "note": "Secondo il leaker Digital Chat Station, Honor lancerebbe prima del Capodanno cinese (6 febbraio) un telefono di fascia media con schermo da 6,96-7 pollici e batteria da circa 13.500 mAh; il Power2 di gennaio si fermava a 10.080 mAh.",
+      "perche": "«Honor sta preparando un telefono con una batteria enorme, circa 13.500 mAh. Per fare un confronto, gli iPhone restano su batterie molto più piccole, ma puntano su schermi più contenuti: qui la priorità assoluta è l'autonomia, non il peso o le dimensioni.»",
+      "link": "https://www.gsmarena.com/honor_reportedly_has_a_13500_mah_phone_coming_and_the_power3_isnt_far_behind-news-75577.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "meta-muse-charm-prezzo",
+      "kind": "curiosità",
+      "topic": "gadget-ai",
+      "title": "Il gadget AI di Meta, Muse Charm, potrebbe costare 300 dollari",
+      "note": "Le prime indiscrezioni indicano un prezzo di 300 dollari negli Stati Uniti per il Muse Charm di Meta, con un anno di connettività 5G Verizon incluso. Meta non l'ha ancora annunciato ufficialmente.",
+      "perche": "«Si parla di un nuovo gadget AI di Meta, il Muse Charm, a 300 dollari con un anno di 5G Verizon incluso — per ora è solo un'indiscrezione, non è stato ancora annunciato.»",
+      "link": "https://www.hdblog.it/rumors/articoli/n677683/meta-muse-charm-prezzo-300-dollari-verizon/",
+      "source": "HDblog"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-duo-sblocco-volto",
+      "when": "2026-11-18",
+      "ref": {"date": "2026-11-18", "id": "iphone-duo-sblocco-volto-prova"},
+      "title": "The Verge prova lo sblocco col volto del Duo: ingannato una volta in oltre venti tentativi",
+      "note": "The Verge ha messo alla prova per giorni lo sblocco con la fotocamera frontale del Duo, la novità arrivata con la beta 2 di iOS 27.3: senza i sensori a infrarossi di Face ID, è riuscita a ingannarlo una sola volta su più di venti tentativi. Il filo del Duo è andato avanti nei giorni dopo, fra le prime consegne e gli aggiustamenti del software.",
+      "signal": "20 testate, 3 seguiti nei giorni dopo",
+      "link": "https://www.theverge.com/tech/1035437/iphone-duo-face-unlock-front-camera-hands-on",
+      "source": "The Verge"
+    },
+    {
+      "id": "persa-ios-27-3-beta-pubblica",
+      "when": "2026-11-20",
+      "ref": {"date": "2026-11-20", "id": "ios-27-3-beta-pubblica-2"},
+      "title": "Seconda beta pubblica per iOS 27.3. L'uscita per tutti è attesa a metà dicembre",
+      "note": "Apple ha aperto a tutti la seconda beta di iOS, iPadOS, macOS, watchOS e tvOS 27.3 — la stessa build già in mano agli sviluppatori dal 16 novembre — con l'uscita definitiva attesa a metà dicembre. Il filo del rilascio è continuato nei giorni dopo con le novità trovate nelle app di sistema.",
+      "signal": "20 testate, 3 seguiti nei giorni dopo",
+      "link": "https://www.iClarified.com/103695/apple-releases-second-public-betas-of-ios-273-macos-273-and-more",
+      "source": "iClarified"
+    }
+  ]
+}
