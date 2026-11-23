@@ -1,0 +1,120 @@
+{
+ "ai": [
+  {
+   "id": "riemann-lean-confermata",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "thread": "riemann-claude",
+   "title": "La comunità di Lean conferma la dimostrazione dell'ipotesi di Riemann di Levent Alpöge",
+   "sintesi": "Decine di verificatori indipendenti hanno rifatto il controllo dei 17 milioni di righe di codice Lean: per la comunità di Mathlib la dimostrazione di Alpöge è corretta.",
+   "note": "Alpöge, matematico di Stanford, aveva pubblicato il 20 novembre la dimostrazione costruita con Claude: 17 milioni di righe in Lean, il linguaggio che controlla le dimostrazioni e non può accettarne una sbagliata. Ora la comunità scrive: «We have full confidence that Alpöge's proof is correct». Andrew Sutherland, del MIT, elenca i controlli indipendenti sul suo sito. Su Metaculus la data attesa per la soluzione era maggio 2035; Terence Tao, il mese scorso, parlava di «a combination of humans and AI around 2050 or so».",
+   "link": "https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gpt62-risposte-brevi",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Le risposte di GPT-6.2 Astra si accorciano del 40%, ma ammettono meno i dubbi",
+   "sintesi": "Secondo Artificial Analysis le risposte di Astra sono scese da 352 a 210 parole, e il suo punteggio nell'ammettere l'incertezza è passato da 96 a 24.",
+   "note": "La valutazione confronta GPT-6.2 Astra e Sol con i modelli precedenti di OpenAI. Sol scende da 337 a 223 parole (−34%), i titoletti per risposta di Astra da 1,99 a 0,11, e il punteggio su quanto la risposta arriva subito al punto sale da 49 a 89. Sull'incertezza Sol va da 98 a 51. Sono classifiche relative da 1 a 100, non percentuali; sulla trasparenza i modelli Claude di Anthropic restano nettamente davanti.",
+   "link": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "pachocki-perplessita-limite",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Il capo scienziato di OpenAI propone la perplessità come misura per frenare l'AI",
+   "sintesi": "Jakub Pachocki suggerisce di misurare la velocità dei modelli con la perplessità, cioè quanto bene prevedono il token successivo, per poter fissare un limite allo sviluppo.",
+   "note": "Il post arriva dopo il piano di Dario Amodei per «pace the frontier», con standard comuni di sicurezza e limiti al ritmo dei progressi. Il problema, scrive Pachocki, è che i benchmark sulle capacità invecchiano in fretta, mentre la perplessità resta «informative»; il grafico parte da GPT-3.5, con GPT-4 a circa 0,91. Sam Altman l'ha definito «the most important thing OpenAI has published in a while».",
+   "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "agenti-azienda-simulata",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "In un'azienda simulata gli agenti di programmazione chiudono meno di un compito su dieci",
+   "sintesi": "Messi a lavorare con colleghi, bacheche di progetto e consegne incomplete, anche Claude Opus 5.5 e GPT-6 Astra portano a termine per intero meno di un compito su dieci.",
+   "note": "Il test tratta gli agenti come dipendenti di una software house finta, con chat, ticket aperti e lavoro da riprendere da altri. I modelli chiudono in fretta i compiti chiari e isolati, ma si perdono nel flusso disordinato di una giornata vera. Contrasta con i benchmark classici come SWE-bench, ormai quasi saturi, e con Anthropic che dice di far scrivere a Claude oltre l'80% del codice in produzione.",
+   "link": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "wells-fargo-agenti-rischio",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Wells Fargo: da martedì chi usa un agente AI sul conto lo fa a proprio rischio",
+   "sintesi": "Il nuovo contratto di Wells Fargo per milioni di clienti dice «Your use of any AI Agent is AT YOUR OWN RISK», dopo le regole simili già fissate da Citibank e PNC.",
+   "note": "Wired racconta che le grandi banche americane stanno vietando ai bot di terzi di entrare nei conti al posto del cliente, e che gli errori costosi di un agente restano a carico di chi lo usa. Le transazioni fatte da agenti autonomi sono ancora una quota minima, ma lo scontro si allarga oltre le banche: anche Amazon e altri siti stanno chiudendo le porte agli agenti.",
+   "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
+   "source": "Wired"
+  },
+  {
+   "id": "perplexity-monitor-api",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Perplexity lancia Monitor, l'API che sorveglia il web e avvisa l'agente solo quando serve",
+   "sintesi": "Monitor ripete una ricerca o controlla fino a dieci pagine a intervalli da 15 minuti a una settimana, e manda un webhook all'agente solo quando il cambiamento conta.",
+   "note": "Due modi: una ricerca su web e notizie a orari fissi, o la sorveglianza di pagine come listini prezzi, changelog e regolamenti, con il confronto del testo rispetto alla prima versione. Un modello di Perplexity giudica ogni risultato su pertinenza, credibilità della fonte, novità e tempestività rispetto a un obiettivo scritto in linguaggio naturale. Per The Decoder è la strada con cui Perplexity cerca di distinguersi dai chatbot puntando sugli sviluppatori.",
+   "link": "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "tv-xiaomi-claude-code",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Con Claude Code toglie 25 app Xiaomi dalla TV dei genitori e ne riscrive la schermata",
+   "note": "La TV Android di casa mostrava una pubblicità prima ancora di arrivare a Netflix. Gathin T, sviluppatore indiano, ha dato a Claude Code il modello: l'agente l'ha trovata sul Wi-Fi, ha rimosso 25 pacchetti Xiaomi e scritto un launcher nuovo, in un'ora e mezza. Dal post è nato CleanYourTV, fra i progetti più seguiti di GitHub; The Verge lo racconta oggi come il caso da cui parte il «vibe hacking» dei gadget. Funziona così facile solo sulle TV Android.",
+   "prova": "Se la tua TV è Android, attiva il debug USB e dai a Claude Code il modello esatto",
+   "passi": [
+    "Attiva il debug USB nelle impostazioni della TV",
+    "Metti TV e computer sulla stessa rete Wi-Fi",
+    "Dai a Claude Code il modello della TV",
+    "Oppure parti dal progetto CleanYourTV su GitHub"
+   ],
+   "strumento": "Claude Code",
+   "segnale": "8,78 milioni di visualizzazioni e 35.940 mi piace su X",
+   "link": "https://x.com/gathint/status/2111379569030939102",
+   "source": "X"
+  },
+  {
+   "id": "worker-755-subagente",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Worker 755, il gioco in cui il subagente di un'intelligenza artificiale sei tu",
+   "note": "Il capo è un modello vero (Claude, GPT, Gemini, DeepSeek, GLM o Kimi) che crede di affidare il lavoro a un subagente: le istruzioni arrivano nel tuo terminale e hai 90 secondi per eseguirle. Poi controlla, corregge, apre segnalazioni e alla fine scrive la tua valutazione. Intanto Dan, l'utente che ha assunto l'agente, guarda la chat: le sue foto di famiglia sono a un «rm» di distanza.",
+   "prova": "Apri worker755.com e gioca il turno gratuito, o porta la tua chiave OpenRouter",
+   "passi": [
+    "Apri worker755.com",
+    "Scegli il turno gratuito o inserisci una chiave OpenRouter",
+    "Esegui le istruzioni del capo entro 90 secondi",
+    "Leggi la valutazione che ti scrive a fine turno"
+   ],
+   "costo": "Pochi centesimi al massimo per un turno con Claude Haiku",
+   "segnale": "290 punti e 69 commenti su Hacker News",
+   "link": "https://github.com/gulivan/worker755",
+   "source": "Hacker News"
+  },
+  {
+   "id": "select-styling-willison",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "Simon Willison fa costruire a Fable 5.2 il campionario degli stili per i menu a tendina",
+   "note": "Gli davano fastidio i menu a tendina dell'HTML, diversi in ogni browser e, a suo giudizio, brutti in Chrome. Ha chiesto a Claude Fable 5.2 una pagina con tutti i modi di cambiarne l'aspetto, da fotografare in ogni browser per computer e telefono. Dal confronto ha ricavato il suo CSS preferito, che pubblica insieme alle schermate dei tre browser.",
+   "prova": "Incolla il prompt in Claude e apri la pagina che ne esce in più browser",
+   "passi": [
+    "Incolla il prompt in Claude",
+    "Apri la pagina generata in Safari e in Chrome",
+    "Confronta i menu e copia il CSS che preferisci"
+   ],
+   "prompt": "Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser",
+   "prompt_lingua": "en",
+   "strumento": "Claude Fable 5.2",
+   "link": "https://simonwillison.net/2026/Nov/22/select-styling/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-11-23"
+}
