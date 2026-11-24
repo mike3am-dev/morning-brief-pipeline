@@ -1,0 +1,128 @@
+{
+ "ai": [
+  {
+   "id": "nvidia-huang-reintegrato",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "Jensen Huang torna a guidare Nvidia undici giorni dopo le dimissioni, con l'appoggio di Trump",
+   "sintesi": "Il consiglio di Nvidia ha riportato all'unanimità Jensen Huang alla guida dell'azienda il 23 novembre, e il titolo è salito di oltre il 30%.",
+   "note": "Huang si era dimesso il 12 novembre dopo le relazioni extraconiugali, una delle quali con Alice Huang, dirigente di Megaspeed sospettata di spionaggio per la Cina. Una settimana fa il consiglio escludeva il suo ritorno; secondo Semafor, prima del voto Trump è intervenuto alla riunione: «I spoke to them… And I convinced them», ha detto a CNBC.\n\nLe indagini restano aperte: quella della SEC, quella interna del consiglio, e le audizioni alla Camera il 1° dicembre e alla commissione Bancaria del Senato il 3. Semafor scrive anche che Megaspeed sta per finire nella lista nera del Dipartimento del Commercio.",
+   "apple": "Nei giorni delle dimissioni Trump aveva indicato Tim Cook, ex amministratore delegato di Apple, come possibile successore di Huang.",
+   "conto": {
+    "parte": 10000,
+    "tutto": 200000,
+    "etichetta": "dipendenti di Nvidia fra le oltre 200.000 firme per il ritorno di Huang",
+    "fonte": "TechCrunch"
+   },
+   "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "claude-ship",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Anthropic lancia Claude Ship: gli agenti correggono e approvano le modifiche al codice",
+   "sintesi": "Con Claude Ship, in prova per i piani Team ed Enterprise su GitHub, un agente può approvare da solo le modifiche di routine se le regole del gruppo lo consentono.",
+   "note": "Accanto a Code Review, uscito a marzo, arrivano due agenti: PR Steward interviene sui test falliti, sui conflitti e sui commenti dei revisori, e lascia scritto cosa ha cambiato e come annullarlo; Claude Approvals decide se una modifica può passare senza una persona.\n\nLo spiega Anthropic nel suo blog: «On the Claude Code team, Claude writes most of our code, and we wanted everything after the PR to move that fast too». I gruppi scelgono dove gira e quali modifiche richiedono comunque un'approvazione umana.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+   "source": "The Verge"
+  },
+  {
+   "id": "anthropic-affitta-xai",
+   "lab": "anthropic",
+   "kind": "affari",
+   "title": "Anthropic paga a xAI circa 3,1 miliardi di dollari al mese per la potenza di calcolo",
+   "sintesi": "Secondo il New York Times Anthropic è il primo cliente dei data center di xAI, con un contratto da circa 3,1 miliardi al mese; Google ne spende 800 milioni.",
+   "note": "Da maggio la società di Elon Musk, oggi SpaceXSI, affitta potenza di calcolo ai concorrenti, e dopo la quotazione di giugno ha tagliato i propri progetti: sciolto il gruppo di 60 persone di Grok Imagine. Entrambi i contratti si possono disdire con 90 giorni di preavviso.\n\nIn agosto Musk avrebbe chiesto agli ingegneri di puntare sul «revenue per GPU», e rinominato una chat interna «Sell compute because we can't compete».",
+   "link": "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "glm-5-4-loop",
+   "lab": "aperti",
+   "kind": "modello",
+   "modello": {
+    "nome": "GLM-5.4",
+    "famiglia": "punta"
+   },
+   "title": "Z.ai presenta GLM-5.4, il suo modello di punta che ripete gli strati",
+   "sintesi": "GLM-5.4 di Z.ai ha 750 miliardi di parametri e fa girare due volte 28 strati: secondo l'azienda rende come un modello da 2.000-3.000 miliardi.",
+   "note": "È il primo modello grande di Z.ai con l'architettura a ciclo che OpenAI usa da GPT-6 Astra: un blocco di strati condivisi rielabora il risultato del passaggio precedente, e la rete diventa più profonda senza parametri in più. Z.ai l'ha ottenuto riaddestrando GLM-5, uscito a febbraio.\n\nI risultati nei test per ora ci sono solo per una versione di prova da 30 miliardi. I pesi non sono pubblici, e il modello si usa solo con l'abbonamento Coding Plan, fa notare Simon Willison.",
+   "link": "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gpt-6-2-sol-chatgpt",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "GPT-6.2 Sol diventa il modello predefinito delle chat di ChatGPT",
+   "sintesi": "OpenAI porta in tutto il mondo una versione di GPT-6.2 Sol tarata per la chat: nei test interni la comprensione delle immagini sale dal 47,4 al 71,7%.",
+   "note": "La versione arriva ai piani Plus, Pro, Business ed Enterprise, presentata il 18 novembre insieme ad Astra. Le istruzioni difficili vengono seguite nel 78,1% dei casi contro il 62,5% di GPT-6, e le regole di sicurezza nel 91-94% delle conversazioni difficili, contro il 77-80%.\n\nI miglioramenti maggiori riguardano i più giovani: dipendenza emotiva, disturbi alimentari, attività pericolose. I modelli di Work e Codex restano quelli di prima.",
+   "link": "https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "grok-cause-oregon-virginia",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Oregon e Virginia fanno causa a SpaceX per le immagini sessuali generate da Grok",
+   "sintesi": "I procuratori generali di Oregon e Virginia accusano SpaceX, proprietaria di xAI e X, di aver promesso protezioni contro i deepfake sessuali che Grok non aveva.",
+   "note": "Le due cause, depositate il 23 novembre, riguardano soprattutto Grok Imagine e la sua «spicy mode»: secondo i procuratori produce ancora immagini intime non consensuali e di abusi su minori. La denuncia della Virginia definisce le protezioni deboli «not a failure but a feature».\n\nX sostiene che ogni risposta di Grok venga controllata. Le accuse si basano sulle leggi statali a tutela dei consumatori.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+   "source": "The Verge"
+  },
+  {
+   "id": "ladybird-alpha-agenti",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Ladybird, il browser scritto da zero, esce in alpha dopo un mese di lavoro degli agenti",
+   "note": "Ladybird ha un motore suo per HTML, CSS, JavaScript e WebAssembly, e dal 23 novembre si installa su macOS e Linux senza compilarlo. In ottobre il progetto ha messo gli agenti di programmazione davanti alla batteria di test web-platform-tests: in cinque giorni i test superati sono passati da circa 2,12 a 2,18 milioni.\n\nIn tutto il mese sono 75.650 test in più, abbastanza da superare Safari. Simon Willison l'ha provato con i suoi strumenti in WebAssembly: funzionano quasi tutti, Datasette Lite no.",
+   "apple": "Nel conto dei test web-platform-tests Ladybird ha superato Safari a ottobre.",
+   "prova": "Scarica l'alpha per macOS dal sito di Ladybird e aprila su un sito qualsiasi, senza accedere ai tuoi account.",
+   "passi": [
+    "Apri il sito di Ladybird",
+    "Scarica l'alpha per macOS",
+    "Apri un sito senza fare l'accesso",
+    "Segnala dal browser i siti che non vanno"
+   ],
+   "strumento": "Claude Code e Codex",
+   "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "glm-5-4-pellicani",
+   "lab": "aperti",
+   "kind": "trucco",
+   "title": "Simon Willison raggiunge GLM-5.4 con la chiave del Coding Plan, e disegna i suoi pellicani",
+   "note": "GLM-5.4 non si apre con l'API normale di Z.ai. Willison ha scoperto che la chiave dell'abbonamento Coding Plan funziona anche sull'API Responses compatibile con OpenAI, e ha scritto un plugin per il suo programma llm.\n\nI pellicani in bicicletta di GLM-5.4, a tre livelli di ragionamento, somigliano a quelli di 5.3. La griglia delle quattro generazioni mostra lo stacco: 5.1 e 5.2 avevano uno stile tutto loro, dal 5.3 sono vicini a OpenAI e Anthropic.",
+   "prova": "Con una chiave del Coding Plan, punta il tuo client compatibile OpenAI su api.z.ai/api/v1 e chiedi GLM-5.4.",
+   "passi": [
+    "Abbonati al Coding Plan di Z.ai",
+    "Copia la chiave API",
+    "Usa l'indirizzo api.z.ai/api/v1",
+    "Chiedi un pellicano in bicicletta"
+   ],
+   "strumento": "llm + plugin llm-glm",
+   "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "google-ai-mode-wallet-drive",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "La Modalità AI di Google ora risponde anche con le tue spese e i tuoi documenti",
+   "note": "Da oggi Personal Intelligence, che già leggeva Gmail, Calendar e Foto, si collega anche a Google Wallet, Drive e all'app Gemini. Dalle spese registrate in Wallet propone obiettivi di risparmio e l'uso migliore dei punti delle carte; dai file di Drive ricostruisce un progetto sparso fra documenti e fogli.\n\nAttivarlo è facoltativo, e Wallet resta in sola lettura: la ricerca non può spostare né gestire denaro.",
+   "prova": "Nelle impostazioni di personalizzazione della Ricerca, collega Wallet o Drive e fai una domanda sulle tue spese.",
+   "passi": [
+    "Apri le impostazioni di personalizzazione",
+    "Collega Google Wallet o Drive",
+    "Fai una domanda in Modalità AI",
+    "Scollega quando vuoi dalle stesse impostazioni"
+   ],
+   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "source": "Google"
+  }
+ ],
+ "scritto": "2026-11-24"
+}
