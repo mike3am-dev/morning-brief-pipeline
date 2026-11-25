@@ -3555,5 +3555,191 @@
     "passo": "chiudi"
    }
   ]
+ },
+ {
+  "nuovi": 326,
+  "in_cache": 22955491,
+  "scritti_cache": 1138093,
+  "scritti": 177746,
+  "risposte": 163,
+  "ricerche_web": 0,
+  "giorno": "2026-11-25",
+  "sessione": "4c19bb12-7303-5bc9-914d-5aafa2e170d5",
+  "inizio": "2026-11-25T04:34:23+00:00",
+  "minuti": 23,
+  "registri": [
+   {
+    "nuovi": 136,
+    "in_cache": 12356187,
+    "scritti_cache": 190453,
+    "scritti": 36985,
+    "risposte": 68,
+    "ricerche_web": 0,
+    "nome": "principale",
+    "minuti": 23,
+    "inizio": "2026-11-25T04:34:23.156Z",
+    "fine": "2026-11-25T04:57:18.896Z",
+    "modello": "Sonnet"
+   },
+   {
+    "nuovi": 22,
+    "in_cache": 1058676,
+    "scritti_cache": 121904,
+    "scritti": 13453,
+    "risposte": 11,
+    "ricerche_web": 0,
+    "nome": "schede: Scheda Games e Scienza dell'edizione di oggi",
+    "minuti": 2,
+    "inizio": "2026-11-25T04:44:18.697Z",
+    "fine": "2026-11-25T04:46:39.296Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 10,
+    "in_cache": 334981,
+    "scritti_cache": 89357,
+    "scritti": 6023,
+    "risposte": 5,
+    "ricerche_web": 0,
+    "nome": "revisore: Il revisore rilegge la prosa del redattore",
+    "minuti": 1,
+    "inizio": "2026-11-25T04:51:25.935Z",
+    "fine": "2026-11-25T04:52:24.366Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 16,
+    "in_cache": 761983,
+    "scritti_cache": 157750,
+    "scritti": 47617,
+    "risposte": 8,
+    "ricerche_web": 0,
+    "nome": "redattore: Il redattore scrive la prosa dell'edizione",
+    "minuti": 7,
+    "inizio": "2026-11-25T04:44:21.503Z",
+    "fine": "2026-11-25T04:51:18.663Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 30,
+    "in_cache": 1277868,
+    "scritti_cache": 122798,
+    "scritti": 13839,
+    "risposte": 15,
+    "ricerche_web": 0,
+    "nome": "ai: Scheda AI dell'edizione di oggi",
+    "minuti": 3,
+    "inizio": "2026-11-25T04:36:02.798Z",
+    "fine": "2026-11-25T04:38:42.422Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 20,
+    "in_cache": 854174,
+    "scritti_cache": 107292,
+    "scritti": 12017,
+    "risposte": 10,
+    "ricerche_web": 0,
+    "nome": "visualista: Il visualista scrive le visualizzazioni",
+    "minuti": 3,
+    "inizio": "2026-11-25T04:54:38.597Z",
+    "fine": "2026-11-25T04:57:15.495Z",
+    "modello": "Sonnet"
+   },
+   {
+    "nuovi": 24,
+    "in_cache": 966057,
+    "scritti_cache": 104786,
+    "scritti": 7858,
+    "risposte": 12,
+    "ricerche_web": 0,
+    "nome": "gta: Sezione GTA VI dell'edizione di oggi",
+    "minuti": 2,
+    "inizio": "2026-11-25T04:44:12.708Z",
+    "fine": "2026-11-25T04:46:17.637Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 68,
+    "in_cache": 5345565,
+    "scritti_cache": 243753,
+    "scritti": 39954,
+    "risposte": 34,
+    "ricerche_web": 0,
+    "nome": "general-purpose: Lettura articoli per l'edizione di oggi",
+    "minuti": 8,
+    "inizio": "2026-11-25T04:36:02.668Z",
+    "fine": "2026-11-25T04:44:12.995Z",
+    "modello": "Sonnet"
+   }
+  ],
+  "modelli": {
+   "Sonnet": {
+    "nuovi": 224,
+    "in_cache": 18555926,
+    "scritti_cache": 541498,
+    "scritti": 88956,
+    "risposte": 112,
+    "ricerche_web": 0
+   },
+   "Opus": {
+    "nuovi": 102,
+    "in_cache": 4399565,
+    "scritti_cache": 596595,
+    "scritti": 88790,
+    "risposte": 51,
+    "ricerche_web": 0
+   }
+  },
+  "passi": [
+   {
+    "ora_utc": "04:34:32",
+    "passo": "mattino"
+   },
+   {
+    "ora_utc": "04:36:30",
+    "passo": "campi"
+   },
+   {
+    "ora_utc": "04:41:13",
+    "passo": "salva"
+   },
+   {
+    "ora_utc": "04:41:20",
+    "passo": "aspetta"
+   },
+   {
+    "ora_utc": "04:46:32",
+    "passo": "salva"
+   },
+   {
+    "ora_utc": "04:52:27",
+    "passo": "chiudi"
+   },
+   {
+    "ora_utc": "04:53:03",
+    "passo": "verify"
+   },
+   {
+    "ora_utc": "04:53:37",
+    "passo": "qualita"
+   },
+   {
+    "ora_utc": "04:54:24",
+    "passo": "lint"
+   },
+   {
+    "ora_utc": "04:54:28",
+    "passo": "chiudi"
+   },
+   {
+    "ora_utc": "04:56:47",
+    "passo": "salva"
+   },
+   {
+    "ora_utc": "04:57:18",
+    "passo": "chiudi"
+   }
+  ]
  }
 ]
