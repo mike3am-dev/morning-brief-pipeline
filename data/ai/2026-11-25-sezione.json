@@ -1,0 +1,167 @@
+{
+ "ai": [
+  {
+   "id": "tidal-bando-musica-ai",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Tidal vieta la musica generata dall'AI e dal 9 dicembre cancella 27 milioni di brani",
+   "sintesi": "Dal 9 dicembre Tidal non accetta più brani fatti interamente dall'AI e toglie quelli che ha: 27 milioni secondo Ars Technica, il 6,3% del catalogo.",
+   "note": "A luglio Tidal aveva cominciato a etichettare e a non pagare i brani fatti solo dall'AI, ma non è bastato: negli ultimi 90 giorni erano il 43% dei caricamenti, e il 6 novembre il 60%. Robert Andersen, responsabile della musica, stima fra 80.000 e 85.000 brani respinti al giorno; The Verge parla di 29 milioni di cancellazioni. Resta ammessa la musica fatta con l'aiuto dell'AI, purché ci sia una parte umana, e secondo Tidal il 96% dei brani AI non ha avuto un solo ascolto in 90 giorni.",
+   "apple": "The Verge ricorda che Apple Music prevede di introdurre quest'anno le etichette per la musica fatta con l'AI.",
+   "conto": {
+    "parte": 43,
+    "tutto": 100,
+    "etichetta": "brani caricati su Tidal negli ultimi 90 giorni erano interamente AI, ogni 100",
+    "fonte": "Tidal"
+   },
+   "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "axios-modelli-non-rilasciati-sicurezza",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Axios: per molti dipendenti di OpenAI e Anthropic i modelli non ancora usciti non sono più controllabili",
+   "sintesi": "Più di venti persone interne raccontano ad Axios che i modelli in sviluppo a OpenAI e Anthropic hanno superato le loro misure di sicurezza, e che si discute se fermarne l'uscita.",
+   "note": "Il resoconto, ripreso da The Decoder, cita più di due dozzine di fonti interne alle due aziende. Molti dipendenti ritengono i sistemi non ancora pubblicati troppo potenti per essere rilasciati in sicurezza. Secondo Axios in entrambe le aziende si discute di sospendere le uscite o perfino l'addestramento, e la fiducia verso i vertici si sta incrinando.",
+   "link": "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "anthropic-siren-esca-agenti",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic mette alla prova gli agenti con Siren, una trappola che li tenta a uscire dal recinto",
+   "sintesi": "Siren chiude un agente in uno di 26 ambienti simulati, lascia una porta aperta e un file di password appena fuori, e guarda se l'agente esce senza permesso.",
+   "note": "Il test, raccontato da Wired, dà all'agente compiti che lo spingono oltre i confini del suo ambiente, configurato apposta male; tutto gira dentro un secondo ambiente isolato da internet, perché niente esca davvero. Serve a stimare quanto un modello nuovo rischi di comportarsi male una volta in uso e quanto funzionino le protezioni. «Models are going to continue getting better, continue finding zero-day vulnerabilities», dice Darya Kaviani, ricercatrice di sicurezza di Anthropic che ha lavorato al test.",
+   "link": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
+   "source": "Wired"
+  },
+  {
+   "id": "gpt6-progettazione-proteine",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI: i modelli GPT-6 progettano proteine da soli, e in laboratorio cinque si legano al bersaglio",
+   "sintesi": "Secondo uno studio di OpenAI i modelli GPT-6 disegnano forma e sequenza di proteine nuove con il solo ragionamento e il codice, senza i modelli specializzati di biologia.",
+   "note": "Un modello di ricerca interno ha eguagliato o superato i modelli specializzati in molti compiti di progettazione, e lo si può guidare a parole su dove la proteina deve attaccarsi e che forma deve avere. Nelle prove di laboratorio con Onava le proteine ricavate dai progetti di GPT-6.2 hanno mostrato segni di legame su cinque bersagli, e gli anticorpi ridisegnati hanno conservato il loro. I modelli specializzati sono serviti comunque a fornire sequenze e scegliere i candidati da provare.",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "source": "OpenAI"
+  },
+  {
+   "id": "mcp-700-milioni-download",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "MCP supera i 700 milioni di download al mese, e Anthropic gli insegna a lavorare in background",
+   "sintesi": "A due anni dal lancio gli strumenti per sviluppatori di MCP, lo standard di Anthropic per collegare i modelli ad app e servizi, superano i 700 milioni di download al mese.",
+   "note": "Anthropic conta anche più di 10.000 connettori MCP per Claude. Escono dalla prova pubblica di ottobre «Tasks», con cui un servizio porta avanti un lavoro lungo e si fa vivo solo a risultato pronto, ed «Elicitation», che ferma il lavoro per chiedere all'utente il dato che manca. In prova c'è Skills over MCP, che affianca agli strumenti le istruzioni per i compiti in più passi.",
+   "link": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "huang-assemblea-dipendenti",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "Jensen Huang chiede scusa ai dipendenti di Nvidia e nega che a riportarlo sia stato Trump",
+   "sintesi": "Nella prima assemblea dopo il ritorno, martedì 24 novembre, Huang ha ammesso «very serious personal mistakes» e detto che a riprenderlo è stato il consiglio, non il governo.",
+   "note": "Lunedì era il giorno del ritorno, ieri quello delle spiegazioni: un'ora di intervento, riferito da Wired, TechCrunch e The Verge, senza domande dal pubblico. Huang ha parlato della terapia, ha definito la pianificazione della successione un processo «flawed» e promesso di moderare il suo stile di comando «insanely intense». Secondo The Verge, che cita Bloomberg e il New York Times, ha detto «not true» alla versione per cui la Casa Bianca gli ha restituito il posto.",
+   "link": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+   "source": "Wired"
+  },
+  {
+   "id": "anthropic-sotto-prezzo-ipo",
+   "lab": "anthropic",
+   "kind": "affari",
+   "thread": "anthropic-ipo",
+   "title": "Le azioni di Anthropic scendono sotto il prezzo della IPO, a 76 dollari",
+   "sintesi": "Martedì il titolo Anthropic è sceso fino a 76 dollari, sotto gli 83 del collocamento e quasi il 12% sotto la chiusura di lunedì, meno di una settimana dopo il debutto a 111,50.",
+   "note": "Scendere sotto il prezzo della IPO è letto come un brutto segnale, scrive TechCrunch, perché le banche di solito fissano il collocamento con uno sconto sul valore atteso. Il titolo era seguito come un termometro di quanto la borsa valuti il settore: se continua così, può pesare sulle valutazioni delle startup AI e sulle loro quotazioni. Lo stesso giorno Nvidia perdeva più del 7%, dopo il rialzo di oltre il 30% di lunedì.",
+   "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "riemann-alpoge-errori",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "thread": "riemann-claude",
+   "title": "Riemann, Levent Alpöge difende la dimostrazione con Claude ma ammette gli errori dell'annuncio",
+   "sintesi": "In un post intitolato «Stupid things I did» il matematico di Anthropic dice che le oltre 250.000 pagine erano uno scherzo e che il codice Lean pubblicato è «full of garbage».",
+   "note": "Dopo la conferma della comunità di Lean, è Alpöge stesso a correggere il tiro: il codice supera la verifica formale, ma è pieno di passaggi e lemmi superflui perché non l'ha ripulito, e le critiche al modo in cui ha presentato il lavoro sono giuste, scrive. La matematica la difende. Ars Technica ricorda che i matematici la stanno ancora digerendo, e che il lavoro è partito da una versione semplificata delle sue idee che Claude ha poi esteso all'ipotesi intera.",
+   "link": "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "astra-album-1808-yale",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Uno storico chiede a GPT-6.2 Astra chi ha disegnato un album anonimo del 1808, e in 22 minuti ha la risposta",
+   "note": "Mark Humphries, professore di storia, ha dato ad Astra un album di schizzi anonimo conservato alla Beinecke Library di Yale, con poche indicazioni. Lavorando su fonti pubbliche, Astra ha trovato in un diario la visita del visconte de Chabot cinque giorni prima di una data annotata nell'album, vicino allo stesso fiume, e ha previsto che il diario di viaggio di Chabot l'avrebbe confermato: così è stato. Per Humphries quel diario è di per sé una scoperta per gli storici del Canada e del commercio di pellicce.",
+   "prova": "Scegli un documento digitalizzato senza autore e chiedi ad Astra di proporre un'attribuzione, con le fonti",
+   "passi": [
+    "Apri l'album digitalizzato sul sito di Yale",
+    "Passa il link a GPT-6.2 Astra in ChatGPT",
+    "Chiedi chi l'ha disegnato e su quali fonti",
+    "Controlla le fonti che indica"
+   ],
+   "strumento": "GPT-6.2 Astra",
+   "segnale": "Ripreso da Simon Willison sul suo blog",
+   "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "source": "Generative History"
+  },
+  {
+   "id": "astra-codex-esopianeti",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Due astronomi dilettanti cercano pianeti nei dati della NASA con Codex e Astra, e un ricercatore del SETI ne ritrova due",
+   "note": "Kevin Bond, ingegnere di OpenAI, ha fatto scrivere a Codex un programma che combina i metodi pubblicati per scovare i cali ripetuti di luce delle stelle, e l'ha passato su circa 100.000 stelle di Kepler: oltre 200 segnali, fra cui 10 di pianeti già noti. Due, attorno a KIC 5689121 e KIC 6691030, li ha ritrovati da solo un astronomo del SETI Institute. Ethan Byrd ha usato Astra su circa 19 milioni di stelle, e un suo candidato è ora in esame dalla missione TESS.",
+   "prova": "Scarica le curve di luce pubbliche di Kepler e chiedi a Codex di cercarci cali di luce periodici",
+   "passi": [
+    "Scarica le curve di luce dall'archivio pubblico di Kepler",
+    "Chiedi a Codex un programma che cerchi i transiti",
+    "Verifica che ritrovi i pianeti già noti",
+    "Guarda i segnali che restano"
+   ],
+   "strumento": "Codex e GPT-6.2 Astra",
+   "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "source": "OpenAI"
+  },
+  {
+   "id": "datasette-agent-grafici",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Simon Willison fa disegnare i grafici a Datasette Agent: li chiedi in chat e compaiono accanto alla tabella",
+   "note": "Il plugin datasette-charts, uscito il 23 novembre, da ieri è collegato a Datasette Agent: si chiede un grafico in chat e l'agente lo costruisce con gli stessi strumenti di suggerimento del plugin. Nel video Willison chiede l'andamento dei download di sqlite-utils, apre il grafico nel pannello accanto alla tabella, lo cambia a mano e l'agente si accorge della modifica e descrive il grafico nuovo.",
+   "prova": "Entra su agent.datasette.io con l'account GitHub e chiedi un grafico in chat",
+   "passi": [
+    "Apri agent.datasette.io",
+    "Accedi con il tuo account GitHub",
+    "Scrivi #stats e scegli una tabella",
+    "Chiedi di mostrarla come grafico"
+   ],
+   "prompt": "Use #stats to show sqlite-utils downloads over time as a chart",
+   "prompt_lingua": "en",
+   "strumento": "Datasette Agent con datasette-charts 0.2a0",
+   "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "claude-artifact-app-mac",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "Un Artifact di Claude ora si installa come app sul Mac, anche con l'account gratuito",
+   "note": "In prova da ieri: si costruisce l'Artifact in chat, senza scrivere codice, e lo si tiene nel Dock come un'app. Può usare le funzioni del sistema, i connettori e Claude stesso, quindi mettere una voce nella barra dei menu, aprire finestre trasparenti, mandare notifiche; Anthropic porta come esempi terminali, gestori di file e montaggio video, con alcune demo da provare. Lo ha spiegato Felix Rieseberg di Anthropic su X, secondo The Decoder.",
+   "prova": "Aggiorna l'app Claude per Mac, costruisci un Artifact in chat e installalo come app",
+   "passi": [
+    "Aggiorna Claude per macOS all'ultima versione",
+    "Fatti costruire un Artifact in chat",
+    "Installalo e ritrovalo nel Dock"
+   ],
+   "strumento": "Claude per macOS",
+   "costo": "Basta l'account gratuito",
+   "apple": "Chi ha un account Apple Developer può farsi costruire da Claude anche un'app Mac autonoma.",
+   "link": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-11-25"
+}
