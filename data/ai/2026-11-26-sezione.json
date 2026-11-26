@@ -1,0 +1,162 @@
+{
+ "ai": [
+  {
+   "id": "openai-matrici-nove-quarti",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI: l'esponente della moltiplicazione fra matrici è esattamente 9/4",
+   "sintesi": "Un preprint di OpenAI del 24 novembre sostiene che il limite superiore di 9/4 trovato dal modello a ottobre è anche quello inferiore, dove finora non si sapeva nulla.",
+   "note": "A ottobre il modello di OpenAI aveva abbassato a 9/4 il limite superiore dell'esponente che misura quanto costa moltiplicare due matrici; poi ha lavorato sul limite opposto. Sébastien Bubeck su X: «NOTHING was known for lower bounds», e da un risultato di Yin Tat Lee segue che i programmi lineari si risolvono in tempo n^{9/4}. È un preprint, non ancora rivisto: lo stesso catalogo di OpenAI elenca tre ritiri di ottobre per un errore di segno.",
+   "link": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+   "source": "OpenAI"
+  },
+  {
+   "id": "amazon-muse-trattativa",
+   "lab": "meta",
+   "kind": "affari",
+   "thread": "agenti-personali",
+   "title": "Amazon tratta con Meta per riaprire il negozio a Muse",
+   "sintesi": "Due mesi dopo averlo bloccato, Amazon discute con Meta un accordo per far comprare Muse sul suo sito; l'ostacolo è la pubblicità, che ad Amazon vale 68,6 miliardi l'anno.",
+   "note": "A settembre chi provava a pagare su Amazon con Muse riceveva un errore. Secondo Fortune, ripreso da The Decoder, TechCrunch e The Verge, ora si tratta su ricavi pubblicitari e controllo dei risultati di ricerca: Muse gestisce già il 51% degli ordini fatti da agenti. Andy Jassy dice che comprare tramite agenti di terzi finora non è stato più comodo, ma non esclude l'apertura; l'accordo richiede il sì dei due amministratori delegati.",
+   "link": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "characterai-asta-chat",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Quarantadue procuratori generali contro la vendita all'asta delle chat di Character.AI",
+   "sintesi": "Nel fallimento di Character.AI sono in vendita le chat di oltre 21 milioni di account americani, 2,1 milioni di minorenni: 42 procuratori generali vogliono fermare l'asta.",
+   "note": "Character.AI è in Chapter 11 da ottobre e aveva promesso agli utenti che i loro dati non sarebbero stati venduti. L'unica offerta nota è di Smirks and Pangs Acquisition, società del Delaware registrata il 13 novembre e scelta il giorno dopo come base d'asta, come ha fatto notare il procuratore della California Rob Bonta. Nel pacchetto ci sono anche gli indirizzi IP.",
+   "conto": {
+    "parte": 2100000,
+    "tutto": 21000000,
+    "etichetta": "account di minorenni fra le chat in vendita, su oltre 21 milioni di account americani",
+    "fonte": "procuratori generali degli Stati Uniti"
+   },
+   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "anthropic-lavoro-adozione",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic studia 300 progetti AI in azienda: uno su cinque non rende niente",
+   "sintesi": "Nel rapporto «Working with AI» di Anthropic, su circa 300 progetti in 58 aziende americane il 55% ha migliorato resa o qualità, il 19% non ha dato alcun valore.",
+   "note": "Sono 66 interviste fatte di persona, in aziende che sono tutte clienti di Anthropic: il campione, avvertono gli autori, non è rappresentativo. L'ostacolo più citato è la mole di lavoro dell'AI da ricontrollare (49 menzioni), poi la resistenza dei dipendenti (43); le regole esterne quasi non compaiono. In un caso una «S» di troppo aggiunta da un agente a una chiamata API ha fatto saltare il rilascio di un software.",
+   "link": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "cina-laboratori-rallentano",
+   "lab": "aperti",
+   "kind": "affari",
+   "title": "Chip e anti-distillazione rallentano DeepSeek, Moonshot e Alibaba",
+   "sintesi": "Secondo The Information, i ricercatori di DeepSeek stimano che senza distillazione il ritardo dai modelli americani passerebbe da tre-sei mesi a nove.",
+   "note": "Da settembre i laboratori cinesi non possono più usare a distanza i chip Nvidia nei data center esteri, e OpenAI e Anthropic hanno reso difficile estrarre il ragionamento dei loro modelli: molti progetti slittano. Le contromosse: potenza di calcolo affittata tramite società non cinesi, chip nazionali per MiniMax, Mihoyo e Alibaba, più investimenti nei dati per l'apprendimento per rinforzo.",
+   "link": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "chatgpt-contatore-unico",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "ChatGPT unisce Chat e Work, e i limiti d'uso diventano un contatore solo",
+   "sintesi": "OpenAI fonde Chat e Work in ChatGPT con un unico contatore d'uso: chi lo usa molto può arrivare prima al limite, e da dicembre la novità si allarga a più utenti.",
+   "note": "Il cambio è partito per un piccolo gruppo di utenti, dice la pagina di assistenza di OpenAI. Anthropic aveva fatto lo stesso a settembre, mettendo Claude e Cowork sotto un'unica interfaccia. TechCrunch lo lega ai costi di calcolo che crescono con la domanda di modelli più capaci.",
+   "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "nvidia-sp-rating",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "S&P valuta di abbassare il rating di Nvidia dopo il caso Huang",
+   "sintesi": "S&P può portare Nvidia da AA ad AA- entro 90 giorni, citando la dipendenza da Jensen Huang e la mancanza di un piano di successione dopo la sua uscita e il suo ritorno.",
+   "note": "Dopo le scuse ai dipendenti, il caso Huang arriva ai conti: l'agenzia parla di «weak executive oversight» e di «key man risk». Il taglio alzerebbe il costo del debito di Nvidia, che fa da garante a neocloud e costruttori di infrastrutture: nel piano da 500 miliardi annunciato ad agosto con Goldman Sachs, Apollo e Blackstone garantisce il 25% dei prestiti, e secondo Bloomberg i finanziatori chiedevano già di più.",
+   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "fisica-teorica-astra",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "GPT-6 Astra risolve quasi il 90% dei problemi inediti di fisica teorica",
+   "sintesi": "Nel test del fisico Raju, fatto di problemi inediti che a un esperto costano un giorno, GPT-6 Astra arriva quasi al 90% e trova errori nelle soluzioni umane.",
+   "note": "Raju ha chiesto ai colleghi risultati veri rimasti nel cassetto, perché un problema già discusso in rete il modello potrebbe averlo memorizzato. A settembre i modelli migliori ne risolvevano circa il 60%. Davanti alle soluzioni scritte dai fisici, Astra ha sostenuto di non aver sbagliato lui, e ha indicato errori sottili nelle risposte umane.",
+   "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "huggingface-sciame-mille-agenti",
+   "lab": "aperti",
+   "kind": "uso",
+   "title": "Hugging Face fa lavorare mille agenti DeepSeek per una settimana, e racconta cosa si rompe",
+   "note": "Leandro von Werra e il suo gruppo hanno costruito pybot con uno sciame di mille agenti DeepSeek, attivo per oltre una settimana. Il resoconto, aperto, spiega come lanciarne migliaia, come farli collaborare, quali strumenti servono e cosa si rompe a quella scala. Fra le lezioni: varietà senza troppa struttura, sorveglianza dello sciame mentre gira, i primi segni di disallineamento.",
+   "prova": "Apri il post di von Werra e segui il link al resoconto: è una guida pratica, passo per passo.",
+   "passi": [
+    "Apri il post di Leandro von Werra su X",
+    "Segui il link al blog «Scaling Swarms»",
+    "Leggi la parte su monitoraggio e guasti"
+   ],
+   "strumento": "DeepSeek, pybot",
+   "segnale": "965 mi piace e 59.500 visualizzazioni su X",
+   "link": "https://x.com/lvwerra/status/2125612908499349833",
+   "source": "X"
+  },
+  {
+   "id": "rybin-astra-ottimizzazione",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Dmitry Rybin mette GPT-6.2 Astra sui problemi di ottimizzazione che i solutori non chiudono",
+   "note": "Rybin ha provato Astra sulle raccolte di riferimento MIPLIB, QPLIB, MINLPLIB e SDPLIB. Scrive che in 30–60 minuti un solo agente trova soluzioni migliori e dimostra che sono ottime su problemi da milioni di dimensioni, dove il software scritto da persone si era fermato. Nel blog i casi uno per uno.",
+   "prova": "Leggi il blog di Rybin e scegli un problema di MIPLIB da dare ad Astra.",
+   "passi": [
+    "Apri il post di Dmitry Rybin su X",
+    "Leggi il blog con i casi di prova",
+    "Scarica un problema dalla raccolta MIPLIB",
+    "Passalo ad Astra e chiedi la prova di ottimo"
+   ],
+   "strumento": "GPT-6.2 Astra",
+   "segnale": "1.521 mi piace e 84.800 visualizzazioni su X",
+   "link": "https://x.com/DmitryRybin1/status/2125618051160932430",
+   "source": "X"
+  },
+  {
+   "id": "anthropic-api-rust-agenti",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Anthropic riscrive in Rust la sua API con squadre di agenti Claude",
+   "note": "Anthropic ha portato la Messages API da Python a Rust. Il blog di ingegneria racconta il metodo: il vecchio servizio fa da riferimento per verificare il nuovo, e squadre di agenti Claude cercano e correggono le differenze fra le due versioni.",
+   "prova": "Leggi il blog di Anthropic e prova lo stesso metodo: il vecchio programma come arbitro del nuovo.",
+   "passi": [
+    "Apri il post sul blog di ingegneria di Anthropic",
+    "Guarda come il vecchio servizio controlla il nuovo",
+    "Prova il confronto su un tuo script con Claude Code"
+   ],
+   "strumento": "squadre di agenti Claude",
+   "segnale": "9.763 mi piace e 2,4 milioni di visualizzazioni su X",
+   "link": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "source": "Anthropic"
+  },
+  {
+   "id": "bonsai-25-iphone",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Ternary Bonsai 2.5, un modello da 27 miliardi di parametri in 5,9 GB, gira su Mac e iPhone",
+   "note": "PrismML comprime Qwen3.8-27B riducendo ogni peso a tre valori, −1, 0 e +1: a piena precisione servirebbero circa 54 GB. Rispetto alla versione 2 regge meglio le lunghe catene di strumenti: su SWE-bench Verified passa dal 60,8 al 75,6% (il modello pieno fa 80,6). Pesi aperti con licenza Apache 2.0, su llama.cpp e su MLX.",
+   "prova": "Scarica i pesi di Bonsai 2.5 e caricali con MLX sul Mac.",
+   "passi": [
+    "Cerca Ternary Bonsai 2.5 27B di PrismML",
+    "Scarica i pesi (5,9 GB, licenza Apache 2.0)",
+    "Avvialo con MLX sul Mac o con llama.cpp"
+   ],
+   "apple": "Gira con MLX, il motore di Apple, su Mac, iPhone e iPad.",
+   "strumento": "MLX, llama.cpp",
+   "link": "https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-11-26"
+}
