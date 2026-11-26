@@ -32,7 +32,7 @@ le prime tre hanno la foto.
 - PlayStation 5 in testa: le voci PlayStation (`gruppo: "playstation"`) sono almeno quattro
   quando ce ne sono di buone; il resto è `generico` (Nintendo, Xbox, le grandi case, le fiere,
   gli eventi, anche italiani). Nell'app stanno in due gruppi, «PlayStation» e «Il resto».
-- **GTA VI non c'è**: ha la sua sezione, scritta da un altro agente.
+- **GTA VI non c'è**: ha la sua sezione, scritta da un altro agente. E se una voce di Games tocca GTA VI (o qualunque gioco uscito da poco), **niente spoiler**: né storia, né missioni, né finali, né segreti o guide (26 novembre 2026, vedi `pipeline/spoiler.py`, che le toglie comunque).
 - Fuori: offerte, guide, recensioni di patch, liste, opinioni travestite da notizia, film e
   serie tratti dai giochi se non c'è un fatto.
 

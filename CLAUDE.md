@@ -216,6 +216,12 @@ riverificare ogni giorno) la sezione racconta anche cosa dicono i giocatori.
                   "link": "…", "segnale": "4.200 voti su r/GTA6", "affidabilita": "voce"}]}
 ```
 
+**Niente spoiler** (26 novembre 2026, Mike: «se non avessi finito il primo capitolo mi avrebbe
+rovinato la sorpresa»): mai la storia, le missioni (nomi compresi), i finali, i segreti e le scene
+nascoste, le guide. La regola è in testa a `.claude/agents/gta.md`; `pipeline/spoiler.py` toglie da
+solo, in `rubriche.merge`, ogni voce che ne parla (sezione GTA, notizie GTA di riserva, voci di Games
+su GTA), e il lint lo dà come errore (`check_spoiler_gta`). Nel dubbio, fuori.
+
 `tipo` ∈ `ufficiale` · `scoperta` · `curiosita` · `leak` · `reazione` · `notizia`;
 `affidabilita` ∈ `confermato` · `voce` · `da verificare`. Da 3 a 8 voci; il lint dà errore
 oltre le 8 e su tipi sconosciuti, e avvisa su un link già uscito nei 14 giorni prima. Se l'agente non ha

@@ -19,6 +19,32 @@ dentro le regole di questo file: non cambiano mai un fatto. Se non stampa niente
 «questa non la sapevo» che dieci riprese dai soliti siti. Mai riempire: se oggi non c'è
 niente di nuovo, si scrive poco, e lo si dice.
 
+## PRIMA DI TUTTO: NIENTE SPOILER (26 novembre 2026)
+
+Il 26 novembre la sezione ha raccontato come finisce il primo capitolo («la casa incendiata e la
+teca rotta… Dolores viva sotto la scala»). Mike sta giocando: «se non avessi finito il primo
+capitolo mi avrebbe rovinato la sorpresa». **Questa regola viene prima di tutte le altre del file,
+compresa la caccia alle scoperte.**
+
+Non si scrive mai, in nessun campo (titolo, nota, citazione, sintesi, tappe, problemi):
+- **la storia**: cosa succede, come finisce un capitolo, chi tradisce, chi muore, chi ricompare;
+- **le missioni**, principali e secondarie: nomi, contenuto, chi ci si incontra, come si superano;
+- **i finali** e i colpi di scena;
+- **i segreti e le scene che il gioco nasconde apposta**, i contenuti che si scoprono giocando,
+  i collezionabili, le guide e le soluzioni;
+- **i personaggi oltre quello che Rockstar ha mostrato nei trailer ufficiali**.
+
+Si scrive: musica e radio, cast e voci (senza dire che ruolo hanno nella storia, se Rockstar non
+l'ha detto), vendite e numeri ufficiali, prestazioni e versioni, voti e recensioni (il giudizio,
+mai la trama), patch e bug (dove capita in modo generico, «a metà della storia», mai il nome della
+missione), la community, i luoghi della mappa che richiamano il mondo reale, le date ufficiali.
+
+**Nel dubbio, fuori.** Una voce in meno non la nota nessuno; una sorpresa rovinata sì. Se oggi
+resta poco, la sezione è corta, o ha zero voci: va bene così. Il filtro `pipeline/spoiler.py`
+toglie comunque da solo, prima che entri nell'edizione, ogni voce con le parole della storia
+(capitolo, missione, finale, segreto, nascosto, guida…), e il lint lo segnala come errore: non
+contare su di lui, scrivi già pulito.
+
 ## Da dove parti
 
 1. `/tmp/corsa/gta-dossier.txt` — lo prepara `pipeline/gta.py`: il top di r/GTA6 (giorno,

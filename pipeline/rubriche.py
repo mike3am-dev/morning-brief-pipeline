@@ -43,6 +43,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as C
+import spoiler
 
 DIR = os.path.join(C.ROOT, "data", "rubriche")
 POOL = os.path.join(DIR, "pool.json")
@@ -953,6 +954,12 @@ def merge(day):
             continue
         images = {it["id"]: it["image"] for it in b.get(dst_key) or [] if it.get("image")}
         new_list = d[k]
+        # niente spoiler su GTA VI (26 novembre 2026): né fra le notizie di riserva né fra le
+        # voci della scheda Games che ne parlano (vedi spoiler.py)
+        if dst_key in ("gta_notizie", "games"):
+            new_list, tolti = spoiler.pulisci_lista(new_list, solo_gta=(dst_key == "games"))
+            for t in tolti:
+                print(f"  spoiler GTA tolto ({dst_key}): {t}")
         for it in new_list:
             img = images.get(it.get("id"))
             if img and not it.get("image"):
@@ -980,6 +987,8 @@ def merge(day):
                 f = foto.get(C.norm_url(v.get("link", "")))
                 if f and not v.get("image_src"):
                     v["image_src"] = f.replace("&amp;", "&")
+            for t in spoiler.pulisci_sezione(g):
+                print(f"  spoiler GTA tolto (sezione): {t}")
             prima = {v.get("id"): v.get("image") for v in (b.get("gta") or {}).get("voci") or [] if v.get("image")}
             for v in g.get("voci") or []:
                 if not v.get("image") and prima.get(v.get("id")):

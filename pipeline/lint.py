@@ -152,6 +152,7 @@ def check_shape(brief, r):
 
     check_recap(brief, r)
     check_italiano(brief, r)
+    check_spoiler_gta(brief, r)
 
     ai = brief.get("ai") or []
     if ai and not (AI_MIN <= len(ai) <= AI_MAX):
@@ -275,6 +276,32 @@ def inglese(titolo):
     en = sum(p in EN_FUNZIONE for p in parole)
     it = sum(p in IT_FUNZIONE for p in parole)
     return en >= 3 and it == 0
+
+
+def check_spoiler_gta(brief, r):
+    """Niente spoiler su GTA VI (26 novembre 2026): storia, missioni, finali, scene e segreti
+    nascosti. rubriche.merge li toglie gia' da solo (spoiler.py); questo e' il secondo controllo,
+    per quello che arriva per altre strade (il ripiego della regia, una correzione a mano)."""
+    import spoiler
+    g = brief.get("gta") or {}
+    if isinstance(g, dict):
+        p = spoiler.trova(g.get("sintesi"))
+        if p:
+            r.error("gta", f"spoiler nella sintesi ({p}): toglilo")
+        for chiave in ("voci", "tappe", "problemi"):
+            for v in g.get(chiave) or []:
+                p = spoiler.voce_spoiler(v)
+                if p:
+                    r.error("gta", f"spoiler in {chiave} ({p}): {(v.get('title') or v.get('titolo') or v.get('etichetta') or '')[:60]}")
+    for v in brief.get("gta_notizie") or []:
+        p = spoiler.voce_spoiler(v)
+        if p:
+            r.error("gta", f"spoiler fra le notizie GTA ({p}): {(v.get('title') or '')[:60]}")
+    for v in brief.get("games") or []:
+        if spoiler.parla_di_gta(v):
+            p = spoiler.voce_spoiler(v)
+            if p:
+                r.error("games", f"spoiler su GTA VI ({p}): {(v.get('title') or '')[:60]}")
 
 
 def check_italiano(brief, r):
