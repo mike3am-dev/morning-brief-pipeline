@@ -375,7 +375,35 @@
       "perche": "I nomi in codice e la finestra di primavera"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "stime",
+      "titolo": "La data dell'Air OLED continua a slittare",
+      "didascalia": "In tre anni la stima sull'arrivo del MacBook Air con schermo OLED è passata dal 2025 al 2029, e ora a una finestra 2027-2028: Gurman non promette lo schermo, dice solo che se ne parlerà.",
+      "unita": "anno di uscita stimato (OLED)",
+      "fonte": "iThinkDifferent; Mark Gurman (Bloomberg)",
+      "punti": [
+       {
+        "data": "2023-12",
+        "valore": 2025,
+        "tipo": "stima",
+        "fonte": "iThinkDifferent (rapporto dic. 2023)"
+       },
+       {
+        "data": "2025-01",
+        "valore": 2029,
+        "tipo": "stima",
+        "fonte": "iThinkDifferent (rapporto gen. 2025)"
+       },
+       {
+        "data": "2026-11",
+        "valore": 2027,
+        "tipo": "stima",
+        "fonte": "Mark Gurman (Bloomberg) - finestra 2027-2028"
+       }
+      ]
+     }
+    ],
     "scritto": "2026-11-26"
    },
    "rank": 2,
@@ -565,7 +593,31 @@
       "perche": "Chi sostiene Apple e chi Epic, parere per parere"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "barre",
+      "titolo": "Chi si è schierato con chi",
+      "didascalia": "Con Epic sono scesi in campo 32 Stati Uniti più il Distretto di Columbia, oltre a Spotify, Match Group e Microsoft. Con Apple, da settembre, quattro associazioni di categoria.",
+      "unita": "soggetti schierati",
+      "fonte": "9to5Mac; iClarified",
+      "voci": [
+       {
+        "etichetta": "Con Epic",
+        "min": 33,
+        "max": 33,
+        "colore": "#f5a623",
+        "nota": "32 Stati + Distretto di Columbia; anche Spotify, Match Group, Microsoft"
+       },
+       {
+        "etichetta": "Con Apple",
+        "min": 4,
+        "max": 4,
+        "colore": "#4a90d9",
+        "nota": "Washington Legal Foundation, ICLE, CCIA, Camera di commercio USA"
+       }
+      ]
+     }
+    ],
     "scritto": "2026-11-26"
    },
    "rank": 4,
