@@ -1,0 +1,91 @@
+{
+ "ai": [
+  {
+   "id": "nvidia-stop-sudest-asiatico",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Nvidia ferma le spedizioni di server verso Malesia, Singapore, Thailandia e Indonesia",
+   "sintesi": "Nvidia ha chiesto a Dell e Supermicro di sospendere le consegne in quattro paesi del Sud-est asiatico, dopo le nuove regole americane sull'accesso cinese al cloud.",
+   "note": "Lo riportano il Financial Times, citando tre persone informate, e il Wall Street Journal; non è chiaro per quanto durerà la pausa. Le regole del Bureau of Industry and Security chiudono la strada alle aziende cinesi che affittavano potenza di calcolo da data center all'estero: secondo l'Institute for Progress valgono circa il 24% del calcolo AI della Cina. Intanto, scrive CNBC, i rivenditori cercano nuovi compratori per migliaia di chip B300 destinati a quei clienti.",
+   "conto": {
+    "parte": 24,
+    "tutto": 100,
+    "etichetta": "per cento del calcolo AI cinese che passa da data center all'estero, secondo l'Institute for Progress",
+    "fonte": "Institute for Progress, via Wall Street Journal"
+   },
+   "link": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
+   "source": "The Decoder",
+   "extra_links": [
+    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+   ]
+  },
+  {
+   "id": "glm55-kimi-k4-rinvii",
+   "lab": "aperti",
+   "kind": "affari",
+   "title": "Z.ai rinvia GLM-5.5 al 2027, e Moonshot addestra Kimi sui modelli di Google e Meta",
+   "sintesi": "Senza chip stranieri GLM-5.5, circa 3.000 miliardi di parametri, slitta al primo trimestre 2027 e Kimi K4 a metà anno, secondo le fonti di Reuters.",
+   "note": "Il seguito dei rallentamenti di ieri, con le date. GLM-5.5 era atteso a novembre; per tenere il passo Z.ai ha pubblicato lunedì GLM-5.4, da 750 miliardi. A Moonshot il ciclo di sviluppo potrebbe passare da sei a dodici mesi: chiusi i dati di OpenAI e Anthropic alla distillazione, ora si addestra sugli ultimi modelli di Google e Meta e cerca potenza di calcolo in Europa.",
+   "link": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gpt62-limiti-errore-sconti",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "Corretto un errore negli sconti, i limiti di GPT-6.2 Astra arrivano il 40% prima",
+   "sintesi": "Dopo la correzione di un errore di fatturazione, chi usa GPT-6.2 Astra esaurisce i limiti il 40% prima della settimana scorsa, e con Sol il 25%.",
+   "note": "Lo ha spiegato Thibault Sottiaux, ingegnere di Codex: durante il lancio di GPT-6.2 un errore aveva dato alla maggior parte degli utenti sconti sbagliati. Per scusarsi OpenAI regala agli abbonati un azzeramento in più dei limiti, e agli utenti business la Fast Mode gratuita fino a fine anno. Intanto prosegue con alcuni utenti Pro la prova di Chat e Work in una modalità sola.",
+   "link": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "muse-fca-prove-rifiutate",
+   "lab": "meta",
+   "kind": "regole",
+   "thread": "agenti-personali",
+   "title": "Meta ha rifiutato di far provare Muse all'autorità finanziaria britannica",
+   "sintesi": "La FCA aveva proposto a Meta di provare Muse nel suo ambiente di prova prima del lancio nel Regno Unito, avvenuto martedì: Meta ha detto di no.",
+   "note": "Lo ha raccontato Colin Payne, responsabile dell'innovazione della Financial Conduct Authority: «It's another force of attack, agents hitting the streets, most of them coming from the US». La FCA vuole capire come pagheranno gli agenti, mentre Sainsbury's, Marks & Spencer, Ocado, Debenhams e Currys dicono di lavorare con Meta per aprire i loro siti a Muse. Anche le autorità della concorrenza e dei dati hanno ricordato a Meta le leggi britanniche sui consumatori.",
+   "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+   "source": "Wired"
+  },
+  {
+   "id": "microsoft-artex-attacchi",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Microsoft spiega come gli hacker di Stato usano ARTEX per automatizzare gli attacchi",
+   "sintesi": "ARTEX, pubblicato a luglio su GitHub, guida con agenti specializzati strumenti come Nmap e Metasploit quasi senza intervento umano, e lo usano gruppi cinesi e nordcoreani.",
+   "note": "Il rapporto di Microsoft Threat Intelligence nomina Salt Typhoon, Crystal Typhoon, Onyx Sleet e Storm-0940, oltre a gruppi criminali. Il codice lo aveva pubblicato l'utente «Autumn-27», che l'ha tolto a ottobre; le copie girano ancora e la società cinese ThreatBook ne vende una versione Pro. ARTEX non inventa tecniche nuove: le esegue a velocità di macchina. Per difendersi Microsoft consiglia esche e falsi segnali di successo.",
+   "link": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "spacex-starmind-fcc",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "La FCC autorizza SpaceX a lanciare fino a un milione di satelliti Starmind per il calcolo AI",
+   "sintesi": "La FCC ha dato a SpaceX il via libera per un milione di satelliti che elaborano dati AI in orbita: i primi lanci nel 2027, la costellazione completa entro il 2040.",
+   "note": "Lo riporta Reuters. L'autorizzazione comprende i collegamenti radio per controllare i satelliti quando cadono quelli ottici. Anche Google e Blue Origin lavorano a infrastrutture AI nello spazio, ma per Boston Consulting Group i costi resteranno per ora molto sopra quelli dei data center a terra.",
+   "link": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "clay-claude-code-meta-uso",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Clay: metà dell'uso passa da agenti esterni come Claude Code",
+   "note": "Jeff Barg, responsabile dell'AI di Clay, racconta a Latent Space che l'uso è diviso quasi a metà fra l'agente di Clay e strumenti esterni come Claude Code, e che ormai gli agenti costruiscono la maggior parte dei flussi di lavoro. Il suo conto a spanne: con un classificatore, verificare tutte le 40 milioni di aziende del database contro il profilo del cliente ideale costerebbe circa 1.500 dollari.",
+   "prova": "Ascolta la puntata di Latent Space, poi collega Claude Code a Clay e chiedigli di qualificare una lista",
+   "passi": [
+    "Apri la puntata su latent.space",
+    "Ascolta Jeff Barg su Sculptor e Claude Code",
+    "Collega Claude Code al tuo account Clay"
+   ],
+   "segnale": "72 minuti di intervista, 26 novembre",
+   "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+   "source": "Latent Space"
+  }
+ ],
+ "scritto": "2026-11-27"
+}
