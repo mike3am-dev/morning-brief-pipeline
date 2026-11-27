@@ -438,7 +438,8 @@ def check_memory(brief, r):
                                f"«{hit[2][:56]}»")
                 continue
             for extra in it.get("extra_links") or []:
-                prev = gia.get(C.norm_url(extra.get("url", "")))
+                url = extra.get("url", "") if isinstance(extra, dict) else (extra or "")
+                prev = gia.get(C.norm_url(url))
                 if prev:
                     r.warn(where, f"fra i link c'e' un articolo gia' uscito il {prev[0]}: "
                                   "se e' la stessa notizia e' un doppione, se e' un seguito "
