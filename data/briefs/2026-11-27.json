@@ -294,7 +294,41 @@
           }
         ],
         "approfondire": [],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "roadmap",
+            "titolo": "Il pieghevole che continua a slittare",
+            "didascalia": "Apple puntava al 2027, poi al 2028: oggi Gurman parla di una finestra intorno al 2029, senza certezza che arrivi mai nei negozi.",
+            "periodi": [
+              "2027",
+              "2028",
+              "2029"
+            ],
+            "linee": [
+              {
+                "nome": "iPad pieghevole (J312)",
+                "tappe": [
+                  {
+                    "quando": "2027",
+                    "stato": "saltato",
+                    "nota": "Prima finestra di lancio ipotizzata da Apple"
+                  },
+                  {
+                    "quando": "2028",
+                    "stato": "saltato",
+                    "nota": "Seconda finestra, anch'essa abbandonata"
+                  },
+                  {
+                    "quando": "2029",
+                    "stato": "previsto",
+                    "nota": "Gurman: non è certo che arrivi mai nei negozi"
+                  }
+                ]
+              }
+            ],
+            "fonte": "Mark Gurman (Bloomberg)"
+          }
+        ],
         "scritto": "2026-11-27"
       },
       "rank": 2,
@@ -400,7 +434,31 @@
             "perche": "La classifica cinese, modello per modello"
           }
         ],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "barre",
+            "titolo": "Dove la quota di Apple sale mentre il mercato si restringe",
+            "didascalia": "Negli Stati Uniti l'iPhone supera la metà delle spedizioni; in America Latina la quota di Apple cresce di due punti nello stesso trimestre, mentre i produttori di fascia bassa soffrono il rincaro delle memorie.",
+            "unita": "% delle spedizioni smartphone",
+            "fonte": "Counterpoint Research",
+            "voci": [
+              {
+                "etichetta": "Stati Uniti",
+                "min": 57,
+                "max": 57,
+                "colore": "#f5a623",
+                "nota": "quota iPhone sulle spedizioni totali"
+              },
+              {
+                "etichetta": "America Latina",
+                "min": 7,
+                "max": 9,
+                "colore": "#4a90d9",
+                "nota": "quota Apple, dal trimestre precedente al terzo trimestre 2026"
+              }
+            ]
+          }
+        ],
         "scritto": "2026-11-27"
       },
       "rank": 3,
@@ -615,7 +673,26 @@
             "perche": "I numeri di Talkie e il peso sui ricavi di MiniMax"
           }
         ],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "flusso",
+            "titolo": "Quando i dati restano, qualcuno li può vendere",
+            "didascalia": "In un fallimento le chat diventano un bene da cedere all'asta. Nel modello di Apple le richieste elaborate nel cloud non vengono conservate, e quindi non si possono vendere.",
+            "oggi": {
+              "etichetta": "Character.AI, in fallimento",
+              "centro": "Chat, indirizzi IP, cronologie private",
+              "incassa": "L'asta del tribunale fallimentare",
+              "nota": "42 Stati americani cercano di bloccare la vendita"
+            },
+            "agente": {
+              "etichetta": "Apple, Private Cloud Compute",
+              "centro": "Le richieste che Siri AI non elabora sul dispositivo",
+              "incassa": "Nessuno: il dato non viene conservato",
+              "nota": "La non conservazione è verificabile da ricercatori di sicurezza indipendenti"
+            },
+            "fonte": "9to5Mac; Rob Bonta, procuratore generale della California"
+          }
+        ],
         "scritto": "2026-11-27"
       },
       "rank": 5,
