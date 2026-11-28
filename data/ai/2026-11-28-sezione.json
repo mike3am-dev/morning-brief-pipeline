@@ -1,0 +1,150 @@
+{
+ "ai": [
+  {
+   "id": "gta6-pc-agenti",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Con gli agenti di programmazione GTA VI arriva su PC in pochi giorni, senza Rockstar",
+   "sintesi": "Quattro giorni dopo la fuga dell'eseguibile ci sono 40 progetti per portare GTA VI su Windows, quasi metà lo avvia già, e circola un multigiocatore non ufficiale.",
+   "note": "Gruppi di sviluppatori lavorano su una copia rubata della versione Xbox e affidano a Claude Code e strumenti simili gran parte dell'analisi del codice; uno ha trasmesso il lavoro in diretta. Il progetto più avanti è oltre il 90% sulla scala della piattaforma che li segue, e il 26 novembre è comparso un multigiocatore con auto e chat vocale a 25-30 fotogrammi al secondo. È un problema per Take-Two: GTA V arrivò su PC dopo 19 mesi, e quasi l'80% dei suoi ricavi dell'anno fiscale 2026 viene dalle spese dentro i giochi; la segnalazione DMCA su GitHub ha tolto un progetto e oltre 3.000 copie, ma gli altri restano.",
+   "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "sap-tagli-10000",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "SAP prepara almeno 10.000 tagli per riorganizzarsi attorno all'AI",
+   "sintesi": "Secondo Bloomberg SAP vuole eliminare almeno 10.000 posti, il 9% di oltre 110.000 dipendenti, soprattutto in sviluppo, ingegneria e vendite.",
+   "note": "Ogni reparto deve indicare dove risparmiare; il numero finale dipende dalla trattativa con i rappresentanti dei lavoratori, e in Germania, dove lavora circa un quarto del personale, vale una garanzia del posto fino al 2028. Il CEO Christian Klein vuole strumenti AI in tutti i prodotti; SAP aveva già tagliato circa 10.000 posti nel 2024. Oracle ne ha tolti 21.000 in dodici mesi, Microsoft offre buonuscite a circa 60.000 dipendenti. SAP non commenta.",
+   "conto": {
+    "parte": 10000,
+    "tutto": 110000,
+    "etichetta": "posti che SAP vuole tagliare, su oltre 110.000 dipendenti",
+    "fonte": "Bloomberg"
+   },
+   "link": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "openai-athena-dati",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "OpenAI costruisce Athena per far sbagliare meno i suoi agenti sui dati aziendali",
+   "sintesi": "Secondo The Information OpenAI sviluppa Athena, uno strato che dà agli agenti definizioni comuni di ricavi e clienti, dopo che un cliente ha trovato poco preciso l'agente di ChatGPT Work.",
+   "note": "Athena somiglia a quello che nel settore si chiama livello semantico: un dizionario condiviso delle metriche di un'azienda, perché l'agente non debba indovinarle ogni volta. OpenAI lo usa anche per agenti che raccolgono e aggiornano le regole del business per gli altri agenti. Porta OpenAI sul terreno di Snowflake e Databricks, e un livello semantico si cambia più a fatica di un modello. È ancora agli inizi: niente date né prezzi.",
+   "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "blackwell-shanghai-megaspeed",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Bloomberg trova chip Blackwell vietati in un data center di Shanghai legato ad Alice Huang",
+   "sintesi": "Due società cinesi hanno messo a garanzia di prestiti server Nvidia GB300 e GB200, la cui esportazione in Cina senza licenza è vietata: un numero di serie porta a Gigabyte.",
+   "note": "Dopo le cifre dei giorni scorsi sugli ordini procurati da Megaspeed, oggi ci sono le macchine: Shanghai Shuoyao ha dato un rack GB300-NVL72 in garanzia per un prestito da 96 milioni di yuan (14 milioni di dollari), Shanghai Kezhan un server GB200 nello stesso sito. Bloomberg ha risalito al produttore taiwanese con il database pubblico delle garanzie. Shuoyao è legata a Megaspeed, fondata da Alice Huang nel 2023 e messa questo mese nella lista nera commerciale degli Stati Uniti per sospetto contrabbando di chip.",
+   "link": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "jepa-ami-labs-studi",
+   "lab": "meta",
+   "kind": "ricerca",
+   "title": "Tre studi di Meta e AMI Labs portano avanti i modelli del mondo JEPA di Yann LeCun",
+   "sintesi": "Tre ricerche sull'architettura JEPA mostrano progressi nella pianificazione dei robot, in un addestramento più efficiente e nella correzione degli errori, ma i pezzi vanno ancora uniti.",
+   "note": "JEPA è l'alternativa di LeCun ai modelli linguistici: una macchina con un modello interno del mondo, che coglie causa ed effetto e pianifica prima di agire. LeCun ha lasciato Meta a fine 2025 dopo dodici anni e ha fondato a Parigi AMI Labs, che ha raccolto oltre un miliardo di dollari. Il suo obiettivo sono robot, industria e dispositivi da indossare, cioè il mondo fisico, non le chat.",
+   "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "qant-chip-fotonici",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Q.ANT prova nei data center di IONOS i chip che calcolano con la luce",
+   "sintesi": "Il fondatore di Q.ANT a Wired: in simulazione i processori fotonici affiancati alle GPU riducono l'energia di quattro o cinque volte, ma sull'hardware vero non è ancora dimostrato.",
+   "note": "La startup tedesca non vuole sostituire le GPU: i suoi chip usano onde di luce per i calcoli non lineari, lasciando alle GPU le somme e le moltiplicazioni, e promettono meno calore e meno accessi alla memoria. Sono in prova nei centri di IONOS e oltre 30 gruppi di ingegneri stanno adattando modelli. «The Nvidia H200 GPU is a masterpiece of technology», dice Michael Förtsch, che punta su immagini, video e robotica.",
+   "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+   "source": "Wired"
+  },
+  {
+   "id": "gxo-robot-2027",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "GXO accelera sui robot nei magazzini americani dal 2027",
+   "sintesi": "La società di logistica GXO estenderà l'automazione nei suoi siti statunitensi nel 2027, dopo l'accordo con Apptronik per fino a 1.000 umanoidi Apollo in quattro anni.",
+   "note": "Il piano parte dai siti prioritari e prosegue per dodici mesi; GXO non dice da quali fornitori comprerà i robot. Con Apptronik lavora dal 2024 e i due hanno scelto per Apollo compiti di logistica come la preparazione dei kit, misurati contro un riferimento umano. Michael Jacobs, CEO per Americhe e Asia-Pacifico, parla di tecnologie «that can deliver immediate value».",
+   "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+   "source": "The Robot Report"
+  },
+  {
+   "id": "bennys-hub-claude",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Senza saper programmare, in due anni con Claude costruisce al fratello giochi che si usano con due pulsanti",
+   "note": "Chi si prende cura di Ben ha scritto con Claude in VS Code Benny's Hub, un sistema nel browser di giochi, comunicazione e video comandato da due sensori vicino alla testa, che corrispondono a Spazio e Invio. Le regole dell'accessibilità, dalla scansione automatica alla pausa che non seleziona niente, stanno in un file di specifiche che si riusa con Claude per altri progetti. Il minigolf è passato da Python a HTML5 a Three.js, con i replay in 3D; tutto è open source con licenza MIT.",
+   "prova": "Gioca al minigolf di Benny's Hub con la barra spaziatrice e Invio, come lo usa Ben.",
+   "passi": [
+    "Apri il minigolf da narbehouse.github.io/bennyshub",
+    "Gioca solo con Spazio e Invio",
+    "Poi esplora il resto su bennyshub.com"
+   ],
+   "strumento": "Claude in VS Code",
+   "segnale": "3.083 di attività su r/ClaudeAI nel riepilogo di AINews (Latent Space)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1y61dgi/over_two_years_and_with_no_programming_background/",
+   "source": "Reddit r/ClaudeAI"
+  },
+  {
+   "id": "claude-evocazione-final-fantasy",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Una riga di prompt, 75 minuti di Claude Code: l'evocazione di Claude come in Final Fantasy",
+   "note": "Un utente ha chiesto a Claude Opus, allo sforzo massimo, di animare la propria evocazione alla maniera di Final Fantasy. Ne è uscito un solo file HTML con musica ed effetti sonori generati dal codice, senza immagini né audio esterni. Il lavoro è durato circa 75 minuti; nei commenti lo chiamano «il tempo di lancio» dell'incantesimo.",
+   "prova": "Apri la pagina pubblicata e guarda l'animazione con l'audio acceso.",
+   "passi": [
+    "Apri thepsypaul.github.io/one-prompt/summoning-claude",
+    "Entra nella versione opus-5-5",
+    "Alza il volume: musica ed effetti sono nel codice"
+   ],
+   "prompt": "Animate: summoning Claude like a final fantasy summon.",
+   "prompt_lingua": "en",
+   "strumento": "Claude Code, Opus allo sforzo massimo",
+   "segnale": "1.026 di attività su r/ClaudeAI nel riepilogo di AINews (Latent Space)",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1y62vsj/asked_opus_this_prompt_animate_summoning_claude/",
+   "source": "Reddit r/ClaudeAI"
+  },
+  {
+   "id": "android-create-my-widget",
+   "lab": "google",
+   "kind": "uso",
+   "title": "I widget di Android fatti descrivendoli a Gemini: la prova di The Verge",
+   "note": "Allison Johnson ha provato Create My Widget, in beta sui Pixel da questo mese, su un Pixel 11 Pro: in circa 20 secondi ha un widget con una citazione di Jurassic Park ogni ora, e uno che scrive «Tut tut, looks like rain» quando piove. Molti widget però sono scorciatoie che aprono Gemini, dentro modelli fissi (conti alla rovescia, risultati sportivi, ricerche). Quello degli autobus in tempo reale non ha funzionato: Gemini rispondeva con gli orari teorici.",
+   "prova": "Su un Pixel con Gemini Intelligence, crea un widget partendo da un modello e poi descrivi il tuo.",
+   "passi": [
+    "Su un Pixel apri Create My Widget",
+    "Parti da un modello o descrivi il widget",
+    "Mettilo in Home e toccalo"
+   ],
+   "strumento": "Create My Widget, Gemini Intelligence (beta)",
+   "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+   "source": "The Verge"
+  },
+  {
+   "id": "datasette-charts-opus",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "Simon Willison usa Opus 5.5 come primo cliente del suo plugin, e trova cosa non va",
+   "note": "Il plugin datasette-charts permette ad altri plugin di aggiungere tipi di grafico, ma Willison non l'aveva mai usato. Ha fatto scrivere a Claude Opus 5.5 un plugin di prova, che ha fatto emergere una serie di attriti nel progetto; la versione 0.4a0 li corregge. Ora c'è anche un sito, charts.datasette.io, con una guida per chi scrive plugin e la galleria dei grafici, ognuno con una demo su Datasette Lite.",
+   "prova": "Prima di pubblicare un'interfaccia per sviluppatori, chiedi a un modello di costruirci sopra un plugin.",
+   "passi": [
+    "Apri charts.datasette.io",
+    "Sfoglia la galleria dei grafici",
+    "Apri una demo su Datasette Lite"
+   ],
+   "strumento": "Claude Opus 5.5",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-11-28"
+}

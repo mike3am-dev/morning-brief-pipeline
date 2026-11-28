@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-28",
+  "title": "The Morning Brief – 28 novembre 2026",
+  "generated_at": "2026-11-28T04:42:44Z",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": "One Useful Thing e Interconnects (girone lab) muti da oltre 18 e 13 giorni: oltre la settimana di tolleranza per il girone, da controllare con feedcheck.py. TechCrunch (girone larga) fermo da 32,5h. Anthropic cookbook, Guardian Environment/Science: parse-error, nessuna data leggibile. Everyeye: non e' un feed RSS valido. Feed troncati entro la finestra (pagine aggiuntive lette dove serviva): BGR, Tom's Hardware IT, GamesRadar, IGN, Polygon, TechRadar, VGC; HDblog letto su 3 pagine.",
+  "radar": [
+    {
+      "id": "peninsula-energy-cyberattacco-uranio",
+      "topic": "energia",
+      "title": "Un attacco informatico ferma l'estrazione di uranio di Peninsula Energy negli USA",
+      "note": "La controllata Strata Energy ha fermato le operazioni al progetto Lance, in Wyoming, dopo un incidente di sicurezza informatica che ha colpito i sistemi di controllo dell'impianto e del campo di pozzi; non sono toccati i sistemi amministrativi. Nessun gruppo ha rivendicato l'attacco e non sono emersi dati nel dark web; la societa' non dice quando riprendera' la produzione.",
+      "link": "https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident",
+      "source": "TechRadar"
+    },
+    {
+      "id": "bgp-hijack-bitcoin-miner",
+      "topic": "sorveglianza-digitale",
+      "title": "Un dirottamento BGP ha rubato per giorni la potenza di calcolo a migliaia di minatori di bitcoin",
+      "note": "Braiins ha scoperto un attacco man-in-the-middle sul protocollo non cifrato Stratum V1: annunciando un blocco di indirizzi IP piu' specifico, gli aggressori si sono messi tra i miner e il pool, intercettando fino a 1,9 exahash al secondo il 20 novembre, con 1.050-1.600 siti coinvolti in un solo episodio. Il guadagno stimato resta sotto i 17.000 dollari: il problema vero e' la debolezza di un protocollo di vent'anni, che Braiins ora propone di sostituire con Stratum V2.",
+      "link": "https://gizmodo.com/hackers-have-been-remotely-hijacking-bitcoin-miners-computing-power-2000846211",
+      "source": "Gizmodo"
+    }
+  ],
+  "social": [],
+  "banco": [
+    {
+      "id": "banco-iphone18promax-pixel11proxl",
+      "kind": "confronto",
+      "topic": "fotocamera-batteria",
+      "title": "iPhone 18 Pro Max contro Pixel 11 Pro XL: chi vince dove",
+      "orig": "Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL",
+      "note": "GSMArena ha messo alla prova i due top di gamma. L'iPhone dura di piu' nei test di batteria (5.391/5.567 mAh contro 5.115 del Pixel) e si ricarica piu' in fretta (50% in 15 minuti, pieno in 55 contro 60). Il Pixel ha lo schermo piu' luminoso (2.333 nit di massimo automatico contro 969) e lo zoom nativo arriva a 5x contro il 4x dell'iPhone. Resistenza all'acqua: iPhone fino a 6 metri, Pixel fino a 1,5. Prezzo di listino (256GB): 1.549 $ l'iPhone, 899 $ il Pixel.",
+      "perche": "Dipende da cosa le serve di piu'. Se cerca autonomia e ricarica rapida l'iPhone vince su entrambe. Se preferisce uno schermo piu' leggibile al sole e uno zoom piu' lungo, il Pixel costa anche 650 dollari in meno nello stesso taglio di memoria.",
+      "link": "https://www.gsmarena.com/iphone_18_pro_max_vs_pixel_11_pro_xl_battery_camera_price_compared-news-75304.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "banco-chatgpt-android-chiamate-sms",
+      "kind": "curiosità",
+      "topic": "assistenti-ai",
+      "title": "ChatGPT su Android potrebbe presto chiamare, scrivere SMS e leggere lo schermo",
+      "note": "Un APK teardown della versione di test 1.2026.328, firmato Android Authority, ha trovato il codice per permessi che aprirebbero a ChatGPT i contatti, la cronologia delle chiamate, gli SMS e il controllo della musica dalle notifiche. C'e' anche una funzione per leggere cosa e' visibile sullo schermo (uno screenshot per ogni domanda di approfondimento), e due impostazioni -- \"allowedWhileLocked\" e \"useDotAsAssistant\" -- che lasciano intendere l'uso anche a telefono bloccato e come assistente predefinito. OpenAI non ha confermato nulla: il codice potrebbe non arrivare mai in produzione.",
+      "perche": "Sono funzioni che Siri su iPhone offre gia' da tempo -- chiamate, messaggi, e ora con Apple Intelligence anche il contesto sullo schermo. Per ora si parla di codice trovato in una versione di test, non di una funzione annunciata.",
+      "link": "https://www.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-samsung-galaxy-ai-s27-riservate",
+      "kind": "curiosità",
+      "topic": "assistenti-ai",
+      "title": "Samsung riserverebbe oltre 30 funzioni Galaxy AI al solo Galaxy S27",
+      "note": "Un APK teardown di One UI 9.5 Beta 1, eseguito su un Galaxy S26 Ultra da Android Authority, mostra piu' di trenta funzioni legate a un numero di versione (\"Galaxy AI version 20271\") che il codice riserva al prossimo S27, mentre l'S26 e' fermo al 20261: tra queste nuovi strumenti di fotoritocco (Recompose, Restyle, Gen Video a pagamento), un \"Vision mode\" e l'\"Auto portrait\" per la fotocamera, il riconoscimento delle truffe telefoniche e la separazione dei parlanti nel registratore vocale. Samsung non le ha annunciate; in passato alcune funzioni riservate all'S26 sono poi arrivate con un aggiornamento alla S25.",
+      "perche": "E' lo stesso meccanismo per cui certe funzioni di Apple Intelligence restano legate ai chip piu' recenti: qui Samsung lega oltre trenta funzioni a un numero di versione software, non solo all'hardware, e la S26 potrebbe non vederle mai tutte.",
+      "link": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/",
+      "source": "Android Authority"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-threads-ipad-cashtag",
+      "when": "2026-11-26",
+      "ref": {
+        "date": "2026-11-26",
+        "id": "threads-ipad-disponibile-cashtag"
+      },
+      "title": "Threads per iPad e' sull'App Store, e arrivano i cashtag per seguire i titoli di borsa",
+      "note": "L'app di Meta per iPad era uscita meno di 48 ore dopo l'annuncio del capo design Christopher Clare, con un solo feed anche in orizzontale; insieme arrivavano i cashtag per seguire azioni, ETF e criptovalute dentro l'app.",
+      "signal": "35 testate, mai arrivata a schermo",
+      "link": "https://www.macrumors.com/2026/11/25/threads-app-for-ipad-now-available/",
+      "source": "MacRumors"
+    },
+    {
+      "id": "persa-keke-palmer-podcast-anno",
+      "when": "2026-11-18",
+      "ref": {
+        "date": "2026-11-18",
+        "id": "keke-palmer-podcast-anno"
+      },
+      "title": "Il podcast dell'anno per Apple e' «Baby, this is Keke Palmer»",
+      "note": "Apple Podcasts aveva nominato show dell'anno 2026 il podcast video di Keke Palmer, prodotto da Wondery; nel 2025 il premio era andato a «The Rest Is History».",
+      "signal": "21 testate, mai arrivata a schermo",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
+      "source": "Apple Newsroom"
+    }
+  ]
+}
