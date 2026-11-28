@@ -123,8 +123,9 @@ def published_links(before=None):
                 if k not in out:
                     out[k] = (day, sec, it.get("title", ""))
                 for extra in it.get("extra_links") or []:
-                    if extra.get("url"):
-                        out.setdefault(norm_url(extra["url"]), (day, sec, it.get("title", "")))
+                    url = extra.get("url") if isinstance(extra, dict) else extra
+                    if url:
+                        out.setdefault(norm_url(url), (day, sec, it.get("title", "")))
     return out
 
 
