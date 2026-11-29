@@ -1,0 +1,217 @@
+{
+ "giorno": "2026-11-29",
+ "prima": {
+  "intro": "Un fine settimana senza annunci di Apple, con il Black Friday che occupa gran parte delle testate. Le notizie che restano parlano di manutenzione: chi deve aggiornare il telefono, come si ripara un pieghevole, cosa si rompe quando un sistema cambia. E quasi sempre, a spiegarlo, non è Apple: è il capo di Telegram, un forum di clienti, una riga nelle note per le aziende.",
+  "top3": [
+   "Telegram invita ad aggiornare iOS: secondo Durov gli attacchi sono diffusi",
+   "Apple ripara gli iPhone Duo con lo schermo incrinato invece di sostituirli",
+   "BMW rinuncia a CarPlay Ultra per tenere i dati in casa"
+  ],
+  "editoriale": {
+   "titolo": "Chi ci avvisa quando qualcosa non va",
+   "testo": [
+    "Da chi si viene a sapere che è ora di aggiornare il telefono, o che l'assistenza promessa è cambiata? Questo fine settimana, quasi mai da Apple. Telegram mostra agli utenti iPhone con un iOS vecchio un avviso che li invita ad aggiornare, e il suo fondatore, Pavel Durov, parla di attacchi «on a massive scale» senza dire quali. Il passaggio dalla sostituzione alla riparazione per gli iPhone Duo con lo schermo incrinato è emerso dai racconti dei clienti, raccolti da MacRumors. E la correzione che impedisce a macOS 27 di togliere Rosetta sta in una riga delle note di rilascio per le aziende.",
+    "Nessuna di queste cose è un segreto, e nessuna è un errore. Quest'anno Apple ha pubblicato correzioni di sicurezza per iOS in 13 date diverse, e passare alla riparazione quando arrivano i ricambi è una sua prassi. Ma la spiegazione resta affidata a documenti tecnici e pagine di supporto, e chi non li legge finisce per ricevere le informazioni da un'app di messaggi o da un forum, a volte senza i dettagli che servirebbero a capire quanto preoccuparsi.",
+    "Per chi usa questi prodotti è facile restare nel mezzo: un avviso utile può sembrare esagerato perché arriva da un'altra azienda, e una frase senza prove può spaventare più del dovuto. Intanto la protezione più semplice è già nelle impostazioni, con gli aggiornamenti automatici. Resta da vedere se Apple sceglierà di spiegare con parole sue quello che oggi spiegano altri."
+   ],
+   "notizie": [
+    "telegram-avviso-ios-vecchi",
+    "iphone-duo-riparazione-schermo",
+    "macos-27-2-rosetta"
+   ]
+  },
+  "news": {
+   "telegram-avviso-ios-vecchi": {
+    "title": "Telegram avvisa chi usa un iOS vecchio. Secondo Durov gli iPhone vengono violati in massa",
+    "sintesi": "Telegram mostra un avviso agli utenti iPhone con iOS non aggiornato, e Durov parla di attacchi diffusi senza indicare falle precise. Nel 2026 Apple ha già corretto in iOS 707 vulnerabilità.",
+    "descrizione": "Da qualche giorno Telegram mostra agli utenti iPhone con una versione vecchia di iOS un messaggio che invita ad aggiornare: «Your version of iOS is outdated and contains security vulnerabilities that put your data and accounts at risk». Il 27 novembre Pavel Durov, fondatore e amministratore delegato del servizio, ha rincarato su X: «iPhone users are being hacked on a massive scale», e «just opening a website can be enough to get you hacked». Non ha detto quali versioni siano a rischio, né quali falle o quali gruppi siano coinvolti, e Apple non ha commentato.\n\nL'aggiornamento si fa da Impostazioni > Generali > Aggiornamento Software. L'ultima versione è iOS 27.2.1, ma Apple continua a pubblicare correzioni anche per iOS 26, con la 26.7.3, e per iPhone XS, XS Max e XR, fermi a iOS 18, con la 18.7.12. L'avviso non vuol dire che il telefono sia stato violato: è un invito ad aggiornare.",
+    "approfondimento": {
+     "titolo": "In un anno le falle corrette in iOS sono più che raddoppiate",
+     "punto": "L'allarme di Durov non porta prove, ma cade in un anno in cui Apple ha chiuso in iOS più del doppio delle vulnerabilità del 2025. Il motivo, ha detto Apple a giugno, sono strumenti di attacco sempre più capaci, costruiti con l'intelligenza artificiale.",
+     "sotto": [
+      "I conti li ha fatti 9to5Mac sul registro degli aggiornamenti di sicurezza di Apple. Nel 2026 le correzioni per iOS sono uscite in 13 date diverse, una in più del 2025 e quattro in più del 2024, e hanno chiuso 707 vulnerabilità distinte, contro le 334 del 2025. A giugno Apple aveva confermato di aver accelerato il ritmo delle patch per tenere il passo con gli strumenti di attacco basati sull'intelligenza artificiale. Con iOS 27.2, a fine ottobre, sono state corrette più di trenta falle di WebKit, il motore che mostra le pagine web in Safari e nelle app: alcune avrebbero potuto far eseguire codice a partire da un contenuto malevolo.",
+      "È il tipo di falla a cui sembra pensare Durov quando parla di siti web, ma Apple non ha indicato che qualcuna fosse stata sfruttata davvero. Il caso dello spyware mercenario, gli strumenti venduti per sorvegliare persone precise, è diverso: nei mesi scorsi Apple ha mandato due serie di notifiche a chi riteneva preso di mira, raggiungendo utenti in 110 paesi ad agosto e in 99 a fine ottobre. Sono, in genere, attacchi rivolti a pochi.",
+      "Per ora non è noto da dove Durov ricavi la sua stima, né se Telegram abbia visto attacchi contro i propri utenti. Quello che si sa è più semplice: chi resta su una versione vecchia rinuncia a correzioni che quest'anno sono arrivate quasi ogni mese. Con gli aggiornamenti automatici attivi, comprese le «Risposte di sicurezza e file di sistema», le più urgenti arrivano senza doverci pensare."
+     ]
+    }
+   },
+   "iphone-duo-riparazione-schermo": {
+    "title": "Apple ora ripara gli iPhone Duo con lo schermo interno incrinato, invece di sostituirli",
+    "sintesi": "Negli Apple Store e nei centri autorizzati arrivano i ricambi del Duo: si cambiano schermo interno, cerniera e batterie. A ottobre Apple aveva parlato di sostituire il telefono.",
+    "descrizione": "Gli Apple Store e i centri di assistenza autorizzati possono ora ordinare i ricambi dell'iPhone Duo, e ai tecnici è stato chiesto di provare a riparare il telefono prima di sostituirlo per intero. Lo ha scoperto MacRumors, partendo dalle segnalazioni di alcuni clienti sui suoi forum e su Reddit. La riparazione cambia lo schermo interno, il gruppo dello schermo con la cerniera ed entrambe le batterie.\n\nIl cambio riguarda il difetto che Apple aveva riconosciuto a ottobre: le incrinature dello schermo interno su un piccolo numero di unità. Allora l'azienda aveva detto che i clienti avrebbero ricevuto un telefono nuovo. Passare alla riparazione quando i ricambi diventano disponibili è una prassi normale per Apple. Chi ha AppleCare+ può ancora chiedere la sostituzione con il servizio Express Replacement, ma la paga come un danno accidentale: negli Stati Uniti, 99 dollari per lo schermo incrinato.",
+    "approfondimento": {
+     "titolo": "La promessa di ottobre e la riparazione di novembre",
+     "punto": "A ottobre il difetto del Duo si risolveva con un telefono nuovo. Adesso il telefono si apre e si cambiano i pezzi: è l'assistenza normale di Apple, ma per chi ha avuto il guasto il percorso non è più quello annunciato un mese fa.",
+     "sotto": [
+      "Che i ricambi esistessero si sapeva dal 18 novembre, quando il Duo è entrato nel Self Service Repair Store di Apple negli Stati Uniti, in Canada e in Europa, il negozio da cui chiunque può comprare i pezzi per riparare da sé il proprio iPhone. Ora gli stessi componenti arrivano anche nei negozi e nei centri autorizzati, che finora per questo guasto consegnavano un telefono nuovo.",
+      "MacRumors ne scrive proprio per la distanza da quanto detto a ottobre. Per chi ha il problema la differenza è pratica, ma per ora non è noto se, senza AppleCare+, la riparazione resti gratuita come la sostituzione riconosciuta per il difetto, né quanto tempo il telefono rimanga in assistenza.",
+      "Sul perché lo schermo si incrini, Apple non ha detto nulla. Lo smontaggio di iFixit aveva indicato un punto vicino al centro della cerniera dove più componenti si incontrano e potrebbero premere sul pannello: è un'ipotesi, non una diagnosi. Intanto un nuovo caso è comparso in un video in diretta di una streamer sudcoreana, rilanciato su X da Ice Universe."
+     ]
+    }
+   },
+   "bmw-carplay-ultra-dati": {
+    "title": "BMW non adotterà CarPlay Ultra: vuole tenere in casa i dati delle sue auto",
+    "sintesi": "Claudia Maier di BMW spiega a Carsales che CarPlay Ultra non si concilia con la scelta di tenere i dati in casa. Il CarPlay di base resta, mentre General Motors l'ha tolto.",
+    "descrizione": "BMW non porterà CarPlay Ultra sulle sue auto, e il motivo sono i dati. Lo ha spiegato Claudia Maier, responsabile delle tecnologie digitali della casa, al sito australiano Carsales: «It's part of the philosophy. We want to keep the data [in-house], because we want to have it very secure». Non ha detto se BMW abbia mai provato il sistema su qualche modello.\n\nCarPlay Ultra è la versione di CarPlay che si estende al quadro strumenti, e per ora si trova solo sulle Aston Martin. A settembre 2025 Stephan Durach, che guida lo sviluppo delle interfacce di BMW, l'aveva già liquidato come «not so exciting». Maier ha però confermato che il CarPlay di base e Android Auto restano: «We don't want to say, 'You have to stick to our system.'» General Motors, invece, li ha abbandonati.",
+    "approfondimento": {
+     "titolo": "Perché le case auto esitano a cedere il cruscotto ad Apple",
+     "punto": "Con BMW si allunga l'elenco delle case che rinunciano a CarPlay Ultra. Un anno fa la ragione dichiarata erano gli schermi, oggi è il controllo dei dati: il terreno su cui i costruttori difendono il proprio sistema.",
+     "sotto": [
+      "Il 25 novembre avevamo raccontato a che punto è CarPlay Ultra: presentato alla WWDC del 2022, oggi si trova solo sulle Aston Martin vendute negli Stati Uniti e in Canada. Mercedes-Benz ha rinunciato nel 2024 e, secondo il Financial Times, lo stesso hanno fatto Audi, Volvo, Polestar e Renault. Hyundai, Kia e Genesis avevano aderito a maggio 2025, e a febbraio Bloomberg aveva scritto che il sistema sarebbe arrivato su almeno un modello Hyundai o Kia nella seconda metà del 2026. A un mese dalla fine dell'anno, non è ancora successo.",
+      "Un anno fa Durach parlava di schermi: BMW ne progetta una disposizione propria, e lui la riteneva più capace di quella di Apple. Maier sposta il discorso sui dati, senza dire quali informazioni CarPlay Ultra raccoglierebbe né se passerebbero da Apple: per ora non è noto.",
+      "Per chi ha un iPhone e una BMW non cambia niente: il CarPlay di oggi resta, come Android Auto. Cambia invece per chi guida un'auto di General Motors, che ha scelto di toglierli entrambi."
+     ]
+    }
+   },
+   "macos-27-2-rosetta": {
+    "title": "Con macOS 27.2, l'aggiornamento a macOS 27 non toglie più Rosetta",
+    "sintesi": "Una riga nelle note per le aziende chiude il problema: passando a macOS 27 Rosetta spariva, e le app per Intel non si aprivano finché non la si reinstallava a mano.",
+    "descrizione": "«Rosetta is no longer removed when upgrading to macOS 27». La riga sta nelle note di rilascio di macOS 27.2 dedicate alle aziende, e chiude un problema che Apple stessa aveva creato con macOS 27 Golden Gate. Chi aggiornava un Mac con Rosetta installata se la ritrovava rimossa: le app scritte per i processori Intel non si avviavano finché non la si reinstallava, un'operazione da una trentina di secondi con una finestra di conferma.\n\nPer una persona era un fastidio. Nelle aziende, racconta Bradley Chambers nella sua rubrica Apple @ Work su 9to5Mac, ha voluto dire molte richieste di assistenza, perché diversi strumenti aziendali si rifiutavano di partire senza mostrare nemmeno la finestra. Rosetta, lo strato che fa girare le app per Intel sui Mac con Apple Silicon, resta disponibile fino a macOS 27, e Chambers ha ancora alcuni fornitori da sistemare prima di macOS 28, il prossimo anno.",
+    "approfondimento": {
+     "titolo": "L'ultimo anno di Rosetta comincia con una correzione silenziosa",
+     "punto": "Apple non ha annunciato la correzione: l'ha scritta in una riga delle note per le aziende. È così che accompagna l'uscita di scena delle app per Intel, e chi ne usa ancora qualcuna deve sistemarsi prima di macOS 28.",
+     "sotto": [
+      "Rosetta è il traduttore che permette ai Mac con Apple Silicon di far girare le app scritte per i processori Intel. Apple ha già detto che resterà disponibile come strumento di compatibilità generale fino a macOS 27 compreso. Con Golden Gate, però, aveva anche documentato un effetto meno visibile: se Rosetta era installata prima, dopo l'aggiornamento non veniva ripristinata.",
+      "Per chi usa un solo Mac bastava accettare la finestra che proponeva di reinstallarla. In un'azienda il conto era diverso: molti strumenti installati dai reparti informatici non mostravano nessuna finestra e semplicemente non partivano, e ogni Mac aggiornato poteva trasformarsi in una richiesta di assistenza. Chambers, che amministra Mac in azienda dal 2009, racconta di averne ricevute molte.",
+      "La correzione toglie un ostacolo, ma non cambia la scadenza. Chambers ha ancora alcuni fornitori che devono aggiornare le loro app prima di macOS 28, atteso il prossimo anno."
+     ]
+    }
+   },
+   "iphone-duo-galaxy-z-fold-8-confronto": {
+    "title": "iPhone Duo e Galaxy Z Fold 8 a confronto: il Samsung pesa 53 grammi in meno",
+    "sintesi": "Nella prova di 9to5Mac il Fold 8 pesa 201 grammi contro i 254 dell'iPhone Duo. L'iPhone vince su presa, fotocamera posteriore e fotocamera interna nascosta sotto lo schermo.",
+    "descrizione": "9to5Mac ha usato fianco a fianco iPhone Duo e Galaxy Z Fold 8, e la prima differenza è il peso. Il Samsung pesa 201 grammi, quasi quanto un telefono normale: l'iPhone 18 Pro ne pesa 211, il Duo 254, e si sente. L'autore apprezza però il titanio del Duo, dopo i timori di ammaccature con l'alluminio dell'iPhone 17 Pro.\n\nSullo schermo interno la larghezza del Duo gli sembra quasi perfetta, ma avrebbe voluto un pò più di altezza per vedere più contenuto sopra la tastiera, e lì il Fold 8 fa meglio; alla fine, fra la barra opaca di One UI e quella trasparente di iOS, lo spazio utile è simile. A favore dell'iPhone vanno gli angoli arrotondati, più comodi da tenere anche se con la mano sinistra rendono più difficile raggiungere lo schermo esterno, la fotocamera posteriore orizzontale, che non finisce sotto il dito come sul Samsung, e la fotocamera per i selfie nascosta sotto lo schermo interno."
+   },
+   "iphone-duo-schermo-diretta": {
+    "title": "Lo schermo interno di un iPhone Duo si guasta durante una diretta",
+    "sintesi": "In un video di 17 secondi rilanciato da Ice Universe, lo schermo interno del Duo di una streamer sudcoreana si accende con una linea luminosa e una macchia scura vicino alla piega.",
+    "descrizione": "Il video dura 17 secondi e l'ha rilanciato su X il leaker Ice Universe. Una streamer sudcoreana apre il suo iPhone Duo davanti alla telecamera: lo schermo interno resta scuro, senza danni visibili, poi si accende con una linea luminosa e una macchia scura vicino alla piega. Mentre lei, visibilmente spaventata, mostra il telefono, la macchia si allarga.\n\nÈ un caso singolo, che si aggiunge al difetto riconosciuto da Apple a ottobre su un piccolo numero di unità. Lo smontaggio di iFixit aveva trovato vicino al centro della cerniera un punto in cui più componenti si incontrano e potrebbero premere sul pannello: è una delle spiegazioni possibili, e Apple non l'ha confermata."
+   },
+   "spot-iphone-18-pro-max-riprese": {
+    "title": "Il nuovo spot dell'iPhone 18 Pro Max punta sulla batteria e sulle riprese con poca luce",
+    "sintesi": "Apple promette fino a 30 ore di utilizzo, 6 ore di video in più rispetto all'iPhone 17 Pro Max, e una fotocamera che regola apertura e fotogrammi quando cala la luce.",
+    "descrizione": "Nel nuovo spot dell'iPhone 18 Pro Max un regista esigente fa ripetere la stessa scena a un interprete mentre la luce del giorno se ne va. All'ultima ripresa gli dice «Surprise me», e lui salta dalla passerella su un'auto e poi a terra. La chiusura è «More battery. More takes.»\n\nApple accompagna il video con due promesse. La fotocamera regola apertura e frequenza dei fotogrammi quando la luce è scarsa, per riprese più luminose di sera e al chiuso. La batteria arriva fino a 30 ore di utilizzo con una carica, con 6 ore di riproduzione video in più rispetto all'iPhone 17 Pro Max. È il secondo spot sulla batteria in pochi giorni: il 26 novembre era uscito quello del ciclope."
+   },
+   "iphone-air-2-spessore-altoparlante": {
+    "title": "L'iPhone Air 2 resterebbe spesso 5,8 millimetri, con un solo altoparlante",
+    "sintesi": "Un leaker sudcoreano smentisce le voci su un modello più sottile con due altoparlanti: l'Air 2 avrebbe una batteria più grande e una seconda fotocamera, e uscirebbe in primavera.",
+    "descrizione": "Secondo un leaker sudcoreano ripreso da GSMArena, l'iPhone Air 2 avrà lo stesso spessore del primo modello, 5,8 millimetri, e ancora un solo altoparlante sul bordo inferiore. Le voci precedenti davano per probabili un secondo altoparlante e un profilo ancora più sottile.\n\nLe novità sarebbero altre: una batteria più grande e una seconda fotocamera, un'ultra-grandangolare accanto alla principale da 48 megapixel. Quest'ultima coincide con i modelli fisici visti la settimana scorsa, che mostravano già due obiettivi. L'uscita sarebbe in primavera, insieme all'iPhone 18e. GSMArena ricorda che l'altoparlante singolo resta uno dei limiti principali dell'iPhone Air."
+   },
+   "macbook-pro-batteria-22-mesi": {
+    "title": "Un MacBook Pro attaccato alla corrente per 22 mesi ha la batteria ancora al 100%",
+    "sintesi": "Lo racconta su Reddit il proprietario di un MacBook Pro M4 Pro usato quasi sempre chiuso con due monitor: con la gestione della carica di macOS la batteria ha lavorato pochissimo.",
+    "descrizione": "Il proprietario di un MacBook Pro M4 Pro ha raccontato su Reddit che, dopo un anno e dieci mesi sempre collegato alla corrente, la salute della batteria indicata dal sistema è ancora al 100%. Il suo è un uso particolare: il Mac resta quasi sempre chiuso, collegato a due monitor esterni con un dock Thunderbolt 5, con la modalità Prestazioni elevate attiva e una giornata da ufficio con molte schede di Chrome aperte. La batteria, insomma, lavora pochissimo.\n\nMacitynet ricorda che i Mac con Apple Silicon hanno due strumenti per proteggerla. La gestione dello stato della batteria tiene conto di temperatura e abitudini e può abbassare per un pò la carica massima; la Ricarica ottimizzata impara la routine e rimanda la carica oltre l'80% quando prevede che il Mac resterà collegato a lungo. Da macOS Tahoe 26.4 c'è anche un limite di carica da impostare a mano. Ogni tanto il Mac si carica comunque al 100%, per tenere precisa la stima."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Un fine settimana senza annunci di Apple, con il Black Friday che occupa gran parte delle testate. Le notizie che restano parlano di manutenzione: chi deve aggiornare il telefono, come si ripara un pieghevole, cosa si rompe quando un sistema cambia. E quasi sempre a spiegarlo sono altri: il capo di Telegram, un forum di clienti, una riga nelle note per le aziende.",
+  "top3": [
+   "Telegram invita ad aggiornare iOS: secondo Durov gli attacchi sono diffusi",
+   "Apple ripara gli iPhone Duo con lo schermo incrinato invece di sostituirli",
+   "BMW rinuncia a CarPlay Ultra per tenere i dati in casa"
+  ],
+  "editoriale": {
+   "titolo": "Chi ci avvisa quando qualcosa non va",
+   "testo": [
+    "Da chi si viene a sapere che è ora di aggiornare il telefono, o che l'assistenza promessa è cambiata? Questo fine settimana, quasi mai da Apple. Telegram mostra agli utenti iPhone con un iOS vecchio un avviso che li invita ad aggiornare, e il suo fondatore, Pavel Durov, parla di attacchi «on a massive scale» senza dire quali. Il passaggio dalla sostituzione alla riparazione per gli iPhone Duo con lo schermo incrinato è emerso dai racconti dei clienti, raccolti da MacRumors. E la correzione che impedisce a macOS 27 di togliere Rosetta sta in una riga delle note di rilascio per le aziende.",
+    "Non si tratta di segreti né di errori. Quest'anno Apple ha pubblicato correzioni di sicurezza per iOS in 13 date diverse, e passare alla riparazione quando arrivano i ricambi è una sua prassi. Ma la spiegazione resta affidata a documenti tecnici e pagine di supporto, e chi non li legge finisce per ricevere le informazioni da un'app di messaggi o da un forum, a volte senza i dettagli che servirebbero a capire quanto preoccuparsi.",
+    "Per chi usa questi prodotti è facile restare nel mezzo: un avviso utile può sembrare esagerato perché arriva da un'altra azienda, e una frase senza prove può spaventare più del dovuto. Intanto la protezione più semplice è già nelle impostazioni, con gli aggiornamenti automatici. E sarebbe utile che a spiegare queste cose, con parole sue, fosse anche Apple."
+   ],
+   "notizie": [
+    "telegram-avviso-ios-vecchi",
+    "iphone-duo-riparazione-schermo",
+    "macos-27-2-rosetta"
+   ]
+  },
+  "news": {
+   "telegram-avviso-ios-vecchi": {
+    "title": "Telegram avvisa chi usa un iOS vecchio. Secondo Durov gli iPhone vengono violati in massa",
+    "sintesi": "Telegram mostra un avviso agli utenti iPhone con iOS non aggiornato, e Durov parla di attacchi diffusi senza indicare falle precise. Quest'anno Apple ha già corretto 707 vulnerabilità di iOS.",
+    "descrizione": "Da qualche giorno Telegram mostra agli utenti iPhone con una versione vecchia di iOS un messaggio che invita ad aggiornare: «Your version of iOS is outdated and contains security vulnerabilities that put your data and accounts at risk». Il 27 novembre Pavel Durov, fondatore e amministratore delegato del servizio, ha rincarato su X: «iPhone users are being hacked on a massive scale», e «just opening a website can be enough to get you hacked». Non ha detto quali versioni siano a rischio, né quali falle o quali gruppi siano coinvolti, e Apple non ha commentato.\n\nL'aggiornamento si fa da Impostazioni > Generali > Aggiornamento Software. L'ultima versione è iOS 27.2.1, ma Apple continua a pubblicare correzioni anche per iOS 26, con la 26.7.3, e per iPhone XS, XS Max e XR, fermi a iOS 18, con la 18.7.12. L'avviso non vuol dire che il telefono sia stato violato: è un invito ad aggiornare.",
+    "approfondimento": {
+     "titolo": "In un anno le falle corrette in iOS sono più che raddoppiate",
+     "punto": "L'allarme di Durov non porta prove, ma arriva in un anno in cui Apple ha chiuso in iOS più del doppio delle vulnerabilità del 2025. Il motivo, ha detto Apple a giugno, sono strumenti di attacco sempre più capaci, costruiti con l'intelligenza artificiale.",
+     "sotto": [
+      "I conti li ha fatti 9to5Mac sul registro degli aggiornamenti di sicurezza di Apple. Nel 2026 le correzioni per iOS sono uscite in 13 date diverse, una in più del 2025 e quattro in più del 2024, e hanno chiuso 707 vulnerabilità distinte, contro le 334 del 2025. A giugno Apple aveva confermato di aver accelerato il ritmo delle patch per tenere il passo con gli strumenti di attacco basati sull'intelligenza artificiale. Con iOS 27.2, a fine ottobre, sono state corrette più di trenta falle di WebKit, il motore che mostra le pagine web in Safari e nelle app: alcune avrebbero potuto far eseguire codice a partire da un contenuto malevolo.",
+      "È il tipo di falla a cui sembra pensare Durov quando parla di siti web, ma Apple non ha indicato che qualcuna fosse stata sfruttata davvero. Il caso dello spyware mercenario, gli strumenti venduti per sorvegliare persone precise, è diverso: nei mesi scorsi Apple ha mandato due serie di notifiche a chi riteneva preso di mira, raggiungendo utenti in 110 paesi ad agosto e in 99 a fine ottobre. Sono, in genere, attacchi rivolti a pochi.",
+      "Per ora non è noto da dove Durov ricavi la sua stima, né se Telegram abbia visto attacchi contro i propri utenti. Quello che si sa è più semplice: chi resta su una versione vecchia rinuncia a correzioni che quest'anno sono arrivate quasi ogni mese. Con gli aggiornamenti automatici attivi, comprese le «Risposte di sicurezza e file di sistema», le più urgenti arrivano senza doverci pensare."
+     ]
+    }
+   },
+   "iphone-duo-riparazione-schermo": {
+    "title": "Gli iPhone Duo con lo schermo interno incrinato ora si riparano invece di essere sostituiti",
+    "sintesi": "Negli Apple Store e nei centri autorizzati arrivano i ricambi del Duo: si cambiano schermo interno, cerniera e batterie. A ottobre Apple aveva parlato di sostituire il telefono.",
+    "descrizione": "Gli Apple Store e i centri di assistenza autorizzati possono ora ordinare i ricambi dell'iPhone Duo, e ai tecnici è stato chiesto di provare a riparare il telefono prima di sostituirlo per intero. Lo ha scoperto MacRumors, partendo dalle segnalazioni di alcuni clienti sui suoi forum e su Reddit. La riparazione cambia lo schermo interno, il gruppo dello schermo con la cerniera ed entrambe le batterie.\n\nIl cambio riguarda il difetto che Apple aveva riconosciuto a ottobre: le incrinature dello schermo interno su un piccolo numero di unità. Allora l'azienda aveva detto che i clienti avrebbero ricevuto un telefono nuovo. Passare alla riparazione quando i ricambi diventano disponibili è una prassi normale per Apple. Chi ha AppleCare+ può ancora chiedere la sostituzione con il servizio Express Replacement, ma la paga come un danno accidentale: negli Stati Uniti, 99 dollari per lo schermo incrinato.",
+    "approfondimento": {
+     "titolo": "La promessa di ottobre e la riparazione di novembre",
+     "punto": "A ottobre il difetto del Duo si risolveva con un telefono nuovo. Adesso il telefono si apre e si cambiano i pezzi: è l'assistenza normale di Apple, ma per chi ha avuto il guasto il percorso non è più quello annunciato un mese fa.",
+     "sotto": [
+      "Che i ricambi esistessero si sapeva dal 18 novembre, quando il Duo è entrato nel Self Service Repair Store di Apple negli Stati Uniti, in Canada e in Europa, il negozio da cui chiunque può comprare i pezzi per riparare da sé il proprio iPhone. Ora gli stessi componenti arrivano anche nei negozi e nei centri autorizzati, che finora per questo guasto consegnavano un telefono nuovo.",
+      "Rispetto a quanto annunciato a ottobre, per chi ha il guasto cambia soprattutto la pratica. Per ora non è noto se, senza AppleCare+, la riparazione resti gratuita come la sostituzione riconosciuta per il difetto, né quanto tempo il telefono rimanga in assistenza.",
+      "Sul perché lo schermo si incrini, Apple non ha detto nulla. Lo smontaggio di iFixit aveva indicato un punto vicino al centro della cerniera dove più componenti si incontrano e potrebbero premere sul pannello: è un'ipotesi, non una diagnosi. Intanto un nuovo caso è comparso in un video in diretta di una streamer sudcoreana, rilanciato su X da Ice Universe."
+     ]
+    }
+   },
+   "bmw-carplay-ultra-dati": {
+    "title": "BMW non adotterà CarPlay Ultra: vuole tenere in casa i dati delle sue auto",
+    "sintesi": "Claudia Maier di BMW spiega a Carsales che CarPlay Ultra non si concilia con la scelta di tenere i dati in casa. Il CarPlay di base resta, mentre General Motors l'ha tolto.",
+    "descrizione": "BMW non porterà CarPlay Ultra sulle sue auto, e il motivo sono i dati. Lo ha spiegato Claudia Maier, responsabile delle tecnologie digitali della casa, al sito australiano Carsales: «It's part of the philosophy. We want to keep the data [in-house], because we want to have it very secure». Non ha detto se BMW abbia mai provato il sistema su qualche modello.\n\nCarPlay Ultra è la versione di CarPlay che si estende al quadro strumenti, e per ora si trova solo sulle Aston Martin. A settembre 2025 Stephan Durach, che guida lo sviluppo delle interfacce di BMW, l'aveva già liquidato come «not so exciting». Maier ha però confermato che il CarPlay di base e Android Auto restano: «We don't want to say, 'You have to stick to our system.'» General Motors, invece, li ha abbandonati.",
+    "approfondimento": {
+     "titolo": "Perché le case auto esitano a cedere il cruscotto ad Apple",
+     "punto": "Con BMW si allunga l'elenco delle case che rinunciano a CarPlay Ultra. Un anno fa l'azienda parlava di schermi, ora la ragione dichiarata è il controllo dei dati.",
+     "sotto": [
+      "Il 25 novembre avevamo raccontato a che punto è CarPlay Ultra: presentato alla WWDC del 2022, oggi si trova solo sulle Aston Martin vendute negli Stati Uniti e in Canada. Mercedes-Benz ha rinunciato nel 2024 e, secondo il Financial Times, lo stesso hanno fatto Audi, Volvo, Polestar e Renault. Hyundai, Kia e Genesis avevano aderito a maggio 2025, e a febbraio Bloomberg aveva scritto che il sistema sarebbe arrivato su almeno un modello Hyundai o Kia nella seconda metà del 2026. A un mese dalla fine dell'anno, non è ancora successo.",
+      "Un anno fa Durach parlava di schermi: BMW ne progetta una disposizione propria, e lui la riteneva più capace di quella di Apple. Maier sposta il discorso sui dati, senza dire quali informazioni CarPlay Ultra raccoglierebbe né se passerebbero da Apple: per ora non è noto.",
+      "Per chi ha un iPhone e una BMW non cambia niente: il CarPlay di oggi resta, come Android Auto. Cambia invece per chi guida un'auto di General Motors, che ha scelto di toglierli entrambi."
+     ]
+    }
+   },
+   "macos-27-2-rosetta": {
+    "title": "Con macOS 27.2, l'aggiornamento a macOS 27 non toglie più Rosetta",
+    "sintesi": "Una riga nelle note per le aziende chiude il problema: passando a macOS 27 Rosetta spariva, e le app per Intel non si aprivano finché non la si reinstallava a mano.",
+    "descrizione": "«Rosetta is no longer removed when upgrading to macOS 27». La riga sta nelle note di rilascio di macOS 27.2 dedicate alle aziende, e chiude un problema che Apple stessa aveva creato con macOS 27 Golden Gate. Chi aggiornava un Mac con Rosetta installata se la ritrovava rimossa: le app scritte per i processori Intel non si avviavano finché non la si reinstallava, un'operazione da una trentina di secondi con una finestra di conferma.\n\nPer una persona era un fastidio. Nelle aziende, racconta Bradley Chambers nella sua rubrica Apple @ Work su 9to5Mac, ha voluto dire molte richieste di assistenza, perché diversi strumenti aziendali si rifiutavano di partire senza mostrare nemmeno la finestra. Rosetta, lo strato che fa girare le app per Intel sui Mac con Apple Silicon, resta disponibile fino a macOS 27, e Chambers ha ancora alcuni fornitori da sistemare prima di macOS 28, il prossimo anno.",
+    "approfondimento": {
+     "titolo": "L'ultimo anno di Rosetta comincia con una correzione silenziosa",
+     "punto": "Apple non ha annunciato la correzione, l'ha inserita in una riga delle note per le aziende. Intanto l'uscita di scena delle app per Intel va avanti, e chi ne usa ancora qualcuna deve sistemarsi prima di macOS 28.",
+     "sotto": [
+      "Rosetta è il traduttore che permette ai Mac con Apple Silicon di far girare le app scritte per i processori Intel. Apple ha già detto che resterà disponibile come strumento di compatibilità generale fino a macOS 27 compreso. Con Golden Gate, però, aveva anche documentato un effetto meno visibile: se Rosetta era installata prima, dopo l'aggiornamento non veniva ripristinata.",
+      "Per chi usa un solo Mac bastava accettare la finestra che proponeva di reinstallarla. In un'azienda il conto era diverso: molti strumenti installati dai reparti informatici non mostravano nessuna finestra e semplicemente non partivano, e ogni Mac aggiornato poteva trasformarsi in una richiesta di assistenza. Chambers, che amministra Mac in azienda dal 2009, racconta di averne ricevute molte.",
+      "La correzione toglie un ostacolo, ma non cambia la scadenza. Chambers ha ancora alcuni fornitori che devono aggiornare le loro app prima di macOS 28, atteso il prossimo anno."
+     ]
+    }
+   },
+   "iphone-duo-galaxy-z-fold-8-confronto": {
+    "title": "iPhone Duo e Galaxy Z Fold 8 a confronto: il Samsung pesa 53 grammi in meno",
+    "sintesi": "Nella prova di 9to5Mac il Fold 8 pesa 201 grammi contro i 254 dell'iPhone Duo. L'iPhone vince su presa, fotocamera posteriore e fotocamera interna nascosta sotto lo schermo.",
+    "descrizione": "9to5Mac ha usato fianco a fianco iPhone Duo e Galaxy Z Fold 8, e la prima differenza è il peso. Il Samsung pesa 201 grammi, quasi quanto un telefono normale: l'iPhone 18 Pro ne pesa 211, il Duo 254, e si sente. L'autore apprezza però il titanio del Duo, dopo i timori di ammaccature con l'alluminio dell'iPhone 17 Pro.\n\nSullo schermo interno la larghezza del Duo gli sembra quasi perfetta, ma avrebbe voluto un pò più di altezza per vedere più contenuto sopra la tastiera, e lì il Fold 8 fa meglio; alla fine, fra la barra opaca di One UI e quella trasparente di iOS, lo spazio utile è simile. A favore dell'iPhone vanno gli angoli arrotondati, più comodi da tenere anche se con la mano sinistra rendono più difficile raggiungere lo schermo esterno, la fotocamera posteriore orizzontale, che non finisce sotto il dito come sul Samsung, e la fotocamera per i selfie nascosta sotto lo schermo interno."
+   },
+   "iphone-duo-schermo-diretta": {
+    "title": "Lo schermo interno di un iPhone Duo si guasta durante una diretta",
+    "sintesi": "In un video di 17 secondi rilanciato da Ice Universe, lo schermo interno del Duo di una streamer sudcoreana si accende con una linea luminosa e una macchia scura vicino alla piega.",
+    "descrizione": "Il video dura 17 secondi e l'ha rilanciato su X il leaker Ice Universe. Una streamer sudcoreana apre il suo iPhone Duo davanti alla telecamera: lo schermo interno resta scuro, senza danni visibili, poi si accende con una linea luminosa e una macchia scura vicino alla piega. Mentre lei, visibilmente spaventata, mostra il telefono, la macchia si allarga.\n\nÈ un caso singolo, che si aggiunge al difetto riconosciuto da Apple a ottobre su un piccolo numero di unità. Lo smontaggio di iFixit aveva trovato vicino al centro della cerniera un punto in cui più componenti si incontrano e potrebbero premere sul pannello: è una delle spiegazioni possibili, e Apple non l'ha confermata."
+   },
+   "spot-iphone-18-pro-max-riprese": {
+    "title": "Il nuovo spot dell'iPhone 18 Pro Max punta sulla batteria e sulle riprese con poca luce",
+    "sintesi": "Apple promette fino a 30 ore di utilizzo, 6 ore di video in più rispetto all'iPhone 17 Pro Max, e una fotocamera che regola apertura e fotogrammi quando cala la luce.",
+    "descrizione": "Nel nuovo spot dell'iPhone 18 Pro Max un regista esigente fa ripetere la stessa scena a un interprete mentre la luce del giorno se ne va. All'ultima ripresa gli dice «Surprise me», e lui salta dalla passerella su un'auto e poi a terra. La chiusura è «More battery. More takes.»\n\nApple accompagna il video con due promesse. La fotocamera regola apertura e frequenza dei fotogrammi quando la luce è scarsa, per riprese più luminose di sera e al chiuso. La batteria arriva fino a 30 ore di utilizzo con una carica, con 6 ore di riproduzione video in più rispetto all'iPhone 17 Pro Max. È il secondo spot sulla batteria in pochi giorni: il 26 novembre era uscito quello del ciclope."
+   },
+   "iphone-air-2-spessore-altoparlante": {
+    "title": "L'iPhone Air 2 resterebbe spesso 5,8 millimetri, con un solo altoparlante",
+    "sintesi": "Un leaker sudcoreano smentisce le voci su un modello più sottile con due altoparlanti: l'Air 2 avrebbe una batteria più grande e una seconda fotocamera, e uscirebbe in primavera.",
+    "descrizione": "Secondo un leaker sudcoreano ripreso da GSMArena, l'iPhone Air 2 avrebbe lo stesso spessore del primo modello, 5,8 millimetri, e ancora un solo altoparlante sul bordo inferiore. Le voci precedenti davano per probabili un secondo altoparlante e un profilo ancora più sottile.\n\nLe novità sarebbero altre: una batteria più grande e una seconda fotocamera, un'ultra-grandangolare accanto alla principale da 48 megapixel. La seconda fotocamera corrisponde ai modelli fisici visti la settimana scorsa, che mostravano già due obiettivi. L'uscita sarebbe in primavera, insieme all'iPhone 18e. GSMArena ricorda che l'altoparlante singolo resta uno dei limiti principali dell'iPhone Air."
+   },
+   "macbook-pro-batteria-22-mesi": {
+    "title": "Un MacBook Pro attaccato alla corrente per 22 mesi ha la batteria ancora al 100%",
+    "sintesi": "Lo racconta su Reddit il proprietario di un MacBook Pro M4 Pro usato quasi sempre chiuso con due monitor: con la gestione della carica di macOS la batteria ha lavorato pochissimo.",
+    "descrizione": "Il proprietario di un MacBook Pro M4 Pro ha raccontato su Reddit che, dopo un anno e dieci mesi sempre collegato alla corrente, la salute della batteria indicata dal sistema è ancora al 100%. Il suo è un uso particolare: il Mac resta quasi sempre chiuso, collegato a due monitor esterni con un dock Thunderbolt 5, con la modalità Prestazioni elevate attiva e una giornata da ufficio con molte schede di Chrome aperte. La batteria, insomma, lavora pochissimo.\n\nMacitynet ricorda che i Mac con Apple Silicon hanno due strumenti per proteggerla. La gestione dello stato della batteria tiene conto di temperatura e abitudini e può abbassare per un pò la carica massima; la Ricarica ottimizzata impara la routine e rimanda la carica oltre l'80% quando prevede che il Mac resterà collegato a lungo. Da macOS Tahoe 26.4 c'è anche un limite di carica da impostare a mano. Ogni tanto il Mac si carica comunque al 100%, per tenere precisa la stima."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 9,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
