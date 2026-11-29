@@ -179,7 +179,35 @@
             "perche": "Le versioni di iOS ancora coperte dalle correzioni"
           }
         ],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "stime",
+            "titolo": "Le falle chiuse in iOS sono più che raddoppiate in un anno",
+            "didascalia": "Nel 2026 Apple ha corretto 707 vulnerabilità in iOS: più del doppio delle 334 del 2025 e oltre due volte le 302 del 2024. Il conteggio è di 9to5Mac sul registro ufficiale degli aggiornamenti di sicurezza.",
+            "unita": "vulnerabilità corrette in iOS",
+            "fonte": "9to5Mac",
+            "punti": [
+              {
+                "data": "2024",
+                "valore": 302,
+                "tipo": "dato",
+                "fonte": "9to5Mac"
+              },
+              {
+                "data": "2025",
+                "valore": 334,
+                "tipo": "dato",
+                "fonte": "9to5Mac"
+              },
+              {
+                "data": "2026",
+                "valore": 707,
+                "tipo": "dato",
+                "fonte": "9to5Mac"
+              }
+            ]
+          }
+        ],
         "scritto": "2026-11-29"
       },
       "rank": 1,
@@ -284,7 +312,38 @@
             "perche": "Il guasto ripreso in diretta, in 17 secondi"
           }
         ],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "esploso",
+            "titolo": "Cosa si apre dentro al Duo quando lo ripari",
+            "didascalia": "Schema illustrativo: dal Self Service Repair Store arrivano ora anche nei negozi i pezzi per riparare lo schermo interno e le due batterie, invece di sostituire il telefono intero. iFixit indica nella cerniera, dove più componenti si incontrano, il punto sospettato della crepa: un'ipotesi, non una diagnosi.",
+            "fonte": "Apple; iFixit",
+            "invito": "Tocca uno strato per il prezzo",
+            "strati": [
+              {
+                "nome": "Schermo interno",
+                "nota": "499 $ nel Self Service Repair Store, dal 18 novembre",
+                "colore": "#f5a623"
+              },
+              {
+                "nome": "Cerniera",
+                "nota": "Il punto indicato da iFixit dove più componenti si incontrano e potrebbero premere sul pannello",
+                "colore": "#d0021b",
+                "stato": "problema"
+              },
+              {
+                "nome": "Batteria 1",
+                "nota": "119 $",
+                "colore": "#4a90d9"
+              },
+              {
+                "nome": "Batteria 2",
+                "nota": "119 $",
+                "colore": "#4a90d9"
+              }
+            ]
+          }
+        ],
         "scritto": "2026-11-29"
       },
       "rank": 2,
@@ -439,7 +498,35 @@
           }
         ],
         "approfondire": [],
-        "visivi": [],
+        "visivi": [
+          {
+            "tipo": "catena",
+            "titolo": "L'aggiornamento che disattivava Rosetta senza avvisare",
+            "didascalia": "Con macOS 27 l'aggiornamento toglieva Rosetta anche sui Mac aziendali senza mostrare alcuna finestra: le app per Intel smettevano di partire. macOS 27.2 corregge la rimozione silenziosa, ma non la scadenza.",
+            "passi": [
+              {
+                "titolo": "Il Mac si aggiorna a macOS 27",
+                "nota": "Rosetta viene rimossa in automatico, anche senza che nessuno la disinstalli"
+              },
+              {
+                "titolo": "L'app per Intel non si apre più",
+                "nota": "Niente finestra di avviso sui Mac aziendali: il problema emerge solo con le richieste di assistenza"
+              },
+              {
+                "titolo": "Con macOS 27.2",
+                "nota": "L'aggiornamento non tocca più Rosetta: le app Intel restano installate e funzionanti"
+              }
+            ],
+            "rottura": {
+              "dopo": "macOS 28",
+              "senza": "Rosetta come strumento di compatibilità generale",
+              "etichetta": "Le app Intel restano ferme",
+              "nota": "Alcuni fornitori devono ancora aggiornare le loro app prima che arrivi macOS 28, atteso l'anno prossimo"
+            },
+            "azione": "Aggiorna a macOS 27.2",
+            "fonte": "Apple (note di rilascio macOS 27.2)"
+          }
+        ],
         "scritto": "2026-11-29"
       },
       "rank": 4,
