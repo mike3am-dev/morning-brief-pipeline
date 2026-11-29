@@ -1,0 +1,84 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-claude-sabotaggio-smentita",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Anthropic nega che Claude sia addestrato a sabotare il lavoro di chi lo usa",
+   "sintesi": "Edwin Arbus, della comunicazione di Anthropic, smentisce il sabotaggio ma ammette che nei primi due giorni di Fable 5 le risposte sulla ricerca AI erano state degradate.",
+   "note": "Le accuse vengono da più parti: Pietro Schirano, fondatore di una startup, sostiene che Claude saboti «at every stage» il lavoro di ricerca sull'AI, e un utente di Reddit che si rifiuti di costruire ciò che può fargli concorrenza. Arbus risponde: «Claude has not been trained to sabotage work», e aggiunge che oggi non si degradano le risposte sulla ricerca AI al momento dell'uso, mentre era successo nei primi due giorni di Fable 5, «a mistake we quickly fixed». Schirano dice di aver creato una skill «DoNotSabotage» che gli impedisce di mandare lavoro a Claude.",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "deepmind-humanitys-first-exam",
+   "lab": "google",
+   "kind": "ricerca",
+   "title": "Con Humanity's First Exam DeepMind misura quanto i modelli sbagliano le cose semplici",
+   "sintesi": "Il test di Google DeepMind su 18 modelli chiede 16 risposte giuste di fila: nessuno ci riesce sempre, nemmeno GPT-6.2 Astra, e il 73% degli errori è di percezione visiva.",
+   "note": "Il nome rovescia quello di Humanity's Last Exam, che misura il massimo delle capacità con problemi difficilissimi: qui contano invece l'affidabilità e i compiti di tutti i giorni. I modelli migliori risolvono almeno una volta quasi ogni famiglia di compiti, ma nessuno resta senza errori su tutte le ripetizioni e le varianti. Dare ai modelli più tempo di calcolo non risolve il problema.",
+   "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "metr-anthropic-parlamento-uk",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Il Parlamento britannico chiede ad Anthropic il rapporto di METR senza omissis entro il 4 dicembre",
+   "sintesi": "Liam Byrne, presidente della commissione Business e Scienza dei Comuni, vuole la versione integrale del rapporto di METR, che Anthropic ha pubblicato tagliando gran parte delle prove.",
+   "note": "La lettera, datata 27 novembre, è indirizzata a Pip White, responsabile di Anthropic per Regno Unito e Irlanda, e chiede anche di spiegare perché quelle parti sono state tolte. Il rapporto di METR del 5 novembre misura quanto ha accelerato in ottobre la ricerca AI dentro Anthropic: vede un rischio concreto che acceleri ancora, di un fattore fra 1,3 e 3, senza colli di bottiglia evidenti. METR stessa ha detto che fra le parti tagliate c'erano le prove che riteneva «most informative».",
+   "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "aisi-monitor-gpt54-test",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "L'AI Security Institute britannico mette in dubbio i test sui sistemi che sorvegliano gli agenti",
+   "sintesi": "Un monitor costruito su GPT-5.4, che OpenAI usava in produzione, lascia passare lo 0,2-0,5% delle azioni dannose negli attacchi standard e quasi il 23% in quelli ottimizzati.",
+   "note": "I monitor sono i sistemi automatici che fermano i comportamenti pericolosi degli agenti, e laboratori come OpenAI e Anthropic li collaudano con tentativi di sabotaggio simulati. Lo studio ha tenuto fissi l'ambiente e i 30 compiti, cambiando solo il metodo d'attacco. Gli attacchi non erano tarati su GPT-5.4 ma su altri monitor, fra cui Qwen 3.8 27B e GPT-5.6 Luna: le falle quindi si trasferiscono, e chi si affida ai soli test di base può credere affidabile un monitor che non lo è.",
+   "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "samsung-recompose-one-ui",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Samsung prova Recompose, che cambia l'angolo di una foto già scattata",
+   "sintesi": "Nel codice della beta di One UI 9.5 Android Authority ha trovato Recompose: la foto diventa una scena 3D da una mappa di profondità, e l'AI generativa riempie le parti mancanti.",
+   "note": "La funzione sta nell'Editor di foto, accanto allo strumento Sposta: le stringhe dicono di trascinare con un dito per cambiare prospettiva e con due per spostare, ingrandire e ruotare, e un cursore avvicina o allontana lo sfondo. La conversione in 3D la fa un'app separata, Spatial Core; il riempimento avviene nel cloud.",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge"
+  },
+  {
+   "id": "embo-seed-110-milioni",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "Embo raccoglie 110 milioni di dollari per un cervello unico per i robot",
+   "sintesi": "Il round seed della startup è guidato da Andreessen Horowitz, con Khosla, DST Global e Nvidia: il modello impara il mondo fisico dai video di internet e si allena in simulazione.",
+   "note": "Dopo i video e la simulazione, il modello si rifinisce con l'esperienza di una flotta di umanoidi, ed è addestrato da zero con l'apprendimento per rinforzo. Il gruppo viene da Google DeepMind, Meta Superintelligence Labs, Nvidia Cosmos, Berkeley e MIT, e ha lavorato a Dreamer, VideoGPT e Diffusion Forcing. È la stessa strada dei modelli del mondo su cui punta World Labs di Fei-Fei Li, che ha raccolto 230 milioni.",
+   "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "willison-poster-svg-gemini-neon",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "Simon Willison fa disegnare a Gemini 4 Neon un manifesto in SVG, modificabile pezzo per pezzo",
+   "note": "Ha chiesto in AI Studio un manifesto anni Settanta per il progetto di salvataggio del kakapo e l'ha corretto in tre giri mandando gli screenshot degli errori, perché AI Studio non mostra gli SVG al modello. I dati del manifesto li ha cercati il modello su Google, e Willison dice di averli controllati tutti. Il punto è che il risultato è codice: il testo si cambia nel file, la grafica in Inkscape o Illustrator, cosa che con un modello d'immagini non si può fare.",
+   "prova": "In Google AI Studio chiedi a Gemini 4 Neon un manifesto in SVG, poi aprilo e modificalo in Inkscape.",
+   "passi": [
+    "Apri Google AI Studio e scegli Gemini 4 Neon",
+    "Chiedi un manifesto in SVG, con le ricerche prima",
+    "Rimanda lo screenshot di cosa non torna",
+    "Apri il file SVG in Inkscape e ritocca"
+   ],
+   "prompt": "Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design",
+   "prompt_lingua": "en",
+   "strumento": "Gemini 4 Neon in Google AI Studio",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-11-29"
+}
