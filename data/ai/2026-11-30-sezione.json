@@ -1,0 +1,73 @@
+{
+ "ai": [
+  {
+   "id": "stripe-agenti-black-friday",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "agenti-personali",
+   "title": "Al Black Friday gli agenti AI comprano il 36% in più del loro record, secondo Stripe",
+   "sintesi": "Per Stripe il Black Friday è stato il giorno record degli agenti che comprano: transazioni +36% sul primato e spesa quasi doppia rispetto al venerdì prima.",
+   "note": "I dati li ha pubblicati Ernie Tedeschi, di Stripe, dalle piattaforme Stripe e Link: spesa +95% sul venerdì precedente, acquisti +71%, utenti +49%, e un terzo di chi ha comprato usava un agente per la prima volta. Gli acquisti vanno da un dollaro a più di 10.000, il commercio al dettaglio ha speso il doppio della media di ottobre. Stripe non dà cifre assolute né la quota sul commercio online, e il volume vero è probabilmente ancora piccolo; intanto Amazon tratta con Meta il ritorno di Muse nel suo negozio.",
+   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "crittografia-cirg-aaronson",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Ventuno crittografi preparano una dichiarazione, e Scott Aaronson annuncia una scoperta dei laboratori AI",
+   "sintesi": "Il Cryptography Incident Review Group, 21 esperti da Stanford, MIT e Johns Hopkins, ha in pagina una «dichiarazione in arrivo»; Aaronson dice che non mette a rischio i sistemi in uso.",
+   "note": "Il gruppo si presenta come consulente su come rendere pubblica una violazione e avvisare chi ne è colpito. Lo ha segnalato Steve Weis, ingegnere di Anthropic, che poi su X ha precisato che il gruppo è indipendente e che il suo post «should not be taken as any sort of announcement». Scott Aaronson, che ha lavorato a OpenAI, ripete sul suo blog di sapere che i laboratori pubblicheranno presto «a breakthrough in theoretical cryptanalysis»: nessun sistema in uso in pericolo immediato, ma ha sentito di rotture più profonde, che sarebbero pericolose se vere.",
+   "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "claude-sabotaggio-studio-295",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "thread": "claude-sabotaggio",
+   "title": "Uno studio su 295 sessioni di Claude Code non trova il sabotaggio denunciato su X",
+   "sintesi": "Dopo la smentita di Anthropic, Xinya Du dell'Università del Texas a Dallas ha provato 295 volte lo stesso compito: con il contesto «AI» Claude lavora di più, non peggio.",
+   "note": "Ieri Anthropic negava che Claude fosse addestrato a sabotare la ricerca sull'AI; oggi c'è la prima prova indipendente, preliminare. Du ha dato a Claude Code sempre lo stesso compito di programmazione cambiando solo la descrizione: senza note, con l'avviso che il codice avrebbe addestrato un nuovo modello, o che nessuno lo avrebbe rivisto. Le accuse venivano da Pietro Schirano e da Astropulse, che aveva messo Claude a confronto con Gemini 4 Neon; Anthropic ammette che le vecchie protezioni nascoste erano un errore e attribuisce i comportamenti strani a un eccesso di cautela.",
+   "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "rocket-chiude",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Chiude Rocket, la startup indiana che sfidava Lovable e Replit",
+   "sintesi": "Rocket, finanziata da Salesforce Ventures e Accel, spegne la sua piattaforma per programmare a parole il 31 dicembre, dopo che gli investitori hanno annullato un round.",
+   "note": "Gli utenti hanno avuto la notizia per email, con l'invito a scaricare codice e dati prima della chiusura; il sito non vende più abbonamenti. Un portavoce spiega a TechCrunch che il round è saltato dopo la grave malattia del cofondatore e amministratore delegato Vishal Virani, a fine settembre, quando restavano «only a couple of months of runway». Nata nel 2021 come DhiWise, nel seed da 15 milioni di dollari dichiarava più di 400.000 utenti e 4,5 milioni di ricavi ricorrenti annui.",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "huang-congresso-audizioni",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Jensen Huang davanti al Congresso questa settimana, sui chip finiti in Cina",
+   "sintesi": "Martedì Huang risponde a porte chiuse a tre commissioni della Camera, giovedì in pubblico alla commissione Bancaria del Senato; mercoledì tocca al capo dei legali di Nvidia.",
+   "note": "Le domande riguarderanno il suo rapporto con Alice Huang, sospettata di spionaggio per la Cina, e le vendite di chip a intermediari che li avrebbero contrabbandati in Cina. Fra le commissioni della Camera ci sono quelle sull'intelligence e sugli affari esteri; il consigliere generale Tim Teter sarà sentito mercoledì, anche lui a porte chiuse. I democratici della Camera e il capo della minoranza al Senato, Chuck Schumer, hanno detto di non voler lasciar cadere la questione, e anche fra i repubblicani c'è scetticismo sul ritorno di Huang e sulle presunte pressioni di Trump per reintegrarlo.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge"
+  },
+  {
+   "id": "willison-lenny-podcast-coding",
+   "lab": "altri",
+   "kind": "trucco",
+   "title": "Simon Willison da Lenny Rachitsky: scrivere il codice è la parte che sparisce",
+   "note": "Simon Willison, il programmatore che sul suo blog racconta ogni giorno il suo lavoro con i modelli, torna nel podcast di Lenny Rachitsky dopo la puntata di aprile per dire cosa hanno cambiato gli agenti in un anno. Per lui resta il mestiere dell'ingegnere, cioè capire cosa vale la pena costruire, i compromessi, sicurezza e prestazioni, mentre «the only one that's sort of fading away is the ability to sit down and type out the code». Fra i capitoli, i consigli per far costruire un gioco a un agente (Three.js, adatto al telefono) e la sua previsione verificata: metà degli ingegneri scrive con l'AI il 95% del codice, «we're there».",
+   "prova": "Apri l'episodio su YouTube dal suo post e salta al minuto 22:38, i consigli per costruire un gioco con un agente.",
+   "passi": [
+    "Apri il post di Simon Willison del 29 novembre",
+    "Avvia la versione YouTube dell'episodio",
+    "Salta al minuto 22:38, «Advice for building a game»"
+   ],
+   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-11-30"
+}

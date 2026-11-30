@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-30",
+  "title": "The Morning Brief – 30 novembre 2026",
+  "generated_at": "2026-11-30T04:40:52.577494+00:00",
+  "window": "Ultime 26 ore",
+  "feed_notes": [
+    "Anthropic cookbook: parse-error, nessuna data leggibile. Guardian Environment e Guardian Science: parse-error. Engadget: feed vuoto. Everyeye: non è un feed RSS valido.",
+    "The Verge: ultimo articolo 83,5 ore fa. Ars Technica Gadget: ultimo articolo 40,6 ore fa.",
+    "One Useful Thing (girone lab): ultimo articolo 489,5 ore fa (oltre 20 giorni, sopra la soglia di 7). Interconnects (girone lab): ultimo articolo 376,2 ore fa (oltre 15 giorni, sopra la soglia di 7) — da controllare con feedcheck.py.",
+    "Feed troncati entro la finestra, completati con pagine aggiuntive: BGR, Tom's Hardware IT, Google News GTA VI, IGN, Polygon, TechRadar; Macitynet e Nintendo Everything letti su più pagine."
+  ],
+  "radar": [
+    {
+      "id": "cybercab-sovraproduzione-regole",
+      "topic": "regolamentazione-tech",
+      "title": "I robotaxi Cybercab si accumulano in fabbrica: le regole locali frenano le consegne, non la produzione",
+      "note": "Tesla li costruisce più in fretta di quanto riesca a metterli su strada: le regole sulla guida autonoma variano da stato a stato, e le linee restano ferme alcuni giorni per non accumulare scorte. Lars Moravy, vicepresidente dell'ingegneria dei veicoli: le consegne sono più lente della produzione, «al momento è una gara».",
+      "link": "https://www.bgr.com/2328312/tesla-cybercab-rollout-facing-unexpected-limitation/",
+      "source": "BGR"
+    }
+  ],
+  "social": [],
+  "banco": [
+    {
+      "id": "banco-sonos-ace-ultra",
+      "kind": "recensione",
+      "topic": "cuffie",
+      "title": "Sonos Ace Ultra, la recensione: le nuove cuffie convincono (e fanno scendere il prezzo delle prime Ace)",
+      "note": "DDay.it ha provato le nuove cuffie Sonos: bassi più precisi, cancellazione del rumore ai vertici della categoria, modalità trasparenza naturale e, prime sul mercato, il Wi-Fi per dialogare con gli altri speaker Sonos di casa. Batteria sostituibile dall'utente.",
+      "perche": "Sì, sono appena arrivate: costano 449 euro, un po' meno delle prime Ace al debutto. Hanno bassi più precisi, una cancellazione del rumore tra le migliori che ci siano, e in più il Wi-Fi per parlare con gli altoparlanti Sonos che ha già in casa — una cosa che nessuna rivale offre.",
+      "link": "https://www.dday.it/redazione/59675/ace-ultra-la-recensione-della-nuova-cuffia-sonos-che-convince-e-spiana-la-strada-alla-prima-ace",
+      "source": "DDay.it"
+    },
+    {
+      "id": "banco-samsung-s25-sales-ban-usa",
+      "kind": "curiosità",
+      "topic": "brevetti",
+      "title": "Negli Stati Uniti rischia lo stop alla vendita il Galaxy S25 di Samsung",
+      "orig": "Samsung Galaxy S25 series faces a sales ban in the US",
+      "note": "La Commissione per il commercio internazionale USA ha dato ragione a Maxell in una causa per brevetti sulla fotocamera: dopo 60 giorni di revisione presidenziale, Samsung potrà importare Galaxy S25, S25+ e S25 Ultra solo come sostituzioni in garanzia. Sui modelli successivi la fotocamera incriminata è già stata ridisegnata.",
+      "perche": "Sì, è una causa vera: una commissione federale americana ha dato ragione a un'azienda di brevetti contro Samsung su una funzione della fotocamera. Per due mesi può ancora vendere i Galaxy S25 normalmente, poi solo i ricambi in garanzia — i modelli più recenti non sono toccati, perché Samsung ha già cambiato quella funzione.",
+      "link": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "banco-google-account-ban-virale",
+      "kind": "curiosità",
+      "topic": "account-google",
+      "title": "Un account Google bloccato per errore diventa virale, e Google promette di rendere più facile riaverlo",
+      "orig": "A Google account ban just went viral and now the company is promising to make things right",
+      "note": "Lo screenshot di uno sviluppatore con l'account Google disabilitato mentre usava Antigravity ha fatto il giro del web nel weekend. Google ha detto che è stato un errore dei suoi sistemi anti-furto, non legato all'uso di Gemini, e che sta allargando la verifica via SMS per recuperare l'account da soli.",
+      "perche": "Sì, è successo per un errore, non per un uso scorretto dell'IA: un sistema automatico anti-furto di Google ha sospeso per sbaglio l'account di uno sviluppatore. Google dice che un cattivo uso di Gemini blocca solo quel servizio, mai l'intero account, e sta rendendo più facile riaverlo da soli via SMS.",
+      "link": "https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/",
+      "source": "Android Authority"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-openai-controcausa-apple",
+      "when": "2026-11-28",
+      "ref": {
+        "date": "2026-11-28",
+        "id": "openai-controcausa-apple"
+      },
+      "title": "OpenAI fa causa ad Apple a sua volta. L'accusa: segreti sottratti e fornitori messi sotto pressione",
+      "note": "Con un atto di 81 pagine depositato in California, OpenAI aveva accusato Apple di aver sottratto segreti industriali sui suoi progetti hardware e di aver spinto i fornitori comuni a togliere risorse a quei progetti — la risposta alla causa che Apple le aveva intentato per prima.",
+      "signal": "83 testate, mai arrivata a schermo",
+      "link": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-black-friday-apple-prezzi-usa",
+      "when": "2026-11-28",
+      "ref": {
+        "date": "2026-11-28",
+        "id": "black-friday-apple-prezzi-usa"
+      },
+      "title": "Black Friday negli Stati Uniti: AirPods Pro 3 a 149 dollari, MacBook Air M5 a 999",
+      "note": "Il Black Friday americano aveva portato i prodotti Apple ai prezzi più bassi dell'anno: AirPods Pro 3 a 149 dollari (-40%) e MacBook Air M5 a 999, 400 in meno.",
+      "signal": "41 testate, mai arrivata a schermo",
+      "link": "https://www.iClarified.com/103884/final-black-friday-deals-2026",
+      "source": "iClarified"
+    }
+  ]
+}
