@@ -910,5 +910,29 @@
   "interazione": "Tocchi un costruttore e vedi l'anno e il motivo della rinuncia, quando l'articolo lo dice.",
   "dati": "Aston Martin (adottato); Mercedes-Benz (rinuncia 2024, schermi propri); Audi, Volvo, Polestar, Renault (rinuncia, da FT, senza anno/motivo); BMW (oggi, controllo dei dati); General Motors (ha tolto sia CarPlay che Android Auto).",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-11-30",
+  "notizia": "wallet-patente-florida-rhode-island",
+  "idea": "Mappa degli Stati USA che hanno attivato la patente digitale su Apple Wallet, con Florida e Rhode Island fuori",
+  "interazione": "tocchi uno stato e vedi se c'è la patente, da quando, e perché manca (per il Rhode Island: poca utilità finché serve solo ai controlli TSA; per la Florida: il documento ritirato nel 2024)",
+  "dati": "elenco parziale di stati con/senza patente citato nell'articolo (Connecticut, North Carolina, Utah appena arrivati; Florida e Rhode Island fuori), nessun dato su tutti i 50 stati",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-11-30",
+  "notizia": "brevetto-memoria-unificata-server-ottica",
+  "idea": "Come un brevetto estende la memoria unificata dei Mac fuori dal chip, via connessioni ottiche, per gli armadi dei data center",
+  "interazione": "un cursore che scala dal chip singolo (CPU+GPU sulla stessa RAM) a più chip collegati otticamente con un solo spazio di indirizzi",
+  "dati": "solo la descrizione testuale del brevetto (Macitynet): niente numeri di capacità, velocità o quantità di chip collegabili",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-11-30",
+  "notizia": "mac-studio-m5-max-ultra-confronto",
+  "idea": "Confronto multi-specifica fra M5 Max e M5 Ultra (core, memoria massima, banda, prezzo), unità diverse per ogni metrica",
+  "interazione": "tocchi una metrica (core, memoria, banda, prezzo) e la barra si aggiorna sul confronto di quella sola",
+  "dati": "dati reali da BGR: core quasi raddoppiano, memoria 128→512 GB, banda 460 GB/s→1,2 TB/s (×2,6), differenza di prezzo 3.000 $",
+  "stato": "aperta"
  }
 ]
