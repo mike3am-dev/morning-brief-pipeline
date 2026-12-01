@@ -934,5 +934,29 @@
   "interazione": "tocchi una metrica (core, memoria, banda, prezzo) e la barra si aggiorna sul confronto di quella sola",
   "dati": "dati reali da BGR: core quasi raddoppiano, memoria 128→512 GB, banda 460 GB/s→1,2 TB/s (×2,6), differenza di prezzo 3.000 $",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-01",
+  "notizia": "siri-ai-editori-notizie",
+  "idea": "Mappa dei paesi/lingue degli editori firmatari con Siri AI: quasi tutti anglofoni (USA, UK, Australia/ABC, Nuova Zelanda/RNZ, Canada, un solo asiatico/Chosun Daily) e nessun editore dell'Europa continentale, dove Siri AI non è disponibile",
+  "interazione": "Tocchi un paese: vedi gli editori firmati o, se vuoto, il motivo (Siri AI non c'è)",
+  "dati": "Elenco testate per paese dato dall'articolo; nessun compenso per singolo editore, solo il budget aggregato",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-01",
+  "notizia": "openai-apple-mac-clonato",
+  "idea": "Le persone al centro della causa: dall'acquisto di io (mag 2025) alla causa Apple (10 lug 2026) al processo (lug 2027), con i 400+ ex dipendenti Apple passati a OpenAI e le due versioni opposte a confronto (Apple: copiano file; OpenAI: Apple trattiene col timore delle cause)",
+  "interazione": "Tocchi una tappa della linea del tempo e leggi la versione di entrambe le parti",
+  "dati": "Solo 2 nomi fatti (Tang Tan, Chang Liu), il conteggio aggregato 400+ senza lista nominale né serie storica",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-01",
+  "notizia": "replay-2026-music-podcasts",
+  "idea": "Le due classifiche di fine anno affiancate: Apple mette al primo posto Call Her Daddy, iThinkDifferent mette Crime Junkie davanti a The Daily e Joe Rogan Experience, per mostrare che le due fonti non concordano su chi sia il podcast più seguito",
+  "interazione": "Tocchi un titolo e vedi la sua posizione nell'altra classifica",
+  "dati": "Solo il n.1 di Apple e la top3 di iThinkDifferent, non l'elenco completo di nessuna delle due",
+  "stato": "aperta"
  }
 ]
