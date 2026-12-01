@@ -1,0 +1,112 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-rinvio-addestramento",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Anthropic rinvia a gennaio l'addestramento del prossimo modello e sposta oltre 100 tecnici sulla sicurezza",
+   "sintesi": "Anthropic rimanda di almeno sei settimane, da novembre a gennaio, il pre-addestramento del prossimo modello, e Amodei chiede leggi che possano fermare i rilasci.",
+   "note": "Nel saggio «We Must Pace the Frontier, Part 2» Dario Amodei dice che il rinvio non segue un incidente: serve a proteggere meglio i pesi e a curare l'allineamento, e se a gennaio gli obiettivi non sono raggiunti slitta ancora. Più di 100 tecnici passano da pre-addestramento, RL e inferenza ad allineamento, sicurezza e monitoraggio; ogni nuovo modello di punta resta 14 giorni fermo prima di poter lavorare ai propri successori. Le cinque proposte di legge comprendono il potere del governo di testare e bloccare un rilascio e revisori indipendenti sul modello delle banche.",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "claude-crittografia-reticoli",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "thread": "crittografia-ai",
+   "title": "Claude trova un punto debole nella crittografia post-quantistica, ma RSA resta in piedi",
+   "sintesi": "I lavori di Anthropic, usciti lunedì sera, riguardano i cifrari a reticolo come ML-KEM, pensati contro i computer quantistici, e non toccano RSA né la sicurezza di oggi.",
+   "note": "Dopo un fine settimana di voci su una rottura di RSA-2048, alimentate dal sito del Cryptography Incident Review Group di 21 crittografi, Anthropic ha pubblicato i suoi articoli teorici: secondo il crittografo Nadim Kobeissi il risultato è stato trovato interamente interrogando Claude. Riguarda ML-KEM, Falcon e ML-DSA, gli algoritmi destinati a sostituire RSA. «The results do not have practical, real-world consequences for today's security», dicono gli autori a The Verge; per Wired conta solo in un mondo in cui esiste già un computer quantistico capace di decifrare.",
+   "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "source": "Wired"
+  },
+  {
+   "id": "openai-limiti-superintelligenza",
+   "lab": "openai",
+   "kind": "regole",
+   "title": "Altman e Brockman propongono limiti alla superintelligenza, ma senza leggi",
+   "sintesi": "Poche ore dopo Amodei, OpenAI chiede standard comuni e limiti a quanto la superintelligenza possa superare le persone, senza indicare un ruolo per i governi.",
+   "note": "Il post firmato da Sam Altman e Greg Brockman propone limiti che si allentano man mano che crescono le garanzie, e prove di sicurezza obbligatorie oltre certe soglie di capacità, misurate anche con la perplessità. «We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future», scrivono. OpenAI ricorda di aver fermato a settembre l'addestramento dei suoi modelli più capaci; i dati citati vengono dal suo codice interno e da fuori non si possono verificare.",
+   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "amazon-quick-docs",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Amazon lancia Quick Docs, Sheets e Slides, dove l'agente scrive accanto a te con il suo cursore",
+   "sintesi": "AWS sfida Microsoft e Google con tre app d'ufficio in cui gli agenti Quick modificano i file, lasciano commenti e propongono revisioni, con un cursore proprio.",
+   "note": "Documenti, fogli e presentazioni nascono per lavorare in coppia con gli agenti: si vede dove sta scrivendo l'AI, che può aggiornare un paragrafo partendo da un'email della settimana prima o segnalare un commento nuovo di un collega. Il rilascio parte a dicembre. Amazon ci aveva già provato con le app d'ufficio, ricorda Ars Technica.",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "cursor-diventa-grok-build",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "SpaceXSI chiude il marchio Cursor, comprato ad agosto per 60 miliardi: diventa Grok Build",
+   "sintesi": "L'editor Cursor diventa l'app desktop di Grok Build, e chi lo usa in Slack o GitHub dovrà passare al nuovo nome dal 7 dicembre.",
+   "note": "SpaceXSI fonde le squadre e i prodotti di programmazione sotto il marchio Grok. L'app ha la finestra degli agenti rifatta da zero, progetti condivisi, app ospitate e l'uso del computer in locale o in macchine virtuali; il terminale accetta anche i modelli di Anthropic e Google. Per il 2027 l'azienda annuncia oltre 10 GW di calcolo e il primo satellite Starmind.",
+   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "cina-export-robot",
+   "lab": "robot",
+   "kind": "regole",
+   "title": "La Cina mette sotto licenza l'export di robot con le gambe e dei giunti integrati",
+   "sintesi": "Dal 29 dicembre servirà un permesso per esportare robot a gambe o ruote oltre 65 kg, i giunti dei bracci e il software di controllo: un rischio per l'Optimus di Tesla.",
+   "note": "Il ministero del Commercio cinese li tratta come beni a duplice uso, citando la sicurezza nazionale. Oltre ai robot oltre una certa velocità, autonomia o capacità di salto, la licenza vale per sistemi operativi robotici, simulatori, addestramento dei modelli e navigazione. Il colpo più duro, scrive Ars Technica, sono i giunti: molte aziende americane, Tesla compresa, li comprano in Cina.",
+   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "willison-week-progress",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Simon Willison si costruisce un contatore della settimana per non finire i limiti di Claude",
+   "note": "I limiti del suo abbonamento Anthropic ripartono ogni mercoledì alle 11, ma Claude Code li indica in percentuale. Lunedì alle 14:30 era già al 72%, così ha fatto uno strumento che dice quanta parte della settimana è passata, da confrontare con il consumo. È l'ennesimo dei suoi attrezzi piccolissimi, una pagina sola nel browser.",
+   "prova": "Apri la pagina, imposta giorno e ora del rinnovo e confronta la percentuale con quella di Claude Code",
+   "passi": [
+    "Apri tools.simonwillison.net/week-progress",
+    "Imposta il giorno e l'ora in cui si azzerano i limiti",
+    "Confronta la percentuale con il consumo in Claude Code"
+   ],
+   "strumento": "Claude Code",
+   "link": "https://tools.simonwillison.net/week-progress",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "mollick-squadre-multiplayer",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Mollick: nelle aziende squadre di tre persone rendono come un reparto, e nascono i conflitti",
+   "note": "Ethan Mollick racconta di aver trovato in quasi ogni azienda che ha adottato l'AI gruppi di due o tre persone da dieci a cento volte più produttivi di un anno fa, che chiudono in poco tempo progetti costati mesi a squadre di decine. Il problema, scrive, è che l'AI è ancora «single-player»: 10.000 dipendenti con un'AI potente sono 10.000 account privati. Con Lilach Mollick propone una griglia in quattro caselle per farla diventare uno strumento di squadra.",
+   "prova": "Leggi la griglia dei Mollick e chiediti se nel tuo gruppo l'AI è un collega o uno strumento comune",
+   "passi": [
+    "Apri «The Organizational AI Gap» su One Useful Thing",
+    "Scorri fino alla griglia «Four kinds of multiplayer»",
+    "Colloca il tuo gruppo in una delle quattro caselle"
+   ],
+   "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "source": "One Useful Thing"
+  },
+  {
+   "id": "google-ricerche-addestramento-opzione",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "Google separa la cronologia delle ricerche dall'addestramento dei suoi modelli",
+   "note": "Finora per non far usare le proprie ricerche all'AI di Google bisognava spegnere tutta la cronologia di Ricerca, Maps, Shopping, Voli e Traduttore. Dopo le critiche di EFF e Consumer Federation of America arriva un'opzione a parte: la cronologia resta, e l'attività futura non addestra i modelli generativi. Il rilascio è globale e graduale, nei prossimi mesi.",
+   "prova": "Quando arriva l'opzione, spegni l'addestramento e tieni la cronologia delle ricerche",
+   "passi": [
+    "Apri le impostazioni dell'attività del tuo account Google",
+    "Cerca il controllo per la cronologia dei servizi di Ricerca",
+    "Disattiva l'uso dell'attività futura per l'addestramento"
+   ],
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google"
+  }
+ ],
+ "scritto": "2026-12-01"
+}

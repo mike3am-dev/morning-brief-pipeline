@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-01",
+  "title": "The Morning Brief – 1 dicembre 2026",
+  "generated_at": "2026-12-01T04:40:00+00:00",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": [
+    "Anthropic cookbook: parse-error, nessuna data leggibile. Everyeye: html-not-feed, nessuna data leggibile. Guardian Environment e Guardian Science: parse-error.",
+    "Feed troncati entro la finestra, completati con pagine aggiuntive: BGR, Tom's Hardware IT, Engadget, GamesRadar, Google News GTA VI (3 pagine), HDblog (3 pagine), IGN, Polygon, TechRadar, VGC. Pagine in più lette anche per Gizmodo, Insider Gaming, MacRumors, Macitynet, Nintendo Everything, TechCrunch, iSpazio."
+  ],
+  "radar": [
+    {
+      "id": "mysupport-spyware-app-store",
+      "topic": "sorveglianza-digitale",
+      "title": "Uno spyware per governi è rimasto sei mesi sull'App Store travestito da app di test della rete",
+      "note": "L'app iOS si chiamava MySupport, si presentava come strumento per misurare velocità e qualità delle chiamate ed era rivolta agli utenti in Italia: dentro nascondeva il malware UltraMob, venduto secondo gli indizi a clienti governativi italiani. L'ha scoperta il gruppo per i diritti digitali Osservatorio Nessuno. Apple l'ha rimossa a settembre, confermando codice nascosto che raccoglieva dati senza dichiararlo; meno di 5.000 download secondo stime di terze parti, ma non si sa quante persone siano state colpite davvero.",
+      "link": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+      "source": "Engadget"
+    },
+    {
+      "id": "nvidia-tracciamento-gpu-obbligatorio",
+      "topic": "regolamentazione-tech",
+      "title": "Nvidia rende obbligatorio in tutto il mondo il tracciamento delle sue GPU",
+      "note": "Dopo il caso Megaspeed e il ritorno di Jensen Huang alla guida dell'azienda — ascoltato in settimana da tre commissioni della Camera e dal Senato sui rapporti con la Cina — Nvidia impone ai neocloud non statunitensi l'uso di Fleet Intelligence, il software che certifica identità e posizione delle GPU per le verifiche sull'export. Copre già oltre 100.000 schede per data center; arriva anche un nuovo responsabile della compliance che risponderà direttamente al consiglio.",
+      "link": "https://www.dday.it/redazione/59690/nvidia-rende-obbligatorio-il-tracciamento-delle-gpu-in-tutto-il-mondo",
+      "source": "DDay.it"
+    },
+    {
+      "id": "wine-apple-silicon-nativo",
+      "topic": "apple-contorno",
+      "title": "Wine arriva nativo su Apple Silicon, proprio mentre Apple ritira Rosetta 2",
+      "note": "Finora Wine girava sui Mac M-series passando da Rosetta 2, un'emulazione dentro un'altra emulazione: con l'integrazione ARM64 nativa gli sviluppatori promettono un 10-20% di prestazioni in più, specie nei giochi Windows più recenti. Il momento non è casuale: Apple ha già reso Rosetta 2 residuale in macOS 27 e la rimuoverà quasi del tutto con macOS 28.",
+      "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+      "source": "Engadget"
+    }
+  ],
+  "social": [
+    {
+      "id": "social-apple-dev-account-sospeso",
+      "origine": "nuovo",
+      "platform": "Hacker News",
+      "title": "Uno sviluppatore indipendente aspetta da 69 giorni che Apple riattivi il suo account",
+      "note": "Un utente racconta su Ask HN che Apple gli ha sospeso l'account Apple Developer Program il 22 settembre, poco dopo un aggiornamento della sua app di cambio valute in Argentina, per un possibile legame con asset digitali: l'account era stato registrato anni fa con documenti russi. Dice di aver inviato subito i documenti richiesti, ma da 69 giorni riceve solo risposte automatiche, senza un referente umano né un percorso di ricorso. Il thread più votato di oggi su Hacker News: molti raccontano ritardi simili nel programma sviluppatori, pur riconoscendo la logica prudente di Apple verso i rischi sanzioni.",
+      "signal": "681 punti e 222 commenti su Hacker News",
+      "link": "https://news.ycombinator.com/item?id=50697631",
+      "source": "Hacker News"
+    }
+  ],
+  "banco": [
+    {
+      "id": "banco-motorola-razr-flex",
+      "kind": "curiosità",
+      "topic": "pieghevoli",
+      "title": "Le prime foto del Motorola Razr Flex, il pieghevole «wide» con cui Motorola risponde al Duo",
+      "note": "Foto trapelate di un prototipo ancora in sviluppo mostrano colorazione PANTONE Coriander, dorso testurizzato e barra fotocamere orizzontale a pillola, con un sensore principale e un ultrawide da 50 MP ciascuno. Display interno da 6,92 pollici ed esterno da 4,97, entrambi ad alta frequenza (fino a 165 Hz), batteria da 5.000 mAh con ricarica wireless Qi2. Secondo l'articolo sarebbe sensibilmente più compatto dei rivali citati, Galaxy Z Fold 8 e iPhone Duo. Uscita attesa a fine 2026 o inizio 2027.",
+      "perche": "È ancora un prototipo non ufficiale, ma è la prima foto vera del pieghevole «largo» con cui Motorola punta dritta al Duo: più piccolo dei rivali, con una barra fotocamere orizzontale invece che verticale.",
+      "link": "https://www.androidauthority.com/motorola-razr-flex-leaked-photos-3741345/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-samsung-avviso-umidita-backup",
+      "kind": "curiosità",
+      "topic": "software",
+      "title": "Samsung testa un avviso che chiede di fare il backup quando il telefono si bagna",
+      "note": "Codice trovato nella versione 5.7.11.2 dell'app Samsung Cloud mostra un messaggio «Moisture detected»: non serve a bloccare la ricarica come gli avvisi di oggi, ma a spingere l'utente a un backup temporaneo su cloud appena torna il Wi-Fi, più ampio di quello normale. La funzione, che potrebbe chiamarsi Risk Alert, è ancora in sviluppo e non è detto arrivi mai al pubblico.",
+      "perche": "Per ora è solo codice trovato nell'app, non una funzione attiva: se arriva, servirebbe a salvare i dati prima che l'umidità rovini davvero il telefono, non a prevenire il danno.",
+      "link": "https://www.androidauthority.com/samsung-water-backups-3741370/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-fairphone-6-android-17",
+      "kind": "curiosità",
+      "topic": "longevità",
+      "title": "Fairphone porta Android 17 su Fairphone 6 e 6+ in appena sei mesi, il suo aggiornamento più veloce",
+      "note": "Il rollout a scaglioni è partito il 30 novembre, sei mesi dopo che Google ha rilasciato Android 17: il tempo più breve che Fairphone abbia mai impiegato per un aggiornamento importante. Il Fairphone 5, che doveva ricevere Android 16, lo salterà del tutto e passerà direttamente ad Android 17 nella prima metà del 2027.",
+      "perche": "È un produttore piccolo che aggiorna più in fretta di molti big: il Fairphone 5, più vecchio, salta una versione intera per arrivare comunque ad Android 17 l'anno prossimo.",
+      "link": "https://www.gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php",
+      "source": "GSMArena"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-telegram-avviso-ios-vecchi",
+      "when": "2026-11-29",
+      "ref": {"date": "2026-11-29", "id": "telegram-avviso-ios-vecchi"},
+      "title": "Telegram avvisa chi usa un iOS vecchio. Secondo Durov gli iPhone vengono violati in massa",
+      "note": "Telegram aveva iniziato a mostrare agli utenti iPhone con iOS non aggiornato un avviso di sicurezza, e Durov aveva parlato su X di attacchi su scala di massa senza indicare falle precise. Apple non ha mai commentato, e da allora non sono emersi dettagli nuovi.",
+      "signal": "31 testate, mai arrivata a schermo",
+      "link": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-iphone-20-pro-titanio-stampa-3d",
+      "when": "2026-11-28",
+      "ref": {"date": "2026-11-28", "id": "iphone-20-pro-titanio-stampa-3d"},
+      "title": "L'iPhone 20 Pro avrebbe un telaio in titanio stampato in 3D, come l'Apple Watch Ultra 4",
+      "note": "Il leaker cinese Fixed Focus Digital, già autore della voce sulla versione in ceramica, sosteneva che parti del telaio centrale dell'iPhone del ventennale verrebbero stampate in 3D fondendo polvere di titanio, la tecnica già usata per le casse di Apple Watch Ultra 4. Resta il problema del calore, che il titanio disperde peggio dell'alluminio: nessuna conferma arrivata da allora.",
+      "signal": "21 testate, mai arrivata a schermo",
+      "link": "https://www.macrumors.com/2026/11/27/iphone-20-pro-3d-printed-titanium-frame/",
+      "source": "MacRumors"
+    }
+  ]
+}
