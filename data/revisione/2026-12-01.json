@@ -1,0 +1,235 @@
+{
+ "giorno": "2026-12-01",
+ "prima": {
+  "intro": "Un lunedì di annunci scritti quasi tutti nella newsroom di Apple: gli editori che entrano nelle risposte di Siri AI, la collezione (RED), i riepiloghi dell'anno di Musica e Podcasts. Intorno, tre storie su quanto si dipende da ciò che passa per l'iPhone senza vederlo: un'app di codici che smette di aprirsi, un'app spia sfuggita ai controlli dell'App Store, e una causa con OpenAI che si combatte sulle persone.",
+  "top3": [
+   "Siri AI risponderà con gli articoli di AP, BBC, CNN e altri editori",
+   "Apple rilancia contro OpenAI: un Mac clonato prima di andarsene",
+   "Tornano i prodotti (RED): cinque, nei negozi da oggi"
+  ],
+  "editoriale": {
+   "titolo": "Di chi ci fidiamo quando l'iPhone fa da tramite",
+   "testo": [
+    "Apple ha annunciato che, quando si chiede a Siri AI delle notizie, la risposta userà gli articoli di AP, BBC, CNN e di una ventina di altri gruppi editoriali, con il link alla fonte. Postmedia, uno degli editori, la presenta come un modo per rendere più facile trovare informazioni credibili. Nelle stesse ore si è saputo che per mesi l'App Store ha ospitato un'app spia travestita da strumento per misurare la rete, e che un aggiornamento di Google Authenticator ha lasciato per una giornata molte persone senza i codici per entrare nei propri account.",
+    "Sono tre fatti diversi, ma toccano la stessa domanda: quanto ci affidiamo a chi sta in mezzo, senza vederlo lavorare? Chi chiede a Siri non sa quali articoli sono stati scartati, chi scarica un'app dà per buono il controllo di Apple, chi apre un'app di codici si aspetta che funzioni proprio quando serve. Quasi sempre va così, ed è per questo che quando non succede ci si trova scoperti.",
+    "Gli accordi con gli editori vanno nella direzione di risposte che si possono controllare, ma molto dipenderà da quanto spazio avrà il link alla fonte, e oggi non è noto. Le altre due storie ricordano che la fiducia convive bene con qualche cautela: 9to5Mac, durante il guasto, consigliava di non disinstallare l'app di codici prima di averli sincronizzati. E per MySupport i ricercatori hanno trovato un meccanismo pensato per attivarsi solo su chi era stato scelto come bersaglio, senza vittime confermate."
+   ],
+   "notizie": [
+    "siri-ai-editori-notizie",
+    "app-store-spyware-ultramob",
+    "google-authenticator-crash-ios27"
+   ]
+  },
+  "news": {
+   "siri-ai-editori-notizie": {
+    "title": "Apple firma con AP, BBC, CNN e altri editori: i loro articoli entrano nelle risposte di Siri AI",
+    "sintesi": "Apple ha stretto accordi commerciali con una ventina di gruppi editoriali, da AP alla BBC al Washington Post: Siri AI userà i loro articoli nelle risposte, con il link alla fonte.",
+    "descrizione": "Il 30 novembre Apple ha annunciato accordi commerciali con una ventina di gruppi editoriali, fra cui Associated Press, BBC, CNN, The Guardian, The Washington Post, Condé Nast, Hearst, Axios e USA Today Co., con le sue testate locali. Quando si chiede a Siri AI delle notizie, le risposte useranno i loro articoli e porteranno il link alla fonte. Altri editori, dice Apple, si aggiungeranno.\n\nQuanto pagherà, Apple non lo dice. Ad agosto il Wall Street Journal aveva scritto di compensi legati all'uso effettivo dei contenuti da parte di Siri, con un budget dell'ordine di centinaia di milioni di dollari. Siri AI è ancora in beta e parla inglese, francese, giapponese, coreano, portoghese e spagnolo; nell'Unione Europea non è disponibile su iPhone, iPad e Apple Watch.",
+    "approfondimento": {
+     "titolo": "Anche Siri entra nel mercato delle licenze dei giornali",
+     "punto": "Gli accordi con gli editori sono diventati un passaggio comune per chi costruisce un assistente che risponde sulle notizie. Apple ci arriva dopo Meta, Anthropic e OpenAI, con un elenco quasi tutto di lingua inglese e senza dire quanto spende.",
+     "sotto": [
+      "The Verge colloca l'annuncio in una serie: negli ultimi mesi Meta, Anthropic e OpenAI hanno stretto accordi di licenza con gli editori, e Apple segue la stessa strada. Sullo sfondo ci sono le cause sull'uso di contenuti protetti per addestrare i modelli, che Deadline ricorda nel suo resoconto: la più nota è quella del New York Times contro Microsoft e OpenAI. CNN, da parte sua, presenta l'intesa come coerente con una strategia che tutela la proprietà intellettuale.",
+      "L'elenco è quasi tutto di lingua inglese. Accanto alle agenzie e ai grandi nomi americani e britannici ci sono l'australiana ABC, la neozelandese RNZ, i canadesi Globe and Mail, Postmedia e Toronto Star, i quotidiani locali di USA Today Co. come The Arizona Republic e The Detroit News, e un solo giornale asiatico, il coreano The Chosun Daily. Non compare nessun editore dell'Europa continentale, dove del resto Siri AI non è disponibile.",
+      "Restano aperte due domande. La prima è il prezzo: Apple non l'ha comunicato, e l'unico riferimento è il resoconto del Wall Street Journal di agosto, secondo cui i compensi sarebbero legati all'uso effettivo degli articoli. La seconda riguarda chi usa Siri: per ora non è noto quanto spazio avrà il link alla fonte nelle risposte, né quanto spesso porterà qualcuno a leggere l'articolo intero."
+     ]
+    }
+   },
+   "openai-apple-mac-clonato": {
+    "title": "Apple rilancia contro OpenAI. Il suo capo dell'hardware avrebbe clonato il Mac di lavoro prima di andarsene",
+    "sintesi": "In una nuova memoria Apple accusa il capo dell'hardware di OpenAI, suo ex vicepresidente, di aver clonato il Mac di lavoro prima di lasciarla; la controcausa di OpenAI parla di «Hotel California».",
+    "descrizione": "La causa per furto di segreti industriali che Apple ha aperto a luglio si allarga. In una nuova memoria, Apple sostiene che l'attuale capo dell'hardware di OpenAI, che prima era un suo vicepresidente, abbia clonato il proprio Mac di lavoro prima di lasciare l'azienda. Arriva pochi giorni dopo la controcausa con cui OpenAI accusa Apple di aver ottenuto i suoi piani hardware tramite un ex dipendente e di aver spinto i fornitori comuni a non lavorare con lei.\n\nNell'atto di OpenAI, depositato il 27 novembre a San Jose, c'è un passaggio che The Verge riporta per intero: «Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California». Apple definisce la controcausa «a transparent attempt to distract from the substance of Apple's lawsuit». Il processo resta fissato al 19 luglio 2027.",
+    "approfondimento": {
+     "titolo": "Una causa sulle persone, prima che sui segreti",
+     "punto": "Nelle carte delle due cause il tema che ritorna non è un brevetto ma le persone: chi passa da Cupertino a OpenAI, cosa si porta dietro e quanto Apple può fare per trattenerlo. È su questo che le due versioni si scontrano.",
+     "sotto": [
+      "La storia comincia nel maggio 2025, quando OpenAI ha comprato io, lo studio fondato da Jony Ive, l'ex capo del design di Apple. Da allora il laboratorio ha costruito una squadra hardware in buona parte uscita da Cupertino. La causa di Apple, depositata il 10 luglio, nomina due ex dipendenti: Tang Tan, 24 anni in Apple e vicepresidente del design di prodotto per iPhone e Apple Watch, e Chang Liu.",
+      "Apple descrive chi se ne va come qualcuno che porta con sé file e progetti e ora, stando all'ultima memoria, un'intera copia del proprio Mac. OpenAI rovescia il quadro: sarebbe Apple a trattenere le persone con il timore delle cause e a usare il proprio peso sui fornitori, alcuni dei quali, si legge nell'atto, avrebbero rifiutato di lavorare con OpenAI per paura di perdere Apple come cliente.",
+      "Fuori dalle aule la vicenda appassiona poco. La controcausa è stata ripresa da 34 testate, ma su Hacker News, fra il 28 e il 30 novembre, nessuna delle sei discussioni aperte è andata oltre gli 8 punti. Per sapere chi ha ragione bisognerà aspettare il processo del luglio 2027; prima, è facile aspettarsi altre memorie e altri nomi."
+     ]
+    }
+   },
+   "productred-collezione-cinque": {
+    "title": "Tornano i prodotti (RED): cinque, dall'HomePod mini 2 agli AirPods Max 2, nei negozi da oggi",
+    "sintesi": "Per la Giornata mondiale contro l'AIDS Apple presenta cinque prodotti (RED), dall'HomePod mini 2 a 169 euro agli AirPods Max 2 argento: si ordinano da ieri e sono nei negozi da oggi.",
+    "descrizione": "Apple ha presentato la nuova collezione (RED) per la Giornata mondiale contro l'AIDS, che cade oggi. Sono cinque prodotti: HomePod mini 2, Apple Watch Series 12 con Sport Band rosso, solo nella cassa in titanio naturale, AirTag con portachiavi FineWoven, AirPods Pro 3 con un cinturino da polso e AirPods Max 2. In Italia costano 169 euro l'HomePod, 809 il Watch, 75 l'AirTag, 269 gli AirPods Pro 3 e 579 gli AirPods Max 2. Si ordinano dal 30 novembre e sono nei negozi da oggi.\n\nGli AirPods Max 2 non sono rossi: sono argento, con fascia e cuscinetti bianchi, e il rosso sta nella Digital Crown e nella rete interna dei cuscinetti. Fino al 4 dicembre Apple dona 5 dollari al Global Fund per ogni acquisto pagato con Apple Pay sul suo sito, nell'app Apple Store o in negozio. Le anticipazioni di Gurman della settimana scorsa erano giuste, con un AirTag in più.",
+    "approfondimento": {
+     "titolo": "Il rosso, quest'anno, si compra solo tutto intero",
+     "punto": "La collezione torna dopo mesi in cui il rosso era sparito dal listino, ma con una regola nuova: cinturini e portachiavi non si vendono da soli. Per chi ha già l'orologio o gli auricolari, aggiungere il rosso vuol dire ricomprarli.",
+     "sotto": [
+      "In passato gli accessori (RED) si compravano anche da soli: un cinturino rosso si aggiungeva all'orologio che si aveva già. Quest'anno, scrive 9to5Mac, lo Sport Band, il cinturino degli AirPods Pro 3 e il portachiavi dell'AirTag arrivano solo dentro la confezione del prodotto. Chi vuole il rosso deve comprare un Apple Watch Series 12 in titanio, che in Italia costa 809 euro, o un paio di AirPods Pro 3. Apple non ha spiegato la scelta.",
+      "La raccolta per il Global Fund, quest'anno, passa anche da Apple Pay. Dal 30 novembre al 4 dicembre ogni acquisto pagato così sui canali di Apple vale 5 dollari, fino a un tetto di 3 milioni: per raggiungerlo servono 600.000 pagamenti in cinque giorni. La campagna, fondata da Bono e Bobby Shriver, compie vent'anni, e John Ternus, amministratore delegato di Apple, li ricorda nel comunicato.",
+      "Sulla storia recente le testate non sono d'accordo: Ars Technica considera ultimo prodotto (RED) l'Apple Watch Series 9 del 2023, iSpazio gli iPhone 14 del 2022. Di certo a marzo erano uscite dal listino le ultime cover rosse per iPhone, e da allora il rosso mancava del tutto. Nella collezione di quest'anno l'iPhone non c'è."
+     ]
+    }
+   },
+   "sistemi-27-3-beta-3": {
+    "title": "Terza beta dei sistemi 27.3. Siri AI arriva sull'HomePod mini 2, cambia l'autenticazione a due fattori",
+    "sintesi": "Apple distribuisce agli sviluppatori la beta 3 di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.3: le novità nuove sono poche, e l'uscita per tutti è attesa a metà dicembre.",
+    "descrizione": "Apple ha distribuito agli sviluppatori la terza beta di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.3. Rispetto alla seconda le novità sono poche: le funzioni principali del ciclo, dalla nuova app Salute alle schede verticali di Safari, c'erano già.\n\nLa più visibile riguarda la sicurezza dell'account. La richiesta di autenticazione a due fattori non è più un avviso unico ma una procedura guidata in tre passaggi, che mostra chi sta accedendo, da dove, e solo alla fine il codice. Con la beta di HomePod Software, Siri AI arriva anche sull'HomePod mini 2, che a metà novembre ne era rimasto escluso, e il Mac avvisa se la rete non regge AirPlay a bassa latenza verso un HomePod. Nel codice, pdfu ha trovato le prossime aggiunte a Siri Recap: dopo il riassunto proporrebbe di creare un evento o un promemoria, o di aprire Mappe. L'uscita definitiva è attesa a metà dicembre.",
+    "approfondimento": {
+     "titolo": "Settantotto novità alla prima beta, sei alla terza: 27.3 è quasi chiuso",
+     "punto": "Il ciclo di 27.3 si era aperto a inizio novembre con un elenco lungo quanto quello di una versione maggiore. La terza beta aggiunge poco: in genere, a questo punto, il lavoro passa dalle funzioni alla rifinitura.",
+     "sotto": [
+      "La prima beta, il 5 novembre, aveva portato quasi tutto: la nuova app Salute con Insights e Longevity, le azioni di Siri AI in quindici app di Apple, le schede verticali di Safari, Live Rewind e Siri Recap su Apple Watch, Apple Intelligence in Cina. Con la seconda sono arrivati lo sblocco col volto dell'iPhone Duo e un limite giornaliero alle richieste più pesanti a Siri AI, che a fine novembre si è chiarito: 20 gettoni al giorno per dispositivo, 100 con iCloud+ da 2 TB.",
+      "La terza porta soprattutto aggiustamenti, ma due toccano molte persone. La nuova schermata dell'autenticazione a due fattori fa vedere chi sta tentando di entrare nell'account e da dove prima di mostrare il codice, un'informazione utile soprattutto quando arriva una richiesta che non si è fatta. E l'HomePod mini 2, in vendita dal 30 ottobre con Siri AI promessa per un aggiornamento futuro, la riceve con un limite: elabora le richieste personali attraverso un iPhone o un iPad abbinato.",
+      "Restano due cose da vedere. Siri AI su HomePod parla per ora solo inglese, in otto paesi fra cui Stati Uniti, Regno Unito e India, e non è noto quando arriveranno le altre lingue. E resta il problema con HomeView, dove Siri AI può non configurarsi se l'iPhone abbinato ha la beta: a fine novembre Apple aveva già detto che per rimediare bisognava aspettare dicembre."
+     ]
+    }
+   },
+   "replay-2026-music-podcasts": {
+    "title": "Apple Music Replay mostra tutto lo storico degli ascolti. Podcasts ha il suo primo riepilogo",
+    "sintesi": "Replay '26 di Apple Music si sfoglia come le storie e aggiunge Replay All Time, lo storico dal primo ascolto; Apple Podcasts ha per la prima volta il suo Replay.",
+    "descrizione": "Il riepilogo di fine anno di Apple Music cambia forma. Il riassunto dell'anno ora si sfoglia col dito come le storie dei social, si salva come immagine o come video e mostra gli artisti preferiti mese per mese. Accanto arriva Replay All Time, lo storico completo degli ascolti dal primo brano riprodotto su Apple Music: secondo MacRumors è ancora in distribuzione, e si apre anche dal sito music.apple.com/replay. La canzone dell'anno per Apple è «Choosin' Texas» di Ella Langley, per oltre 50 giorni al primo posto della classifica globale giornaliera.\n\nPer la prima volta anche Apple Podcasts ha un suo Replay, nella scheda Home dell'app, con le statistiche dell'anno da condividere. Compare solo dopo un minimo di ascolti e resta disponibile fino al 1° febbraio.",
+    "approfondimento": {
+     "titolo": "Il primo Replay dei podcast arriva nell'anno dei video",
+     "punto": "Apple Podcasts chiude l'anno con il suo primo riepilogo personale e con una classifica a parte per i programmi video, gli stessi che nella beta di iOS 27.3 trovano posto anche nell'app Apple TV.",
+     "sotto": [
+      "Oliver Schusser, che in Apple guida podcast, musica, sport e Beats, apre il bilancio dell'anno parlando di «new ways to watch». Il riferimento al video torna anche altrove: fra le classifiche di fine anno c'è quella dei programmi video, guidata da Giggly Squad, e nella beta di iOS 27.3 l'app Apple TV prova una sezione di video podcast con episodi completi, senza abbonamento.",
+      "Sulla classifica generale le fonti non coincidono. Il comunicato di Apple apre l'elenco dei programmi più seguiti negli Stati Uniti con Call Her Daddy, mentre iThinkDifferent mette in testa Crime Junkie, seguito da The Daily e da The Joe Rogan Experience. Può trattarsi di due ordinamenti diversi; per ora non è chiaro quale sia quello per ascolti.",
+      "Per Apple Music la novità che resta è Replay All Time, uno storico che si può riaprire in qualsiasi momento anche dal sito. Anche gli artisti hanno il loro riepilogo, con le città in cui sono stati cercati di più su Shazam e quelle nuove in cui sono stati ascoltati."
+     ]
+    }
+   },
+   "google-authenticator-crash-ios27": {
+    "title": "Google Authenticator si chiudeva all'apertura su iOS 27. La versione 5.2.3 lo corregge",
+    "sintesi": "La versione 5.2.2 di Google Authenticator si chiudeva appena aperta sugli iPhone con iOS 27, lasciando molti senza codici; nella notte Google ha pubblicato la 5.2.3, che risolve.",
+    "descrizione": "La versione 5.2.2 di Google Authenticator, uscita il 30 novembre, si chiudeva appena aperta sugli iPhone con iOS 27, dalle prime versioni fino alla beta di 27.3. Su iOS 26 funzionava, e sugli iPad le segnalazioni non concordano. BleepingComputer ha contato oltre 300 segnalazioni in un solo thread del supporto di Google, comprese quelle di chi non riusciva più a entrare negli account di lavoro.\n\nNella notte Google ha pubblicato la versione 5.2.3, che risolve il problema, senza spiegarne la causa. Resta valido il consiglio dato da 9to5Mac nelle ore del guasto: non disinstallare l'app per ripartire da capo, perché se i codici non sono sincronizzati con l'account Google si perdono."
+   },
+   "app-store-spyware-ultramob": {
+    "title": "Un'app spia di un'azienda italiana è rimasta mesi sull'App Store, travestita da test di rete",
+    "sintesi": "MySupport nascondeva UltraMob, lo spyware dell'italiana Robco: poteva usare il microfono e seguire la posizione. È stata sull'App Store da aprile, con meno di 5.000 download.",
+    "descrizione": "Un'app chiamata MySupport, presentata come uno strumento per misurare la rete, nascondeva UltraMob, uno spyware dell'azienda italiana di sorveglianza Robco, che vende a clienti governativi. L'ha scoperta il gruppo italiano per i diritti digitali Osservatorio Nessuno, e l'ha raccontata 404 Media. Le funzioni di sorveglianza si attivavano solo inserendo un codice di attivazione chiamato Pro, probabilmente inviato alle persone prese di mira: a quel punto l'app poteva usare il microfono, seguire la posizione, leggere foto e video e, su alcune versioni di iOS, le chat di WhatsApp.\n\nL'app è comparsa sull'App Store ad aprile, pubblicata a nome di un'impresa edile ormai chiusa, e Apple dice di averla rimossa a settembre. Sensor Tower stima meno di 5.000 download, e i ricercatori non hanno trovato vittime confermate. La falla usata per WhatsApp, Apple l'aveva chiusa ad agosto."
+   },
+   "whatsapp-ios-15-5": {
+    "title": "WhatsApp chiede almeno iOS 15.5. Il capo dell'app: aggiornate anche i telefoni dei genitori",
+    "sintesi": "Dal 30 novembre WhatsApp funziona solo con iOS o iPadOS 15.5 e successivi: nessun iPhone resta escluso, ma chi è fermo alla 15.1 deve aggiornare per continuare a usarla.",
+    "descrizione": "Dal 30 novembre WhatsApp richiede iOS o iPadOS 15.5, mentre finora bastava la 15.1. Il cambio era stato annunciato a giugno e, a differenza dell'anno scorso, quando restarono fuori iPhone 5s, 6 e 6 Plus, non esclude nessun modello: tutti i dispositivi che arrivavano alla 15.1 possono installare la 15.5. I più vecchi interessati sono iPhone 6s, 6s Plus, SE di prima generazione, 7 e 7 Plus, che si fermano a iOS 15.8.8.\n\nKunal Shah, a capo di WhatsApp, ha spiegato su X il motivo: «A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website». WhatsApp scollega gli account compromessi sugli iPhone vulnerabili e chiede di aggiornare per rientrare."
+   },
+   "regno-unito-occhiali-fotocamera": {
+    "title": "Il Regno Unito valuta limiti agli occhiali con fotocamera, prima dell'arrivo di quelli di Apple",
+    "sintesi": "Il governo britannico studia limiti all'uso in sanità e scuola e alla vendita ad alcuni utenti, dopo i casi di persone filmate senza consenso con occhiali come i Ray-Ban di Meta.",
+    "descrizione": "Il governo britannico sta valutando restrizioni sugli occhiali smart con fotocamera, come i Ray-Ban di Meta, dopo le polemiche sulle persone riprese senza saperlo. La ministra per le Pari opportunità Satvir Kaur ha detto che si studiano limiti all'uso in alcuni contesti, come la sanità e l'istruzione, e alla vendita ad alcuni utenti. I Liberal Democratici vanno oltre e chiedono che siano venduti solo a persone cieche o ipovedenti.\n\nNon è chiaro se le regole toccherebbero gli occhiali che Apple dovrebbe presentare nel 2027. Secondo alcuni resoconti la loro fotocamera servirebbe solo all'intelligenza visiva, senza che chi li indossa possa accedere alle immagini: in quel caso resterebbero fuori da un divieto sulle riprese."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Un lunedì di annunci quasi tutti firmati da Apple: gli editori che entrano nelle risposte di Siri AI, la collezione (RED), i riepiloghi dell'anno di Musica e Podcasts. Intorno, un'app per i codici che per una giornata ha smesso di aprirsi, un'app spia sfuggita ai controlli dell'App Store e la causa fra Apple e OpenAI, che ora si combatte sulle persone.",
+  "top3": [
+   "Siri AI risponderà con gli articoli di AP, BBC, CNN e altri editori",
+   "Apple rilancia contro OpenAI: un Mac clonato prima di andarsene",
+   "Tornano i prodotti (RED): cinque, nei negozi da oggi"
+  ],
+  "editoriale": {
+   "titolo": "Di chi ci fidiamo quando l'iPhone fa da tramite",
+   "testo": [
+    "Apple ha annunciato che, quando si chiede a Siri AI delle notizie, la risposta userà gli articoli di AP, BBC, CNN e di una ventina di altri gruppi editoriali, con il link alla fonte. Postmedia, uno degli editori, la presenta come un modo per rendere più facile trovare informazioni credibili. Nelle stesse ore si è saputo che per mesi l'App Store ha ospitato un'app spia travestita da strumento per misurare la rete, e che un aggiornamento di Google Authenticator ha lasciato per una giornata molte persone senza i codici per entrare nei propri account.",
+    "Sono tre fatti diversi, ma toccano la stessa domanda: quanto ci affidiamo a chi sta in mezzo, senza vederlo lavorare? Chi chiede a Siri non sa quali articoli sono stati scartati. Un'app scaricata dall'App Store si dà per controllata, e da un'app di codici ci si aspetta che funzioni proprio quando serve. Quasi sempre va così, ed è per questo che, quando non succede, ci si trova scoperti.",
+    "Gli accordi con gli editori vanno nella direzione di risposte che si possono controllare, ma molto dipenderà da quanto spazio avrà il link alla fonte, e oggi non è noto. Le altre due storie ricordano che la fiducia convive bene con qualche cautela, come quella suggerita da 9to5Mac durante il guasto: non disinstallare l'app dei codici prima di averli sincronizzati. Quanto a MySupport, le funzioni di sorveglianza si attivavano solo con un codice, probabilmente inviato a chi era stato preso di mira, e i ricercatori non hanno trovato vittime confermate."
+   ],
+   "notizie": [
+    "siri-ai-editori-notizie",
+    "app-store-spyware-ultramob",
+    "google-authenticator-crash-ios27"
+   ]
+  },
+  "news": {
+   "siri-ai-editori-notizie": {
+    "title": "Apple firma con AP, BBC, CNN e altri editori. Siri AI userà i loro articoli nelle risposte",
+    "sintesi": "Apple ha stretto accordi commerciali con una ventina di gruppi editoriali, da AP alla BBC al Washington Post: Siri AI userà i loro articoli nelle risposte, con il link alla fonte.",
+    "descrizione": "Il 30 novembre Apple ha annunciato accordi commerciali con una ventina di gruppi editoriali, fra cui Associated Press, BBC, CNN, The Guardian, The Washington Post, Condé Nast, Hearst, Axios e USA Today Co., con le sue testate locali. Quando si chiede a Siri AI delle notizie, le risposte useranno i loro articoli e porteranno il link alla fonte. Altri editori, dice Apple, si aggiungeranno.\n\nQuanto pagherà, Apple non lo dice. Ad agosto il Wall Street Journal aveva scritto di compensi legati all'uso effettivo dei contenuti da parte di Siri, con un budget dell'ordine di centinaia di milioni di dollari. Siri AI è ancora in beta e parla inglese, francese, giapponese, coreano, portoghese e spagnolo; nell'Unione Europea non è disponibile su iPhone, iPad e Apple Watch.",
+    "approfondimento": {
+     "titolo": "Anche Siri entra nel mercato delle licenze dei giornali",
+     "punto": "Gli accordi con gli editori sono diventati un passaggio comune per chi costruisce un assistente che risponde sulle notizie. Apple ci arriva dopo Meta, Anthropic e OpenAI, con un elenco quasi tutto di lingua inglese e senza dire quanto spende.",
+     "sotto": [
+      "The Verge inserisce l'annuncio in una serie: negli ultimi mesi Meta, Anthropic e OpenAI hanno stretto accordi di licenza con gli editori, e Apple segue la stessa strada. Sullo sfondo ci sono le cause sull'uso di contenuti protetti per addestrare i modelli, che Deadline ricorda nel suo resoconto: la più nota è quella del New York Times contro Microsoft e OpenAI. CNN, da parte sua, presenta l'intesa come coerente con una strategia che tutela la proprietà intellettuale.",
+      "L'elenco è quasi tutto di lingua inglese. Accanto alle agenzie e ai grandi nomi americani e britannici ci sono l'australiana ABC, la neozelandese RNZ, i canadesi Globe and Mail, Postmedia e Toronto Star, i quotidiani locali di USA Today Co. come The Arizona Republic e The Detroit News, e un solo giornale asiatico, il coreano The Chosun Daily. Non compare nessun editore dell'Europa continentale, dove del resto Siri AI non è disponibile.",
+      "Restano aperte due domande. La prima è il prezzo: Apple non l'ha comunicato, e l'unico riferimento è il resoconto del Wall Street Journal di agosto, secondo cui i compensi sarebbero legati all'uso effettivo degli articoli. La seconda riguarda chi usa Siri: per ora non è noto quanto spazio avrà il link alla fonte nelle risposte, né quanto spesso porterà qualcuno a leggere l'articolo intero."
+     ]
+    }
+   },
+   "openai-apple-mac-clonato": {
+    "title": "Apple rilancia contro OpenAI. Un suo ex vicepresidente avrebbe clonato il Mac prima di andarsene",
+    "sintesi": "In una nuova memoria Apple accusa il capo dell'hardware di OpenAI, suo ex vicepresidente, di aver clonato il Mac di lavoro prima di andarsene. OpenAI, nella controcausa, parla di «Hotel California».",
+    "descrizione": "La causa per furto di segreti industriali che Apple ha aperto a luglio si allarga. In una nuova memoria, Apple sostiene che l'attuale capo dell'hardware di OpenAI, che prima era un suo vicepresidente, abbia clonato il proprio Mac di lavoro prima di lasciare l'azienda. Arriva pochi giorni dopo la controcausa con cui OpenAI accusa Apple di aver ottenuto i suoi piani hardware tramite un ex dipendente e di aver spinto i fornitori comuni a non lavorare con lei.\n\nNell'atto di OpenAI, depositato il 27 novembre a San Jose, c'è un passaggio che The Verge riporta per intero: «Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California». Apple definisce la controcausa «a transparent attempt to distract from the substance of Apple's lawsuit». Il processo resta fissato al 19 luglio 2027.",
+    "approfondimento": {
+     "titolo": "Una causa sulle persone, prima che sui segreti",
+     "punto": "Nelle carte delle due cause il tema che ritorna non è un brevetto ma le persone: chi passa da Cupertino a OpenAI, cosa si porta dietro e quanto Apple può fare per trattenerlo. È su questo che le due versioni si scontrano.",
+     "sotto": [
+      "La storia comincia nel maggio 2025, quando OpenAI ha comprato io, lo studio fondato da Jony Ive, l'ex capo del design di Apple. Da allora il laboratorio ha costruito una squadra hardware in buona parte uscita da Cupertino. La causa di Apple, depositata il 10 luglio, nomina due ex dipendenti: Tang Tan, 24 anni in Apple e vicepresidente del design di prodotto per iPhone e Apple Watch, e Chang Liu.",
+      "Apple descrive chi se ne va come qualcuno che porta con sé file e progetti e ora, stando all'ultima memoria, un'intera copia del proprio Mac. OpenAI rovescia il quadro: sarebbe Apple a trattenere le persone con il timore delle cause e a usare il proprio peso sui fornitori, alcuni dei quali, si legge nell'atto, avrebbero rifiutato di lavorare con OpenAI per paura di perdere Apple come cliente.",
+      "Fuori dalle aule la vicenda appassiona poco. La controcausa è stata ripresa da 34 testate, ma su Hacker News, fra il 28 e il 30 novembre, nessuna delle sei discussioni aperte è andata oltre gli 8 punti. Per sapere chi ha ragione bisognerà aspettare il processo del luglio 2027; prima, è facile aspettarsi altre memorie e altri nomi."
+     ]
+    }
+   },
+   "productred-collezione-cinque": {
+    "title": "Tornano i prodotti (RED). Sono cinque, dall'HomePod mini 2 agli AirPods Max 2",
+    "sintesi": "Per la Giornata mondiale contro l'AIDS Apple presenta cinque prodotti (RED), dall'HomePod mini 2 a 169 euro agli AirPods Max 2 argento: si ordinano da ieri e sono nei negozi da oggi.",
+    "descrizione": "Apple ha presentato la nuova collezione (RED) per la Giornata mondiale contro l'AIDS, che si celebra oggi. Sono cinque prodotti: HomePod mini 2, Apple Watch Series 12 con Sport Band rosso, solo nella cassa in titanio naturale, AirTag con portachiavi FineWoven, AirPods Pro 3 con un cinturino da polso e AirPods Max 2. In Italia costano 169 euro l'HomePod, 809 il Watch, 75 l'AirTag, 269 gli AirPods Pro 3 e 579 gli AirPods Max 2. Si ordinano dal 30 novembre e sono nei negozi da oggi.\n\nGli AirPods Max 2 non sono rossi: sono argento, con fascia e cuscinetti bianchi, e il rosso sta nella Digital Crown e nella rete interna dei cuscinetti. Fino al 4 dicembre Apple dona 5 dollari al Global Fund per ogni acquisto pagato con Apple Pay sul suo sito, nell'app Apple Store o in negozio. Gurman aveva anticipato la collezione la settimana scorsa: l'unico prodotto che non aveva previsto è l'AirTag.",
+    "approfondimento": {
+     "titolo": "Il rosso, quest'anno, si compra solo tutto intero",
+     "punto": "La collezione torna dopo mesi in cui il rosso era sparito dal listino, ma con una regola nuova: cinturini e portachiavi non si vendono da soli. Per chi ha già l'orologio o gli auricolari, aggiungere il rosso vuol dire ricomprarli.",
+     "sotto": [
+      "In passato gli accessori (RED) si compravano anche da soli: un cinturino rosso si aggiungeva all'orologio che si aveva già. Quest'anno, scrive 9to5Mac, lo Sport Band, il cinturino degli AirPods Pro 3 e il portachiavi dell'AirTag arrivano solo dentro la confezione del prodotto. Chi vuole il rosso deve comprare un Apple Watch Series 12 in titanio, che in Italia costa 809 euro, o un paio di AirPods Pro 3. Apple non ha spiegato la scelta.",
+      "La raccolta per il Global Fund, quest'anno, passa anche da Apple Pay. Dal 30 novembre al 4 dicembre ogni acquisto pagato così sui canali di Apple vale 5 dollari, fino a un tetto di 3 milioni: per raggiungerlo servono 600.000 pagamenti in cinque giorni. La campagna, fondata da Bono e Bobby Shriver, compie vent'anni, e John Ternus, amministratore delegato di Apple, li ricorda nel comunicato.",
+      "Sulla storia recente le testate non sono d'accordo: Ars Technica considera ultimo prodotto (RED) l'Apple Watch Series 9 del 2023, iSpazio gli iPhone 14 del 2022. Di certo a marzo erano uscite dal listino le ultime cover rosse per iPhone, e da allora il rosso mancava del tutto. Nella collezione di quest'anno l'iPhone non c'è."
+     ]
+    }
+   },
+   "sistemi-27-3-beta-3": {
+    "title": "Terza beta dei sistemi 27.3. Siri AI arriva sull'HomePod mini 2, cambia l'autenticazione a due fattori",
+    "sintesi": "Apple distribuisce agli sviluppatori la beta 3 di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.3: le novità nuove sono poche, e l'uscita per tutti è attesa a metà dicembre.",
+    "descrizione": "Apple ha distribuito agli sviluppatori la terza beta di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.3. Rispetto alla seconda le novità sono poche: le funzioni principali del ciclo, dalla nuova app Salute alle schede verticali di Safari, c'erano già.\n\nLa più visibile riguarda la sicurezza dell'account. La richiesta di autenticazione a due fattori non è più un avviso unico ma una procedura guidata in tre passaggi, che mostra chi sta accedendo, da dove, e solo alla fine il codice. Con la beta di HomePod Software, Siri AI arriva anche sull'HomePod mini 2, che a metà novembre ne era rimasto escluso, e il Mac avvisa se la rete non regge AirPlay a bassa latenza verso un HomePod. Nel codice, pdfu ha trovato le prossime aggiunte a Siri Recap: dopo il riassunto proporrebbe di creare un evento o un promemoria, o di aprire Mappe. L'uscita definitiva è attesa a metà dicembre.",
+    "approfondimento": {
+     "titolo": "Settantotto novità alla prima beta, sei alla terza: 27.3 è quasi chiuso",
+     "punto": "Il ciclo di 27.3 si era aperto a inizio novembre con un elenco lungo quanto quello di una versione maggiore. La terza beta aggiunge poco, ed è facile aspettarsi che da qui in avanti il lavoro passi dalle funzioni alla rifinitura.",
+     "sotto": [
+      "La prima beta, il 5 novembre, aveva portato quasi tutto: la nuova app Salute con Insights e Longevity, le azioni di Siri AI in quindici app di Apple, le schede verticali di Safari, Live Rewind e Siri Recap su Apple Watch, Apple Intelligence in Cina. Con la seconda sono arrivati lo sblocco col volto dell'iPhone Duo e un limite giornaliero alle richieste più pesanti a Siri AI, che a fine novembre si è chiarito: 20 gettoni al giorno per dispositivo, 100 con iCloud+ da 2 TB.",
+      "La terza porta soprattutto aggiustamenti, ma due toccano molte persone. La nuova schermata dell'autenticazione a due fattori fa vedere chi sta tentando di entrare nell'account e da dove prima di mostrare il codice, un'informazione utile soprattutto quando arriva una richiesta che non si è fatta. E l'HomePod mini 2, in vendita dal 30 ottobre con Siri AI promessa per un aggiornamento futuro, la riceve con un limite: elabora le richieste personali attraverso un iPhone o un iPad abbinato.",
+      "Restano due cose da vedere. Siri AI su HomePod parla per ora solo inglese, in otto paesi fra cui Stati Uniti, Regno Unito e India, e non è noto quando arriveranno le altre lingue. E resta il problema con HomeView, dove Siri AI può non configurarsi se l'iPhone abbinato ha la beta: a fine novembre Apple aveva già detto che per rimediare bisognava aspettare dicembre."
+     ]
+    }
+   },
+   "replay-2026-music-podcasts": {
+    "title": "Apple Music Replay mostra tutto lo storico degli ascolti. Podcasts ha il suo primo riepilogo",
+    "sintesi": "Replay '26 di Apple Music si sfoglia come le storie e aggiunge Replay All Time, lo storico dal primo ascolto; Apple Podcasts ha per la prima volta il suo Replay.",
+    "descrizione": "Il riepilogo di fine anno di Apple Music cambia forma. Il riassunto dell'anno ora si sfoglia col dito come le storie dei social, si salva come immagine o come video e mostra gli artisti preferiti mese per mese. Accanto arriva Replay All Time, lo storico completo degli ascolti dal primo brano riprodotto su Apple Music: secondo MacRumors è ancora in distribuzione, e si apre anche dal sito music.apple.com/replay. La canzone dell'anno per Apple è «Choosin' Texas» di Ella Langley, per oltre 50 giorni al primo posto della classifica globale giornaliera.\n\nPer la prima volta anche Apple Podcasts ha un suo Replay, nella scheda Home dell'app, con le statistiche dell'anno da condividere. Compare solo dopo un minimo di ascolti e resta disponibile fino al 1° febbraio.",
+    "approfondimento": {
+     "titolo": "Il primo Replay dei podcast arriva nell'anno dei video",
+     "punto": "Apple Podcasts chiude l'anno con il suo primo riepilogo personale e con una classifica a parte per i programmi video, gli stessi che nella beta di iOS 27.3 trovano posto anche nell'app Apple TV.",
+     "sotto": [
+      "Oliver Schusser, che in Apple guida podcast, musica, sport e Beats, apre il bilancio dell'anno parlando di «new ways to watch». Il riferimento al video torna anche altrove: fra le classifiche di fine anno c'è quella dei programmi video, guidata da Giggly Squad, e nella beta di iOS 27.3 l'app Apple TV prova una sezione di video podcast con episodi completi, senza abbonamento.",
+      "Sulla classifica generale le fonti non coincidono. Il comunicato di Apple apre l'elenco dei programmi più seguiti negli Stati Uniti con Call Her Daddy, mentre iThinkDifferent mette in testa Crime Junkie, seguito da The Daily e da The Joe Rogan Experience. Può trattarsi di due ordinamenti diversi; per ora non è chiaro quale sia quello per ascolti.",
+      "Per Apple Music la novità più importante resta Replay All Time, uno storico che si può riaprire in qualsiasi momento anche dal sito. Anche gli artisti hanno il loro riepilogo, con le città in cui sono stati cercati di più su Shazam e quelle nuove in cui sono stati ascoltati."
+     ]
+    }
+   },
+   "google-authenticator-crash-ios27": {
+    "title": "Google Authenticator si chiudeva all'apertura su iOS 27. La versione 5.2.3 lo corregge",
+    "sintesi": "La versione 5.2.2 di Google Authenticator si chiudeva appena aperta sugli iPhone con iOS 27, lasciando molti senza codici; nella notte Google ha pubblicato la 5.2.3, che risolve.",
+    "descrizione": "La versione 5.2.2 di Google Authenticator, uscita il 30 novembre, si chiudeva appena aperta sugli iPhone con iOS 27, dalle prime versioni fino alla beta di 27.3. Su iOS 26 funzionava, e sugli iPad le segnalazioni non concordano. BleepingComputer ha contato oltre 300 segnalazioni in un solo thread del supporto di Google, comprese quelle di chi non riusciva più a entrare negli account di lavoro.\n\nNella notte Google ha pubblicato la versione 5.2.3, che risolve il problema, senza spiegarne la causa. Resta valido il consiglio dato da 9to5Mac nelle ore del guasto: non disinstallare l'app per ripartire da capo, perché se i codici non sono sincronizzati con l'account Google si perdono."
+   },
+   "app-store-spyware-ultramob": {
+    "title": "Un'app spia di un'azienda italiana è rimasta mesi sull'App Store, travestita da test di rete",
+    "sintesi": "MySupport nascondeva UltraMob, lo spyware dell'italiana Robco: poteva usare il microfono e seguire la posizione. È stata sull'App Store da aprile, con meno di 5.000 download.",
+    "descrizione": "Un'app chiamata MySupport, presentata come uno strumento per misurare la rete, nascondeva UltraMob, uno spyware dell'azienda italiana di sorveglianza Robco, che vende a clienti governativi. L'ha scoperta il gruppo italiano per i diritti digitali Osservatorio Nessuno, e l'ha raccontata 404 Media. Le funzioni di sorveglianza si attivavano solo inserendo un codice di attivazione chiamato Pro, probabilmente inviato alle persone prese di mira: a quel punto l'app poteva usare il microfono, seguire la posizione, leggere foto e video e, su alcune versioni di iOS, le chat di WhatsApp.\n\nL'app è comparsa sull'App Store ad aprile, pubblicata a nome di un'impresa edile ormai chiusa, e Apple dice di averla rimossa a settembre. Sensor Tower stima meno di 5.000 download, e i ricercatori non hanno trovato vittime confermate. La falla usata per WhatsApp, Apple l'aveva chiusa ad agosto."
+   },
+   "whatsapp-ios-15-5": {
+    "title": "WhatsApp chiede almeno iOS 15.5. Il capo dell'app: aggiornate anche i telefoni dei genitori",
+    "sintesi": "Dal 30 novembre WhatsApp funziona solo con iOS o iPadOS 15.5 e successivi: nessun iPhone resta escluso, ma chi è fermo alla 15.1 deve aggiornare per continuare a usarla.",
+    "descrizione": "Dal 30 novembre WhatsApp richiede iOS o iPadOS 15.5, mentre finora bastava la 15.1. Il cambio era stato annunciato a giugno e, a differenza dell'anno scorso, quando restarono fuori iPhone 5s, 6 e 6 Plus, non esclude nessun modello: tutti i dispositivi che arrivavano alla 15.1 possono installare la 15.5. I più vecchi interessati sono iPhone 6s, 6s Plus, SE di prima generazione, 7 e 7 Plus, che si fermano a iOS 15.8.8.\n\nKunal Shah, a capo di WhatsApp, ha spiegato su X il motivo: «A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website». WhatsApp scollega gli account compromessi sugli iPhone vulnerabili e chiede di aggiornare per rientrare."
+   },
+   "regno-unito-occhiali-fotocamera": {
+    "title": "Il Regno Unito valuta limiti agli occhiali con fotocamera, prima dell'arrivo di quelli di Apple",
+    "sintesi": "Il governo britannico studia limiti all'uso in sanità e scuola e alla vendita ad alcuni utenti, dopo i casi di persone filmate senza consenso con occhiali come i Ray-Ban di Meta.",
+    "descrizione": "Il governo britannico sta valutando restrizioni sugli occhiali smart con fotocamera, come i Ray-Ban di Meta, dopo le polemiche sulle persone riprese senza saperlo. La ministra per le Pari opportunità Satvir Kaur ha detto che si studiano limiti all'uso in alcuni contesti, come la sanità e l'istruzione, e alla vendita ad alcuni utenti. I Liberal Democratici vanno oltre e chiedono che siano venduti solo a persone cieche o ipovedenti.\n\nNon è chiaro se le regole toccherebbero gli occhiali che Apple dovrebbe presentare nel 2027. Secondo alcuni resoconti la loro fotocamera servirebbe solo all'intelligenza visiva, senza che chi li indossa possa accedere alle immagini: in quel caso resterebbero fuori da un divieto sulle riprese."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 10,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
