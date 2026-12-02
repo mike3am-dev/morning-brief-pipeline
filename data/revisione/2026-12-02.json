@@ -1,0 +1,323 @@
+{
+ "giorno": "2026-12-02",
+ "prima": {
+  "intro": "La beta di iOS 27.3 porta il limite giornaliero di Siri AI da 320 a 20 richieste per dispositivo, e lega quelle in più ai piani di iCloud+. Nello stesso giorno due casi mettono alla prova la revisione dell'App Store: diciannove app che cambiavano volto dopo l'approvazione, e il social russo VK tornato travestito da app per cani. Fra i prodotti, iPhone Duo supera per la prima volta in una settimana i pieghevoli di Samsung. E se ne va Warren Buffett, l'investitore che ha creduto in Apple quando, scrive Tim Cook, altri non lo facevano.",
+  "top3": [
+   "Siri AI, con iOS 27.3 le richieste gratuite scendono da 320 a 20 al giorno",
+   "Diciannove app false di Meta passano la revisione dell'App Store",
+   "iPhone Duo supera i Galaxy Fold8 nella terza settimana di vendite"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa controlla, davvero, la revisione dell'App Store?",
+   "testo": [
+    "Negli stessi giorni l'App Store ha ospitato due casi di app che non erano quello che dicevano di essere. Diciannove finti gestionali, approvati da Apple, diventavano dopo l'approvazione una copia di Meta Ads Manager che rubava gli account Facebook, e due di loro avevano comprato il primo annuncio nella ricerca, sopra l'app vera di Meta. Il social russo VK, rimosso a giugno per le sanzioni, era tornato come rete sociale per proprietari di cani ed era salito al secondo posto fra le gratuite negli Stati Uniti.",
+    "In tutti e due i casi Apple è intervenuta in fretta: VK è sparito in poche ore, le diciannove app il giorno dopo l'indagine di Hussein Saleh. Ma la rapidità arriva dopo, quando qualcuno se ne accorge. La revisione guarda un'app nel momento in cui viene inviata, e tutte e due le strategie puntavano su quello che succede più tardi: un interruttore su un server che cambia l'app senza un aggiornamento, una scheda pubblicata a settembre e risvegliata a dicembre. A ottobre Apple aveva reso più severa la regola contro le funzioni nascoste; le diciannove app sono state approvate sei settimane dopo.",
+    "Per chi scarica, l'App Store è il posto di cui ci si fida proprio perché qualcuno ha controllato prima. Questi due casi ricordano che l'etichetta «Ad» in cima alla ricerca non dice niente su quanto un'app sia affidabile, e che una pagina di accesso aperta dentro un'app non è la stessa cosa del sito aperto in Safari. Resta da capire se Apple sceglierà di guardare anche a quello che le app fanno dopo l'approvazione, e in che modo: per ora non lo ha detto."
+   ],
+   "notizie": [
+    "app-store-false-meta-ads-manager",
+    "vk-app-store-travestita"
+   ]
+  },
+  "news": {
+   "siri-ai-limite-20-richieste": {
+    "title": "Con iOS 27.3 Siri AI scende da 320 a 20 richieste al giorno. Per averne di più serve iCloud+",
+    "sintesi": "Nella beta di iOS 27.3 ogni iPhone, iPad o Mac parte da 20 richieste giornaliere a Siri AI, contro le 320 di iOS 27.2; le richieste in più passano dai piani a pagamento di iCloud+.",
+    "descrizione": "La beta di iOS 27.3 cambia il conto delle richieste a Siri AI. Con iOS 27.2 ogni dispositivo ne aveva 320 al giorno; con la 27.3 ogni iPhone, iPad o Mac parte da 20. La tabella dei nuovi limiti l'ha pubblicata per primo pdfu su X, e AppleInsider e iSpazio la riportano con gli stessi numeri.\n\nMacRumors conferma che Apple ha cominciato a provare limiti d'uso per Apple Intelligence e Siri AI, con un accesso più ampio per chi ha un piano iCloud+. Quante richieste aggiunga l'abbonamento, per ora, non è noto. Il taglio riguarda le beta: iOS 27.3 è atteso per tutti a metà dicembre, e non è detto che i numeri restino questi.",
+    "approfondimento": {
+     "titolo": "Venti richieste al giorno, e la parte in più a pagamento",
+     "punto": "Il taglio arriva insieme a una strada a pagamento: le richieste in più passano dai piani iCloud+. Quante, per ora non si sa, e la tabella che circola viene da un post di pdfu su X, non da un documento di Apple.",
+     "sotto": [
+      "Fino a iOS 27.2 il limite era per dispositivo, con un tetto alto: 320 richieste al giorno. Con la 27.3 resta per dispositivo, ma ogni iPhone, iPad o Mac parte da 20. Chi usa Siri AI su più apparecchi ha quindi più quote separate, non un'unica riserva legata all'account. Per ora non è noto se la parte in più data da iCloud+ funzioni allo stesso modo.",
+      "Il taglio arriva nello stesso ciclo che dà a Siri AI più lavoro da fare. Con la beta 2 l'assistente ha avuto accesso ai dati di Salute e alle pagine web complete, e con la 27.3 gli sviluppatori possono creare azioni che Siri esegue nelle loro app. Ieri Apple ha annunciato accordi con una ventina di gruppi editoriali, da AP alla BBC, perché Siri AI usi i loro articoli nelle risposte. Sono funzioni che invitano a chiedere di più, proprio mentre le richieste comprese senza abbonamento scendono.",
+      "Restano domande che la beta non risolve: quante richieste aggiunga ciascun piano di iCloud+, se il limite conti allo stesso modo una domanda semplice e una che lavora sui dati delle app, e se i numeri resteranno questi nella versione finale, attesa a metà dicembre."
+     ]
+    }
+   },
+   "app-store-false-meta-ads-manager": {
+    "title": "Diciannove app false di Meta hanno superato la revisione dell'App Store. Due hanno comprato il primo annuncio nella ricerca",
+    "sintesi": "Il ricercatore Hussein Saleh ha trovato 19 app che si fingevano Meta Ads Manager per rubare gli account Facebook; Apple le ha tolte tutte il 2 dicembre, un giorno dopo la sua indagine.",
+    "descrizione": "Hussein Saleh, ricercatore di sicurezza indipendente, ha documentato sul suo blog 19 app pubblicate sull'App Store fra il 18 e il 30 novembre, ciascuna da un account sviluppatore diverso. Al revisore di Apple mostravano un gestionale innocuo. Dopo l'approvazione si trasformavano in una copia di Meta Ads Manager, l'app con cui le aziende gestiscono la pubblicità su Facebook, e rubavano l'accesso all'account di chi entrava, anche con l'autenticazione a due fattori attiva.\n\nCercando «ads manager», il 30 novembre e il 1° dicembre il primo risultato sponsorizzato, sopra l'app ufficiale di Meta, era di due di queste app: quello spazio lo vende Apple. Secondo Saleh la pratica viola almeno tre regole della pubblicità sull'App Store, fra cui il divieto di usare marchi altrui senza licenza. Apple ha tolto tutte e diciannove le app il 2 dicembre, un giorno dopo la pubblicazione dell'indagine.",
+    "approfondimento": {
+     "titolo": "L'app che vede il revisore non è quella che scarichi",
+     "punto": "La revisione dell'App Store controlla un'app nel momento in cui viene inviata. Le diciannove app trovate da Saleh erano costruite per cambiare dopo, senza un aggiornamento, e sono passate sei settimane dopo che Apple aveva reso più severa la regola sulle funzioni nascoste.",
+     "sotto": [
+      "Il trucco sta in un interruttore che non passa dall'App Store. Ogni app conteneva due programmi: quello da mostrare al revisore, un gestionale pieno di dati d'esempio, e la copia di Meta Ads Manager. Quale dei due compare lo decide un server degli autori, e per cambiare non serve un aggiornamento: Apple non ha niente di nuovo da ricontrollare. Saleh lo ha provato il 1° dicembre con una delle app. In modalità aereo era un normale gestionale; pochi secondi dopo aver riattivato la rete era diventata «Meta Ads Manager», con la schermata di accesso a Facebook.",
+      "L'autenticazione a due fattori non protegge, perché il furto avviene dopo. Chi entra usa la pagina vera di Facebook, con la sua password e il suo codice, ma la pagina è caricata nel browser interno dell'app, senza barra degli indirizzi, e l'app legge i cookie che tengono aperta la sessione. Bastano quelli per riaprirla da un altro browser. Apple offre agli sviluppatori un sistema di accesso che tiene quei cookie fuori dalla portata dell'app, ed è quello che usa il kit ufficiale di Meta: nessuna delle diciannove lo usava.",
+      "Le tre app analizzate condividono lo stesso codice, con stringhe in vietnamita: per Saleh è il segno di un solo operatore dietro sviluppatori diversi. Una usa perfino una «a» cirillica nel nome, per sfuggire ai filtri. Lo stesso schema Saleh lo aveva segnalato ad Apple nel luglio 2025: le app erano state tolte una alla volta e il caso chiuso come estraneo al team di sicurezza. Il metodo, avverte, funziona per qualunque servizio con un accesso, dalla banca a Microsoft 365 a PayPal."
+     ]
+    }
+   },
+   "iphone-duo-supera-fold8-terza-settimana": {
+    "title": "Counterpoint: nella terza settimana iPhone Duo ha venduto il 37% in più dei due Galaxy Fold8 insieme",
+    "sintesi": "Secondo Counterpoint iPhone Duo è partito dietro ai Galaxy Z Fold8 e Fold8 Ultra, ma alla terza settimana li ha superati del 37%; sulle prime tre settimane i due Samsung restano avanti del 2%.",
+    "descrizione": "Counterpoint Research ha messo a confronto le prime tre settimane di vendita della serie Galaxy Z Fold8, dal 7 al 22 agosto, con le prime tre di iPhone Duo, dal 23 ottobre al 7 novembre. Nella prima settimana il Duo era indietro del 20%, nella seconda del 14%. Nella terza ha venduto il 37% in più dei due modelli Samsung messi insieme.\n\nSul totale delle tre settimane Fold8 e Fold8 Ultra restano avanti del 2%. È un margine piccolo per due modelli contro uno, con il Duo che negli Stati Uniti parte da 1.999 dollari e che in diversi paesi è arrivato con scorte limitate. Il confronto non è alla pari, perché i due lanci sono distanti più di due mesi.",
+    "approfondimento": {
+     "titolo": "Perché la terza settimana conta più della prima",
+     "punto": "I pieghevoli Samsung vendono quasi tutto nei primi giorni, iPhone Duo è cresciuto man mano che arrivavano le consegne. Più che un sorpasso, il dato di Counterpoint mostra due lanci con un andamento diverso.",
+     "sotto": [
+      "Il sorpasso della terza settimana dipende molto da come sono andati i due lanci. Sujeong Lim, di Counterpoint, spiega che il calo dei Fold8 alla terza settimana è normale per un pieghevole, che vende soprattutto subito dopo l'uscita. Il Duo ha avuto l'andamento opposto: le vendite hanno continuato a salire man mano che Apple consegnava i preordini, nonostante le scorte scarse.",
+      "È facile leggere in questa curva più l'offerta che la domanda: le prime settimane del Duo sono state frenate dalle consegne, e una parte delle vendite contate nella terza è probabilmente fatta di ordini arrivati prima. Per Lim, se l'andamento tiene, il Duo può superare i Fold8 anche nel totale già alla quarta settimana, chiusa il 14 novembre. Il dato di quella settimana nel rapporto non c'è.",
+      "Liz Lee, anche lei di Counterpoint, si aspetta che i pieghevoli continuino a crescere a due cifre, con i modelli a libro che guadagnano terreno fra chi compra e, di conseguenza, fra gli sviluppatori. È la parte del rapporto che riguarda chi ha già un Duo: più pieghevoli in giro vuol dire più ragioni, per chi fa app, di adattarle allo schermo aperto."
+     ]
+    }
+   },
+   "buffett-cook-ternus-tributo": {
+    "title": "È morto Warren Buffett. Tim Cook e John Ternus ricordano l'azionista più celebre di Apple",
+    "sintesi": "Warren Buffett è morto a 96 anni. Berkshire Hathaway, di cui era presidente emerito, aveva cominciato a comprare azioni Apple nel 2016; Cook e Ternus l'hanno ricordato su X.",
+    "descrizione": "Warren Buffett è morto a 96 anni: la notizia l'ha data per prima CNBC, e Berkshire Hathaway l'ha confermata. Poche ore dopo Tim Cook, oggi presidente esecutivo di Apple, ha scritto su X: «Warren Buffett was one of a kind. He believed in Apple when others didn't». John Ternus, che guida Apple da settembre, lo ha ricordato come «the kind of leader all of us aspire to be like».\n\nBerkshire ha cominciato a comprare Apple nel 2016, e a un certo punto Apple valeva circa metà del suo portafoglio. Dopo le vendite del 2024 e del 2025 Apple ne rappresenta ancora circa un quarto.",
+    "approfondimento": {
+     "titolo": "Il grande investitore che stava lontano dalla tecnologia",
+     "punto": "Buffett è arrivato ad Apple tardi, nel 2016, dopo una vita passata lontano dalle aziende tecnologiche, e ne ha fatto uno degli investimenti più redditizi della sua carriera. È anche la storia di un rapporto di stima con Tim Cook, raccontato da tutti e due in pubblico.",
+     "sotto": [
+      "Per decenni Buffett era rimasto lontano dalle aziende tecnologiche, e il primo acquisto di azioni Apple, reso noto nel maggio 2016 per circa un miliardo di dollari, lo aveva fatto uno dei suoi gestori. Il legame però era più vecchio: nel 2012 Buffett raccontò che Steve Jobs lo aveva chiamato per chiedergli cosa fare della liquidità di Apple, e lui gli aveva consigliato di ricomprare azioni proprie.",
+      "Da lì la partecipazione è cresciuta in fretta, fino a diventare la più grande di Berkshire in Borsa. I riacquisti di azioni di Apple hanno fatto il resto: ogni azione ritirata alzava la quota di Berkshire, anche negli anni in cui vendeva. Nel 2020, passato finalmente dal telefono a conchiglia all'iPhone, Buffett definì Apple «probably the best business I know in the world».",
+      "Nel 2024 Berkshire ha cominciato a vendere, e ha continuato nel 2025, ma non è mai uscita: al 30 settembre 2026 Apple era ancora fra le sue cinque partecipazioni più grandi. Il rapporto con Cook è rimasto pubblico fino alla fine. Ad aprile, quando Apple annunciò il cambio al vertice, Buffett lo definì «one of a kind», la stessa espressione che Cook ha usato martedì per lui."
+     ]
+    }
+   },
+   "iphone-18e-dynamic-island-dummy": {
+    "title": "iPhone 18e potrebbe perdere il notch: i modelli finti di Sonny Dickson mostrano il Dynamic Island",
+    "sintesi": "Le foto dei modelli finti di iPhone 18e pubblicate da Sonny Dickson mostrano il ritaglio del Dynamic Island al posto del notch; dietro, una sola fotocamera come sul 17e.",
+    "descrizione": "Il leaker Sonny Dickson ha pubblicato su X le foto di due modelli finti di iPhone 18e, le copie non funzionanti che i produttori di custodie usano per preparare gli accessori prima del lancio. Sul fronte c'è il segno a pillola del Dynamic Island, dove l'iPhone 17e ha ancora il notch. Il resto, secondo Dickson, è quasi identico al modello attuale.\n\nSul retro le indiscrezioni non tornano. Il modello di Dickson ha una sola fotocamera sporgente e il cerchio di MagSafe, come il 17e, mentre un disegno CAD descritto da Engadget mostrava un modulo quasi quadrato. Il mese scorso Dickson aveva pubblicato anche i modelli finti di iPhone 18 e iPhone Air 2. Il 18e è atteso all'inizio del 2027.",
+    "approfondimento": {
+     "titolo": "Dieci anni di notch, e due previsioni già sbagliate",
+     "punto": "Il Dynamic Island sul modello economico era già stato previsto per il 16e e per il 17e, e tutte e due le volte il notch è rimasto. Questa volta c'è un oggetto da guardare, ma è una copia per le custodie: dice dove sta il ritaglio, non quanto è grande.",
+     "sotto": [
+      "Secondo iDrop News il notch è sopravvissuto sui modelli economici per una ragione di componenti: iPhone 16e e 17e userebbero schermi derivati da quello di iPhone 14, l'ultimo modello standard con il notch. Il Dynamic Island è arrivato sul 14 Pro nel 2022 e sui modelli normali l'anno dopo. Se il 18e cambiasse, il notch sparirebbe dagli iPhone nuovi quasi dieci anni dopo l'iPhone X del 2017.",
+      "I modelli finti sono costruiti su misure e disegni che arrivano dalla filiera, e quelli di Dickson, scrive iDrop News, si sono rivelati spesso giusti. Non dicono però niente dello schermo: non si sa quanto sia grande il ritaglio né cosa ci sia dietro. Su iPhone 18 Pro Apple lo ha rimpicciolito spostando sotto lo schermo la fotocamera a infrarossi di Face ID, mentre i modelli finti di iPhone Air 2 mostrano ancora il Dynamic Island di oggi.",
+      "Le date intanto stringono. Mark Gurman aspetta il 18e fra febbraio e marzo, insieme a iPhone 18 e iPhone Air 2. Secondo una fonte della filiera, il 27 novembre, la produzione di massa dei due modelli base è slittata al 1° gennaio: resterebbero uno o due mesi per preparare le scorte prima del lancio."
+     ]
+    }
+   },
+   "iphone-duo-riparazione-schermo": {
+    "title": "Lo schermo interno incrinato di iPhone Duo ora si ripara, invece di cambiare il telefono. Apple non lo conferma",
+    "sintesi": "Secondo i clienti passati da Apple Store e centri autorizzati, per lo schermo interno incrinato di iPhone Duo Apple ora propone la riparazione invece della sostituzione dell'intero telefono.",
+    "descrizione": "Dal lancio di iPhone Duo, a fine ottobre, alcuni utenti hanno segnalato crepe nello schermo interno, in almeno un caso entro sei ore dall'acquisto. Apple ha riconosciuto il problema, e iFixit ne attribuisce la causa al disegno della cerniera. Fino a poche settimane fa la risposta era la sostituzione del telefono intero. Ora, secondo i racconti raccolti da Gizmochina sui forum di MacRumors e su Reddit, negli Apple Store e nei centri autorizzati viene proposta una riparazione, che secondo Analytics Insight cambia lo schermo interno, il gruppo schermo e cerniera ed entrambe le batterie.\n\nAlcuni negozi non hanno ancora i ricambi e devono ordinarli, e chi passa dall'assistenza telefonica ottiene più spesso una sostituzione. Negli Stati Uniti resta la sostituzione espressa a 99 dollari, perché lo schermo incrinato rientra nei danni accidentali. Apple non ha comunicato nessun cambio di procedura."
+   },
+   "vk-app-store-travestita": {
+    "title": "VK torna sull'App Store travestito da social per cani. Apple lo toglie in poche ore",
+    "sintesi": "Il social russo VK, rimosso dall'App Store a giugno, era tornato come app per proprietari di cani ed era salito al secondo posto fra le gratuite negli Stati Uniti; Apple l'ha tolto il 1° dicembre.",
+    "descrizione": "VKontakte, il più grande social network russo, era sparito dall'App Store il 25 giugno insieme alla posta di Mail.ru e ad altre app del gruppo VK, e Apple aveva citato le sanzioni. Il 1° dicembre è ricomparso con il nome «Vkusnyashka: gulyaem vmeste», più o meno «Bocconcino: passeggiamo insieme», presentato come un social in cui il profilo ruota attorno al proprio animale. La scheda risaliva a settembre. È stata VK stessa a invitare i suoi utenti a scaricarla «finché è disponibile», e un giornalista di Fontanka, dopo l'accesso, si è trovato davanti il solito feed, con musica e video.\n\nSecondo 9to5Mac l'app era arrivata al secondo posto fra le gratuite per iPhone negli Stati Uniti; alle 8:49 del Pacifico non c'era più. Per Meduza è la prima volta che VK prova questa strada, già usata dalle banche russe sotto sanzioni."
+   },
+   "claude-apple-watch": {
+    "title": "Claude arriva su Apple Watch, e funziona anche lontano dall'iPhone",
+    "sintesi": "Anthropic ha pubblicato la prima app di Claude per Apple Watch: si apre sulla modalità vocale, riprende le conversazioni passate e chiede watchOS 26; va bene anche il piano gratuito.",
+    "descrizione": "Con l'ultimo aggiornamento dell'app per iPhone, Claude arriva su Apple Watch. L'app si apre direttamente sulla modalità vocale: si fa una domanda o si riprende una conversazione passata con il suo contesto, e nelle impostazioni si scelgono modello, voce, lingua e velocità. Una complicazione la richiama dal quadrante. Durante la chat si possono approvare azioni, togliere il microfono o chiudere la sessione.\n\nClaude legge posizione, calendario e promemoria, se l'utente lo permette, ma non può creare né modificare eventi o promemoria. Con il Wi-Fi o la rete cellulare funziona anche lontano dall'iPhone, e ogni due settimane circa chiede di rifare l'accesso dal telefono. Serve watchOS 26 o successivo. Anthropic arriva sull'orologio prima di OpenAI; Meta c'era già con Muse."
+   },
+   "ios-27-3-beta-pubblica-3": {
+    "title": "La terza beta di iOS 27.3 arriva ai tester pubblici, con Siri AI sull'HomePod mini 2",
+    "sintesi": "La terza beta di iOS, iPadOS, macOS, watchOS e tvOS 27.3 è ora aperta anche a chi partecipa al programma pubblico; macOS Sequoia 15.8.4 e Tahoe 26.7.4 sono alla terza release candidate.",
+    "descrizione": "La terza beta dei sistemi 27.3, uscita lunedì per gli sviluppatori, è ora disponibile anche per chi è iscritto al programma di beta pubblica. La novità per i tester è Siri AI sull'HomePod mini 2, che funziona solo se iPhone e HomePod hanno tutti e due la beta pubblica 27.3. Per il resto le beta portano le funzioni già viste nel ciclo: la nuova app Salute, le schede verticali e la modalità scura adattiva di Safari, e sul Mac permessi più precisi per le app che chiedono l'accesso completo al disco.\n\nInsieme sono arrivate le terze release candidate di macOS Sequoia 15.8.4 e macOS Tahoe 26.7.4, per chi è rimasto alle versioni precedenti: le note parlano solo di importanti correzioni di sicurezza. Secondo 9to5Mac le release candidate dei sistemi 27.3 sono attese la prossima settimana, e l'uscita per tutti a metà dicembre."
+   },
+   "apple-openai-481-segreti": {
+    "title": "Apple contro OpenAI: i segreti contestati salgono a 481, copiati con Assistente Migrazione",
+    "sintesi": "Nei nuovi atti Apple sostiene che Tang Tan, oggi capo dell'hardware di OpenAI, abbia copiato con Assistente Migrazione file con almeno 481 segreti industriali, contro i 104 indicati ad agosto.",
+    "descrizione": "Ieri si sapeva della nuova memoria di Apple; oggi se ne conoscono i dettagli. Secondo gli atti depositati il 30 novembre, nel gennaio 2024, meno di due settimane prima di lasciare Apple dopo 24 anni, Tang Tan avrebbe trasferito con Assistente Migrazione l'intero contenuto del suo MacBook di lavoro, posta compresa, su un MacBook Air personale; nell'aprile 2024 avrebbe anche ripristinato il computer da un backup di Time Machine. Apple dice di aver trovato almeno 481 segreti industriali, oltre quattro volte i 104 contestati ad agosto: progetti non ancora usciti, costi dei componenti, strategie di prezzo, stipendi.\n\nSecondo Apple, Tan sapeva già che sarebbe passato a io, la società poi acquistata da OpenAI per 6,5 miliardi di dollari, e avrebbe usato quei file per oltre un anno, inserendo i costi di produzione di iPhone e Apple Watch nelle presentazioni interne di OpenAI. Il deposito arriva tre giorni dopo la controcausa di OpenAI."
+   },
+   "iphone-18-18e-9gb-ram": {
+    "title": "iPhone 18 e 18e avrebbero 9 GB di RAM, una quantità mai vista su iPhone",
+    "sintesi": "Secondo il leaker Fixed Focus Digital iPhone 18 e 18e avranno chip A20 e 9 GB di RAM, mentre iPhone 18 Pro, iPhone Duo e iPhone Air 2 resterebbero a 12 GB con l'A20 Pro.",
+    "descrizione": "Il leaker Fixed Focus Digital scrive su Weibo che iPhone 18 e iPhone 18e avranno lo stesso chip A20 e 9 GB di RAM, una quantità che Apple non ha mai usato su un iPhone. iPhone 18 Pro, iPhone Duo e iPhone Air 2 resterebbero a 12 GB con l'A20 Pro. Ming-Chi Kuo prevedeva la stessa configurazione a giugno, e spiegava il gigabyte in più con il lavoro di Apple Intelligence; per l'Air 2 Jeff Pu aveva dato le stesse cifre a luglio.\n\nLe indiscrezioni precedenti davano al 18 più memoria che al 18e. Fra i due modelli resterebbero lo schermo, a 120 Hz sul 18 e a 60 Hz sul 18e, e la doppia fotocamera posteriore del modello più caro. Il lancio è atteso fra febbraio e marzo 2027."
+   },
+   "homeview-attesa-otto-settimane": {
+    "title": "HomeView si trova a fatica: dall'Apple Store americano servono da 8 a 10 settimane",
+    "sintesi": "Sull'Apple Store online degli Stati Uniti HomeView si consegna fra 8 e 10 settimane in tutti e quattro i colori, e molti negozi indicano il ritiro a metà febbraio.",
+    "descrizione": "HomeView è in vendita da meno di un mese e negli Stati Uniti è già difficile da trovare. 9to5Mac ha controllato l'Apple Store online da diversi codici postali: per tutti e quattro i colori del modello standard la consegna slitta di 8-10 settimane, e molti negozi propongono il ritiro a metà febbraio. Anche Amazon e Best Buy sono in gran parte senza scorte. La versione da parete, invece, si riceve in settimana.\n\nApple non ha diffuso dati di vendita, e i tempi d'attesa da soli non dicono quante unità siano state prodotte. Dicono però che, nelle settimane dei regali, la domanda ha superato le scorte."
+   },
+   "apple-pay-class-action-appello": {
+    "title": "Apple Pay, la causa sulle commissioni resta collettiva: respinto il ricorso di Apple",
+    "sintesi": "La Corte d'appello del Nono circuito ha negato ad Apple, con due voti contro uno, l'appello sulla certificazione di classe nella causa antitrust sulle commissioni che le banche pagano per Apple Pay.",
+    "descrizione": "La Corte d'appello del Nono circuito ha respinto, con due voti contro uno, la richiesta di Apple di impugnare la certificazione di classe nella causa antitrust su Apple Pay. La causa l'hanno avviata nel 2022 alcune cooperative di credito americane: AppleInsider ne nomina tre, Affinity, GreenState e Consumers Co-op. Contestano le commissioni che Apple chiede a chi emette le carte, lo 0,15% di ogni pagamento con carta di credito e mezzo centesimo di dollaro per ogni pagamento con carta di debito, mentre secondo l'accusa Google Pay e Samsung Pay non ne applicano di simili.\n\nA settembre il giudice distrettuale Jeffrey S. White aveva esteso la causa a tutte le società americane che hanno emesso carte abilitate ad Apple Pay e pagato quelle commissioni. Con il ricorso respinto, la causa va avanti in forma collettiva."
+   },
+   "app-store-abbonamenti-gruppo": {
+    "title": "Con iOS 27.3 un abbonamento dell'App Store si potrà comprare per un gruppo fino a 100 persone",
+    "sintesi": "Con gli acquisti di gruppo previsti da iOS 27.3, una persona paga un abbonamento per un gruppo fino a 100 persone; gli invitati non pagano, i posti non usati sì.",
+    "descrizione": "Apple prepara gli acquisti di gruppo per gli abbonamenti dell'App Store, presentati alla WWDC di quest'anno. Secondo la documentazione per gli sviluppatori, una persona sceglie quanti posti comprare, fino a 100, e paga per tutti; chi viene invitato non spende niente. I posti non usati si pagano lo stesso, e togliere qualcuno dal gruppo libera il posto senza abbassare il conto. Gli sviluppatori possono fissare fino a cinque fasce di prezzo, con uno sconto che cresce con il gruppo.\n\nSe gli inviti li gestisce Apple, tutti devono avere un Apple Account dello stesso paese; con un sistema proprio lo sviluppatore può aprire il gruppo ad altri paesi e ad altre piattaforme. Gli strumenti nuovi chiedono iOS, iPadOS o macOS 27.3, ma la funzione di base va anche su iOS 15 e macOS 12."
+   },
+   "car-key-honda-wallet": {
+    "title": "Le chiavi dell'auto in Apple Wallet potrebbero arrivare sulle Honda",
+    "sintesi": "Aaron Perris ha trovato Honda nel codice dei server di Apple dedicato alle chiavi digitali dell'auto: di solito è il primo segnale di un arrivo entro qualche settimana o qualche mese.",
+    "descrizione": "Aaron Perris ha trovato Honda fra i marchi elencati nel codice dei server di Apple che gestisce le chiavi digitali dell'auto in Wallet. Di solito è il primo segnale di un nuovo costruttore, e secondo 9to5Mac il supporto arriva in genere entro qualche settimana o qualche mese. Non si sa ancora su quali modelli né quando.\n\nLe chiavi in Wallet, che dal 2020 aprono e accendono l'auto con iPhone o Apple Watch, sono supportate da più di 30 case. Alla WWDC 2025 Apple ne aveva annunciate altre 13, fra cui Acura, il marchio di lusso di Honda; Honda non c'era."
+   },
+   "djay-pro-6-tracksense": {
+    "title": "djay Pro 6 per Mac riconosce strofe, ritornelli e drop di ogni brano",
+    "sintesi": "Algoriddim ha lanciato djay Pro 6 per Mac e Windows: TrackSense analizza sul dispositivo la struttura di ogni brano, anche da Apple Music e Spotify, e la usa per mixare.",
+    "descrizione": "Algoriddim ha pubblicato djay Pro 6 per Mac e Windows. La novità si chiama TrackSense: pochi secondi dopo il caricamento, un modello che lavora sul dispositivo divide il brano in intro, strofe, ritornelli, ponti, crescendo e drop, e li mostra sulla forma d'onda in segmenti colorati. Funziona anche con i brani in streaming da Apple Music e Spotify. La stessa analisi guida Automix 2.0, che ordina la playlist per compatibilità e fa partire le transizioni all'inizio di una frase musicale, e i punti di riferimento automatici, che imparano le preferenze di chi suona. «TrackSense puts musical intelligence at the heart of DJing», dice Karim Morsy, cofondatore e amministratore delegato di Algoriddim."
+   },
+   "carplay-messenger": {
+    "title": "Facebook Messenger arriva su CarPlay, dopo WhatsApp e Meta AI",
+    "sintesi": "Messenger è la terza app di Meta su CarPlay: due schede, chat e chiamate, con i messaggi dettati e letti ad alta voce attraverso Siri.",
+    "descrizione": "Facebook Messenger funziona ora su CarPlay, ed è la terza app di Meta in auto dopo WhatsApp e Meta AI. L'interfaccia ha due schede: Chat, con le conversazioni recenti e il pulsante per un nuovo messaggio, e Chiamate, con lo storico separato. Prima di usarla bisogna dare a Messenger l'accesso a Siri, perché le regole di CarPlay vogliono che le app di messaggistica passino dall'assistente: i messaggi in uscita si dettano, quelli in arrivo vengono letti ad alta voce. Le tre app di Meta non hanno la stessa grafica, e ognuna in auto fa cose diverse."
+   },
+   "apple-battersea-decorazioni-ipad": {
+    "title": "A Londra Apple proietta sulla Battersea Power Station le decorazioni di Natale disegnate su iPad",
+    "sintesi": "Fino al 17 dicembre chi vive nel Regno Unito può inviare una decorazione disegnata su iPad; dal 10 al 21 dicembre fino a 41.000 disegni saranno proiettati sulla Battersea Power Station.",
+    "descrizione": "Quest'anno la proiezione di Natale di Apple sulla Battersea Power Station di Londra la disegna il pubblico. Chi vive nel Regno Unito scarica un modello, disegna una decorazione con un'app su iPad e la invia in PNG o JPEG entro le 23:59 del 17 dicembre. Si partecipa dai 4 anni in su, i minorenni tramite un genitore; è ammesso un solo invio per indirizzo email, e non si possono usare immagini generate o ritoccate con l'intelligenza artificiale. Dal 2 al 24 dicembre 38 Apple Store britannici offrono sessioni gratuite di Today at Apple da 30 minuti per aiutare con il disegno.\n\nLe proiezioni vanno dal 10 al 21 dicembre, dalle 17 alle 22:30, con fino a 41.000 disegni a rotazione. La tradizione è cominciata nel 2023 con gli alberi di David Hockney; l'anno scorso il pubblico aveva disegnato alberi su iPad."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "La beta di iOS 27.3 porta il limite giornaliero di Siri AI da 320 a 20 richieste per dispositivo, e lega quelle in più ai piani di iCloud+. Nello stesso giorno due casi mettono alla prova la revisione dell'App Store: diciannove app che cambiavano volto dopo l'approvazione, e il social russo VK tornato travestito da app per cani. Fra i prodotti, iPhone Duo supera per la prima volta in una settimana i pieghevoli di Samsung. Ed è morto Warren Buffett, che secondo Tim Cook ha creduto in Apple quando altri non lo facevano.",
+  "top3": [
+   "Siri AI, con iOS 27.3 le richieste gratuite scendono da 320 a 20 al giorno",
+   "Diciannove app false di Meta passano la revisione dell'App Store",
+   "iPhone Duo supera i Galaxy Fold8 nella terza settimana di vendite"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa controlla, davvero, la revisione dell'App Store?",
+   "testo": [
+    "Negli stessi giorni l'App Store ha ospitato due casi di app che non erano quello che dicevano di essere. Diciannove finti gestionali, approvati da Apple, diventavano dopo l'approvazione una copia di Meta Ads Manager che rubava gli account Facebook, e due avevano comprato il primo posto fra gli annunci della ricerca, sopra l'app vera di Meta. Il social russo VK, rimosso a giugno per le sanzioni, era tornato come rete sociale per proprietari di cani ed era salito al secondo posto fra le gratuite negli Stati Uniti.",
+    "In tutti e due i casi Apple è intervenuta in fretta: VK è sparito in poche ore, le diciannove app il giorno dopo l'indagine di Hussein Saleh. Ma la rapidità arriva dopo, quando qualcuno se ne accorge. La revisione guarda un'app nel momento in cui viene inviata, e tutte e due le strategie puntavano su quello che succede più tardi: un interruttore su un server che cambia l'app senza un aggiornamento, una scheda pubblicata a settembre e risvegliata a dicembre. A ottobre Apple aveva reso più severa la regola contro le funzioni nascoste; le diciannove app sono state approvate sei settimane dopo.",
+    "Per chi scarica, l'App Store è il posto di cui ci si fida proprio perché qualcuno ha controllato prima. Questi due casi ricordano che l'etichetta «Ad» in cima alla ricerca non dice niente su quanto un'app sia affidabile, e che una pagina di accesso aperta dentro un'app non è la stessa cosa del sito aperto in Safari. Resta da capire se Apple sceglierà di guardare anche a quello che le app fanno dopo l'approvazione, e in che modo: per ora non lo ha detto."
+   ],
+   "notizie": [
+    "app-store-false-meta-ads-manager",
+    "vk-app-store-travestita"
+   ]
+  },
+  "news": {
+   "siri-ai-limite-20-richieste": {
+    "title": "Con iOS 27.3 Siri AI scende da 320 a 20 richieste al giorno. Per averne di più serve iCloud+",
+    "sintesi": "Nella beta di iOS 27.3 ogni iPhone, iPad o Mac parte da 20 richieste giornaliere a Siri AI, contro le 320 di iOS 27.2; le richieste in più passano dai piani a pagamento di iCloud+.",
+    "descrizione": "La beta di iOS 27.3 cambia il conto delle richieste a Siri AI. Con iOS 27.2 ogni dispositivo ne aveva 320 al giorno; con la 27.3 ogni iPhone, iPad o Mac parte da 20. La tabella dei nuovi limiti l'ha pubblicata per primo pdfu su X.\n\nMacRumors conferma che Apple ha cominciato a provare limiti d'uso per Apple Intelligence e Siri AI, con un accesso più ampio per chi ha un piano iCloud+. Quante richieste aggiunga l'abbonamento, per ora, non è noto. Il taglio riguarda le beta: iOS 27.3 è atteso per tutti a metà dicembre, e non è detto che i numeri restino questi.",
+    "approfondimento": {
+     "titolo": "Venti richieste al giorno, e la parte in più a pagamento",
+     "punto": "Il taglio arriva insieme a una strada a pagamento: le richieste in più passano dai piani iCloud+. Quante, per ora non si sa, e la tabella che circola viene da un post di pdfu su X, non da un documento di Apple.",
+     "sotto": [
+      "Fino a iOS 27.2 il limite era per dispositivo, con un tetto alto: 320 richieste al giorno. Con la 27.3 resta per dispositivo, ma ogni iPhone, iPad o Mac parte da 20. Chi usa Siri AI su più apparecchi ha quindi più quote separate, non un'unica riserva legata all'account. Per ora non è noto se la parte in più data da iCloud+ funzioni allo stesso modo.",
+      "Il taglio arriva nello stesso ciclo che dà a Siri AI più lavoro da fare. Con la beta 2 l'assistente ha avuto accesso ai dati di Salute e alle pagine web complete, e con la 27.3 gli sviluppatori possono creare azioni che Siri esegue nelle loro app. Ieri Apple ha annunciato accordi con una ventina di gruppi editoriali, da AP alla BBC, perché Siri AI usi i loro articoli nelle risposte. Sono funzioni che invitano a chiedere di più, proprio mentre le richieste comprese senza abbonamento scendono.",
+      "Restano domande che la beta non risolve: quante richieste aggiunga ciascun piano di iCloud+, se il limite conti allo stesso modo una domanda semplice e una che lavora sui dati delle app, e se i numeri resteranno questi nella versione finale, attesa a metà dicembre."
+     ]
+    }
+   },
+   "app-store-false-meta-ads-manager": {
+    "title": "Diciannove finte app di Meta hanno superato la revisione dell'App Store. Due erano in cima alla ricerca, a pagamento",
+    "sintesi": "Il ricercatore Hussein Saleh ha trovato 19 app che si fingevano Meta Ads Manager per rubare gli account Facebook; Apple le ha tolte tutte il 2 dicembre, un giorno dopo la sua indagine.",
+    "descrizione": "Hussein Saleh, ricercatore di sicurezza indipendente, ha documentato sul suo blog 19 app pubblicate sull'App Store fra il 18 e il 30 novembre, ciascuna da un account sviluppatore diverso. Al revisore di Apple mostravano un gestionale innocuo. Dopo l'approvazione si trasformavano in una copia di Meta Ads Manager, l'app con cui le aziende gestiscono la pubblicità su Facebook, e rubavano l'accesso all'account di chi entrava, anche con l'autenticazione a due fattori attiva.\n\nCercando «ads manager», il 30 novembre e il 1° dicembre il primo risultato sponsorizzato, sopra l'app ufficiale di Meta, era di due di queste app: quello spazio lo vende Apple. Secondo Saleh la pratica viola almeno tre regole della pubblicità sull'App Store, fra cui il divieto di usare marchi altrui senza licenza. Apple ha tolto tutte e diciannove le app il 2 dicembre, un giorno dopo la pubblicazione dell'indagine.",
+    "approfondimento": {
+     "titolo": "L'app che vede il revisore non è quella che scarichi",
+     "punto": "La revisione dell'App Store controlla un'app nel momento in cui viene inviata. Le diciannove app trovate da Saleh erano costruite per cambiare dopo, senza un aggiornamento, e sono passate sei settimane dopo che Apple aveva reso più severa la regola sulle funzioni nascoste.",
+     "sotto": [
+      "Il trucco sta in un interruttore che non passa dall'App Store. Ogni app conteneva due programmi: quello da mostrare al revisore, un gestionale pieno di dati d'esempio, e la copia di Meta Ads Manager. Quale dei due compare lo decide un server degli autori, e per cambiare non serve un aggiornamento: Apple non ha niente di nuovo da ricontrollare. Saleh lo ha provato il 1° dicembre con una delle app. In modalità aereo era un normale gestionale; pochi secondi dopo aver riattivato la rete era diventata «Meta Ads Manager», con la schermata di accesso a Facebook.",
+      "L'autenticazione a due fattori non protegge, perché il furto avviene dopo. Chi entra usa la pagina vera di Facebook, con la sua password e il suo codice, ma la pagina è caricata nel browser interno dell'app, senza barra degli indirizzi, e l'app legge i cookie che tengono aperta la sessione. Bastano quelli per riaprirla da un altro browser. Apple offre agli sviluppatori un sistema di accesso che tiene quei cookie fuori dalla portata dell'app, ed è quello che usa il kit ufficiale di Meta: nessuna delle diciannove lo usava.",
+      "Le tre app analizzate condividono lo stesso codice, con stringhe in vietnamita: per Saleh è il segno di un solo operatore dietro sviluppatori diversi. Una usa perfino una «a» cirillica nel nome, per sfuggire ai filtri. Lo stesso schema Saleh lo aveva segnalato ad Apple nel luglio 2025: le app erano state tolte una alla volta e il caso chiuso come estraneo al team di sicurezza. Il metodo, avverte, funziona per qualunque servizio con un accesso, dalla banca a Microsoft 365 a PayPal."
+     ]
+    }
+   },
+   "iphone-duo-supera-fold8-terza-settimana": {
+    "title": "Counterpoint: nella terza settimana iPhone Duo ha venduto il 37% in più dei due Galaxy Fold8 insieme",
+    "sintesi": "Secondo Counterpoint iPhone Duo è partito dietro ai Galaxy Z Fold8 e Fold8 Ultra, ma alla terza settimana li ha superati del 37%; sulle prime tre settimane i due Samsung restano avanti del 2%.",
+    "descrizione": "Counterpoint Research ha messo a confronto le prime tre settimane di vendita della serie Galaxy Z Fold8, dal 7 al 22 agosto, con le prime tre di iPhone Duo, dal 23 ottobre al 7 novembre. Nella prima settimana il Duo era indietro del 20%, nella seconda del 14%. Nella terza ha venduto il 37% in più dei due modelli Samsung messi insieme.\n\nSul totale delle tre settimane Fold8 e Fold8 Ultra restano avanti del 2%. È un margine piccolo per due modelli contro uno, con il Duo che negli Stati Uniti parte da 1.999 dollari e che in diversi paesi è arrivato con scorte limitate. Il confronto non è alla pari, perché i due lanci sono distanti più di due mesi.",
+    "approfondimento": {
+     "titolo": "Perché la terza settimana conta più della prima",
+     "punto": "I pieghevoli Samsung vendono quasi tutto nei primi giorni, iPhone Duo è cresciuto man mano che arrivavano le consegne. Più che un sorpasso, il dato di Counterpoint mostra due lanci con un andamento diverso.",
+     "sotto": [
+      "Il sorpasso della terza settimana dipende molto da come sono andati i due lanci. Sujeong Lim, di Counterpoint, spiega che il calo dei Fold8 alla terza settimana è normale per un pieghevole, che vende soprattutto subito dopo l'uscita. Il Duo ha avuto l'andamento opposto: le vendite hanno continuato a salire man mano che Apple consegnava i preordini, nonostante le scorte scarse.",
+      "È facile leggere in questa curva più l'offerta che la domanda: le prime settimane del Duo sono state frenate dalle consegne, e una parte delle vendite contate nella terza è probabilmente fatta di ordini delle settimane precedenti. Per Lim, se l'andamento tiene, il Duo può superare i Fold8 anche nel totale già alla quarta settimana, chiusa il 14 novembre. Il dato di quella settimana nel rapporto non c'è.",
+      "Liz Lee, anche lei di Counterpoint, si aspetta che i pieghevoli continuino a crescere a due cifre, con i modelli a libro che guadagnano terreno fra chi compra e, di conseguenza, fra gli sviluppatori. Per chi ha già un Duo è la parte più interessante: con più pieghevoli in giro, chi fa app dovrebbe avere più ragioni per adattarle allo schermo aperto."
+     ]
+    }
+   },
+   "buffett-cook-ternus-tributo": {
+    "title": "È morto Warren Buffett. Tim Cook e John Ternus ricordano l'azionista più celebre di Apple",
+    "sintesi": "Warren Buffett è morto a 96 anni. Berkshire Hathaway, di cui era presidente emerito, aveva cominciato a comprare azioni Apple nel 2016; Cook e Ternus l'hanno ricordato su X.",
+    "descrizione": "Warren Buffett è morto a 96 anni: la notizia l'ha data per prima CNBC, e Berkshire Hathaway l'ha confermata. Poche ore dopo Tim Cook, oggi presidente esecutivo di Apple, ha scritto su X: «Warren Buffett was one of a kind. He believed in Apple when others didn't». John Ternus, che guida Apple da settembre, lo ha ricordato come «the kind of leader all of us aspire to be like».\n\nBerkshire ha cominciato a comprare Apple nel 2016, e a un certo punto Apple valeva circa metà del suo portafoglio. Dopo le vendite del 2024 e del 2025 Apple ne rappresenta ancora circa un quarto.",
+    "approfondimento": {
+     "titolo": "Il grande investitore che stava lontano dalla tecnologia",
+     "punto": "Buffett è arrivato ad Apple tardi, nel 2016, dopo una vita passata lontano dalle aziende tecnologiche, e ne ha fatto uno degli investimenti più redditizi della sua carriera. È anche la storia di un rapporto di stima con Tim Cook, raccontato da tutti e due in pubblico.",
+     "sotto": [
+      "Per decenni Buffett era rimasto lontano dalle aziende tecnologiche, e il primo acquisto di azioni Apple, reso noto nel maggio 2016 per circa un miliardo di dollari, lo aveva fatto uno dei suoi gestori. Il legame però era più vecchio: nel 2012 Buffett raccontò che Steve Jobs lo aveva chiamato per chiedergli cosa fare della liquidità di Apple, e lui gli aveva consigliato di ricomprare azioni proprie.",
+      "Da lì la partecipazione è cresciuta in fretta, fino a diventare la più grande di Berkshire in Borsa. I riacquisti di azioni di Apple hanno fatto il resto: ogni azione ritirata alzava la quota di Berkshire, anche negli anni in cui vendeva. Nel 2020, passato finalmente dal telefono a conchiglia all'iPhone, Buffett definì Apple «probably the best business I know in the world».",
+      "Nel 2024 Berkshire ha cominciato a vendere, e ha continuato nel 2025, ma non è mai uscita: al 30 settembre 2026 Apple era ancora fra le sue cinque partecipazioni più grandi. Il rapporto con Cook è rimasto pubblico fino alla fine. Ad aprile, quando Apple annunciò il cambio al vertice, Buffett lo definì «one of a kind», la stessa espressione che Cook ha usato martedì per lui."
+     ]
+    }
+   },
+   "iphone-18e-dynamic-island-dummy": {
+    "title": "iPhone 18e potrebbe perdere il notch. Lo suggeriscono i modelli finti di Sonny Dickson",
+    "sintesi": "Le foto dei modelli finti di iPhone 18e pubblicate da Sonny Dickson mostrano il ritaglio del Dynamic Island al posto del notch; dietro, una sola fotocamera come sul 17e.",
+    "descrizione": "Il leaker Sonny Dickson ha pubblicato su X le foto di due modelli finti di iPhone 18e, le copie non funzionanti che i produttori di custodie usano per preparare gli accessori prima del lancio. Sul fronte c'è il segno a pillola del Dynamic Island, dove l'iPhone 17e ha ancora il notch. Il resto, secondo Dickson, è quasi identico al modello attuale.\n\nSul retro le indiscrezioni non tornano. Il modello di Dickson ha una sola fotocamera sporgente e il cerchio di MagSafe, come il 17e, mentre un disegno CAD descritto da Engadget mostrava un modulo quasi quadrato. Il mese scorso Dickson aveva pubblicato anche i modelli finti di iPhone 18 e iPhone Air 2. Il 18e è atteso all'inizio del 2027.",
+    "approfondimento": {
+     "titolo": "Dieci anni di notch, e due previsioni già sbagliate",
+     "punto": "Il Dynamic Island sul modello economico era già stato previsto per il 16e e per il 17e, e tutte e due le volte il notch è rimasto. Questa volta c'è un oggetto da guardare, ma è una copia per le custodie: dice dove sta il ritaglio, non quanto è grande.",
+     "sotto": [
+      "Secondo iDrop News il notch è sopravvissuto sui modelli economici per una ragione di componenti: iPhone 16e e 17e userebbero schermi derivati da quello di iPhone 14, l'ultimo modello standard con il notch. Il Dynamic Island è arrivato sul 14 Pro nel 2022 e sui modelli normali l'anno dopo. Se il 18e cambiasse, il notch sparirebbe dagli iPhone nuovi quasi dieci anni dopo l'iPhone X del 2017.",
+      "I modelli finti sono costruiti su misure e disegni che arrivano dalla filiera, e quelli di Dickson, scrive iDrop News, si sono rivelati spesso giusti. Non dicono però niente dello schermo: non si sa quanto sia grande il ritaglio né cosa ci sia dietro. Su iPhone 18 Pro Apple lo ha rimpicciolito spostando sotto lo schermo la fotocamera a infrarossi di Face ID, mentre i modelli finti di iPhone Air 2 mostrano ancora il Dynamic Island di oggi.",
+      "Le date intanto stringono. Mark Gurman aspetta il 18e fra febbraio e marzo, insieme a iPhone 18 e iPhone Air 2. Secondo una fonte della filiera, che ne ha parlato il 27 novembre, la produzione di massa dei due modelli base è slittata al 1° gennaio: resterebbero uno o due mesi per preparare le scorte prima del lancio."
+     ]
+    }
+   },
+   "iphone-duo-riparazione-schermo": {
+    "title": "Lo schermo interno incrinato di iPhone Duo ora si ripara. Apple non lo conferma",
+    "sintesi": "Secondo chi è passato da Apple Store e centri autorizzati, per lo schermo interno incrinato di iPhone Duo Apple ora propone la riparazione invece della sostituzione dell'intero telefono.",
+    "descrizione": "Dal lancio di iPhone Duo, a fine ottobre, alcuni utenti hanno segnalato crepe nello schermo interno, in almeno un caso entro sei ore dall'acquisto. Apple ha riconosciuto il problema, e iFixit ne attribuisce la causa al disegno della cerniera. Fino a poche settimane fa la risposta era la sostituzione del telefono intero. Ora, secondo i racconti raccolti da Gizmochina sui forum di MacRumors e su Reddit, negli Apple Store e nei centri autorizzati viene proposta una riparazione. Secondo Analytics Insight si cambiano lo schermo interno, il gruppo schermo e cerniera ed entrambe le batterie.\n\nAlcuni negozi non hanno ancora i ricambi e devono ordinarli, e chi passa dall'assistenza telefonica ottiene più spesso una sostituzione. Negli Stati Uniti resta la sostituzione espressa a 99 dollari, perché lo schermo incrinato rientra nei danni accidentali. Apple non ha comunicato nessun cambio di procedura."
+   },
+   "vk-app-store-travestita": {
+    "title": "VK torna sull'App Store travestito da social per cani. Apple lo toglie in poche ore",
+    "sintesi": "Il social russo VK, rimosso dall'App Store a giugno, era tornato come app per proprietari di cani ed era salito al secondo posto fra le gratuite negli Stati Uniti; Apple l'ha tolto il 1° dicembre.",
+    "descrizione": "VKontakte, il più grande social network russo, era sparito dall'App Store il 25 giugno insieme alla posta di Mail.ru e ad altre app del gruppo VK, e Apple aveva citato le sanzioni. Il 1° dicembre è ricomparso con il nome «Vkusnyashka: gulyaem vmeste», più o meno «Bocconcino: passeggiamo insieme», presentato come un social in cui il profilo ruota attorno al proprio animale. La scheda risaliva a settembre. È stata VK stessa a invitare i suoi utenti a scaricarla «finché è disponibile», e un giornalista di Fontanka, dopo l'accesso, si è trovato davanti il solito feed, con musica e video.\n\nSecondo 9to5Mac l'app era arrivata al secondo posto fra le gratuite per iPhone negli Stati Uniti; alle 8:49 del Pacifico non c'era più. Per Meduza è la prima volta che VK prova questa strada, già usata dalle banche russe sotto sanzioni."
+   },
+   "claude-apple-watch": {
+    "title": "Claude arriva su Apple Watch. Funziona anche lontano dall'iPhone",
+    "sintesi": "Anthropic ha pubblicato la prima app di Claude per Apple Watch: si apre sulla modalità vocale, riprende le conversazioni passate e chiede watchOS 26; va bene anche il piano gratuito.",
+    "descrizione": "Con l'ultimo aggiornamento dell'app per iPhone, Claude arriva su Apple Watch. L'app si apre direttamente sulla modalità vocale: si fa una domanda o si riprende una conversazione passata con il suo contesto, e nelle impostazioni si scelgono modello, voce, lingua e velocità. Una complicazione la richiama dal quadrante. Durante la chat si possono approvare azioni, togliere il microfono o chiudere la sessione.\n\nClaude legge posizione, calendario e promemoria, se l'utente lo permette, ma non può creare né modificare eventi o promemoria. Con il Wi-Fi o la rete cellulare funziona anche lontano dall'iPhone, e ogni due settimane circa chiede di rifare l'accesso dal telefono. Serve watchOS 26 o successivo. Anthropic arriva sull'orologio prima di OpenAI; Meta c'era già con Muse."
+   },
+   "ios-27-3-beta-pubblica-3": {
+    "title": "La terza beta di iOS 27.3 arriva ai tester pubblici, con Siri AI sull'HomePod mini 2",
+    "sintesi": "La terza beta di iOS, iPadOS, macOS, watchOS e tvOS 27.3 è ora aperta anche a chi partecipa al programma pubblico; macOS Sequoia 15.8.4 e Tahoe 26.7.4 sono alla terza release candidate.",
+    "descrizione": "La terza beta dei sistemi 27.3, uscita lunedì per gli sviluppatori, è ora disponibile anche per chi è iscritto al programma di beta pubblica. La novità per i tester è Siri AI sull'HomePod mini 2, che funziona solo se iPhone e HomePod hanno tutti e due la beta pubblica 27.3. Per il resto le beta portano le funzioni già viste nel ciclo: la nuova app Salute, le schede verticali e la modalità scura adattiva di Safari, e sul Mac permessi più precisi per le app che chiedono l'accesso completo al disco.\n\nInsieme sono arrivate le terze release candidate di macOS Sequoia 15.8.4 e macOS Tahoe 26.7.4, per chi è rimasto alle versioni precedenti: le note parlano solo di importanti correzioni di sicurezza. Secondo 9to5Mac le release candidate dei sistemi 27.3 sono attese la prossima settimana, e l'uscita per tutti a metà dicembre."
+   },
+   "apple-openai-481-segreti": {
+    "title": "Apple contro OpenAI: i segreti industriali contestati a Tang Tan salgono a 481",
+    "sintesi": "Nei nuovi atti Apple sostiene che Tang Tan, oggi capo dell'hardware di OpenAI, abbia copiato con Assistente Migrazione file con almeno 481 segreti industriali, contro i 104 indicati ad agosto.",
+    "descrizione": "Ieri si sapeva della nuova memoria di Apple; oggi se ne conoscono i dettagli. Secondo gli atti depositati il 30 novembre, nel gennaio 2024, meno di due settimane prima di lasciare Apple dopo 24 anni, Tang Tan avrebbe trasferito con Assistente Migrazione l'intero contenuto del suo MacBook di lavoro, posta compresa, su un MacBook Air personale; nell'aprile 2024 avrebbe anche ripristinato il computer da un backup di Time Machine. Apple dice di aver trovato almeno 481 segreti industriali, oltre quattro volte i 104 contestati ad agosto: progetti non ancora usciti, costi dei componenti, strategie di prezzo, stipendi.\n\nSecondo Apple, Tan sapeva già che sarebbe passato a io, la società poi acquistata da OpenAI per 6,5 miliardi di dollari, e avrebbe usato quei file per oltre un anno, inserendo i costi di produzione di iPhone e Apple Watch nelle presentazioni interne di OpenAI. Il deposito arriva tre giorni dopo la controcausa di OpenAI."
+   },
+   "iphone-18-18e-9gb-ram": {
+    "title": "iPhone 18 e 18e avrebbero 9 GB di RAM, una quantità mai vista su iPhone",
+    "sintesi": "Secondo il leaker Fixed Focus Digital iPhone 18 e 18e avranno chip A20 e 9 GB di RAM, mentre iPhone 18 Pro, iPhone Duo e iPhone Air 2 resterebbero a 12 GB con l'A20 Pro.",
+    "descrizione": "Il leaker Fixed Focus Digital scrive su Weibo che iPhone 18 e iPhone 18e avranno lo stesso chip A20 e 9 GB di RAM, una quantità che Apple non ha mai usato su un iPhone. iPhone 18 Pro, iPhone Duo e iPhone Air 2 resterebbero a 12 GB con l'A20 Pro. Ming-Chi Kuo prevedeva la stessa configurazione a giugno, e spiegava il gigabyte in più con il lavoro di Apple Intelligence; per l'Air 2 Jeff Pu aveva dato le stesse cifre a luglio.\n\nLe indiscrezioni precedenti davano al 18 più memoria che al 18e. A distinguere i due modelli resterebbero lo schermo, a 120 Hz sul 18 e a 60 Hz sul 18e, e la doppia fotocamera posteriore del modello più caro. Il lancio è atteso fra febbraio e marzo 2027."
+   },
+   "homeview-attesa-otto-settimane": {
+    "title": "HomeView si trova a fatica: dall'Apple Store americano servono da 8 a 10 settimane",
+    "sintesi": "Sull'Apple Store online degli Stati Uniti HomeView si consegna fra 8 e 10 settimane in tutti e quattro i colori, e molti negozi indicano il ritiro a metà febbraio.",
+    "descrizione": "HomeView è in vendita da meno di un mese e negli Stati Uniti è già difficile da trovare. 9to5Mac ha controllato l'Apple Store online da diversi codici postali: per tutti e quattro i colori del modello standard la consegna slitta di 8-10 settimane, e molti negozi propongono il ritiro a metà febbraio. Anche Amazon e Best Buy sono in gran parte senza scorte. La versione da parete, invece, si riceve in settimana.\n\nApple non ha diffuso dati di vendita, e i tempi d'attesa da soli non dicono quante unità siano state prodotte. Dicono però che, nelle settimane dei regali, la domanda ha superato le scorte."
+   },
+   "apple-pay-class-action-appello": {
+    "title": "Apple Pay, la causa sulle commissioni resta collettiva: respinto il ricorso di Apple",
+    "sintesi": "La Corte d'appello del Nono circuito ha negato ad Apple, con due voti contro uno, l'appello sulla certificazione di classe nella causa antitrust sulle commissioni che le banche pagano per Apple Pay.",
+    "descrizione": "La Corte d'appello del Nono circuito ha respinto, con due voti contro uno, la richiesta di Apple di impugnare la certificazione di classe nella causa antitrust su Apple Pay. La causa l'hanno avviata nel 2022 alcune cooperative di credito americane: AppleInsider ne nomina tre, Affinity, GreenState e Consumers Co-op. Contestano le commissioni che Apple chiede a chi emette le carte, lo 0,15% di ogni pagamento con carta di credito e mezzo centesimo di dollaro per ogni pagamento con carta di debito, mentre secondo l'accusa Google Pay e Samsung Pay non ne applicano di simili.\n\nA settembre il giudice distrettuale Jeffrey S. White aveva esteso la causa a tutte le società americane che hanno emesso carte abilitate ad Apple Pay e pagato quelle commissioni. Con il ricorso respinto, la causa va avanti in forma collettiva."
+   },
+   "app-store-abbonamenti-gruppo": {
+    "title": "Con iOS 27.3 un abbonamento dell'App Store si potrà comprare per un gruppo fino a 100 persone",
+    "sintesi": "Con gli acquisti di gruppo previsti da iOS 27.3, una persona paga un abbonamento per un gruppo fino a 100 persone; gli invitati non pagano, i posti non usati sì.",
+    "descrizione": "Apple prepara gli acquisti di gruppo per gli abbonamenti dell'App Store, presentati alla WWDC di quest'anno. Secondo la documentazione per gli sviluppatori, una persona sceglie quanti posti comprare, fino a 100, e paga per tutti; chi viene invitato non spende niente. I posti non usati si pagano lo stesso, e togliere qualcuno dal gruppo libera il posto senza abbassare il conto. Gli sviluppatori possono fissare fino a cinque fasce di prezzo, con uno sconto che cresce con il gruppo.\n\nSe gli inviti li gestisce Apple, tutti devono avere un Apple Account dello stesso paese; con un sistema proprio lo sviluppatore può aprire il gruppo ad altri paesi e ad altre piattaforme. Gli strumenti nuovi chiedono iOS, iPadOS o macOS 27.3, ma la funzione di base va anche su iOS 15 e macOS 12."
+   },
+   "car-key-honda-wallet": {
+    "title": "Le chiavi dell'auto in Apple Wallet potrebbero arrivare sulle Honda",
+    "sintesi": "Aaron Perris ha trovato Honda nel codice dei server di Apple dedicato alle chiavi digitali dell'auto: di solito è il primo segnale di un arrivo entro qualche settimana o qualche mese.",
+    "descrizione": "Aaron Perris ha trovato Honda fra i marchi elencati nel codice dei server di Apple che gestisce le chiavi digitali dell'auto in Wallet. Di solito è il primo segnale di un nuovo costruttore, e secondo 9to5Mac il supporto arriva in genere entro qualche settimana o qualche mese. Non si sa ancora su quali modelli né quando.\n\nLe chiavi in Wallet, che dal 2020 aprono e accendono l'auto con iPhone o Apple Watch, sono supportate da più di 30 case. Alla WWDC 2025 Apple ne aveva annunciate altre 13, fra cui Acura, il marchio di lusso di Honda; Honda non c'era."
+   },
+   "djay-pro-6-tracksense": {
+    "title": "djay Pro 6 per Mac riconosce strofe, ritornelli e drop di ogni brano",
+    "sintesi": "Algoriddim ha lanciato djay Pro 6 per Mac e Windows: TrackSense analizza sul dispositivo la struttura di ogni brano, anche da Apple Music e Spotify, e la usa per mixare.",
+    "descrizione": "Algoriddim ha pubblicato djay Pro 6 per Mac e Windows. La novità si chiama TrackSense: pochi secondi dopo il caricamento, un modello che lavora sul dispositivo divide il brano in intro, strofe, ritornelli, ponti, crescendo e drop, e li mostra sulla forma d'onda in segmenti colorati. Funziona anche con i brani in streaming da Apple Music e Spotify. La stessa analisi guida Automix 2.0, che ordina la playlist per compatibilità e fa partire le transizioni all'inizio di una frase musicale, e i punti di riferimento automatici, che imparano le preferenze di chi suona. «TrackSense puts musical intelligence at the heart of DJing», dice Karim Morsy, cofondatore e amministratore delegato di Algoriddim."
+   },
+   "carplay-messenger": {
+    "title": "Facebook Messenger arriva su CarPlay, dopo WhatsApp e Meta AI",
+    "sintesi": "Messenger è la terza app di Meta su CarPlay: due schede, chat e chiamate, con i messaggi dettati e letti ad alta voce attraverso Siri.",
+    "descrizione": "Facebook Messenger funziona ora su CarPlay, ed è la terza app di Meta in auto dopo WhatsApp e Meta AI. L'interfaccia ha due schede: Chat, con le conversazioni recenti e il pulsante per un nuovo messaggio, e Chiamate, con lo storico separato. Prima di usarla bisogna dare a Messenger l'accesso a Siri, perché le regole di CarPlay vogliono che le app di messaggistica passino dall'assistente: i messaggi in uscita si dettano, quelli in arrivo vengono letti ad alta voce. Le tre app di Meta non hanno la stessa grafica, e ognuna in auto fa cose diverse."
+   },
+   "apple-battersea-decorazioni-ipad": {
+    "title": "A Londra Apple proietta sulla Battersea Power Station le decorazioni di Natale disegnate su iPad",
+    "sintesi": "Fino al 17 dicembre chi vive nel Regno Unito può inviare una decorazione disegnata su iPad; dal 10 al 21 dicembre fino a 41.000 disegni saranno proiettati sulla Battersea Power Station.",
+    "descrizione": "Quest'anno la proiezione di Natale di Apple sulla Battersea Power Station di Londra la disegna il pubblico. Chi vive nel Regno Unito scarica un modello, disegna una decorazione con un'app su iPad e la invia in PNG o JPEG entro le 23:59 del 17 dicembre. Si partecipa dai 4 anni in su, i minorenni tramite un genitore; è ammesso un solo invio per indirizzo email, e non si possono usare immagini generate o ritoccate con l'intelligenza artificiale. Dal 2 al 24 dicembre 38 Apple Store britannici offrono sessioni gratuite di Today at Apple da 30 minuti per aiutare con il disegno.\n\nLe proiezioni vanno dal 10 al 21 dicembre, dalle 17 alle 22:30, con fino a 41.000 disegni a rotazione. La tradizione è cominciata nel 2023 con gli alberi di David Hockney; l'anno scorso il pubblico aveva disegnato alberi su iPad."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 13,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
