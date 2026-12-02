@@ -3272,30 +3272,81 @@ function shownSig(){
   const b = BRIEFS.filter(function(x){ return x.date === currentDate; })[0] || BRIEFS[0];
   return b ? b.date + ":" + JSON.stringify(b).length : "";
 }
-async function loadBriefs(){
+let ultimoScarico = 0;
+async function loadBriefs(riprendi){
   if(!CLOUD){ indexAll(); return; }
-  try{
+  ultimoScarico = Date.now();
+  if(!riprendi) try{
     const cached = JSON.parse(localStorage.getItem(K_BRIEFS) || "null");
     if(cached && cached.length){ BRIEFS = cached; indexAll(); repaint(); }
   }catch(e){}
+  /* All'apertura si scarica SOLO l'edizione di oggi (2 dicembre 2026, Mike: «ha senso scarichi
+     solo l'edizione odierna, l'archivio puo' arrivare con calma dopo, tanto nessuno va a
+     leggerlo: fallo scaricare solo quando uno va sulla pagina specifica»). Fino a quel giorno
+     arrivava tutto l'archivio in una richiesta sola: dal 17 novembre ogni edizione pesa un mega,
+     l'archivio una ventina, e la richiesta e' andata oltre il tempo che Supabase concede. Mike
+     restava fermo alla copia di ieri, l'account dei colleghi non vedeva niente. Il resto lo porta
+     caricaArchivio(), quando serve: Archivio, Cerca, Più tardi, una notizia di un altro giorno. */
   const before = BRIEFS.length ? shownSig() : "";
   try{
-    const res = await sb("/rest/v1/brief_editions?select=payload&order=date.desc&limit=400");
-    if(!res.ok) throw new Error("brief_editions " + res.status);
-    const rows = await res.json();
-    if(rows.length){
-      BRIEFS = rows.map(function(r){ return r.payload; });
+    const oggi = await scaricaEdizioni(0, 1);
+    if(oggi.length){
+      BRIEFS = unisciEdizioni(oggi);
       saveBriefsCache(BRIEFS);
-      indexAll();
-      if(!currentDate || !BRIEFS.some(function(b){ return b.date === currentDate; })){
-        currentDate = BRIEFS[0].date;
-      }
-      if(before && (currentView === "oggi" || currentView === "ai") && shownSig() === before) refreshCounts();
-      else repaint();
+      applicaEdizioni(before);
     }
   }catch(err){
     if(!BRIEFS.length) toast("Nessuna edizione scaricata — controlla la connessione");
   }
+}
+
+function unisciEdizioni(nuove){
+  const per = {};
+  BRIEFS.forEach(function(b){ if(b && b.date) per[b.date] = b; });
+  nuove.forEach(function(b){ if(b && b.date) per[b.date] = b; });
+  return Object.keys(per).sort().reverse().map(function(d){ return per[d]; });
+}
+function applicaEdizioni(prima){
+  indexAll();
+  if(!currentDate || !BRIEFS.some(function(b){ return b.date === currentDate; })){
+    currentDate = BRIEFS[0].date;
+  }
+  if(prima && (currentView === "oggi" || currentView === "ai") && shownSig() === prima) refreshCounts();
+  else repaint();
+}
+async function scaricaEdizioni(da, quanti){
+  const res = await sb("/rest/v1/brief_editions?select=payload&order=date.desc&limit=" + quanti + "&offset=" + da);
+  if(!res.ok) throw new Error("brief_editions " + res.status);
+  return (await res.json()).map(function(r){ return r.payload; });
+}
+/* L'archivio, a pezzi da quattro edizioni: un pezzo che fallisce non toglie quelli arrivati.
+   Una volta per apertura dell'app; chi lo chiede mentre arriva aspetta lo stesso giro. */
+let archivioInArrivo = null, archivioPronto = !CLOUD;
+function caricaArchivio(){
+  if(archivioPronto) return Promise.resolve();
+  if(archivioInArrivo) return archivioInArrivo;
+  toast("Arriva l'archivio…");
+  archivioInArrivo = (async function(){
+    const PEZZO = 4, MASSIMO = 400;
+    let da = 0, tutte = [];
+    try{
+      while(da < MASSIMO){
+        const pezzo = await scaricaEdizioni(da, PEZZO);
+        if(!pezzo.length) break;
+        tutte = tutte.concat(pezzo);
+        BRIEFS = unisciEdizioni(pezzo);
+        da += pezzo.length;
+        if(pezzo.length < PEZZO) break;
+      }
+      if(tutte.length) BRIEFS = tutte.slice().sort(function(a, b){ return a.date < b.date ? 1 : -1; });
+      archivioPronto = true;
+    }catch(err){
+      toast("L'archivio è arrivato solo in parte — riprova più tardi");
+    }
+    archivioInArrivo = null;
+    if(BRIEFS.length){ saveBriefsCache(BRIEFS); applicaEdizioni(shownSig()); }
+  })();
+  return archivioInArrivo;
 }
 
 function indexAll(){
@@ -3597,6 +3648,10 @@ function segueNode(date, item){
 
 /* Porta la vista sulla notizia, cambiando edizione se serve. */
 function jumpTo(date, id){
+  if(!BRIEFS.some(function(b){ return b.date === date; })){
+    caricaArchivio().then(function(){ if(BRIEFS.some(function(b){ return b.date === date; })) jumpTo(date, id); });
+    return;
+  }
   currentDate = date;
   renderEdition();
   show("oggi");
@@ -7296,6 +7351,10 @@ function drawEdition(root){
 let archiveMonth = null;
 
 function openEdition(date){
+  if(!BRIEFS.some(function(b){ return b.date === date; })){
+    caricaArchivio().then(function(){ if(BRIEFS.some(function(b){ return b.date === date; })) openEdition(date); });
+    return;
+  }
   currentDate = date; renderEdition(); show("oggi"); window.scrollTo(0,0);
 }
 
@@ -8592,6 +8651,10 @@ function show(name){
   /* l'account condiviso non ha salvati né diario: si torna alla prima pagina */
   if(!NOTES && (name === "salvati" || name === "diario")) name = "oggi";
   currentView = name;
+  /* le viste che guardano indietro chiedono l'archivio; arrivato, si ridisegnano da sole */
+  if(["archivio","cerca","salvati"].indexOf(name) >= 0 && !archivioPronto){
+    caricaArchivio().then(function(){ if(currentView === name) show(name); });
+  }
   views.forEach(function(v){ document.getElementById("view-" + v).hidden = (v !== name); });
   Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(t){
     const on = t.classList.contains("more") ? ["archivio","salvati","diario","cerca"].indexOf(name) >= 0 : t.dataset.view === name;
@@ -8832,7 +8895,12 @@ function boot(){
     loadBriefs();
     sync();
     setInterval(function(){ if(!document.hidden) sync(); }, 90000);
-    document.addEventListener("visibilitychange", function(){ if(!document.hidden) sync(); });
+    document.addEventListener("visibilitychange", function(){
+      if(document.hidden) return;
+      sync();
+      /* l'app riaperta senza ricaricarla: l'edizione di oggi si ricontrolla, al massimo ogni mezz'ora */
+      if(Date.now() - ultimoScarico > 30 * 60 * 1000) loadBriefs(true);
+    });
     window.addEventListener("online", sync);
     window.addEventListener("offline", function(){ pip("offline", "Offline — gli appunti restano sul dispositivo"); });
   }

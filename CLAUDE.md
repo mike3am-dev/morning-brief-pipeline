@@ -1731,6 +1731,15 @@ Supabase entro un paio di secondi. In lettura l'app chiede solo le righe con
 `updated_at > lastPull`. In conflitto vince la scrittura più recente, con una sola eccezione:
 una modifica locale non ancora spinta non viene mai sovrascritta da una lettura.
 
+**Le edizioni: oggi subito, l'archivio quando serve** (2 dicembre 2026). All'apertura l'app scarica
+solo l'edizione più recente (`loadBriefs`); l'archivio arriva a pezzi da quattro solo quando si apre
+Archivio, Cerca o Più tardi, o una notizia di un altro giorno (`caricaArchivio`). Prima scaricava
+tutto in una richiesta sola: dal 17 novembre un'edizione pesa circa un mega (le foto delle schede),
+l'archivio una ventina, e il 2 dicembre la richiesta è andata oltre il tempo di Supabase — Mike
+fermo alla copia del giorno prima, l'account dei colleghi vuoto. Riaperta senza ricaricare, l'app
+ricontrolla l'edizione di oggi al massimo ogni mezz'ora. Il fronte della scheda AI e i «Segue» si
+ricavano dall'archivio che il telefono ha già in copia: senza, mostrano solo quello di oggi.
+
 Offline l'app funziona lo stesso — legge dalla cache e accumula le modifiche, che partono
 appena torna la rete. Il pallino nella testata dice lo stato: verde sincronizzato, blu in corso,
 grigio offline, rosso errore.
