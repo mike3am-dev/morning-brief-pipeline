@@ -1,0 +1,124 @@
+{
+ "ai": [
+  {
+   "id": "openai-dots-plus-europa",
+   "lab": "openai",
+   "kind": "funzione",
+   "thread": "agenti-personali",
+   "title": "Gli agenti Dots di OpenAI scendono a 20 dollari al mese e arrivano in Europa",
+   "sintesi": "Da mercoledì 2 dicembre i Dots, gli agenti sempre accesi di ChatGPT, sono inclusi nel piano Plus da 20 dollari e disponibili anche nell'Unione europea, nel Regno Unito e in Svizzera.",
+   "note": "Lanciati il 29 settembre, finora i Dots stavano nei piani Pro, da 100 dollari al mese in su, e in quelli aziendali. Ognuno lavora su un computer virtuale suo, legge in sola lettura posta e calendario e può usare oltre 10.000 plug-in, da Gmail a Instacart. Arrivano in Europa prima di Muse di Meta e di Duet di Claude, ma senza ChatGPT Wallet, che resta solo americano. In arrivo un registro delle attività e un indirizzo email per ogni Dot; l'app per telefono avrà una scheda dedicata.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "source": "The Verge"
+  },
+  {
+   "id": "gemini-4-live",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Gemini 4 Live risponde in 0,39 secondi e parla da solo quando l'inquadratura cambia",
+   "sintesi": "Il nuovo modello vocale di Google è oltre tre volte più veloce di Gemini 3.8 Live, e la versione per la traduzione dal vivo in più di 70 lingue parte in 1,83 secondi invece di 3,2.",
+   "note": "Gemini 4 Live sta arrivando nell'app Gemini e in Antigravity. Con il «video proattivo», per ora solo per gli sviluppatori in AI Studio, guarda la fotocamera o lo schermo e interviene da sé quando qualcosa cambia: Aira lo sta provando per descrivere l'ambiente a chi non vede. Sul test Tau-Voice 2.0 di Artificial Analysis è quarto con il 79,6%, dietro a GPT-Live-1 Astra. Arriva una settimana prima degli occhiali di Google, in vendita dal 10 dicembre.",
+   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "aws-claude-on-premises",
+   "lab": "anthropic",
+   "kind": "affari",
+   "title": "Claude entra per la prima volta nei data center dei clienti, con Amazon",
+   "sintesi": "Ad AWS re:Invent Amazon e Anthropic hanno annunciato che le aziende potranno far girare Claude nei propri data center, attraverso il servizio AI Factories e Bedrock.",
+   "note": "AI Factories è quello che si chiamava cloud privato: Amazon porta e gestisce chip Trainium o GPU Nvidia, rete e servizi, il cliente mette lo spazio e l'energia. Con il nuovo hardware Nitro v7 i dati restano isolati: né Amazon né Anthropic possono vedere prompt, risposte o file caricati. Insieme arriva Claude Managed Agents per Bedrock, per far lavorare agenti Claude dentro l'infrastruttura AWS dell'azienda.",
+   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "openai-spacex-grok-build",
+   "lab": "openai",
+   "kind": "affari",
+   "title": "OpenAI ci ripensa: i suoi modelli restano in Grok Build, l'ex Cursor di SpaceX",
+   "sintesi": "OpenAI aveva annunciato ad agosto lo stop a Cursor dopo l'acquisto di SpaceX; mercoledì ha firmato un nuovo accordo che lo mantiene e allarga l'accesso ai modelli Astra.",
+   "note": "Lo stop era previsto per il 12 novembre, poi era stato rinviato. Ieri l'annuncio: «We've reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build», con protezioni più strette su come si usano modelli e risposte. Due giorni fa il marchio Cursor, comprato per 60 miliardi, era stato chiuso e assorbito in Grok Build. TechCrunch ricorda che Anthropic paga già a SpaceX 1,25 miliardi al mese per la potenza di calcolo.",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "ue-divieto-nudify",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "L'Unione europea vieta le app che spogliano le foto, ma nove su dieci restano aperte",
+   "sintesi": "Dal 2 dicembre l'AI Act vieta le app che tolgono i vestiti alle persone nelle immagini senza consenso, ma nove dei dieci siti più usati si aprono ancora da almeno due paesi dell'Unione.",
+   "note": "Il divieto è stato approvato dal Parlamento europeo a giugno: queste app restano ammesse solo con protezioni tecniche contro i contenuti sessuali non consensuali. I ricercatori Benjamin Shultz e Alexios Mantzarlis hanno provato i siti con l'immagine di una donna generata dall'AI: otto l'hanno spogliata, sei del tutto e senza pagare. L'unico filtro trovato è una casella da spuntare sul consenso. «At the moment, this ban is still functioning as a recommendation, rather than a prohibition», dice Shultz.",
+   "conto": {
+    "parte": 9,
+    "tutto": 10,
+    "etichetta": "siti per spogliare le foto ancora raggiungibili dall'Unione europea, sui dieci più usati",
+    "fonte": "Shultz e Mantzarlis, via Wired"
+   },
+   "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "source": "Wired"
+  },
+  {
+   "id": "huang-audizione-chip-cina",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Jensen Huang ammette sotto giuramento che chip Nvidia sono finiti in Cina",
+   "sintesi": "In quasi dodici ore di audizione a porte chiuse alla Camera, il capo di Nvidia ha riconosciuto che alcuni chip sono stati dirottati in Cina, dopo averlo negato sotto giuramento nel 2025.",
+   "note": "Martedì 1 dicembre Huang ha risposto alla commissione Esteri e a quella sulla Cina, sui chip dirottati e sui rapporti con Alice Huang, accusata di spionaggio. Nel 2025 aveva detto che non c'era «no evidence of any AI chip diversion». Secondo TechCrunch ha anche testimoniato che il vicepresidente JD Vance ha fatto pressione sul consiglio di Nvidia per reintegrarlo. Giovedì 3 è attesa la sua audizione pubblica alla commissione Bancaria del Senato.",
+   "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "leave-a-nest-dot-slide",
+   "lab": "openai",
+   "kind": "uso",
+   "thread": "agenti-personali",
+   "title": "Il Dot di un dirigente giapponese trova da solo la slide sbagliata prima di un seminario",
+   "note": "George Yoshida, responsabile informatico di Leave a Nest, il giorno prima di un workshop a Tokyo ha ricevuto una nota dal suo Dot: la slide 37 diceva che il file doveva pesare almeno 1 MB, mentre in Slack lui aveva già verificato il contrario. Nessuno gli aveva chiesto di controllare la presentazione; il Dot ha proposto il testo corretto senza toccarla. Yoshida lo usa anche per gestire le richieste IT in Slack, come cambiare i limiti d'uso di ChatGPT di un collega. È una storia cliente pubblicata da OpenAI.",
+   "prova": "Con ChatGPT Plus apri la scheda Dots e collega Slack e Google Drive in sola lettura.",
+   "passi": [
+    "Apri ChatGPT con un abbonamento Plus",
+    "Vai nella scheda Dots dell'app",
+    "Collega Slack e Google Drive in sola lettura",
+    "Aspetta che il Dot ti segnali cosa non torna"
+   ],
+   "strumento": "Dots di ChatGPT, Slack, Google Slides",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI"
+  },
+  {
+   "id": "guitarist-tools",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Guitarist.tools separa la chitarra dal brano in locale e la suona negli amplificatori neurali",
+   "note": "È uno studio gratuito e open source, con licenza MIT, per esercitarsi con la chitarra: separa una canzone nelle sue tracce con un modello AI che gira sul computer, permette di scrivere intavolature e di suonare attraverso amplificatori simulati con Neural Amp Modeling. Nel browser ci sono intavolature, amplificatori ed esercizi; per separare le tracce serve l'app per macOS, Windows o Linux. Su Hacker News ha raccolto 98 punti e 34 commenti.",
+   "prova": "Scarica l'app desktop da guitarist.tools e caricaci un brano da separare.",
+   "passi": [
+    "Apri guitarist.tools",
+    "Scarica l'app per macOS da GitHub",
+    "Carica un brano e separa le tracce",
+    "Suona sulla base con un amplificatore NAM"
+   ],
+   "costo": "gratis",
+   "segnale": "98 punti e 34 commenti su Hacker News",
+   "link": "https://guitarist.tools",
+   "source": "Hacker News"
+  },
+  {
+   "id": "hotz-ai-piu-bravo",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "George Hotz mette alla prova i modelli sul suo codice, e ammette che scrivono meglio di lui",
+   "note": "Sei mesi dopo aver definito gli agenti di programmazione un errore costoso, l'hacker americano scrive sul suo blog che GPT-6.2 Astra spesso trova soluzioni migliori sui blocchi di codice brevi, Gemini 4 Neon scrive kernel per GPU migliori dei suoi, e Claude Fable 5.2, coordinando più istanze di Opus, ha costruito un server più veloce di quello che avrebbe fatto lui sotto pressione. «AI is smarter than me and it isn't going to stop soon», conclude.",
+   "prova": "Dai lo stesso compito di codice che conosci bene a due modelli e confronta con la tua soluzione.",
+   "passi": [
+    "Scegli un compito di codice breve che sai già risolvere",
+    "Dallo a GPT-6.2 Astra e a Claude Fable 5.2",
+    "Confronta le due soluzioni con la tua"
+   ],
+   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-12-03"
+}

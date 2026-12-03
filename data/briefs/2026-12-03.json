@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-03",
+  "title": "The Morning Brief – 3 dicembre 2026",
+  "generated_at": "2026-12-03T04:41:29+00:00",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": [
+    "AI Explained: ultimo articolo 320.5h fa, oltre la tolleranza di 12 giorni per i canali video (il campanello di feedcheck.py suona dopo 12 giorni, non dopo uno). IEEE Spectrum Robotica: ultimo articolo 181.6h fa, dentro la tolleranza di una settimana per il girone ai. Anthropic cookbook: parse-error, nessuna data leggibile. Everyeye: html-not-feed. Guardian Environment e Guardian Science: parse-error.",
+    "Feed troncati entro la finestra di 26 ore, completati con pagine aggiuntive: Tom's Hardware IT, GamesRadar, Google News GTA VI (2 pagine), HDblog (3 pagine), IGN, Insider Gaming (3 pagine), TechRadar, VGC. Pagine in più lette anche per Gizmodo, Kotaku, Nintendo Everything, PlayStation LifeStyle, TechCrunch, iSpazio."
+  ],
+  "radar": [
+    {
+      "id": "chat-control-scienziati",
+      "topic": "regolamentazione-tech",
+      "title": "Oltre 600 scienziati chiedono all'UE di fermare la scansione dei messaggi privati",
+      "note": "In una lettera aperta pubblicata martedì, prima dell'incontro UE del 2 dicembre, i firmatari chiedono ai legislatori di sostenere la linea del Parlamento europeo: la ricerca di materiale pedopornografico online deve restare limitata ai sospetti indicati da un'autorità giudiziaria, non estesa a una scansione generalizzata. È la quinta lettera di avvertimento degli scienziati dal 2023 contro il regolamento noto come Chat Control, in discussione da oltre quattro anni e ora al trilogo finale fra Parlamento, Commissione e Consiglio. I firmatari contestano l'affidabilità degli algoritmi di hashing percettivo usati per riconoscere i contenuti (come PhotoDNA di Microsoft), facili da eludere secondo loro, e avvertono che le tecniche di scansione lato client comprometterebbero alla radice la crittografia end-to-end.",
+      "link": "https://www.techradar.com/vpn/vpn-privacy-security/chat-control-over-600-scientists-urge-eu-lawmakers-to-halt-private-message-scanning",
+      "source": "TechRadar"
+    },
+    {
+      "id": "kindle-scribe-gesture",
+      "topic": "hardware-indipendente",
+      "title": "Il Kindle Scribe copia i gesti dell'iPhone: barra laterale, swipe e task switcher",
+      "note": "Amazon aggiorna il software del suo tablet a inchiostro elettronico con una barra laterale ridisegnata che raccoglie home, libreria, cartelle e negozio, più gesti in stile iPhone: si tiene il dito dopo lo swipe dal basso per vedere le app aperte, come un vero task switcher. Amazon promette anche la dettatura vocale delle note nel 2027. È il secondo aggiornamento grosso dopo la dark mode di aprile, e mostra quanto il linguaggio gestuale di iOS sia diventato lo standard anche fuori dall'ecosistema Apple.",
+      "link": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
+      "source": "Engadget"
+    }
+  ],
+  "social": [
+    {
+      "id": "social-buffett-apple-omaggio",
+      "origine": "eco",
+      "title": "Su Hacker News si discute dell'omaggio di Apple a Warren Buffett sulla sua homepage",
+      "note": "307 punti e 123 commenti su Hacker News per il thread che riprende il tributo di Ternus e Cook a Warren Buffett pubblicato sulla homepage di Apple.com: è il thread più discusso della giornata sulla notizia.",
+      "link": "https://news.ycombinator.com/item?id=50732263",
+      "source": "Hacker News"
+    },
+    {
+      "id": "social-apple-watch-privacy-registrazione",
+      "origine": "eco",
+      "title": "404 Media solleva il tema privacy: con le nuove funzioni di Apple Watch si registra di continuo",
+      "note": "Un articolo di 404 Media, discusso con 60 punti e 23 commenti su Hacker News, collega l'arrivo di Claude su Apple Watch alle nuove funzioni di registrazione e trascrizione del sistema (Recap, Live Rewind): chi commenta si chiede quanto a lungo questi dati restino salvati e chi possa rivederli.",
+      "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "source": "Hacker News (404 Media)"
+    }
+  ],
+  "banco": [
+    {
+      "id": "banco-duo-vs-fold8-vendite",
+      "kind": "confronto",
+      "topic": "pieghevoli",
+      "title": "L'iPhone Duo supera le vendite dei Galaxy Z Fold8 nella terza settimana",
+      "orig": "iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report",
+      "note": "Secondo Counterpoint Research, nella terza settimana di vendite l'iPhone Duo ha superato il totale di Galaxy Z Fold8 e Fold8 Ultra del 37%, ribaltando le prime due settimane in cui Samsung era avanti. Sul cumulato delle prime tre settimane Samsung resta comunque avanti del 2%, ma il report prevede che Apple la superi nella quarta nonostante le scorte limitate: i periodi confrontati non sono identici (Samsung dal 7 al 22 agosto, Apple dal 23 ottobre al 7 novembre). Negli Stati Uniti l'iPhone Duo parte da 1.999 dollari, contro 1.899 per il Fold8 e 2.099 per il Fold8 Ultra.",
+      "perche": "Sì, secondo l'ultimo report le vendite dell'iPhone Duo hanno superato quelle dei due Galaxy Z Fold8 del 37% nella terza settimana sul mercato. Sul totale delle prime tre settimane Samsung resta però ancora leggermente avanti, e i periodi di vendita confrontati non sono gli stessi.",
+      "link": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php",
+      "source": "GSMArena (Counterpoint Research)"
+    },
+    {
+      "id": "banco-claude-apple-watch-wearos",
+      "kind": "confronto",
+      "topic": "assistenti AI",
+      "title": "Claude arriva sull'Apple Watch, ma non sul Wear OS",
+      "orig": "Claude is now on Apple Watch, but it's still missing from Wear OS",
+      "note": "Anthropic ha lanciato globalmente l'app Claude per Apple Watch, con le chat vocali disponibili sui piani gratuito e a pagamento: dopo la configurazione iniziale funziona anche via Wi-Fi o rete cellulare senza l'iPhone vicino, richiede watchOS 26 e copre Apple Watch Series 6 in su, il SE di seconda generazione e ogni Ultra. Si può riprendere una chat iniziata sull'iPhone, cambiare modello, voce, lingua e velocità dal polso, e con il permesso leggere (in sola lettura) calendario e promemoria. Anthropic non ha annunciato un'app per Wear OS: Pixel Watch e Galaxy Watch restano senza, mentre Google ha già portato Gemini sui suoi orologi lo scorso anno.",
+      "perche": "Sì, da pochi giorni Claude ha la sua app per Apple Watch, con le chat vocali anche via Wi-Fi o rete cellulare senza l'iPhone vicino: basta avere watchOS 26. Sugli orologi Samsung o Pixel, cioè su Wear OS, per ora non c'è: lì Google ha già portato Gemini.",
+      "link": "https://www.androidauthority.com/claude-apple-watch-3742134/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-huawei-pura-x-max-globale",
+      "kind": "curiosità",
+      "topic": "pieghevoli",
+      "title": "Huawei porta il suo pieghevole largo Pura X Max fuori dalla Cina",
+      "orig": "HUAWEI is finally bringing the first Wide Fold of 2026 to global markets",
+      "note": "Huawei ha fissato per il 10 dicembre a Istanbul il debutto internazionale del Pura X Max, il pieghevole a libro arrivato in Cina già ad aprile, prima di Galaxy Z Fold8 e iPhone Duo. In Cina parte da 10.999 yuan (circa 1.650 dollari), ha uno schermo di copertina da 5,4 pollici e uno interno da 7,7, chip Kirin 9030 Pro, batteria da 5.300 mAh e tre fotocamere fino a 50 megapixel; prezzo, mercati e persino il sistema operativo della versione internazionale restano da annunciare, perché in Cina gira con HarmonyOS e non Android.",
+      "perche": "Esiste già da aprile, ma solo in Cina: è il Pura X Max di Huawei, un pieghevole a libro come il Fold8 e il Duo, arrivato prima di entrambi sul mercato cinese. Dal 10 dicembre debutta anche fuori dalla Cina, ma Huawei non ha ancora detto a che prezzo, dove si potrà comprare né con quale sistema operativo.",
+      "link": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-fairphone5-android19",
+      "kind": "curiosità",
+      "topic": "aggiornamenti software",
+      "title": "Il Fairphone 5 arriverà ad Android 19, saltando la 16",
+      "orig": "Fairphone 5 will get Android updates through Android 19",
+      "note": "Fairphone aveva promesso cinque major update per il Fairphone 5, lanciato nel 2023 con Android 13: dopo Android 14 e 15, l'azienda ha deciso di saltare la versione 16 e passare direttamente alla 17 nella prima metà del 2027, ma ha confermato che il salto non costerà un aggiornamento ai proprietari. Le cinque promesse diventano quindi Android 14, 15, 17, 18 e 19: il telefono arriverà più avanti di quanto previsto al lancio, pur saltando una versione intermedia.",
+      "perche": "No, anzi: Fairphone ha confermato che il Fairphone 5 arriverà fino ad Android 19, un passo più avanti di quanto annunciato al lancio nel 2023, anche se per farlo salterà la versione 16 e passerà direttamente alla 17.",
+      "link": "https://www.gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php",
+      "source": "GSMArena"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-openai-apple-mac-clonato",
+      "when": "2026-12-01",
+      "ref": {
+        "date": "2026-12-01",
+        "id": "openai-apple-mac-clonato"
+      },
+      "title": "Apple rilancia contro OpenAI. Un suo ex vicepresidente avrebbe clonato il Mac prima di andarsene",
+      "note": "Nella causa per furto di segreti industriali, Apple aveva accusato Tang Tan, oggi capo dell'hardware di OpenAI e un tempo suo vicepresidente, di aver clonato il proprio Mac di lavoro prima di lasciare l'azienda; OpenAI aveva risposto con una controcausa che accusa Apple di aver copiato i suoi piani hardware. Il giorno dopo i segreti industriali contestati a Tang Tan sono saliti a 481, dai 104 di agosto.",
+      "signal": "40 testate, 1 seguito nei giorni dopo",
+      "link": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-siri-ai-editori-notizie",
+      "when": "2026-12-01",
+      "ref": {
+        "date": "2026-12-01",
+        "id": "siri-ai-editori-notizie"
+      },
+      "title": "Apple firma con AP, BBC, CNN e altri editori. Siri AI userà i loro articoli nelle risposte",
+      "note": "Apple aveva annunciato accordi commerciali con una ventina di gruppi editoriali, da Associated Press a BBC, CNN, The Guardian e Washington Post: le risposte di Siri AI sulle notizie usano i loro articoli, con il link alla fonte. Apple non ha detto quanto paga; ad agosto il Wall Street Journal aveva stimato un budget dell'ordine di centinaia di milioni di dollari.",
+      "signal": "32 testate",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "source": "Apple Newsroom"
+    }
+  ]
+}
