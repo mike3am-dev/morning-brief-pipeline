@@ -5310,5 +5310,178 @@
     "passo": "chiudi"
    }
   ]
+ },
+ {
+  "nuovi": 296,
+  "in_cache": 21443858,
+  "scritti_cache": 1065197,
+  "scritti": 181339,
+  "risposte": 148,
+  "ricerche_web": 0,
+  "giorno": "2026-12-04",
+  "sessione": "14c3e745-2115-562e-ad78-c8dd2e887807",
+  "inizio": "2026-12-04T04:34:22+00:00",
+  "minuti": 23,
+  "registri": [
+   {
+    "nuovi": 126,
+    "in_cache": 12140477,
+    "scritti_cache": 209427,
+    "scritti": 44161,
+    "risposte": 63,
+    "ricerche_web": 0,
+    "nome": "principale",
+    "minuti": 22,
+    "inizio": "2026-12-04T04:34:22.781Z",
+    "fine": "2026-12-04T04:56:47.197Z",
+    "modello": "Sonnet"
+   },
+   {
+    "nuovi": 28,
+    "in_cache": 1470376,
+    "scritti_cache": 127554,
+    "scritti": 15609,
+    "risposte": 14,
+    "ricerche_web": 0,
+    "nome": "schede: Scrittura schede Games e Scienza",
+    "minuti": 2,
+    "inizio": "2026-12-04T04:43:55.835Z",
+    "fine": "2026-12-04T04:46:12.759Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 22,
+    "in_cache": 1176405,
+    "scritti_cache": 173016,
+    "scritti": 46556,
+    "risposte": 11,
+    "ricerche_web": 0,
+    "nome": "redattore: Scrittura prosa dell'edizione dal redattore",
+    "minuti": 7,
+    "inizio": "2026-12-04T04:44:00.150Z",
+    "fine": "2026-12-04T04:50:34.571Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 36,
+    "in_cache": 1703541,
+    "scritti_cache": 131944,
+    "scritti": 14951,
+    "risposte": 18,
+    "ricerche_web": 0,
+    "nome": "ai: Scrittura sezione AI dell'edizione",
+    "minuti": 3,
+    "inizio": "2026-12-04T04:35:54.782Z",
+    "fine": "2026-12-04T04:38:25.838Z",
+    "modello": "Opus"
+   },
+   {
+    "nuovi": 52,
+    "in_cache": 3702943,
+    "scritti_cache": 214428,
+    "scritti": 42658,
+    "risposte": 26,
+    "ricerche_web": 0,
+    "nome": "general-purpose: Lettura e selezione notizie Apple del giorno",
+    "minuti": 8,
+    "inizio": "2026-12-04T04:35:48.193Z",
+    "fine": "2026-12-04T04:43:48.132Z",
+    "modello": "Sonnet"
+   },
+   {
+    "nuovi": 12,
+    "in_cache": 450652,
+    "scritti_cache": 106454,
+    "scritti": 11101,
+    "risposte": 6,
+    "ricerche_web": 0,
+    "nome": "visualista: Scelta visualizzazioni approfondimenti",
+    "minuti": 2,
+    "inizio": "2026-12-04T04:54:29.654Z",
+    "fine": "2026-12-04T04:56:38.341Z",
+    "modello": "Sonnet"
+   },
+   {
+    "nuovi": 20,
+    "in_cache": 799464,
+    "scritti_cache": 102374,
+    "scritti": 6303,
+    "risposte": 10,
+    "ricerche_web": 0,
+    "nome": "gta: Scrittura sezione GTA VI",
+    "minuti": 1,
+    "inizio": "2026-12-04T04:43:49.915Z",
+    "fine": "2026-12-04T04:45:14.885Z",
+    "modello": "Opus"
+   }
+  ],
+  "modelli": {
+   "Sonnet": {
+    "nuovi": 190,
+    "in_cache": 16294072,
+    "scritti_cache": 530309,
+    "scritti": 97920,
+    "risposte": 95,
+    "ricerche_web": 0
+   },
+   "Opus": {
+    "nuovi": 106,
+    "in_cache": 5149786,
+    "scritti_cache": 534888,
+    "scritti": 83419,
+    "risposte": 53,
+    "ricerche_web": 0
+   }
+  },
+  "passi": [
+   {
+    "ora_utc": "04:34:31",
+    "passo": "mattino"
+   },
+   {
+    "ora_utc": "04:35:51",
+    "passo": "aspetta"
+   },
+   {
+    "ora_utc": "04:36:55",
+    "passo": "campi"
+   },
+   {
+    "ora_utc": "04:38:53",
+    "passo": "lint"
+   },
+   {
+    "ora_utc": "04:39:49",
+    "passo": "salva"
+   },
+   {
+    "ora_utc": "04:39:58",
+    "passo": "aspetta"
+   },
+   {
+    "ora_utc": "04:46:21",
+    "passo": "salva"
+   },
+   {
+    "ora_utc": "04:51:36",
+    "passo": "chiudi"
+   },
+   {
+    "ora_utc": "04:51:48",
+    "passo": "verify"
+   },
+   {
+    "ora_utc": "04:52:49",
+    "passo": "qualita"
+   },
+   {
+    "ora_utc": "04:54:13",
+    "passo": "lint"
+   },
+   {
+    "ora_utc": "04:54:20",
+    "passo": "chiudi"
+   }
+  ]
  }
 ]
