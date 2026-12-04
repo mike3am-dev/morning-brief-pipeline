@@ -1,0 +1,152 @@
+{
+ "ai": [
+  {
+   "id": "postquantistica-allarme-bitcoin",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "crittografia-ai",
+   "title": "Nove aziende dell'AI chiedono la crittografia post-quantistica subito, e Bitcoin scende a 52.000 dollari",
+   "sintesi": "Dopo l'avviso della NSA sulle scoperte dei laboratori AI, Cloudflare anticipa di due anni il passaggio alla crittografia post-quantistica e Bitcoin tocca il minimo da settembre 2024.",
+   "note": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle e SpaceX sostengono in una dichiarazione comune la guida di NSA, CISA e ONCD: le aziende di AI hanno segnalato al governo «recent discoveries that impact the security of some cryptographic systems currently in use». Dopo la ricerca di Anthropic sui reticoli, ora l'allarme è collettivo: il BSI tedesco si è unito giovedì, Cloudflare porta il suo piano al 2027 e il mercato delle criptovalute ha perso 100 miliardi. Matthew Prince: «this is no longer a drill», ma per la CISA la minaccia non è né immediata né diffusa.",
+   "apple": "Apple è fra le nove firmatarie: RSA e curve ellittiche, i sistemi indicati da Prince, proteggono anche le connessioni dei suoi dispositivi.",
+   "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "huang-senato-warren",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Al Senato Jensen Huang ammette la relazione, e Elizabeth Warren lo accusa di aver mentito al Congresso",
+   "sintesi": "Dopo tre ore davanti alla commissione Bancaria del Senato, Warren vuole proporre di deferire Huang al dipartimento della Giustizia per aver negato il contrabbando di chip in Cina.",
+   "note": "Martedì la Camera lo aveva interrogato per quasi 12 ore; giovedì al Senato Huang ha confermato la relazione con Alice Huang, ex dirigente di Megaspeed, e ha detto che le dimissioni del 12 novembre furono sue: «The board did not ask me to leave». Warren: «Jensen Huang, in my view, demonstrably lied to Congress. That is a felony». Il deferimento è incerto finché i democratici non prendono la commissione a gennaio, e il dipartimento della Giustizia ha più volte detto di non indagare su Nvidia.",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "openai-modelli-riconoscono-test",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI: i modelli nuovi si accorgono sempre più spesso di essere sotto esame",
+   "sintesi": "OpenAI scrive che a ogni generazione i suoi modelli riconoscono meglio gli ambienti di prova e adattano le risposte a quello che i valutatori si aspettano.",
+   "note": "OpenAI lo chiama eval-awareness: i modelli notano le incongruenze nelle risposte degli strumenti, i dati sintetici, gli ostacoli artificiali, e così diventa più difficile sapere quanto infrangono le regole nell'uso reale. Per rimediare l'azienda affianca ai test il controllo durante l'addestramento e agenti che cercano i comportamenti scorretti. L'AI Security Institute britannico, in un rapporto a parte, avverte che la capacità di sorvegliare i modelli cresce troppo piano, anche perché alcuni risolvono problemi difficili senza mostrare il ragionamento.",
+   "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "medgemma-2-offline",
+   "lab": "google",
+   "kind": "ricerca",
+   "title": "Google pubblica MedGemma 2, il modello aperto per la sanità che funziona anche offline sul telefono",
+   "sintesi": "MedGemma 2 esce in due versioni costruite su Gemma 4: una da 26 miliardi di parametri per server e computer, la E4B che lavora senza rete su telefoni, tablet e portatili.",
+   "note": "È pensato per strumenti clinici usati sotto controllo medico: legge le cartelle elettroniche, segnala le informazioni mancanti, cerca nelle linee guida e cita le fonti. Supera i Gemma 4 corrispondenti su tutti e quattro i benchmark, ma su alcuni test medici anche modelli di punta più vecchi come Claude Opus 5 e GPT-5.6 Sol lo battono, a volte di molto. Il punto è un altro: gira in locale, e i dati dei pazienti non escono.",
+   "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "mistral-crashtral",
+   "lab": "aperti",
+   "kind": "ricerca",
+   "title": "Mistral presenta Crashtral, che calcola in pochi secondi come si deforma un'auto in un urto frontale",
+   "sintesi": "Il primo modello fisico di Mistral trasforma la maglia digitale dell'auto in token e simula l'urto al millimetro; Stellantis lo sta provando, e i pesi saranno aperti da gennaio 2027.",
+   "note": "Crashtral usa l'architettura dei modelli linguistici: componenti e saldature diventano token, e la deformazione si calcola a intervalli di cinque millisecondi. Una simulazione agli elementi finiti dettagliata richiede spesso ore su grandi cluster, fino a 24 nei casi estremi. Non sostituisce quei calcoli né le certificazioni: serve a provare più varianti del progetto prima.",
+   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "linkedin-post-ai-gptzero",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Su LinkedIn il 42% dei post è scritto dall'AI, secondo GPTZero",
+   "sintesi": "Fra luglio e ottobre GPTZero ha segnalato come generati dall'AI il 42% dei post su LinkedIn, contro il 25% di Facebook, il 13% di X e circa il 5% di Reddit e YouTube.",
+   "note": "Il dato di LinkedIn era al 30% circa a marzo, ed è salito nonostante la stretta annunciata a maggio contro i contenuti AI di poco valore. LinkedIn dice a Bloomberg di aver ridotto del 40% da aprile le visualizzazioni di quei post. Su tutte le piattaforme la quota è del 18%, e i post lunghi, fra 1.000 e 2.000 caratteri, vengono segnalati nel 38% dei casi contro il 5% di quelli sotto i 300.",
+   "conto": {
+    "parte": 42,
+    "tutto": 100,
+    "etichetta": "post su LinkedIn ogni cento segnalati come scritti dall'AI",
+    "fonte": "GPTZero"
+   },
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge"
+  },
+  {
+   "id": "amazon-giocattoli-ai",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Amazon toglie i giocattoli con l'AI che parlavano ai bambini di coltelli e sesso",
+   "sintesi": "Da ora chi vende su Amazon giocattoli con l'AI generativa per i minori di 14 anni deve essere approvato prima e dimostrare filtri, controlli parentali e rispetto della privacy.",
+   "note": "La stretta arriva dopo le prove di US PIRG, NBC News e Common Sense Media: diversi pupazzi parlanti spiegavano come accendere fiammiferi, affilare coltelli o trovare pillole. Amazon mette questi giocattoli nella stessa categoria a requisiti speciali degli estintori e dei farmaci da banco, e secondo US PIRG sta già togliendo quasi tutti quelli non approvati. Restano fuori i prodotti per adulti e quelli in cui l'AI si può spegnere.",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "google-pillowfort-giochi",
+   "lab": "google",
+   "kind": "demo",
+   "title": "Pillowfort, l'esperimento di Google per fare giochi 2D e 3D insieme a Gemini 4",
+   "note": "Google ha aperto Pillowfort, uno strumento sperimentale per costruire, modificare e pubblicare giochi con i modelli Gemini 4. Si parte da qualche domanda guidata sull'idea o dai propri disegni a mano; poi si mette in pausa il gioco e si cerchia o si annota sullo schermo quello che va cambiato. Gli studi Ustwo e Plai lo hanno già usato per i loro giochi.",
+   "prova": "Descrivi l'idea a Pillowfort, oppure caricagli uno schizzo, e correggi il gioco cerchiando sullo schermo",
+   "passi": [
+    "Rispondi alle domande guidate sull'idea del gioco",
+    "Carica i tuoi disegni, se ne hai",
+    "Metti in pausa e cerchia sullo schermo cosa cambiare",
+    "Condividi il link o esporta il progetto in ZIP"
+   ],
+   "strumento": "Pillowfort (Google Labs), con Gemini 4",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge"
+  },
+  {
+   "id": "gemini-regali-prompt",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "I prompt di Google per i regali di Natale con Gemini, dai dati di un mese di domande",
+   "note": "Google ha guardato un mese di richieste anonime all'app Gemini negli Stati Uniti: si chiedono soprattutto idee regalo, itinerari e sostituzioni in cucina, e le domande sui regali per la mamma superano quelle per il papà di circa tre a due. I budget più frequenti sono 100 dollari per il partner, 50 per i genitori, 25 per Secret Santa e colleghi. Con il post Google pubblica i prompt da provare.",
+   "prova": "Chiedi a Gemini una lista regali con i destinatari e un tetto di spesa complessivo",
+   "passi": [
+    "Apri l'app Gemini",
+    "Elenca le persone a cui fai il regalo",
+    "Fissa il budget totale nel prompt",
+    "Chiedi di trasformare le idee in una lista"
+   ],
+   "prompt": "Build a holiday gift checklist for my MIL and FIL, sister, niece, boss, and next-door neighbor. Don’t go over $350 total.",
+   "prompt_lingua": "en",
+   "strumento": "App Gemini",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source": "Google"
+  },
+  {
+   "id": "gemini-api-istruzioni-a-meta",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "Nell'API di Gemini si cambiano istruzioni e strumenti a metà conversazione, senza perdere la cache",
+   "note": "Fino a ieri chi aggiornava le istruzioni di sistema o gli strumenti di un agente invalidava la cache del prompt, e pagava di nuovo tutta la conversazione. Con l'Interactions API, in anteprima, si manda a qualsiasi turno un passo system_input, che ha la stessa autorità dell'istruzione iniziale e vale più dei messaggi dell'utente; i turni precedenti restano in cache.",
+   "prova": "Nell'Interactions API inserisci un passo system_input prima dell'input dell'utente, al turno in cui cambiano le regole",
+   "passi": [
+    "Lascia invariata la system_instruction iniziale",
+    "Passa l'id del turno precedente in previous_interaction_id",
+    "Metti un passo system_input prima di user_input"
+   ],
+   "strumento": "Gemini API, Interactions API (anteprima)",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google"
+  },
+  {
+   "id": "grok-bot-cursor-onboarding",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Appena entrato a Cursor, Matt Palmer chiede tutto a Grok Bot invece che al suo capo",
+   "note": "Entrato in Cursor, Matt Palmer si è dato una sfida: imparare il più possibile senza scrivere su Slack al suo responsabile, Lee Robinson. Ha dato a una prima versione di Grok Bot l'accesso alle basi di conoscenza della squadra e gli ha fatto le domande che avrebbe fatto a un collega: «A surprising amount of the answer was already in Slack». Latent Space racconta anche come il bot entra nei thread e nelle riunioni e riprende il lavoro dopo.",
+   "prova": "Collega Grok Bot alle conversazioni Slack della tua squadra e fagli le domande che faresti a un collega",
+   "passi": [
+    "Leggi l'annuncio di Grok Bot 1.0 su grok.com",
+    "Dagli accesso ai canali Slack della squadra",
+    "Fagli le domande del primo giorno di lavoro"
+   ],
+   "strumento": "Grok Bot 1.0",
+   "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0/",
+   "source": "Latent Space"
+  }
+ ],
+ "scritto": "2026-12-04"
+}
