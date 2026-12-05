@@ -1,0 +1,265 @@
+{
+ "giorno": "2026-12-05",
+ "prima": {
+  "intro": "Poche novità di prodotto e molte questioni che toccano da vicino chi usa un iPhone. A Phoenix si allarga la fabbrica da cui esce una parte crescente dei chip di Apple. Sui telefoni rimasti indietro con gli aggiornamenti, dopo Telegram è WhatsApp a chiedere di installarli, e presto a pretenderlo; in Europa i suoi gruppi si aprono a un'altra app. Sullo sfondo, la memoria che costa di più pesa sui conti di Apple e, secondo un leaker, sull'iPhone 18.",
+  "top3": [
+   "TSMC apre la quinta fase in Arizona: oltre 100 milioni di chip per Apple quest'anno",
+   "WhatsApp obbligherà ad aggiornare gli iPhone con versioni di iOS vulnerabili",
+   "AppleCare+ per Mac rincara, anche in Italia"
+  ],
+  "editoriale": {
+   "titolo": "Chi decide quando un iPhone va aggiornato?",
+   "testo": [
+    "Un iPhone fermo a iOS 16 sembra funzionare come il giorno in cui è stato comprato. Da questa settimana, se ci gira WhatsApp, prima o poi comparirà un avviso, e nelle prossime settimane l'app smetterà di funzionare finché il sistema non verrà aggiornato. Il difetto è in iOS, non in WhatsApp, e Apple ha pubblicato le correzioni il 9 novembre, anche per le versioni più vecchie. A portarle davvero sui telefoni, però, una settimana dopo Telegram, è un'app di messaggi.",
+    "Non è l'unico segnale, oggi, di quanto l'esperienza di un iPhone dipenda da chi lavora sopra il sistema. In Europa i gruppi di WhatsApp si aprono a Balsio per effetto di una legge, non di una scelta di Apple. Grok Bot chiede di leggere i dati di Salute, come ChatGPT fa già. Ogni volta si passa da un permesso che concede l'utente: Apple stabilisce quali permessi esistono, ma a chiederli sono sempre più spesso altri.",
+    "Per chi usa questi telefoni ogni giorno è una notizia buona a metà. Un'app che impone un aggiornamento di sicurezza protegge anche chi non avrebbe mai aperto le Impostazioni; allo stesso tempo, un avviso che arriva da WhatsApp e non da Apple può lasciare il dubbio su chi abbia la responsabilità del telefono. Forse, davanti al prossimo avviso, la domanda utile è semplice: da chi viene, e che cosa chiede di fare."
+   ],
+   "notizie": [
+    "whatsapp-obbliga-aggiornare-ios",
+    "whatsapp-gruppi-balsio",
+    "grok-bot-apple-health"
+   ]
+  },
+  "news": {
+   "tsmc-arizona-quinta-fase": {
+    "title": "TSMC apre il cantiere della quinta fase in Arizona. Apple ne è il primo cliente",
+    "sintesi": "TSMC promette altri 100 miliardi di dollari negli Stati Uniti, 365 in tutto. Dallo stabilimento di Phoenix escono quest'anno oltre 100 milioni di chip per Apple.",
+    "descrizione": "TSMC ha posato giovedì la prima pietra della quinta fase del suo campus di Phoenix, in Arizona. Alla cerimonia c'erano Tim Cook, i vertici di AMD, Broadcom e Qualcomm e il presidente Trump. L'amministratore delegato C.C. Wei ha annunciato un nuovo impegno da 100 miliardi di dollari, che porta l'investimento complessivo dell'azienda negli Stati Uniti a 365 miliardi; secondo Reuters gli impianti in Arizona arriveranno a dodici, fra produzione e assemblaggio dei chip, più un centro di ricerca.\n\nApple è il primo e il più grande cliente dello stabilimento. Quest'anno ne escono oltre 100 milioni di chip per iPhone, iPad e Apple Watch, un dato che l'azienda aveva anticipato a ottobre; nel 2025 erano decine di milioni. Cook ha celebrato la collaborazione con TSMC in un post su X.",
+    "approfondimento": {
+     "titolo": "In Arizona il limite di Apple è la fabbrica, non la domanda",
+     "punto": "Il capo degli acquisti di Apple dice che l'azienda comprerebbe tutto quello che lo stabilimento riesce a produrre. Ma i chip che escono da Phoenix non sono ancora quelli dei modelli di punta, che si fanno a Taiwan.",
+     "sotto": [
+      "David Tom, che guida gli acquisti di Apple, l'ha detto senza giri di parole: Apple vuole comprare quanto più lo stabilimento dell'Arizona riesce a produrre. A frenare i volumi è quindi la capacità di TSMC, non la richiesta di Apple. Per questo il salto da decine di milioni a oltre cento milioni di chip in un anno pesa: il primo impianto è entrato in produzione ad alto volume solo a fine 2024, e il progetto complessivo, su circa 2.000 acri, risale a un annuncio del 2020.",
+      "C'è però una distinzione che i numeri da soli non mostrano. A Phoenix si producono chip della classe a 4 nanometri, una generazione indietro rispetto a quelli che finiscono nei modelli di punta, ancora fabbricati a Taiwan. Le due filiere vanno avanti in parallelo ma non sono equivalenti: l'Arizona copre una parte dei componenti di iPhone, iPad e Apple Watch, non il processore più avanzato dell'anno.",
+      "Per ora non è noto quali prodotti montino i chip americani né in che proporzione. I dodici impianti in programma dicono dove potrebbe arrivare la produzione negli Stati Uniti; quanto in fretta ci arrivi dipenderà dai tempi di costruzione, che per la prima fabbrica sono andati dall'annuncio del 2020 alla produzione di fine 2024."
+     ]
+    }
+   },
+   "whatsapp-obbliga-aggiornare-ios": {
+    "title": "WhatsApp chiederà di aggiornare iOS a chi usa un iPhone vulnerabile. Gli attacchi sono in corso",
+    "sintesi": "Chi ha iOS 15, 16, 17 o 18 non aggiornati vede un avviso. Gli account con segni di compromissione vengono già disconnessi; nelle prossime settimane l'obbligo varrà per tutti.",
+    "descrizione": "WhatsApp ha cominciato a mostrare a chi usa versioni vulnerabili di iOS un avviso, «iOS update required», con un pulsante per aggiornare: lo ha segnalato per primo WABetaInfo. Sugli account in cui trova segni di compromissione l'app disconnette già l'utente e lo fa rientrare solo dopo l'aggiornamento. Nelle prossime settimane la richiesta varrà per chiunque usi una versione vulnerabile, anche senza segni di attacco, e per le nuove registrazioni.\n\nIl problema non è nell'app ma in iOS: basta visitare un sito malevolo perché il telefono venga compromesso, e da lì l'attaccante arriva a qualunque app. La cifratura protegge i messaggi in transito, non quello che è già sul dispositivo. Secondo 9to5Mac servono almeno iOS 15.8.7, 16.7.15, 17.5 o 18.7.7. Un portavoce ha detto a The Hacker News che WhatsApp guarda soprattutto a due kit di attacco, Coruna e DarkSword.",
+    "approfondimento": {
+     "titolo": "Quando è un'app a dire che l'iPhone va aggiornato",
+     "punto": "Apple ha pubblicato le correzioni a novembre, anche per i sistemi più vecchi, ma molti iPhone non le hanno installate. Prima Telegram, ora WhatsApp: a ricordarlo, e da qui a poco a imporlo, sono le app di messaggi.",
+     "sotto": [
+      "L'ultimo aggiornamento di sicurezza di Apple è del 9 novembre: iOS 27.2.1, insieme a iOS 26.7.3 e iOS 18.7.12 per chi non può o non vuole passare al sistema più recente. Le versioni nel mirino sono più vecchie ancora, fino a iOS 15, e spesso girano su iPhone di qualche anno fa. Un avviso di sistema si può rimandare a lungo; un'app di messaggi che smette di funzionare finché non si aggiorna è molto più difficile da ignorare.",
+      "Il 27 novembre Pavel Durov, il fondatore di Telegram, aveva scritto su X che gli iPhone venivano violati su larga scala e che bastava aprire un sito per essere colpiti, senza indicare versioni né dettagli tecnici. Telegram aveva poi cominciato ad avvisare nella propria app chi usa un iOS vulnerabile, e anche Kunal Shah, a capo di WhatsApp, aveva pubblicato un avviso simile. WhatsApp ora fa un passo in più: oltre ad avvisare, blocca.",
+      "Resta una domanda per chi ha un iPhone che non riceve più i sistemi nuovi: le correzioni oggi esistono per iOS 15, 16, 17 e 18, ma per ora non è noto per quanto tempo Apple continuerà a pubblicarle sulle versioni più vecchie. La pagina di supporto di Apple sugli aggiornamenti di sicurezza elenca, versione per versione, che cosa corregge ciascuno."
+     ]
+    }
+   },
+   "applecare-mac-rincari": {
+    "title": "AppleCare+ per Mac costa di più, anche in Italia. Alcuni piani triennali scendono",
+    "sintesi": "Dal 3 dicembre l'abbonamento sale di 50 centesimi al mese o 5 dollari l'anno su diversi Mac; in Italia la polizza annuale costa 5 euro in più, il secondo ritocco da luglio.",
+    "descrizione": "Apple ha cambiato i prezzi di AppleCare+ per Mac dal 3 dicembre; se n'è accorta per prima MacRumors. Negli Stati Uniti l'abbonamento sale di 50 centesimi al mese o di 5 dollari l'anno su diversi modelli: il MacBook Neo passa a 5,99 dollari al mese, il MacBook Air 13 pollici a 7,99, il MacBook Pro 14 pollici con chip da M1 a M5 a 10,99. In Italia, secondo iSpazio, la polizza annuale costa 5 euro in più sui Mac già in vendita a luglio, compresi MacBook Neo, MacBook Air e MacBook Pro 16 pollici: è il secondo aumento in pochi mesi.\n\nAlcuni piani a durata fissa di tre anni invece scendono: quello del Mac mini passa da 115 a 109 dollari, quello del MacBook Air 13 pollici con M1 o M2 da 195 a 175. Non cambiano i modelli di generazione attuale, come l'iMac e il MacBook Pro 14 pollici con M6, e restano uguali le franchigie per i danni accidentali.",
+    "approfondimento": {
+     "titolo": "Più cari i Mac in vendita da tempo, fermi i nuovi",
+     "punto": "Gli aumenti toccano le coperture dei Mac in vendita da più tempo, mentre i modelli appena usciti restano al prezzo di prima. Chi ha già un abbonamento attivo ha diritto a un preavviso di almeno 60 giorni.",
+     "sotto": [
+      "La mappa dei rincari segue l'età dei prodotti. Salgono le coperture dei MacBook Air con M3, M4 e M5, dei MacBook Pro 14 pollici fino all'M5 e degli iMac e Mac Studio con Apple silicon più vecchi. Restano fermi l'iMac e il MacBook Pro 14 pollici con M6, i MacBook Pro con mini-LED e chip M5 Pro e Max, i modelli PROLED e gli Studio Display. Scendono invece alcuni piani triennali per i Mac più datati, compresi i MacBook Pro con processore Intel.",
+      "Per chi ha già AppleCare+ in abbonamento, le condizioni di Apple prevedono un preavviso scritto di almeno 60 giorni prima che si applichi un nuovo prezzo, o di più dove la legge lo richiede: il rincaro non arriva sulla prossima rata. Cambiano anche le tariffe per l'istruzione e per i dipendenti delle aziende convenzionate, che salgono di 4 dollari l'anno, e quelle per le piccole imprese, che in qualche caso salgono e in altri scendono fino a 50 dollari, come sul Mac Pro.",
+      "In Italia è il secondo ritocco dopo quello di luglio, che aveva già aggiunto 5 euro l'anno alle coperture di Mac e iPad. Questa volta il confronto dei listini riguarda soltanto i Mac: per ora non è noto se anche gli iPad seguiranno."
+     ]
+    }
+   },
+   "iphone-18-ritardo-ternus": {
+    "title": "Un leaker cinese lega il ritardo dell'iPhone 18 ai costi della memoria e alle scelte di Ternus",
+    "sintesi": "Secondo Fixed Focus Digital il modello standard non è ancora in produzione di massa, slittata a gennaio 2027. Le cause: il prezzo della memoria e decisioni del nuovo amministratore delegato.",
+    "descrizione": "Il leaker Fixed Focus Digital ha scritto su Weibo che il prezzo della memoria e alcune decisioni di John Ternus, amministratore delegato dal 1° settembre, hanno colpito l'iPhone 18 standard più del previsto. Il modello non sarebbe ancora entrato in produzione di massa, che lo stesso leaker il 27 novembre dava già slittata da fine ottobre a gennaio 2027. Quali siano le decisioni, non lo dice.\n\nSulla memoria c'è almeno un dato verificabile. Il 2 novembre, nella presentazione dei conti, il direttore finanziario Kevan Parekh ha detto che i costi più alti della memoria hanno tolto circa un punto di margine lordo nel trimestre fra giugno e settembre, e ha previsto un margine fra il 45 e il 46% per il trimestre di dicembre. Il leaker sostiene anche che nessuno ha ancora visto gli stampi di produzione, ma iThinkDifferent ricorda che modelli fittizi dell'iPhone 18 circolavano già il 20 novembre, quasi identici all'iPhone 17.",
+    "approfondimento": {
+     "titolo": "Il prezzo della memoria è già entrato nei conti di Apple",
+     "punto": "Che le scelte di Ternus abbiano rallentato l'iPhone 18 è un'ipotesi del leaker. Che la memoria pesi sui margini l'ha detto invece Apple stessa: è la parte della storia che si può verificare.",
+     "sotto": [
+      "Nella presentazione dei conti del 2 novembre Kevan Parekh ha indicato la memoria come la causa principale del margine previsto per il trimestre di dicembre. I prezzi al pubblico si sono già mossi: a settembre l'iPhone 17 e il 17e sono saliti di 100 dollari, e lo stesso è successo all'iPhone 18 Pro e al Pro Max, lanciati a 1.199 e 1.299 dollari. È facile aspettarsi che un modello standard, venduto a un prezzo più basso, abbia meno spazio per assorbire il rincaro di un componente.",
+      "Sulle «decisioni di Ternus» il leaker non dà dettagli. Il contesto più vicino è quello raccontato da Mark Gurman a settembre: il nuovo amministratore delegato vorrebbe lanci distribuiti durante tutto l'anno e meno livelli di gestione. L'iPhone 18 standard è atteso nella primavera del 2027 insieme all'iPhone Air 2, separato dai Pro, secondo la nuova divisione dei lanci in due momenti dell'anno.",
+      "Sulle caratteristiche le stime non coincidono: chip A20 a 2 nanometri, 9 GB di RAM secondo Kuo e 12 secondo Jeff Pu, il modem C2 e lo schermo a 120Hz. Lo stesso leaker parlava di tagli ai costi già ad aprile, e il 1° dicembre ha scritto che il modello sarebbe costruito in modo più simile all'iPhone 18e, con alcuni passaggi di produzione in comune."
+     ]
+    }
+   },
+   "whatsapp-gruppi-balsio": {
+    "title": "In Europa i gruppi di WhatsApp si aprono a un'altra app. La prima è Balsio",
+    "sintesi": "Chi attiva le chat di terze parti può creare gruppi con utenti di Balsio, fino a 20 persone, su iPhone e Android. È la nuova tappa dell'interoperabilità chiesta dal DMA.",
+    "descrizione": "Meta ha cominciato ad aprire i gruppi di WhatsApp alle app di messaggi esterne, come prevede il Digital Markets Act europeo. La prima è Balsio, che prima si chiamava BirdyChat: chi in Europa ha attivato le chat di terze parti può creare un gruppo, o entrarci, con persone che usano quell'app, e scambiare testo, foto, video, file e messaggi vocali. L'opzione va accesa da entrambe le parti, funziona su iOS e su Android e, secondo MacRumors, i gruppi misti arrivano al massimo a 20 persone. Le app che si collegano devono usare la stessa cifratura end-to-end di WhatsApp.\n\nLe chat a due fra app diverse esistono da novembre 2025. Nelle prossime settimane chi ha attivato l'opzione vedrà un avviso che spiega come funzionano i gruppi e come scegliere chi può aggiungerlo. Meta dice che altri servizi seguiranno presto.",
+    "approfondimento": {
+     "titolo": "Un messaggio su tre di Balsio va verso WhatsApp",
+     "punto": "L'interoperabilità imposta dall'Europa è nata come un obbligo per Meta. I primi numeri, forniti da Balsio, dicono che qualcuno la usa davvero; e fra i lettori torna la domanda su Messaggi di Apple.",
+     "sotto": [
+      "Balsio si presenta come un'app di chat per il lavoro di squadra, sviluppata in Europa e con i dati degli utenti ospitati in Europa. Prima del lancio pubblico, a maggio 2026, aveva raccolto più di 50.000 iscrizioni alla lista d'attesa. Secondo l'azienda, negli ultimi sei mesi circa un messaggio su tre inviato dai suoi utenti è andato a contatti su WhatsApp: è un dato di parte, ma suggerisce che il collegamento serva a qualcosa oltre a rispettare il regolamento.",
+      "Il percorso è stato lento. Quando Meta ha aperto le prime chat a due, nel novembre 2025, aveva indicato BirdyChat e Haiket come primi servizi e aveva detto che i gruppi sarebbero arrivati solo quando i partner fossero stati pronti. Le funzioni di Balsio per i gruppi di lavoro e per gli agenti di intelligenza artificiale restano separate dal collegamento con WhatsApp.",
+      "Nei commenti di MacRumors un lettore si chiede se un giorno l'app Messaggi di Apple potrà parlare con i gruppi di WhatsApp, e un altro gli risponde che ad Apple conviene che si usi iMessage. L'obbligo che ha portato a questa apertura riguarda WhatsApp; se e quando qualcosa di simile toccherà Messaggi, per ora non è noto."
+     ]
+    }
+   },
+   "iphone-duo-app-mancanti": {
+    "title": "iPhone Duo, 400.000 app adattate. Ma Teams, LinkedIn e Gmail non ci sono ancora",
+    "sintesi": "Disney+ si è adattata allo schermo interno sei settimane dopo l'uscita del telefono. Restano fuori Amazon, Gmail, Teams e Uber; da aprile 2027 Apple chiederà le schermate per Duo.",
+    "descrizione": "Ieri Greg Joswiak ha detto che le app adattate a iPhone Duo hanno superato le 400.000. Oggi il conto si guarda dall'altro lato, cioè quali mancano. Disney+ si è aggiunta con la versione 5.23.0, sei settimane dopo l'uscita del telefono, mentre Netflix, Prime Video e Paramount+ erano pronte dal 23 ottobre. MacRumors elenca le grandi assenti: Amazon, Gmail, Google Calendar, LinkedIn, Microsoft Teams, Uber, Peacock, YouTube Music. Microsoft ha adattato Word, Excel, PowerPoint e Outlook, ma non Teams.\n\nPer Apple un'app è adattata quando è compilata con l'SDK di iOS 27.1 o successivo; le altre lasciano spazio vuoto sullo schermo interno. Secondo heise online, sul sito IsItDuoReady, dove i possessori votano le app che vorrebbero, nessuna richiesta arriva a 50 voti. Da aprile 2027 ogni app inviata ad App Store Connect dovrà includere le schermate per iPhone Duo."
+   },
+   "homepod-mini-2-prova-bgr": {
+    "title": "HomePod mini 2 alla prova di BGR: buono, ma Siri AI non è ancora arrivata",
+    "sintesi": "Per BGR a 149 dollari conviene a chi non ha un HomePod, non a chi ha il primo modello: gli altoparlanti sono quelli del 2020 e la funzione di punta non ha una data.",
+    "descrizione": "BGR ha provato l'HomePod mini 2, uscito il 13 ottobre a 149 dollari contro i 99 del modello del 2020. Il nuovo ha il chip S10 di Apple Watch Series 10, Wi-Fi 6E, Bluetooth 6 e l'effetto luminoso Sound Glow, ma gli altoparlanti sono gli stessi del primo: chi cerca un suono migliore resterà deluso. Siri AI, la funzione che dovrebbe distinguerlo, non ha ancora una data. La conclusione di BGR è che oggi conviene più a chi un HomePod non ce l'ha che a chi vuole sostituire il vecchio.\n\nMacworld aggiunge che Sound Glow non è un'esclusiva: con le versioni candidate di iOS 27.2 e del software di HomePod funziona anche sul modello originale. Il mini 2 può fare da sistema surround con l'Apple TV 4K di quarta generazione e da uscita audio predefinita per un Mac con Wi-Fi 6E."
+   },
+   "bbc-iplayer-4k-apple-tv": {
+    "title": "BBC iPlayer arriva in 4K su Apple TV, ma solo dalla seconda generazione",
+    "sintesi": "L'app britannica aggiunge l'Ultra HD su molti programmi e sposta il menu a sinistra. I vecchi controlli parentali smettono di funzionare: va impostato un nuovo PIN.",
+    "descrizione": "La BBC ha aggiornato iPlayer per Apple TV: molti programmi on demand si possono ora vedere in 4K. Serve un Apple TV 4K di seconda generazione, del 2021, o successivo; il primo Apple TV 4K del 2017 e l'Apple TV HD restano esclusi, probabilmente perché tvOS 27 ha abbandonato il modello di prima generazione. Il menu passa dall'alto al lato sinistro dello schermo, e le dirette si possono riprendere dall'inizio.\n\nDue cambiamenti richiedono attenzione. I controlli parentali ora si gestiscono dentro l'app e quelli impostati prima non funzionano più: la BBC consiglia di creare un nuovo PIN. E non si può più cercare con la tastiera dell'iPhone né con i comandi vocali rivolti a iPlayer; restano la tastiera a schermo e la voce dal telecomando. iPlayer funziona solo nel Regno Unito."
+   },
+   "apple-tv-critics-choice": {
+    "title": "Apple TV raccoglie 15 candidature ai Critics Choice Awards",
+    "sintesi": "Margo's Got Money Troubles, Shrinking e Widow's Bay valgono dieci delle quindici candidature. La cerimonia è domenica 3 gennaio a Santa Monica.",
+    "descrizione": "Apple TV ha ricevuto 15 candidature alla 32ª edizione dei Critics Choice Awards; dieci arrivano da tre serie, Margo's Got Money Troubles, Shrinking e Widow's Bay. Fra quelle individuali c'è Michelle Pfeiffer come attrice non protagonista in una commedia. Il giorno prima l'American Film Institute aveva messo Widow's Bay e Margo's Got Money Troubles fra i dieci migliori programmi televisivi del 2026.\n\nWidow's Bay è già la commedia d'esordio più premiata nella storia degli Emmy, con 14 statuette, un record che apparteneva a The Studio. La settimana scorsa Apple TV aveva vinto l'International Emmy per la miglior serie drammatica con Carême. La cerimonia dei Critics Choice è domenica 3 gennaio a Santa Monica."
+   },
+   "vision-pro-chirurgia-ucraina": {
+    "title": "Con Vision Pro un chirurgo americano assiste un intervento agli occhi in Ucraina",
+    "sintesi": "A Dnipro un oculista ha operato un paziente ferito da un drone, con uno specialista di SightMD collegato dagli Stati Uniti come Spatial Persona: secondo l'équipe è il primo caso.",
+    "descrizione": "A Dnipro, in Ucraina, l'oculista Ilya Kolomiets ha operato un paziente ferito durante un attacco con un drone: una scheggia metallica gli aveva perforato cornea e cristallino fino alla retina. Dagli Stati Uniti lo ha affiancato Eric Rosenberg, specialista della cornea di SightMD, collegato con Apple Vision Pro. Con l'app ScopeXR, Rosenberg vedeva in tre dimensioni e in diretta le immagini del microscopio operatorio e poteva rivederle e annotarle; i due hanno deciso insieme come procedere.\n\nSecondo l'équipe è il primo caso documentato di uno specialista che partecipa a un'operazione da un altro paese come Spatial Persona, la rappresentazione in 3D di chi usa Vision Pro. A luglio la FDA aveva autorizzato la prima app per l'uso di Vision Pro in sala operatoria."
+   },
+   "airpods-pro-4-h3-sensori": {
+    "title": "AirPods Pro 4, nel 2027 un chip H3 e sensori per vedere cosa si ha davanti",
+    "sintesi": "9to5Mac mette insieme le indiscrezioni di Gurman: un chip H3 per audio migliore e meno ritardo, e sensori nelle punte per chiedere a Siri di quello che si sta guardando.",
+    "descrizione": "9to5Mac ha raccolto quello che si sa degli AirPods Pro 4, attesi l'anno prossimo. Secondo Mark Gurman, Apple lavora a un nuovo chip H3, il primo dopo l'H2 in uso dal 2022, con due obiettivi: una qualità audio migliore e meno ritardo. Non è chiaro se il ritardo riguardi i giochi o il collegamento iniziale.\n\nLa novità più visibile sarebbero dei sensori a infrarossi nelle punte, che Apple potrebbe chiamare così invece di fotocamere: permetterebbero di chiedere a Siri AI di quello che si sta guardando senza usare le mani, con Visual Intelligence. Una versione con fotocamera era prevista già per gli AirPods Pro 3 di quest'anno, come mostrava un video trovato da Aaron Perris, ma secondo Gurman il progetto è stato rinviato per ritardi del software."
+   },
+   "grok-bot-apple-health": {
+    "title": "Grok Bot ora può leggere i dati di Salute su iPhone",
+    "sintesi": "Con l'ultimo aggiornamento l'app di xAI si collega a Salute e usa battito, attività e sonno per rispondere alle domande. ChatGPT offre già un collegamento simile.",
+    "descrizione": "Grok Bot, l'app di xAI, si collega ora a Salute su iPhone: i suoi agenti possono rispondere a domande su passi, sonno e allenamenti usando i dati che l'utente decide di condividere. xAI lo spiega così nella descrizione su App Store: «Grok Bot can read the Health data you allow, like heart rate, activity, and sleep, when you ask about it, and sends it to Grok to answer you. It never changes your Health data.» Il collegamento si attiva dal menu per connettere le app e si aggiunge a quelli con Calendario, Casa e Promemoria.\n\nOpenAI offre qualcosa di simile con ChatGPT Health, ampliato a luglio: il collegamento a Salute si configura dall'iPhone, poi i dati si leggono anche dal computer. In settimana Grok Bot aveva già aggiunto connessioni per le piccole imprese."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Poche novità di prodotto e molte questioni che toccano da vicino chi usa un iPhone. A Phoenix si allarga la fabbrica da cui esce una parte crescente dei chip di Apple. Sui telefoni rimasti indietro con gli aggiornamenti, dopo Telegram è WhatsApp a chiedere di installarli, e presto a pretenderlo; in Europa i suoi gruppi si aprono a un'altra app. Sullo sfondo, la memoria che costa di più pesa sui conti di Apple e, secondo un leaker, sull'iPhone 18.",
+  "top3": [
+   "TSMC apre la quinta fase in Arizona: oltre 100 milioni di chip per Apple quest'anno",
+   "WhatsApp obbligherà ad aggiornare gli iPhone con versioni di iOS vulnerabili",
+   "AppleCare+ per Mac rincara, anche in Italia"
+  ],
+  "editoriale": {
+   "titolo": "Chi decide quando un iPhone va aggiornato?",
+   "testo": [
+    "Un iPhone fermo a iOS 16 sembra funzionare come il giorno in cui è stato comprato. Da questa settimana, se ci gira WhatsApp, prima o poi comparirà un avviso, e nelle prossime settimane l'app smetterà di funzionare finché il sistema non verrà aggiornato. Il difetto è in iOS, non in WhatsApp, e Apple ha pubblicato le correzioni il 9 novembre, anche per le versioni più vecchie. A spingere perché arrivino davvero sui telefoni, però, è un'app di messaggi, una settimana dopo Telegram.",
+    "Non è l'unico segnale, oggi, di quanto l'esperienza di un iPhone dipenda da chi lavora sopra il sistema. In Europa i gruppi di WhatsApp si aprono a Balsio per effetto di una legge europea. Grok Bot chiede di leggere i dati di Salute, come ChatGPT fa già. Ogni volta si passa da un permesso che concede l'utente: Apple stabilisce quali permessi esistono, ma a chiederli sono sempre più spesso altri.",
+    "Per chi usa questi telefoni ogni giorno è una notizia buona a metà. Un'app che impone un aggiornamento di sicurezza protegge anche chi non avrebbe mai aperto le Impostazioni; allo stesso tempo, un avviso che arriva da WhatsApp e non da Apple può lasciare il dubbio su chi abbia la responsabilità del telefono. Forse, davanti al prossimo avviso, la domanda utile è semplice: da chi viene, e che cosa chiede di fare."
+   ],
+   "notizie": [
+    "whatsapp-obbliga-aggiornare-ios",
+    "whatsapp-gruppi-balsio",
+    "grok-bot-apple-health"
+   ]
+  },
+  "news": {
+   "tsmc-arizona-quinta-fase": {
+    "title": "TSMC apre il cantiere della quinta fase in Arizona. Apple ne è il primo cliente",
+    "sintesi": "TSMC promette altri 100 miliardi di dollari negli Stati Uniti, 365 in tutto. Dallo stabilimento di Phoenix escono quest'anno oltre 100 milioni di chip per Apple.",
+    "descrizione": "TSMC ha posato giovedì la prima pietra della quinta fase del suo campus di Phoenix, in Arizona. Alla cerimonia c'erano Tim Cook, i vertici di AMD, Broadcom e Qualcomm e il presidente Trump. L'amministratore delegato C.C. Wei ha annunciato un nuovo impegno da 100 miliardi di dollari, che porta l'investimento complessivo dell'azienda negli Stati Uniti a 365 miliardi; secondo Reuters gli impianti in Arizona arriveranno a dodici, fra produzione e assemblaggio dei chip, più un centro di ricerca.\n\nApple è il primo e il più grande cliente dello stabilimento. Quest'anno ne escono oltre 100 milioni di chip per iPhone, iPad e Apple Watch, un dato che l'azienda aveva anticipato a ottobre; nel 2025 erano decine di milioni. Cook ha celebrato la collaborazione con TSMC in un post su X.",
+    "approfondimento": {
+     "titolo": "In Arizona il limite di Apple è la fabbrica, non la domanda",
+     "punto": "Il capo degli acquisti di Apple dice che l'azienda comprerebbe tutto quello che lo stabilimento riesce a produrre. Ma i chip che escono da Phoenix non sono ancora quelli dei modelli di punta, che si fanno a Taiwan.",
+     "sotto": [
+      "David Tom, che guida gli acquisti di Apple, l'ha detto senza giri di parole: Apple vuole comprare quanto più lo stabilimento dell'Arizona riesce a produrre. A frenare i volumi è quindi la capacità di TSMC, non la richiesta di Apple. Per questo il salto da decine di milioni a oltre cento milioni di chip in un anno pesa: il primo impianto è entrato in produzione ad alto volume solo a fine 2024, e il progetto complessivo, su circa 2.000 acri, risale a un annuncio del 2020.",
+      "A Phoenix, però, si producono chip della classe a 4 nanometri, una generazione indietro rispetto a quelli che finiscono nei modelli di punta, ancora fabbricati a Taiwan. Lo stabilimento dell'Arizona copre quindi una parte dei componenti di iPhone, iPad e Apple Watch, non il processore più avanzato dell'anno.",
+      "Per ora non è noto quali prodotti montino i chip americani né in che proporzione. I dodici impianti in programma dicono dove potrebbe arrivare la produzione negli Stati Uniti; quanto in fretta ci arrivi dipenderà dai tempi di costruzione, e il primo impianto ha mostrato quanto possano essere lunghi."
+     ]
+    }
+   },
+   "whatsapp-obbliga-aggiornare-ios": {
+    "title": "WhatsApp chiede di aggiornare gli iPhone vulnerabili. Presto sarà un obbligo",
+    "sintesi": "Chi ha iOS 15, 16, 17 o 18 non aggiornati vede un avviso. Gli account con segni di compromissione vengono già disconnessi; nelle prossime settimane l'obbligo varrà per tutti.",
+    "descrizione": "WhatsApp ha cominciato a mostrare a chi usa versioni vulnerabili di iOS un avviso, «iOS update required», con un pulsante per aggiornare: lo ha segnalato per primo WABetaInfo. Sugli account in cui trova segni di compromissione l'app disconnette già l'utente e lo fa rientrare solo dopo l'aggiornamento. Nelle prossime settimane la richiesta varrà per chiunque usi una versione vulnerabile, anche senza segni di attacco, e per le nuove registrazioni.\n\nIl problema non è nell'app ma in iOS: basta visitare un sito malevolo perché il telefono venga compromesso, e da lì l'attaccante arriva a qualunque app. La cifratura protegge i messaggi in transito, non quello che è già sul dispositivo. Secondo 9to5Mac servono almeno iOS 15.8.7, 16.7.15, 17.5 o 18.7.7. Un portavoce ha detto a The Hacker News che WhatsApp guarda soprattutto a due kit di attacco, Coruna e DarkSword.",
+    "approfondimento": {
+     "titolo": "Quando è un'app a dire che l'iPhone va aggiornato",
+     "punto": "Apple ha pubblicato le correzioni a novembre, anche per i sistemi più vecchi, ma molti iPhone non le hanno installate. Prima Telegram, ora WhatsApp: a ricordarlo, e da qui a poco a imporlo, sono le app di messaggi.",
+     "sotto": [
+      "L'ultimo aggiornamento di sicurezza di Apple è del 9 novembre: iOS 27.2.1, insieme a iOS 26.7.3 e iOS 18.7.12 per chi non può o non vuole passare al sistema più recente. Le versioni nel mirino sono più vecchie ancora, fino a iOS 15, e spesso girano su iPhone di qualche anno fa. Un avviso di sistema si può rimandare a lungo; un'app di messaggi che smette di funzionare finché non si aggiorna è molto più difficile da ignorare.",
+      "Il 27 novembre Pavel Durov, il fondatore di Telegram, aveva scritto su X che gli iPhone venivano violati su larga scala e che bastava aprire un sito per essere colpiti, senza indicare versioni né dettagli tecnici. Telegram aveva poi cominciato ad avvisare nella propria app chi usa un iOS vulnerabile, e anche Kunal Shah, a capo di WhatsApp, aveva pubblicato un avviso simile. WhatsApp ora va oltre l'avviso: sugli account compromessi blocca già l'app, e presto lo farà su tutte le versioni vulnerabili.",
+      "Resta una domanda per chi ha un iPhone che non riceve più i sistemi nuovi: le correzioni oggi esistono per iOS 15, 16, 17 e 18, ma per ora non è noto per quanto tempo Apple continuerà a pubblicarle sulle versioni più vecchie. La pagina di supporto di Apple sugli aggiornamenti di sicurezza elenca, versione per versione, che cosa corregge ciascuno."
+     ]
+    }
+   },
+   "applecare-mac-rincari": {
+    "title": "AppleCare+ per Mac costa di più, anche in Italia. Alcuni piani triennali scendono",
+    "sintesi": "Dal 3 dicembre l'abbonamento sale di 50 centesimi al mese o 5 dollari l'anno su diversi Mac; in Italia la polizza annuale costa 5 euro in più, il secondo ritocco da luglio.",
+    "descrizione": "Apple ha cambiato i prezzi di AppleCare+ per Mac dal 3 dicembre; se n'è accorta per prima MacRumors. Negli Stati Uniti l'abbonamento sale di 50 centesimi al mese o di 5 dollari l'anno su diversi modelli: il MacBook Neo passa a 5,99 dollari al mese, il MacBook Air 13 pollici a 7,99, il MacBook Pro 14 pollici con chip da M1 a M5 a 10,99. In Italia, secondo iSpazio, la polizza annuale costa 5 euro in più sui Mac già in vendita a luglio, compresi MacBook Neo, MacBook Air e MacBook Pro 16 pollici: è il secondo aumento in pochi mesi.\n\nAlcuni piani a durata fissa di tre anni invece scendono: quello del Mac mini passa da 115 a 109 dollari, quello del MacBook Air 13 pollici con M1 o M2 da 195 a 175. Non cambiano i modelli di generazione attuale, come l'iMac e il MacBook Pro 14 pollici con M6, e restano uguali le franchigie per i danni accidentali.",
+    "approfondimento": {
+     "titolo": "Più cari i Mac in vendita da tempo, fermi i nuovi",
+     "punto": "Gli aumenti toccano le coperture dei Mac in vendita da più tempo, mentre i modelli appena usciti restano al prezzo di prima. Chi ha già un abbonamento attivo ha diritto a un preavviso di almeno 60 giorni.",
+     "sotto": [
+      "La mappa dei rincari segue l'età dei prodotti. Salgono le coperture dei MacBook Air con M3, M4 e M5, dei MacBook Pro 14 pollici fino all'M5 e degli iMac e Mac Studio con Apple silicon più vecchi. Restano fermi l'iMac e il MacBook Pro 14 pollici con M6, i MacBook Pro con mini-LED e chip M5 Pro e Max, i modelli PROLED e gli Studio Display. Scendono invece alcuni piani triennali per i Mac più datati, compresi i MacBook Pro con processore Intel.",
+      "Per chi ha già AppleCare+ in abbonamento, le condizioni di Apple prevedono un preavviso scritto di almeno 60 giorni prima che si applichi un nuovo prezzo, o di più dove la legge lo richiede: il rincaro non arriva sulla prossima rata. Cambiano anche le tariffe per l'istruzione e per i dipendenti delle aziende convenzionate, che salgono di 4 dollari l'anno, e quelle per le piccole imprese, che in qualche caso salgono e in altri scendono fino a 50 dollari, come sul Mac Pro.",
+      "In Italia è il secondo ritocco dopo quello di luglio, che aveva già aggiunto 5 euro l'anno alle coperture di Mac e iPad. Questa volta il confronto dei listini riguarda soltanto i Mac: per ora non è noto se anche gli iPad seguiranno."
+     ]
+    }
+   },
+   "iphone-18-ritardo-ternus": {
+    "title": "Un leaker cinese lega il ritardo dell'iPhone 18 ai costi della memoria e alle scelte di Ternus",
+    "sintesi": "Secondo Fixed Focus Digital il modello standard non è ancora in produzione di massa, slittata a gennaio 2027. Fra le cause, il prezzo della memoria e decisioni del nuovo amministratore delegato.",
+    "descrizione": "Il leaker Fixed Focus Digital ha scritto su Weibo che il prezzo della memoria e alcune decisioni di John Ternus, amministratore delegato dal 1° settembre, hanno colpito l'iPhone 18 standard più del previsto. Il modello non sarebbe ancora entrato in produzione di massa, che lo stesso leaker il 27 novembre dava già slittata da fine ottobre a gennaio 2027. Quali siano le decisioni, non lo dice.\n\nSulla memoria c'è almeno un dato verificabile. Il 2 novembre, nella presentazione dei conti, il direttore finanziario Kevan Parekh ha detto che i costi più alti della memoria hanno tolto circa un punto di margine lordo nel trimestre fra giugno e settembre, e ha previsto un margine fra il 45 e il 46% per il trimestre di dicembre. Il leaker sostiene anche che nessuno ha ancora visto gli stampi di produzione, ma iThinkDifferent ricorda che modelli fittizi dell'iPhone 18 circolavano già il 20 novembre, quasi identici all'iPhone 17.",
+    "approfondimento": {
+     "titolo": "Il prezzo della memoria è già entrato nei conti di Apple",
+     "punto": "Che le scelte di Ternus abbiano rallentato l'iPhone 18 è un'ipotesi del leaker. Che la memoria pesi sui margini l'ha detto invece Apple stessa: è la parte della storia che si può verificare.",
+     "sotto": [
+      "Nella presentazione dei conti del 2 novembre Kevan Parekh ha indicato la memoria come la causa principale del margine previsto per il trimestre di dicembre. I prezzi al pubblico si sono già mossi: a settembre l'iPhone 17 e il 17e sono saliti di 100 dollari, e lo stesso è successo all'iPhone 18 Pro e al Pro Max, lanciati a 1.199 e 1.299 dollari. È facile aspettarsi che un modello standard, venduto a un prezzo più basso, abbia meno spazio per assorbire il rincaro di un componente.",
+      "Sulle «decisioni di Ternus» il leaker non dà dettagli. Il contesto più vicino è quello raccontato da Mark Gurman a settembre: il nuovo amministratore delegato vorrebbe lanci distribuiti durante tutto l'anno e meno livelli di gestione. L'iPhone 18 standard è atteso nella primavera del 2027 insieme all'iPhone Air 2, separato dai Pro, secondo la nuova divisione dei lanci in due momenti dell'anno.",
+      "Sulle caratteristiche le stime non coincidono: chip A20 a 2 nanometri, 9 GB di RAM secondo Kuo e 12 secondo Jeff Pu, il modem C2 e lo schermo a 120Hz. Lo stesso leaker parlava di tagli ai costi già ad aprile, e il 1° dicembre ha scritto che il modello sarebbe costruito in modo più simile all'iPhone 18e, con alcuni passaggi di produzione in comune."
+     ]
+    }
+   },
+   "whatsapp-gruppi-balsio": {
+    "title": "In Europa i gruppi di WhatsApp si aprono a un'altra app. La prima è Balsio",
+    "sintesi": "Chi attiva le chat di terze parti può creare gruppi con utenti di Balsio, fino a 20 persone, su iPhone e Android. È la nuova tappa dell'interoperabilità chiesta dal DMA.",
+    "descrizione": "Meta ha cominciato ad aprire i gruppi di WhatsApp alle app di messaggi esterne, come prevede il Digital Markets Act europeo. La prima è Balsio, che prima si chiamava BirdyChat: chi in Europa ha attivato le chat di terze parti può creare un gruppo, o entrarci, con persone che usano quell'app, e scambiare testo, foto, video, file e messaggi vocali. L'opzione va accesa da entrambe le parti, funziona su iOS e su Android e, secondo MacRumors, i gruppi misti arrivano al massimo a 20 persone. Le app che si collegano devono usare la stessa cifratura end-to-end di WhatsApp.\n\nLe chat a due fra app diverse esistono da novembre 2025. Nelle prossime settimane chi ha attivato l'opzione vedrà un avviso che spiega come funzionano i gruppi e come scegliere chi può aggiungerlo. Meta dice che altri servizi seguiranno presto.",
+    "approfondimento": {
+     "titolo": "Un messaggio su tre di Balsio va verso WhatsApp",
+     "punto": "Per Meta l'interoperabilità è un obbligo imposto dall'Europa. I primi numeri, forniti da Balsio, dicono che qualcuno la usa davvero, e fra i lettori torna la domanda su Messaggi di Apple.",
+     "sotto": [
+      "Balsio si presenta come un'app di chat per il lavoro di squadra, sviluppata in Europa e con i dati degli utenti ospitati in Europa. Prima del lancio pubblico, a maggio 2026, aveva raccolto più di 50.000 iscrizioni alla lista d'attesa. Secondo l'azienda, negli ultimi sei mesi circa un messaggio su tre inviato dai suoi utenti è andato a contatti su WhatsApp: è un dato di parte, ma suggerisce che il collegamento serva a qualcosa oltre a rispettare il regolamento.",
+      "Il percorso è stato lento. Quando Meta ha aperto le prime chat a due, nel novembre 2025, aveva indicato BirdyChat e Haiket come primi servizi e aveva detto che i gruppi sarebbero arrivati solo quando i partner fossero stati pronti. Le funzioni di Balsio per i gruppi di lavoro e per gli agenti di intelligenza artificiale restano separate dal collegamento con WhatsApp.",
+      "Nei commenti di MacRumors un lettore si chiede se un giorno l'app Messaggi di Apple potrà parlare con i gruppi di WhatsApp, e un altro gli risponde che ad Apple conviene che si usi iMessage. L'obbligo che ha portato a questa apertura riguarda WhatsApp; se e quando qualcosa di simile toccherà Messaggi, per ora non è noto."
+     ]
+    }
+   },
+   "iphone-duo-app-mancanti": {
+    "title": "iPhone Duo, 400.000 app adattate. Ma Teams, LinkedIn e Gmail non ci sono ancora",
+    "sintesi": "Disney+ si è adattata allo schermo interno sei settimane dopo l'uscita del telefono. Restano fuori Amazon, Gmail, Teams e Uber; da aprile 2027 Apple chiederà le schermate per Duo.",
+    "descrizione": "Ieri Greg Joswiak ha detto che le app adattate a iPhone Duo hanno superato le 400.000. Oggi si guarda a quelle che mancano. Disney+ si è aggiunta con la versione 5.23.0, sei settimane dopo l'uscita del telefono, mentre Netflix, Prime Video e Paramount+ erano pronte dal 23 ottobre. MacRumors elenca le grandi assenti: Amazon, Gmail, Google Calendar, LinkedIn, Microsoft Teams, Uber, Peacock, YouTube Music. Microsoft ha adattato Word, Excel, PowerPoint e Outlook, ma non Teams.\n\nPer Apple un'app è adattata quando è compilata con l'SDK di iOS 27.1 o successivo; le altre lasciano spazio vuoto sullo schermo interno. Secondo heise online, sul sito IsItDuoReady, dove i possessori votano le app che vorrebbero, nessuna richiesta arriva a 50 voti. Da aprile 2027 ogni app inviata ad App Store Connect dovrà includere le schermate per iPhone Duo."
+   },
+   "homepod-mini-2-prova-bgr": {
+    "title": "Per BGR l'HomePod mini 2 conviene a chi non ha ancora un HomePod",
+    "sintesi": "Per BGR a 149 dollari conviene a chi non ha un HomePod, non a chi ha il primo modello: gli altoparlanti sono quelli del 2020 e la funzione di punta non ha una data.",
+    "descrizione": "BGR ha provato l'HomePod mini 2, uscito il 13 ottobre a 149 dollari contro i 99 del modello del 2020. Il nuovo ha il chip S10 di Apple Watch Series 10, Wi-Fi 6E, Bluetooth 6 e l'effetto luminoso Sound Glow, ma gli altoparlanti sono gli stessi del primo: chi cerca un suono migliore resterà deluso. Siri AI, la funzione che dovrebbe distinguerlo, non ha ancora una data. La conclusione di BGR è che oggi conviene più a chi un HomePod non ce l'ha che a chi vuole sostituire il vecchio.\n\nMacworld aggiunge che Sound Glow non è un'esclusiva: con le versioni candidate di iOS 27.2 e del software di HomePod funziona anche sul modello originale. Il mini 2 può fare da sistema surround con l'Apple TV 4K di quarta generazione e da uscita audio predefinita per un Mac con Wi-Fi 6E."
+   },
+   "bbc-iplayer-4k-apple-tv": {
+    "title": "BBC iPlayer passa al 4K su Apple TV. Serve il modello del 2021 o successivo",
+    "sintesi": "L'app britannica aggiunge l'Ultra HD su molti programmi e sposta il menu a sinistra. I vecchi controlli parentali smettono di funzionare: va impostato un nuovo PIN.",
+    "descrizione": "La BBC ha aggiornato iPlayer per Apple TV: molti programmi on demand si possono ora vedere in 4K. Serve un Apple TV 4K di seconda generazione, del 2021, o successivo; il primo Apple TV 4K del 2017 e l'Apple TV HD restano esclusi, probabilmente perché tvOS 27 ha abbandonato il modello di prima generazione. Il menu passa dall'alto al lato sinistro dello schermo, e le dirette si possono riprendere dall'inizio.\n\nDue cambiamenti richiedono attenzione. I controlli parentali ora si gestiscono dentro l'app e quelli impostati prima non funzionano più: la BBC consiglia di creare un nuovo PIN. E non si può più cercare con la tastiera dell'iPhone né con i comandi vocali rivolti a iPlayer; restano la tastiera a schermo e la voce dal telecomando. iPlayer funziona solo nel Regno Unito."
+   },
+   "apple-tv-critics-choice": {
+    "title": "Apple TV raccoglie 15 candidature ai Critics Choice Awards",
+    "sintesi": "Margo's Got Money Troubles, Shrinking e Widow's Bay valgono dieci delle quindici candidature. La cerimonia è domenica 3 gennaio a Santa Monica.",
+    "descrizione": "Apple TV ha ricevuto 15 candidature alla 32ª edizione dei Critics Choice Awards; dieci arrivano da tre serie, Margo's Got Money Troubles, Shrinking e Widow's Bay. Fra quelle individuali c'è Michelle Pfeiffer come attrice non protagonista in una commedia. Il giorno prima l'American Film Institute aveva messo Widow's Bay e Margo's Got Money Troubles fra i dieci migliori programmi televisivi del 2026.\n\nWidow's Bay è già la commedia d'esordio più premiata nella storia degli Emmy, con 14 statuette, un record che apparteneva a The Studio. La settimana scorsa Apple TV aveva vinto l'International Emmy per la miglior serie drammatica con Carême. La cerimonia dei Critics Choice è domenica 3 gennaio a Santa Monica."
+   },
+   "vision-pro-chirurgia-ucraina": {
+    "title": "Con Vision Pro un chirurgo dagli Stati Uniti affianca un'operazione agli occhi in Ucraina",
+    "sintesi": "A Dnipro un oculista ha operato un paziente ferito da un drone, con uno specialista di SightMD collegato dagli Stati Uniti come Spatial Persona: secondo l'équipe è il primo caso.",
+    "descrizione": "A Dnipro, in Ucraina, l'oculista Ilya Kolomiets ha operato un paziente ferito durante un attacco con un drone: una scheggia metallica gli aveva perforato cornea e cristallino fino alla retina. Dagli Stati Uniti lo ha affiancato Eric Rosenberg, specialista della cornea di SightMD, collegato con Apple Vision Pro. Con l'app ScopeXR, Rosenberg vedeva in tre dimensioni e in diretta le immagini del microscopio operatorio e poteva rivederle e annotarle; i due hanno deciso insieme come procedere.\n\nSecondo l'équipe è il primo caso documentato di uno specialista che partecipa a un'operazione da un altro paese come Spatial Persona, la rappresentazione in 3D di chi usa Vision Pro. A luglio la FDA aveva autorizzato la prima app per l'uso di Vision Pro in sala operatoria."
+   },
+   "airpods-pro-4-h3-sensori": {
+    "title": "AirPods Pro 4 attesi nel 2027 con chip H3 e sensori per vedere cosa si ha davanti",
+    "sintesi": "9to5Mac mette insieme le indiscrezioni di Gurman: un chip H3 per audio migliore e meno ritardo, e sensori nelle punte per chiedere a Siri di quello che si sta guardando.",
+    "descrizione": "9to5Mac ha raccolto quello che si sa degli AirPods Pro 4, attesi l'anno prossimo. Secondo Mark Gurman, Apple lavora a un nuovo chip H3, il primo dopo l'H2 in uso dal 2022, con due obiettivi: una qualità audio migliore e meno ritardo. Non è chiaro se il ritardo riguardi i giochi o il collegamento iniziale.\n\nLa novità più visibile sarebbero dei sensori a infrarossi nelle punte (Apple potrebbe chiamarli così, e non fotocamere), che permetterebbero di chiedere a Siri AI di quello che si sta guardando senza usare le mani, con Visual Intelligence. Una versione con fotocamera era prevista già per gli AirPods Pro 3 di quest'anno, come mostrava un video trovato da Aaron Perris, ma secondo Gurman il progetto è stato rinviato per ritardi del software."
+   },
+   "grok-bot-apple-health": {
+    "title": "Grok Bot ora può leggere i dati di Salute su iPhone",
+    "sintesi": "Con l'ultimo aggiornamento l'app di xAI si collega a Salute e usa battito, attività e sonno per rispondere alle domande. ChatGPT offre già un collegamento simile.",
+    "descrizione": "Grok Bot, l'app di xAI, si collega ora a Salute su iPhone: i suoi agenti possono rispondere a domande su passi, sonno e allenamenti usando i dati che l'utente decide di condividere. xAI lo spiega così nella descrizione su App Store: «Grok Bot can read the Health data you allow, like heart rate, activity, and sleep, when you ask about it, and sends it to Grok to answer you. It never changes your Health data.» Il collegamento si attiva dal menu per connettere le app e si aggiunge a quelli con Calendario, Casa e Promemoria.\n\nOpenAI offre qualcosa di simile con ChatGPT Health, ampliato a luglio: il collegamento a Salute si configura dall'iPhone, poi i dati si leggono anche dal computer. In settimana Grok Bot aveva già aggiunto connessioni per le piccole imprese."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 12,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
