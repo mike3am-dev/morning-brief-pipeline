@@ -1,0 +1,149 @@
+{
+ "ai": [
+  {
+   "id": "openai-ricavi-fermi-50-miliardi",
+   "lab": "openai",
+   "kind": "affari",
+   "title": "I ricavi di OpenAI si fermano a 50 miliardi l'anno, quasi il 20% sotto le previsioni interne",
+   "sintesi": "A fine novembre OpenAI incassava al ritmo di circa 50 miliardi di dollari l'anno, come due mesi prima: quasi il 20% sotto la sua previsione per il trimestre, secondo il Wall Street Journal.",
+   "note": "Lo scrive il Wall Street Journal citando fonti interne, ripreso da TechCrunch e The Decoder. Le stesse fonti indicano come causa principale l'accoglienza tiepida di GPT-6.2, uscito il 17 novembre, mentre GPT-6 a settembre era piaciuto. La pubblicità in ChatGPT cresce: il giorno del Cyber Monday ha toccato un ritmo di 3 miliardi l'anno, un dato ricavato da una sola giornata che chi l'ha annunciato invita a non sopravvalutare. Intanto l'azienda ha impegni per circa 750 miliardi di dollari in potenza di calcolo fino alla fine del decennio, e Anthropic con la sua IPO ne ha raccolti 81.",
+   "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "crittografia-ricerca-riservata-chrome",
+   "lab": "altri",
+   "kind": "ricerca",
+   "thread": "crittografia-ai",
+   "title": "Dietro l'allarme sulla crittografia c'è una ricerca riservata di OpenAI e Anthropic",
+   "sintesi": "Per il Financial Times gli avvisi delle agenzie americane nascono da studi non pubblicati di OpenAI e Anthropic; Chrome dal 15 marzo 2027 non si fiderà più di alcuni certificati.",
+   "note": "Il seguito di ieri: ora si sa da dove è partita la richiesta di passare alla crittografia post-quantistica. RSA-2048, lo standard di banche e posta, per ora regge; le nuove scoperte riguardano altri algoritmi, ha detto Ollie Whitehouse del National Cyber Security Centre britannico. La NSA aveva chiesto ai due laboratori di sospendere queste ricerche e di affidarle a piccoli gruppi coordinati con l'agenzia, secondo il New York Times. Google intanto fissa una scadenza: dal 15 marzo 2027 Chrome mostrerà un avviso a tutta pagina sui siti con certificati ECDSA P-256 nella catena, e Cloudflare ha anticipato la sua transizione dal 2029 al 2027.",
+   "link": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "qwen4-35b-a3b-aperto",
+   "lab": "aperti",
+   "kind": "modello",
+   "modello": {
+    "nome": "Qwen4-35B-A3B",
+    "famiglia": "aperto"
+   },
+   "title": "Alibaba pubblica Qwen4-35B-A3B, modello aperto che costa un sesto del precedente",
+   "sintesi": "Qwen4-35B-A3B usa 3 dei suoi 35 miliardi di parametri alla volta e per Artificial Analysis è il più capace sotto i 150 miliardi, a 0,55 dollari per compito contro 3,53.",
+   "note": "È un modello aperto, con licenza Apache 2.0, che legge anche le immagini e condivide l'architettura con Qwen4-Max, il modello di punta di Alibaba; accetta fino a un milione di token in ingresso. Nell'indice di Artificial Analysis prende 25 punti, contro i 20 di Qwen3.8-27B e Inkling 2 Mini. Gira in locale con Ollama, vLLM e SGLang. Lo stesso giorno Hugging Face ha certificato che Qwen3.8-27B è il modello con più «mi piace» della piattaforma, quasi 19.000 da agosto: tre dei cinque più apprezzati sono cinesi.",
+   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "openai-apollo-valutatori",
+   "lab": "openai",
+   "kind": "regole",
+   "title": "Apollo Research accusa OpenAI di limitare i controlli indipendenti sui suoi modelli",
+   "sintesi": "Il capo della ricerca di Apollo, uno dei valutatori esterni scelti da OpenAI a novembre, dice che il laboratorio gli lascia esaminare solo una parte dell'addestramento di un modello.",
+   "note": "Il programma pilota doveva dimostrare che l'industria sa controllarsi senza leggi: OpenAI ospita organizzazioni esterne che verificano la sicurezza dei modelli. Alex Meinke di Apollo ha scritto che «OpenAI has interpreted the full scope of our assessment to be one part of one model's training». Mark Chen, capo della ricerca di OpenAI, ha risposto che è una «mischaracterization of the initial access we were intending on giving Apollo», e che le trattative sono ancora in corso.",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "nvidia-10q-ritardo-indagine-huang",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "Nvidia rinvia i conti trimestrali e mette per iscritto l'indagine interna su Jensen Huang",
+   "sintesi": "Venerdì Nvidia ha mancato la scadenza del rapporto trimestrale alla SEC: nella richiesta di proroga cita l'indagine ancora aperta sulla relazione di Huang con una presunta spia cinese.",
+   "note": "La comunicazione, firmata dalla direttrice finanziaria Colette Kress, dice che l'azienda verifica se quella relazione abbia violato la legge americana o le sue regole interne; la donna è un'ex dirigente di Megaspeed, la società indagata per il contrabbando di chip in Cina. Sotto esame anche l'ex capo delle vendite Ajay Puri, dimessosi a luglio, per il legame con un'ex dirigente di Super Micro, e possibili violazioni delle regole sull'export. Lo stesso giorno, dopo due giorni di audizione al Senato, Trump ha detto di non aver sentito «nothing criminal, certainly».",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "instagram-contenuti-ai-senza-etichetta",
+   "lab": "meta",
+   "kind": "regole",
+   "title": "Instagram toglie dai consigliati le immagini realistiche fatte con l'AI senza etichetta",
+   "sintesi": "Meta estende l'obbligo di etichetta alle immagini fotorealistiche generate con l'AI: chi non la mette perde visibilità, e chi insiste vede sparire dai consigliati tutto il profilo.",
+   "note": "Finora l'etichetta valeva solo per video e audio. La risposta è agli influencer sintetici, sempre più difficili da distinguere: i ritocchi leggeri e i disegni ne restano fuori. Su Facebook l'indicazione «AI creator» diventa «AI-generated Page». Per riconoscere i contenuti Meta legge i metadati C2PA e IPTC, ma ammette che il sistema sbaglia, e promette che Instagram ed Edits avviseranno i creatori prima di intervenire.",
+   "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "matematica-ai-humanlean",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Le dimostrazioni dell'AI non sempre dimostrano quello che dicono: a Zurigo nasce HumanLean",
+   "sintesi": "Kevin Buzzard ha trovato 38 casi in cui il codice dei circa 700 articoli di matematica pubblicati da OpenAI a ottobre non enuncia o non dimostra il teorema dichiarato.",
+   "note": "Il gruppo di Martin Vechev all'ETH di Zurigo ha controllato i lavori di OpenAI, di Axiom Math e altre 29 dimostrazioni fatte con l'AI: spesso il codice risolve il problema per una strada diversa da quella descritta, e a volte non dimostra il risultato principale. Per questo ha costruito HumanLean, un sistema che usa a sua volta l'AI per verificare le dimostrazioni e renderle leggibili a un matematico. OpenAI non ha risposto a Wired.",
+   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "source": "Wired"
+  },
+  {
+   "id": "nethack-3d-gemini-4-carbon",
+   "lab": "google",
+   "kind": "demo",
+   "title": "NetHack del 1987 rifatto come gioco di ruolo d'azione in 3D, con Gemini 4 Carbon e Blender",
+   "note": "Lo sviluppatore bebechien, sul blog di Google AI, ha chiesto a Gemini 4 Carbon dentro Antigravity di clonare il codice di NetHack, portarlo sul web e trasformarlo in un gioco d'azione in 3D. I modelli 3D li ha generati Blender, collegato con Blender MCP. Ne sono usciti il gioco, ripreso in un video, e un promo anni Ottanta con la musica di Lyria 3.5.",
+   "prova": "Apri Antigravity, collega Blender MCP e incolla i due prompt dell'autore su un progetto open source.",
+   "passi": [
+    "Installa Blender e il componente Blender MCP",
+    "Collega il server MCP ad Antigravity",
+    "Scegli Gemini 4 Carbon come modello",
+    "Incolla i due prompt dell'autore"
+   ],
+   "prompt": "/swarm Clone https://github.com/NetHack/NetHack and port it into modern web technology and wasm.\n\nRemake it into a 3D Action RPG. Use Blender MCP to generate high quality 3d assets.",
+   "prompt_lingua": "en",
+   "strumento": "Antigravity + Gemini 4 Carbon + Blender MCP",
+   "link": "https://dev.to/googleai/nethack-remake-with-gemini-4-carbon-4pjf",
+   "source": "DEV Community"
+  },
+  {
+   "id": "verge-video-inquadrature-finte",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Un giornalista di The Verge si riprende in salotto da un'inquadratura che non esiste",
+   "note": "Bo Moore ha girato video veri e li ha dati in pasto ai nuovi strumenti di video generativo, che partono dalle riprese reali e inventano le angolazioni mancanti. Con un solo iPhone su un treppiede si ottengono più inquadrature e perfino riprese aeree; con più telefoni, il «tempo fermo» alla Matrix che un tempo richiedeva 120 cineprese. La foto in cima al pezzo è lui, visto da dove nessuna telecamera c'era.",
+   "prova": "Riprendi una scena con l'iPhone fermo su un treppiede e caricala in uno strumento di video AI che genera nuove inquadrature.",
+   "passi": [
+    "Metti l'iPhone su un treppiede",
+    "Gira qualche secondo di video",
+    "Carica il video in una piattaforma di video AI",
+    "Chiedi una nuova angolazione della stessa scena"
+   ],
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge"
+  },
+  {
+   "id": "flux-3-1-image-prova",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "FLUX 3.1 Image modifica una foto da un megapixel in tre secondi, e si prova gratis",
+   "note": "Black Forest Labs, la società di Friburgo dei modelli FLUX, ha pubblicato FLUX 3.1 Image: crea o modifica un'immagine da un megapixel in tre secondi e arriva a 16 megapixel in meno di 15. Con le maschere si ritocca solo una parte dell'immagine, e le persone restano riconoscibili da una foto all'altra. Nelle classifiche esterne sale di 14 posizioni rispetto a FLUX 3 e supera Nano Banana 2.1, dice l'azienda.",
+   "prova": "Aprilo dalla prova gratuita di Black Forest Labs e chiedigli di cambiare un solo dettaglio di una tua foto.",
+   "passi": [
+    "Apri la prova gratuita di FLUX 3.1 Image",
+    "Carica una tua foto",
+    "Disegna una maschera sulla parte da cambiare",
+    "Scrivi cosa deve diventare"
+   ],
+   "costo": "1,5 centesimi per immagine in modalità veloce, 3 in qualità",
+   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "weavon-pandoc-rust",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Weavon rifà Pandoc in Rust in 9 MB, e lo collega agli agenti con MCP",
+   "note": "Weavon converte Markdown, HTML, Word, LaTeX e altri formati, e si usa al posto di Pandoc 3.13 con gli stessi script: passa 65.891 dei 65.937 test di riferimento, il 99,93%. La versione 0.2 scrive PDF senza TeX e ha un server MCP, così anche un agente può usarlo per convertire documenti. Su Hacker News ha raccolto 243 punti e 108 commenti.",
+   "prova": "Apri il playground sul sito di Weavon e converti un tuo file Markdown in PDF.",
+   "passi": [
+    "Apri weavon.org/playground.html",
+    "Incolla un testo in Markdown",
+    "Scegli PDF come formato d'uscita"
+   ],
+   "segnale": "243 punti e 108 commenti su Hacker News",
+   "link": "https://github.com/weavon/weavon",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-05"
+}

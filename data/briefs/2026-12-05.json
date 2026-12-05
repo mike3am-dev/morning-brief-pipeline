@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-05",
+  "title": "The Morning Brief – 5 dicembre 2026",
+  "generated_at": "2026-12-05T04:40:00+00:00",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": [
+    "AI Explained: ultimo video 368.5h fa, oltre la tolleranza di 12 giorni per i canali video.",
+    "The Verge: ultimo articolo del feed Apple 53.5h fa.",
+    "Anthropic cookbook, Guardian Environment, Guardian Science: parse-error, feed non leggibile. Everyeye: html-not-feed.",
+    "Feed troncati entro la finestra di 26 ore, completati con pagine aggiuntive dove possibile: BGR, Tom's Hardware IT, GameSpot, HDblog, IGN, Insider Gaming, Polygon, TechRadar, VGC."
+  ],
+  "radar": [
+    {
+      "id": "aws-azure-gatekeeper-ue",
+      "topic": "regolamentazione-tech",
+      "title": "Bruxelles pronta a dichiarare AWS e Azure «gatekeeper»",
+      "note": "La Commissione Europea valuterebbe di assegnare ad Amazon Web Services e Microsoft Azure lo status di gatekeeper del Digital Markets Act: insieme controllano il 55% del mercato cloud europeo (AWS al 30%, Azure al 25%), e la designazione li sottoporrebbe a regole di concorrenza più stringenti. La decisione, al termine di un'indagine aperta nel novembre 2025, è attesa nelle prossime settimane; Bruxelles non commenta, AWS e Microsoft rimandano a dichiarazioni precedenti.",
+      "link": "https://www.techradar.com/pro/amazon-and-microsoft-might-soon-be-forced-to-significantly-change-the-way-they-do-business-in-europe",
+      "source": "TechRadar"
+    },
+    {
+      "id": "whatsapp-interoperabilita-gruppi",
+      "topic": "piattaforme-social",
+      "title": "WhatsApp apre le chat di gruppo alle app terze in Europa",
+      "note": "Per rispettare il Digital Markets Act, Meta ha attivato in Europa l'interoperabilità delle chat di gruppo di WhatsApp con app di messaggistica esterne: la prima a collegarsi è Balsio (ex BirdyChat). Le app devono cifrare end-to-end e completare l'onboarding di Meta; agli utenti europei arriverà nelle prossime settimane un avviso per attivare la funzione, facoltativa.",
+      "link": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+      "source": "Engadget"
+    },
+    {
+      "id": "galaxy-s27-privacy-display-2",
+      "topic": "hardware-indipendente",
+      "title": "Samsung corregge (forse) lo schermo anti-sguardi del Galaxy S27",
+      "note": "Il leaker Lanzuk, ripreso da 9to5Google, sostiene che il Galaxy S27 Ultra avrà una versione 2.0 del Privacy Display — lo schermo che si oscura visto di lato — dopo le critiche sulla qualità dell'immagine della S26 Ultra; l'S27 Pro avrebbe la tecnologia più vecchia, gli altri modelli uno schermo normale. Nessun'altra fonte ha confermato.",
+      "link": "https://gizmodo.com/samsung-galaxy-s27-ultra-privacy-display-2000849150",
+      "source": "Gizmodo (via 9to5Google)"
+    },
+    {
+      "id": "doordash-violazione-dati-ia",
+      "topic": "sicurezza-infrastrutture",
+      "title": "DoorDash conferma una violazione dati dopo un attacco «potenziato dall'IA»",
+      "note": "Un'intrusione di novembre ha sottratto nome, email, telefono e indirizzi di consegna di una parte di clienti e dei Dasher, e per un piccolo gruppo di corrieri anche il numero di consegne effettuate e i bonus referral; niente dati bancari o password. DoorDash parla di attacco «AI-powered» ma non spiega come, e non ci sono prove di un gruppo rivendicante o di un riscatto chiesto.",
+      "link": "https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit",
+      "source": "TechRadar"
+    }
+  ],
+  "social": [
+    {
+      "id": "social-weavon-pandoc-rust",
+      "origine": "nuovo",
+      "title": "Su Hacker News discussione su Weavon, il clone di Pandoc in Rust che corre su Apple Silicon",
+      "note": "243 punti e 108 commenti su Hacker News per Weavon, un sostituto di Pandoc da 9,3 MB scritto in Rust: l'autore lo descrive come un binario senza dipendenze per macOS ARM64, 15-50 volte più veloce dell'originale sui benchmark citati nel post.",
+      "link": "https://news.ycombinator.com/item?id=50762625",
+      "source": "Hacker News"
+    }
+  ],
+  "banco": [
+    {
+      "id": "pixel11-iphone18-fotocamera",
+      "kind": "confronto",
+      "topic": "fotocamere",
+      "title": "Pixel 11 Pro XL contro iPhone 18 Pro Max: quale fotocamera vince?",
+      "orig": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
+      "note": "Il confronto di Android Authority non dà un vincitore assoluto: cambia da scatto a scatto. L'iPhone vince di notte (il Pixel ha una dominante gialla e dettagli sfocati) e nell'ultrawide; il Pixel vince nello zoom, grazie a un sensore più grande e all'upscaling IA oltre il 30x, e nell'HDR. Nei selfie vince l'iPhone, nei ritratti sono alla pari con difetti diversi.",
+      "perche": "Dipende da cosa fotografa più spesso. Con l'iPhone 18 Pro Max va meglio di notte e con il grandangolo; se scatta molto in zoom, il Pixel 11 Pro XL tiene più dettaglio a distanza.",
+      "link": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "fasce-senza-schermo-q3-apple-watch",
+      "kind": "curiosità",
+      "topic": "wearable",
+      "title": "Le fasce senza schermo crescono, Apple Watch perde terreno",
+      "orig": "Omdia: wearable market rebounded in Q3, screen-less bands became the next big thing",
+      "note": "Nel terzo trimestre il mercato wearable è tornato a crescere (+2,9% su base annua, 56,2 milioni di unità, dati Omdia): a trainarlo sono le fasce senza schermo come Fitbit Air, la più venduta del trimestre con 1,1 milioni di pezzi, ora un quinto delle fasce base pur costando il doppio della media (128 $ contro 64 $). Apple ha tenuto i prezzi di Watch Series 12 e Watch Ultra 4 ma non ha rinnovato il Watch SE: le sue spedizioni sono calate del 10% e Huawei l'ha superata, diventando il primo produttore di wearable del trimestre.",
+      "perche": "Sì, le fasce senza schermo stanno crescendo molto, soprattutto per chi vuole solo monitorare salute e sonno senza uno smartwatch vero. Non sono più economiche: costano in media il doppio delle altre fasce base. L'Apple Watch resta un prodotto diverso, pensato per fare altro oltre al fitness.",
+      "link": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
+      "source": "GSMArena (dati Omdia)"
+    },
+    {
+      "id": "galaxy-s27-prezzi-fuga",
+      "kind": "curiosità",
+      "topic": "prezzi",
+      "title": "Una fuga di notizie, non confermata, sui prezzi del Galaxy S27",
+      "orig": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory",
+      "note": "Secondo il sito greco Techmaniacs, poco verificato e non confermato da Samsung, il Galaxy S27 partirebbe da 1.149 €, l'S27 Plus da 1.399 €, il Pro intorno a 1.550 € e l'Ultra a 1.650 €: il Pro costerebbe sempre circa 100 € in meno dell'Ultra. Altri dettagli della stessa fuga — lancio a febbraio invece che a gennaio, teleobiettivo 3x da 50MP invece di 10-12MP — contraddicono le indiscrezioni precedenti.",
+      "perche": "Sono numeri non confermati da Samsung, da prendere con cautela: se saranno veri, il Galaxy S27 Pro costerà quasi come l'Ultra, un centinaio di euro in meno.",
+      "link": "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923/",
+      "source": "Android Authority"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-chatgpt-dots-plus",
+      "when": "2026-12-03",
+      "ref": {
+        "date": "2026-12-03",
+        "id": "chatgpt-dots-plus-iphone-duo"
+      },
+      "title": "I Dots di ChatGPT arrivano a tutti gli abbonati Plus, anche in Europa",
+      "note": "OpenAI aveva esteso i Dots, gli assistenti che lavorano da soli, al piano Plus da 20 dollari al mese, apertura che valeva anche per l'Italia e il resto d'Europa; l'app ridisegnata era arrivata anche su iPhone Duo.",
+      "signal": "55 testate",
+      "link": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
+      "source": "MacRumors"
+    },
+    {
+      "id": "persa-apple-music-replay",
+      "when": "2026-12-01",
+      "ref": {
+        "date": "2026-12-01",
+        "id": "replay-2026-music-podcasts"
+      },
+      "title": "Apple Music Replay mostra tutto lo storico degli ascolti. Podcasts ha il suo primo riepilogo",
+      "note": "Il riepilogo di fine anno di Apple Music si sfogliava come le storie e aggiungeva Replay All Time, lo storico completo dal primo ascolto; Apple Podcasts aveva avuto per la prima volta un suo Replay.",
+      "signal": "31 testate",
+      "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "source": "Apple Newsroom"
+    }
+  ]
+}
