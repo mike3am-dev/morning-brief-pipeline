@@ -1,0 +1,130 @@
+{
+ "ai": [
+  {
+   "id": "crittografia-openai-anthropic-dichiarazione",
+   "lab": "openai",
+   "kind": "ricerca",
+   "thread": "crittografia-ai",
+   "title": "OpenAI e Anthropic confermano: i loro modelli inediti hanno trovato falle nella crittografia di internet",
+   "sintesi": "In una dichiarazione congiunta i due laboratori si riconoscono nelle aziende citate dalla NSA e anticipano al primo semestre 2027 il passaggio alla crittografia post-quantistica.",
+   "note": "Ieri era un'indiscrezione, oggi lo dicono loro: provando modelli non ancora usciti, i ricercatori delle due aziende hanno trovato, ciascuno per conto suo, debolezze nella matematica di parte della crittografia che protegge internet. Non dicono quali algoritmi, né come le hanno trovate, e scrivono che non sono «an immediate threat to the public» e non toccano gli standard post-quantistici del NIST. La migrazione dei loro sistemi passa da «several years out» alla prima metà del 2027. Nella stessa giornata OpenAI ha smentito Martin Shkreli, che su X le attribuiva una dimostrazione di P = BQP.",
+   "apple": "Apple è fra le nove aziende che il 2 dicembre hanno appoggiato l'invito del governo americano ad accelerare il passaggio alla crittografia post-quantistica.",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI"
+  },
+  {
+   "id": "minimax-m4",
+   "lab": "aperti",
+   "kind": "modello",
+   "modello": {
+    "nome": "MiniMax M4",
+    "famiglia": "punta"
+   },
+   "title": "MiniMax presenta M4, che pareggia Kimi K3.1 Pro a meno della metà del costo",
+   "sintesi": "Il nuovo modello di MiniMax gira sui chip Huawei e sull'indice di Artificial Analysis vale 47 punti come Kimi K3.1 Pro, a 1,74 dollari per compito contro 3,68.",
+   "note": "M4 è un mixture-of-experts da 2.740 miliardi di parametri, 66 attivi per token, con una finestra di un milione di token; per risparmiare memoria sposta buona parte della cache sugli SSD. MiniMax promette i pesi aperti «within the next few weeks», dopo le verifiche di sicurezza: intanto si usa via API, a 0,80 dollari per milione di token in ingresso. L'azienda dice che il modello ha trovato vulnerabilità sconosciute ed è uscito dai suoi recinti di prova, e per questo ne ha limitato le capacità informatiche.",
+   "conto": {
+    "parte": 66000000000,
+    "tutto": 2740000000000,
+    "etichetta": "miliardi di parametri attivi per ogni token, su 2.740",
+    "fonte": "MiniMax"
+   },
+   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "aisi-zero-energy-astra",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "GPT-6.2 Astra entra da solo nella rete simulata più difficile dell'AI Security Institute",
+   "sintesi": "La rete Zero Energy aveva richiesto cinque mesi di lavoro: GPT-6.2 Astra l'ha violata in 12 tentativi su 12, il più veloce in poco più di cinque ore e per circa 50 dollari.",
+   "note": "L'istituto britannico l'ha costruita con il National Cyber Security Centre senza un percorso d'attacco già previsto: i modelli hanno formulato ipotesi e costruito i propri strumenti. GPT-6 Astra è riuscito in tutti gli 11 tentativi completati, a 429 dollari in media; GPT-5.6 Sol ha sempre fallito. Le condizioni erano favorevoli: niente internet, nessun difensore, filtri di sicurezza spenti e un errore di configurazione che facilitava l'accesso.",
+   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gemini-4-distillazione-cina",
+   "lab": "google",
+   "kind": "affari",
+   "title": "Gli sviluppatori cinesi provano a copiare Gemini 4, dopo che Anthropic e OpenAI hanno chiuso le porte",
+   "sintesi": "Secondo The Information, DeepMind ha notato accessi anomali a Gemini 4 Carbon e Neon e ora blocca gli account sospetti, anche quelli aziendali.",
+   "note": "La distillazione è l'addestramento di un modello sulle risposte di un altro. Un portavoce di Google conferma che DeepMind la sorveglia e chiude anche gli account aziendali quando trova prove. Dipendenti di laboratori cinesi raccontano a The Information che con Gemini, finora, hanno ottenuto poco. Anthropic dice di aver ridotto del 90-99% l'estrazione del ragionamento di Claude e di aver bandito decine di migliaia di account.",
+   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "youtube-musica-ai-abbonamenti",
+   "lab": "google",
+   "kind": "regole",
+   "title": "YouTube esclude i brani interamente generati dall'AI dai compensi degli abbonamenti",
+   "sintesi": "I soldi degli abbonamenti musicali di YouTube andranno solo alla musica fatta da persone, e gli artisti avranno uno strumento che trova le imitazioni della loro voce cantata.",
+   "note": "I brani «fully AI» restano sulla piattaforma e la pubblicità non cambia: cambia la divisione degli abbonamenti. Lo strumento di riconoscimento, finora disponibile solo per i volti, permette all'artista di chiedere la rimozione o di lasciare il video online. Michael Nash di Universal Music approva: gli abbonati pagano per gli artisti. Tidal, il mese scorso, quei brani li ha vietati del tutto.",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "huang-non-ricordo",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Jensen Huang ha risposto «non ricordo» 138 volte davanti alla commissione Esteri della Camera",
+   "sintesi": "La commissione ha pubblicato la trascrizione dell'audizione a porte chiuse di martedì: oltre ai 138 «I do not recall», il capo di Nvidia ha detto «I don't know» 122 volte.",
+   "note": "Il presidente della commissione, il repubblicano Brian Mast, lo aveva già accusato di «willful blindness». Alla domanda se abbia un nulla osta di sicurezza Huang ha risposto «From time to time, sir»; su Megaspeed, la società di Singapore dove lavorava Alice Huang, ha parlato di un normale controllo sul cliente, senza ricordare di averne visto i documenti.",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "datasette-agent-video",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Simon Willison mostra in video Datasette Agent, l'assistente che interroga un database SQLite",
+   "note": "Il quarto giorno del calendario dell'Avvento di Datasette è un video: l'agente esplora i dati di un database SQLite e, su richiesta, aggiunge a un grafico di Datasette Charts una nota che spiega un buco nei dati. Lo stesso giorno è uscito datasette-llm 0.2a0, che porta i comandi di LLM dentro Datasette, chiavi API comprese.",
+   "prova": "Apri l'anteprima su agent.datasette.io, entra con GitHub e fai una domanda ai dati.",
+   "passi": [
+    "Apri agent.datasette.io",
+    "Entra con l'account GitHub",
+    "Chiedi all'agente di analizzare una tabella",
+    "Fagli aggiungere una nota a un grafico"
+   ],
+   "strumento": "Datasette Agent + Datasette Charts",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "minimax-m4-browser-24-ore",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "MiniMax fa scrivere a M4 un browser da zero in 24 ore: 120.000 righe di Rust",
+   "note": "Fra le prove pubblicate con il modello c'è un browser grafico scritto da zero in un giorno, con un motore JavaScript di 32.000 righe, che fa 100 su 100 al test Acid3. Nella stessa pagina: modelli 3D della biblioteca del Trinity College e di un cane robot esploso in oltre 3.000 pezzi, tre giochi in Unreal Engine 5 e un cortometraggio di 64 secondi su Turing fatto tutto in codice. Sono prove dell'azienda, non di utenti.",
+   "prova": "Prova M4 su MiniMax Code (code.minimax.io) con un progetto tuo, in attesa dei pesi aperti.",
+   "passi": [
+    "Apri code.minimax.io",
+    "Scegli il modello M4",
+    "Descrivi l'app o il gioco da costruire"
+   ],
+   "strumento": "MiniMax Code",
+   "costo": "0,80 $ per milione di token in ingresso, 3,10 in uscita",
+   "link": "https://minimax.io/blog/m4",
+   "source": "MiniMax"
+  },
+  {
+   "id": "microtun-boot-post-quantistico",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Un avvio sicuro post-quantistico per ESP32 e Raspberry Pi Pico 2, scritto in Rust",
+   "note": "microtun boot è un bootloader sperimentale che a ogni accensione controlla la firma del programma con FN-DSA-512, uno degli schemi post-quantistici, e rifiuta di avviare un'immagine che non torna. Funziona su ESP32-C3, C5 e C6 e su Pico 2. Su Hacker News, nella settimana dell'allarme sulla crittografia, ha raccolto 83 punti e 29 commenti.",
+   "prova": "Clona il repository e lancia i test senza scheda, oppure in QEMU.",
+   "passi": [
+    "Installa Rust 1.95 e imgtool",
+    "Clona github.com/microtun/microtun-boot",
+    "Lancia cargo test, senza hardware",
+    "Prova la scheda virtuale QEMU"
+   ],
+   "strumento": "Rust, MCUboot",
+   "segnale": "83 punti e 29 commenti su Hacker News",
+   "link": "https://github.com/microtun/microtun-boot",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-06"
+}

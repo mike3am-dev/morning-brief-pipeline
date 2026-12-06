@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "title": "The Morning Brief – 6 dicembre 2026",
+  "generated_at": "2026-12-06T04:43:14+00:00",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 488,
+    "notizie_selezionate": 14
+  },
+  "feed_notes": [
+    "AI Explained: ultimo video 392.5h fa, oltre la tolleranza di 12 giorni per i canali video.",
+    "The Verge: ultimo articolo del feed Apple 77.5h fa.",
+    "Anthropic cookbook, Guardian Environment, Guardian Science: parse-error, feed non leggibile. Everyeye: html-not-feed.",
+    "Feed troncati entro la finestra di 26 ore, completati con pagine aggiuntive dove possibile: BGR, Tom's Hardware IT, Engadget, Polygon."
+  ],
+  "radar": [
+    {
+      "id": "data-center-grid-europa-6anni",
+      "topic": "energia",
+      "title": "In Europa un data center aspetta in media 6,1 anni per collegarsi alla rete elettrica",
+      "note": "Secondo una ricerca del fornitore di impianti AVK, il tempo medio per collegare alla rete un grande data center europeo (100MW+) ha superato i sei anni, e scenderebbe solo a 5,6 entro il 2031 senza interventi: appena l'1% dei progetti si collega in meno di un anno. La domanda di AI e cloud intanto fa salire la capacità media richiesta del 42% nei prossimi cinque anni, e il Regno Unito rischia di mancare il suo obiettivo di 6 GW al 2030 (oggi è a 2 GW).",
+      "link": "https://www.techradar.com/pro/european-data-center-builders-could-be-waiting-six-years-to-get-connected-to-the-power",
+      "source": "TechRadar"
+    },
+    {
+      "id": "nanonode-cheese-grater-mac-pro",
+      "topic": "hardware-indipendente",
+      "title": "Una startup rimette in vendita l'estetica «a grattugia» del Mac Pro, con dentro GPU Nvidia riciclate",
+      "note": "BIM Computing vende il NanoNode, una «stazione personale di inferenza AI» che nell'aspetto ricorda il Mac Pro a cassa traforata: dentro, GPU Nvidia V100 da data center rigenerate. Il modello base costa 799 sterline (Xeon a 14 core, 32 GB di RAM ECC, SSD da 1 TB), il più caro 4.099 (scontato da 4.999 sterline); consegna in 6-12 settimane, ordini aperti per ora solo nel Regno Unito.",
+      "link": "https://www.techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis",
+      "source": "TechRadar"
+    }
+  ],
+  "social": [],
+  "banco": [
+    {
+      "id": "vivo-x500-zeiss-safari",
+      "kind": "recensione",
+      "topic": "fotocamere",
+      "title": "Il vivo X500 Pro Max batte una fotocamera da 5.000 dollari in un safari",
+      "orig": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera",
+      "note": "Il giornalista di Android Authority Dhruv Bhutani si aspettava che la sua Sony A7III con teleobiettivo facesse il lavoro vero durante un viaggio in Kenya, e invece gli scatti migliori sono arrivati dal telefono: il vivo X500 Pro Max pesa 229 grammi e, con il teleobiettivo ZEISS da 200mm agganciato, arriva a 382 grammi, meno di un quinto del peso del set Sony. Il sensore telephoto ZEISS da 200MP, zoom 85mm, ha retto il confronto con la fotocamera vera.",
+      "perche": "Sì, in certi casi un telefono può davvero sostituire una fotocamera professionale: il vivo X500 Pro Max pesa un quinto di una Sony con teleobiettivo e, in un safari in Kenya, ha regalato al suo recensore gli scatti migliori del viaggio.",
+      "link": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741698/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "browser-p256-crittografia-safari-silenzio",
+      "kind": "confronto",
+      "topic": "sicurezza",
+      "title": "Edge segue Chrome contro i certificati a rischio, Safari resta in silenzio",
+      "note": "Dopo l'allarme del governo statunitense sulle falle scoperte da OpenAI e Anthropic in parte della crittografia in uso, Microsoft ha allineato Edge a Chrome: entrambi, dal 15 marzo 2027, non si fideranno più dei certificati firmati con la chiave P-256, usata secondo Google da autorità legate a circa un quarto dei siti validi oggi. Firefox non ha fissato una data; Apple non ha detto nulla su Safari.",
+      "perche": "Google e Microsoft hanno già fissato una scadenza, il 15 marzo 2027: da quel giorno Chrome ed Edge non si fideranno più di una parte dei certificati di sicurezza coinvolti nell'allarme crittografico lanciato da OpenAI e Anthropic. Firefox prende tempo, e finora Apple non ha detto nulla su Safari.",
+      "link": "https://www.dday.it/redazione/59767/edge-si-allinea-a-chrome-contro-le-chiavi-crittografiche-a-rischio-mentre-firefox-prende-tempo-e-safari-resta-in-silenzio",
+      "source": "DDay.it"
+    },
+    {
+      "id": "huawei-pura100-periscopio-doppio",
+      "kind": "curiosità",
+      "topic": "fotocamere",
+      "title": "Un rumor dalla Cina: il prossimo Huawei Pura avrà due teleobiettivi a periscopio",
+      "orig": "Huawei's wide Pura flagship said to feature dual periscope cameras",
+      "note": "Il tipster cinese Digital Chat Station sostiene che il Pura 100 Pro Max, atteso nella prima metà del 2027, avrà un sistema a quattro fotocamere con due teleobiettivi a periscopio, uno dei quali da 50MP con zoom ottico fino a 10x: più del Mate 80 Pro Max, fermo a 4x e 6,2x. Nessuna conferma da Huawei.",
+      "perche": "È un rumor non confermato, ma punta in alto: un teleobiettivo a periscopio da 50MP con zoom ottico fino a 10x, più del doppio di quello che Huawei offre oggi sul Mate 80 Pro Max.",
+      "link": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "fold8-case-aulumu-calore",
+      "kind": "recensione",
+      "topic": "pieghevoli",
+      "title": "La cover che tiene più freddo il Galaxy Z Fold8",
+      "orig": "This is (literally) the coolest Galaxy Z Fold 8 case I've tested",
+      "note": "Nei pieghevoli il calore è un problema noto, e una cover lo peggiora isolando il telefono dall'aria: Android Authority ha provato la AULUMU in fibra aramidica, con un cuscinetto di silicone conduttivo, misurandola 2-3 gradi più fredda delle altre durante il gioco e la ricarica wireless sul Galaxy Z Fold8, mosso dal Snapdragon 8 Elite Gen 5 in uno spessore sotto i 5mm.",
+      "perche": "Sì, una cover può far scaldare di più un pieghevole, perché isola il telefono dall'aria: la soluzione che Android Authority ha trovato migliore usa un cuscinetto di silicone conduttivo e tiene il Galaxy Z Fold8 2-3 gradi più fresco delle altre durante il gioco o la ricarica wireless.",
+      "link": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
+      "source": "Android Authority"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-sistemi-27-3-beta-3",
+      "when": "2026-12-01",
+      "ref": {
+        "date": "2026-12-01",
+        "id": "sistemi-27-3-beta-3"
+      },
+      "title": "Terza beta dei sistemi 27.3. Siri AI arriva sull'HomePod mini 2, cambia l'autenticazione a due fattori",
+      "note": "La beta 3 di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.3 aveva portato Siri AI sull'HomePod mini 2 e una procedura guidata in tre passaggi per l'autenticazione a due fattori. Nei giorni dopo altre testate hanno continuato a seguire il rilascio; il passaggio alla versione finale, attesa a metà dicembre, non è ancora arrivato.",
+      "signal": "23 testate, 3 seguiti nei giorni dopo",
+      "link": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-optis-corte-suprema-uk",
+      "when": "2026-12-03",
+      "ref": {
+        "date": "2026-12-03",
+        "id": "optis-corte-suprema-uk"
+      },
+      "title": "La Corte Suprema britannica annulla il risarcimento da 502 milioni di dollari che Apple doveva a Optis",
+      "note": "La Corte Suprema del Regno Unito aveva trovato tre errori nella sentenza d'appello che fissava a 502 milioni di dollari la licenza che Apple deve a Optis per brevetti di rete mobile, rimandando il calcolo a un altro giudice: non è un'assoluzione, Apple pagherà comunque una licenza, ma la cifra è tutta da rifare.",
+      "signal": "23 testate",
+      "link": "https://www.macrumors.com/2026/12/02/apple-502-million-payout-optis-patent-dispute/",
+      "source": "MacRumors"
+    }
+  ]
+}
