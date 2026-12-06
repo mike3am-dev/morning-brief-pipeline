@@ -1,0 +1,223 @@
+{
+ "giorno": "2026-12-06",
+ "prima": {
+  "intro": "Una giornata con poche novità Apple e nessun annuncio. Le notizie stanno nei dettagli: un avviso più chiaro sul Mac, un fornitore che esce da un mercato, un gesto che cambia sull'iPhone, una polizza che costa di più. Dietro le prime due c'è la stessa spinta, l'intelligenza artificiale, che chiede dati ai computer e capacità alle fabbriche di memoria.",
+  "top3": [
+   "Con macOS 27.3 il Mac dice quante email vedrà un'app prima di darle l'accesso",
+   "Micron lascia le memorie per smartphone. Le scorte sono quasi finite",
+   "AppleCare+ per Mac in Italia costa fino al 40% in più rispetto a marzo"
+  ],
+  "editoriale": {
+   "titolo": "Cosa chiede l'intelligenza artificiale a chi non la usa",
+   "testo": [
+    "Quanto dell'intelligenza artificiale arriva a chi non la usa? Due notizie di oggi rispondono da punti diversi. Con macOS 27.3 il Mac comincia a dire quanti dati un'app potrà vedere prima di concederle l'accesso: 250.000 email, nell'esempio, dal 2014. Apple aveva annunciato la stretta in ottobre, per gli strumenti autonomi che chiedevano più accesso del necessario. Negli stessi giorni Micron conferma di aver lasciato la memoria per smartphone per gli SSD dei data center, dove spinge la domanda dell'intelligenza artificiale.",
+    "Il nuovo avviso vale per qualsiasi app chieda la posta o i messaggi, e per chi non usa agenti sarà soltanto un permesso più chiaro. La memoria è un'altra faccenda: non dipende da cosa si fa con il telefono, ma da dove va la capacità delle fabbriche, e in questi mesi va verso i server. A ottobre Micron prevedeva una carenza fino al 2028; ieri un leaker legava il rinvio della produzione di iPhone 18 al prezzo dei componenti. Il nesso fra le due cose è un'ipotesi, ma la direzione è la stessa.",
+    "Per chi usa un iPhone o un Mac l'intelligenza artificiale resta una funzione da accendere o no. Le sue conseguenze arrivano comunque: nelle finestre di sistema e, se i costi continueranno a salire, forse anche nei listini. È presto per dire quanto peseranno."
+   ],
+   "notizie": [
+    "macos-27-3-cartelle-private",
+    "micron-esce-nand-mobile"
+   ]
+  },
+  "news": {
+   "macos-27-3-cartelle-private": {
+    "title": "Con macOS 27.3 il Mac dice quante email e quanti messaggi vedrà un'app prima di darle l'accesso",
+    "sintesi": "Nella terza beta di macOS 27.3 la richiesta di accesso dice quanti dati un'app potrà leggere, per esempio 250.000 email dal 2014, e si può aprire una sola cartella protetta.",
+    "descrizione": "Nella terza beta di macOS 27.3, distribuita agli sviluppatori il 30 novembre, la richiesta di accesso a una cartella protetta come quella di Mail o di Messaggi dice quanti dati personali l'app potrà vedere. In una delle schermate pubblicate su X da pdfu l'avviso parla di «250,000 emails dating back to October 2014, plus future emails»; per Messaggi compaiono un conteggio e una data simili. In tutti e due i casi il Mac ricorda che l'app potrà «read, change, delete, or export anything in the folder».\n\nLa stessa beta introduce le cartelle private: si può dare a un'app una sola cartella protetta senza concederle l'accesso completo al disco. I permessi già concessi restano validi. È un altro passo della stretta che Apple aveva annunciato in ottobre e che a novembre aveva già tolto una scorciatoia alle app: secondo Arin Waichulis di 9to5Mac, a spingerla sono stati gli agenti di intelligenza artificiale come Muse di Meta.",
+    "approfondimento": {
+     "titolo": "Un numero al posto di un'avvertenza: il permesso che si legge davvero",
+     "punto": "Per anni la finestra dei permessi sul Mac ha detto che cosa un'app chiedeva, non quanto. Con un conteggio e una data la stessa richiesta pesa in un altro modo, proprio mentre a chiedere sono sempre più spesso gli agenti di intelligenza artificiale.",
+     "sotto": [
+      "Finora l'accesso completo al disco era un interruttore unico: chi lo concedeva apriva a un'app tutte le cartelle protette insieme, dalla posta ai messaggi. In ottobre Apple aveva annunciato di volerlo stringere, perché gli strumenti di intelligenza artificiale autonomi chiedevano più accesso del necessario. A novembre macOS 27.3 aveva già tolto la scorciatoia con cui un'app finiva da sola fra quelle autorizzate; la terza beta cambia ora la richiesta stessa.",
+      "Le cartelle private cambiano l'ampiezza del permesso: un'app che deve leggere la posta può avere la posta e nient'altro. Il conteggio cambia invece il modo in cui la richiesta si legge. Duecentocinquantamila email dall'ottobre 2014 danno la misura di quello che si sta per cedere, e sono una cifra che si capisce senza sapere che cosa sia una cartella protetta. Nel podcast Security Bite, Waichulis parla anche di un nuovo indicatore blu permanente nella barra dei menu, legato agli stessi cambiamenti.",
+      "Restano alcune domande. I permessi già concessi restano validi: il nuovo avviso riguarda le richieste che arriveranno da qui in avanti, e chi vuole rivedere quelle vecchie lo fa, come sempre, da Privacy e sicurezza nelle Impostazioni di Sistema. Per ora non è noto se il conteggio comparirà anche per altre cartelle protette oltre a Mail e Messaggi, né la data dell'uscita per tutti: per iOS 27.3 la versione definitiva è attesa a metà dicembre."
+     ]
+    }
+   },
+   "micron-esce-nand-mobile": {
+    "title": "Micron lascia le memorie per smartphone. Le scorte sono quasi finite",
+    "sintesi": "Micron, fornitore di Apple, ha confermato di aver lasciato la memoria NAND per smartphone per gli SSD dei data center: le scorte rimaste sono quasi esaurite.",
+    "descrizione": "Micron, uno dei fornitori di memoria di Apple, non produce più la NAND destinata agli smartphone, la memoria in cui il telefono conserva app, foto e dati. Lo ha detto il 1° dicembre l'amministratore delegato Sanjay Mehrotra alla UBS Global Technology and AI Conference: l'azienda è «pretty much out of mobile NAND», dopo un lapsus in cui aveva parlato di DRAM. Ad agosto 2025 Micron aveva fermato lo sviluppo dei prodotti futuri, compreso il progetto UFS 5, e da allora vendeva le scorte esistenti; questa settimana ha confermato che sono quasi finite. Il motivo è la domanda di SSD per i data center dell'intelligenza artificiale.\n\nLa notizia cade nei mesi in cui la memoria pesa sui listini. A ottobre la stessa Micron prevedeva una carenza di DRAM e NAND fino al 2028, e ieri un leaker cinese legava il rinvio della produzione di iPhone 18 anche al costo dei componenti.",
+    "approfondimento": {
+     "titolo": "Chi resta a fare memoria per i telefoni quando i data center comprano tutto",
+     "punto": "L'uscita di Micron non lascia l'iPhone senza memoria. Riduce però il numero di chi la produce per i telefoni, in un periodo in cui i data center dell'intelligenza artificiale assorbono sempre più capacità.",
+     "sotto": [
+      "Micron non ha deciso tutto in una volta. Nell'agosto 2025 aveva annunciato di voler dare meno peso alla NAND per smartphone e aveva fermato lo sviluppo dei prodotti futuri, compreso il progetto UFS 5, lo standard delle memorie veloci per telefoni. Da allora ha continuato a consegnare quello che aveva in magazzino. Le parole di Mehrotra di questa settimana chiudono il percorso: le scorte sono quasi finite e la capacità va agli SSD per i data center.",
+      "Sul mercato restano gli altri produttori. Samsung ha presentato a giugno la prima memoria UFS 5.0 del settore, puntando proprio sull'intelligenza artificiale eseguita sul dispositivo. Per ora non è noto quanta della memoria degli iPhone venisse da Micron, né se Apple dovrà cambiare fornitore per modelli già in produzione: i resoconti usciti finora non lo dicono.",
+      "La notizia arriva in mezzo ai rincari. Tom's Hardware ha raccontato di chip per iPhone 18 Pro, per un miliardo di dollari, fermi in attesa del confezionamento per la carenza di DRAM. Secondo il leaker Fixed Focus Digital, la produzione di iPhone 18 e 18e sarebbe slittata a gennaio anche per il prezzo della memoria, con il lancio sempre atteso in primavera. Il legame fra l'uscita di Micron e questi ritardi è una lettura, non un dato: nessuno dei racconti cita l'altro."
+     ]
+    }
+   },
+   "ios27-gesto-siri-notifiche": {
+    "title": "Su iPhone il gesto dall'alto ora apre Siri. Le notifiche stanno nell'angolo a sinistra",
+    "sintesi": "Con iOS 27 lo scorrimento dal centro in alto richiama Siri AI dove è attiva; il Centro Notifiche si apre scorrendo dall'angolo in alto a sinistra.",
+    "descrizione": "Chi non riesce più ad aprire le notifiche scorrendo dall'alto non ha un iPhone guasto. Con iOS 27 il gesto dal centro della parte alta dello schermo, che apriva il Centro Notifiche dai tempi di iOS 5, richiama la nuova Siri AI, sui modelli compatibili e nei paesi in cui è disponibile, se è stata attivata. Il Centro Notifiche si apre ora scorrendo dall'angolo in alto a sinistra; dall'angolo destro resta il Centro di Controllo.\n\nApple non ha spiegato perché abbia dato quel posto a Siri, che in iOS 27 si unisce alla ricerca Spotlight e si può già richiamare tenendo premuto il tasto laterale o con la voce. BGR ricorda il precedente del 2017: con iOS 11 e iPhone X il Centro di Controllo passò dal basso all'angolo in alto a destra.",
+    "approfondimento": {
+     "titolo": "Il gesto più vecchio dell'iPhone cambia padrone",
+     "punto": "Lo scorrimento dall'alto aveva lo stesso significato da quindici anni. Darlo a Siri vuol dire mettere l'assistente dove il pollice va per abitudine, e molti se ne accorgono solo quando le notifiche non si aprono più.",
+     "sotto": [
+      "Il Centro Notifiche è arrivato con iOS 5 e da allora si apriva tirando giù la parte alta dello schermo. Con iPhone X, nel 2017, Apple aveva già diviso quel bordo: lo schermo senza tasto Home aveva bisogno di un posto per il Centro di Controllo, che fino ad allora saliva dal basso, e lo trovò nell'angolo in alto a destra.",
+      "Con iOS 27 il bordo si divide in tre: a sinistra le notifiche, al centro Siri, a destra i controlli. Il cambiamento vale dove Siri AI c'è ed è stata attivata; sugli iPhone che non la supportano, o dove non è ancora disponibile, il gesto dovrebbe continuare ad aprire le notifiche. Per questo due persone con la stessa versione di iOS possono trovarsi davanti a comportamenti diversi.",
+      "Apple non ha spiegato la scelta. Si può leggere insieme all'unione fra Siri e Spotlight: in iOS 27 l'assistente diventa anche il punto da cui si cerca, e il gesto dall'alto è il più rapido da raggiungere. Per ora non è noto se ci sarà un modo per tornare al gesto di prima."
+     ]
+    }
+   },
+   "applecare-mac-nove-mesi": {
+    "title": "AppleCare+ per Mac in Italia costa fino al 40% in più rispetto a marzo",
+    "sintesi": "Sommando il ritocco di luglio a quello del 3 dicembre, assicurare un Mac in Italia costa fino a 120 euro in più rispetto a marzo: il 40% in nove mesi.",
+    "descrizione": "Ieri il conto era quello dell'ultimo ritocco, 5 euro in più sulle polizze annuali. Macitynet ha rifatto i calcoli sui listini italiani da marzo a oggi: le due revisioni, a luglio e il 3 dicembre, portano i rincari fino a 120 euro per Mac, il 40% in nove mesi. Tre anni di copertura per un Mac mini costavano 119 euro e ora 149; per un MacBook Air 13 pollici M5 si passa da 219 a 269 euro, per il 15 pollici da 249 a 299.\n\nIl ritocco di dicembre pesa di più, in proporzione, sui Mac meno cari: per il MacBook Neo la polizza annuale passa da 59,99 a 64,99 euro. Fra le coperture triennali pagate in anticipo, quella del MacBook Pro 14 pollici sale da 315 a 359 euro e quella del 16 pollici da 445 a 509, e per molti Mac sparisce il risparmio di chi paga tre anni subito. Negli Stati Uniti alcune polizze sono scese; in Italia nessuna variazione di dicembre va a favore di chi compra.",
+    "approfondimento": {
+     "titolo": "Pagare tre anni subito non fa più risparmiare",
+     "punto": "Il risparmio di chi paga in anticipo era la ragione per scegliere la polizza triennale. Su molti Mac quel vantaggio non c'è più, e fra le due formule resta da scegliere per altri motivi.",
+     "sotto": [
+      "AppleCare+ per Mac si compra in due modi: un abbonamento annuale oppure una copertura di tre anni pagata tutta all'inizio. Fino a oggi la seconda costava meno di tre annualità. Con il ritocco del 3 dicembre, scrive Macitynet, per molti Mac questo vantaggio è stato azzerato.",
+      "L'aumento di dicembre è uguale per tutti, 5 euro l'anno, e per questo in proporzione pesa di più sui modelli economici, dal MacBook Neo al Mac mini. Sulle coperture triennali di Mac mini e MacBook Air la somma dei due ritocchi da marzo supera il 20%. Il ritocco di dicembre risparmia invece iMac M6, i MacBook Pro 14 pollici M6, M5 Pro e M5 Max, i MacBook Pro con schermo PROLED XDR, Mac Pro e i monitor Apple.",
+      "Negli Stati Uniti Apple ha compensato alcuni rincari riducendo il prezzo di alcune polizze a durata prestabilita, e in Canada l'aumento di luglio è arrivato con cifre diverse. In Italia, secondo il confronto di Macitynet, nessuna delle variazioni di dicembre va nell'altra direzione."
+     ]
+    }
+   },
+   "homeview-widget-limiti": {
+    "title": "HomeView mostra solo quattro widget. E senza iPhone li perde",
+    "sintesi": "Dopo settimane d'uso 9to5Mac promuove HomeView come schermo per la casa, ma il quadrante dei widget ne mostra solo quattro e li perde se l'iPhone non è raggiungibile.",
+    "descrizione": "9to5Mac ha usato HomeView per alcune settimane e ne parla bene come schermo da tenere in casa: cornice per le foto, altoparlante, qualche chiamata FaceTime. Meno come centro di controllo della domotica. Il limite principale sta nel quadrante dei widget modulari, che ne mostra quattro alla volta, tutti equivalenti alla taglia piccola di iPhone, anche se più grandi; i widget medi, che la griglia potrebbe ospitare, non ci sono. Il quadrante Home di Apple arriva a nove widget piccoli, ma solo dell'app Casa.\n\nC'è poi la dipendenza dall'iPhone: i widget delle app di terze parti arrivano dal telefono, e quando non è raggiungibile spariscono tutti. 9to5Mac lo definisce un «massive blunder», tanto più per un apparecchio con 64 GB di memoria. La conclusione è che il prodotto è giovane e il software deve recuperare sull'hardware.",
+    "approfondimento": {
+     "titolo": "HomeView resta legato all'iPhone",
+     "punto": "Quando l'iPhone non è raggiungibile, i widget delle altre app spariscono da HomeView. Lo schermo li prende dal telefono, e così un apparecchio pensato per restare in casa dipende da uno che sta in tasca.",
+     "sotto": [
+      "Non è la prima volta che HomeView arriva con il software indietro rispetto all'hardware. È uscito il 13 novembre con una versione del sistema vecchia di sei mesi; con la beta di iOS 27.3 Siri ha smesso di rispondere sui contenuti personali; il 3 dicembre è arrivato il secondo aggiornamento, senza che Apple dicesse che cosa correggeva. Intanto negli Stati Uniti chi lo ordina dall'Apple Store aspetta da otto a dieci settimane.",
+      "Il quadrante dei widget è il caso più evidente. Sull'iPhone gli stessi widget esistono in più taglie, e la griglia di HomeView, secondo 9to5Mac, potrebbe ospitare quelli medi; Apple però li ha lasciati fuori. Il quadrante Home sale a nove elementi ma resta chiuso all'app Casa: chi vuole le altre app sullo stesso schermo deve accontentarsi di quattro riquadri.",
+      "Per un apparecchio acceso in casa tutto il giorno, il risultato è uno schermo che cambia aspetto quando il telefono non è raggiungibile. 9to5Mac lo considera l'errore più grave, anche perché HomeView ha 64 GB di memoria. Per ora non è noto se Apple pensi di far funzionare i widget anche senza l'iPhone."
+     ]
+    }
+   },
+   "sonos-widget-iphone": {
+    "title": "Sonos porta i widget sulla schermata Home dell'iPhone",
+    "sintesi": "Con l'aggiornamento 27.5 l'app Sonos per iPhone ha widget in tre taglie per avviare con un tocco un preset, un preferito o l'ultimo ascolto, anche fuori casa.",
+    "descrizione": "Sonos ha aggiunto i widget alla sua app per iPhone con l'aggiornamento 27.5, uscito a inizio dicembre. Dalla schermata Home si fa partire con un tocco un preset, uno dei Preferiti Sonos o quello che si è ascoltato di recente, senza aprire l'app. I widget sono tre, ciascuno in formato piccolo, medio e grande; quello degli ascolti recenti può mostrare l'ultimo contenuto o uno scelto. I preset non hanno impostazioni proprie e si configurano nell'app.\n\nFunzionano anche fuori casa, via internet, purché gli altoparlanti siano accesi e collegati. Basta aggiornare l'app all'ultima versione."
+   },
+   "airpods-max-2-red-sconto": {
+    "title": "Gli AirPods Max 2 (RED) hanno già il primo sconto: 100 dollari su Amazon",
+    "sintesi": "Negli Stati Uniti Amazon vende gli AirPods Max 2 (RED), arrivati questa settimana, a 449 dollari invece di 549: è il primo sconto importante sulla nuova versione.",
+    "descrizione": "Gli AirPods Max 2 della collezione (RED), arrivati questa settimana, hanno già il primo sconto: su Amazon negli Stati Uniti la versione argento con i dettagli rossi passa da 549 a 449 dollari. Lo segnala MacRumors nella rassegna settimanale delle offerte, secondo cui i prezzi del Black Friday tengono anche dopo il Cyber Monday, con minimi storici sui MacBook Pro M6, sui MacBook Air M5 e sui MacBook Pro con schermo PROLED. Il MacBook Pro 14 pollici M6 con 16 GB e 1 TB scende a 1.749 dollari, 250 in meno; per i MacBook Air M5 la consegna entro Natale è garantita per gli ordini fino al 12 dicembre."
+   },
+   "tt-ntfs-native-mac": {
+    "title": "Un driver gratuito porta la scrittura sui dischi NTFS nel Finder del Mac",
+    "sintesi": "TT NTFS Native, gratuito e open source, fa scrivere il Mac sui dischi formattati per Windows senza abbassare la sicurezza di sistema; Paragon e Tuxera costano 29,95 e 23,73 euro.",
+    "descrizione": "macOS legge i dischi formattati in NTFS, il file system di Windows, ma non ci scrive. TT NTFS Native, una utility gratuita appena pubblicata, colma il buco dal Finder e dal Terminale, senza riavvii. La novità sta in come è costruita: usa FSKit, il framework che Apple ha introdotto con macOS Sequoia per far girare i file system come normali processi invece che come estensioni del kernel. Paragon e Tuxera, le alternative a pagamento da 29,95 e 23,73 euro, su Apple Silicon chiedono invece di passare alla modalità Sicurezza ridotta.\n\nLo sviluppatore è Karim Badawi, ricercatore dell'ETH di Zurigo con la società TechTag GmbH; il cuore del driver deriva da quello NTFS arrivato in Linux 7.1 a giugno, e per questo la licenza è GPL-2.0. Lui stesso invita alla cautela: è più lento dei prodotti commerciali, non ripara il disco dopo uno spegnimento non pulito ed è stato provato con una sola versione di Windows. Prima di usarlo conviene un backup. Per ora ne scrive solo Macitynet."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Una giornata con poche novità Apple e nessun annuncio. Le notizie stanno nei dettagli: un avviso più chiaro sul Mac, un fornitore che esce da un mercato, un gesto che cambia sull'iPhone, una polizza che costa di più. Dietro le prime due c'è l'intelligenza artificiale: gli agenti che chiedono accesso ai dati del Mac, i data center che assorbono la capacità delle fabbriche di memoria.",
+  "top3": [
+   "Con macOS 27.3 il Mac dice quante email vedrà un'app prima di darle l'accesso",
+   "Micron lascia le memorie per smartphone. Le scorte sono quasi finite",
+   "AppleCare+ per Mac in Italia costa fino al 40% in più rispetto a marzo"
+  ],
+  "editoriale": {
+   "titolo": "Cosa chiede l'intelligenza artificiale a chi non la usa",
+   "testo": [
+    "Quanto dell'intelligenza artificiale arriva a chi non la usa? Due notizie di oggi rispondono da punti diversi. Con macOS 27.3 il Mac comincia a dire quanti dati un'app potrà vedere prima di concederle l'accesso: 250.000 email, nell'esempio, dal 2014. Apple aveva annunciato la stretta in ottobre, per gli strumenti autonomi che chiedevano più accesso del necessario. Negli stessi giorni Micron conferma di aver lasciato la memoria per smartphone per gli SSD dei data center, dove spinge la domanda dell'intelligenza artificiale.",
+    "Il nuovo avviso vale per qualsiasi app chieda la posta o i messaggi, e per chi non usa agenti sarà soltanto un permesso più chiaro. La memoria è un'altra faccenda: non dipende da cosa si fa con il telefono, ma da dove va la capacità delle fabbriche, e in questi mesi va verso i server. A ottobre Micron prevedeva una carenza fino al 2028; ieri un leaker legava il rinvio della produzione di iPhone 18 al prezzo dei componenti. Il legame fra quel rinvio e il costo della memoria resta un'ipotesi, ma la direzione è la stessa.",
+    "Per chi usa un iPhone o un Mac l'intelligenza artificiale resta una funzione da accendere o no. Le sue conseguenze arrivano comunque: nelle finestre di sistema e, se i costi continueranno a salire, forse anche nei listini. È presto per dire quanto peseranno."
+   ],
+   "notizie": [
+    "macos-27-3-cartelle-private",
+    "micron-esce-nand-mobile"
+   ]
+  },
+  "news": {
+   "macos-27-3-cartelle-private": {
+    "title": "Con macOS 27.3 il Mac dice quante email e quanti messaggi vedrà un'app prima di darle l'accesso",
+    "sintesi": "Nella terza beta di macOS 27.3 la richiesta di accesso dice quanti dati un'app potrà leggere, per esempio 250.000 email dal 2014, e si può aprire una sola cartella protetta.",
+    "descrizione": "Nella terza beta di macOS 27.3, distribuita agli sviluppatori il 30 novembre, la richiesta di accesso a una cartella protetta come quella di Mail o di Messaggi dice quanti dati personali l'app potrà vedere. In una delle schermate pubblicate su X da pdfu l'avviso parla di «250,000 emails dating back to October 2014, plus future emails»; per Messaggi compaiono un conteggio e una data simili. In tutti e due i casi il Mac ricorda che l'app potrà «read, change, delete, or export anything in the folder».\n\nLa stessa beta introduce le cartelle private: si può dare a un'app una sola cartella protetta senza concederle l'accesso completo al disco. I permessi già concessi restano validi. È un altro passo della stretta che Apple aveva annunciato in ottobre e che a novembre aveva già tolto una scorciatoia alle app: secondo Arin Waichulis di 9to5Mac, a spingerla sono stati gli agenti di intelligenza artificiale come Muse di Meta.",
+    "approfondimento": {
+     "titolo": "Un numero al posto di un'avvertenza: il permesso che si legge davvero",
+     "punto": "Per anni la finestra dei permessi sul Mac ha detto che cosa un'app chiedeva, non quanto. Con un conteggio e una data la stessa richiesta pesa in un altro modo, proprio mentre a chiedere sono sempre più spesso gli agenti di intelligenza artificiale.",
+     "sotto": [
+      "Finora l'accesso completo al disco era un interruttore unico: chi lo concedeva apriva a un'app tutte le cartelle protette insieme, dalla posta ai messaggi. In ottobre Apple aveva annunciato di volerlo stringere, perché gli strumenti di intelligenza artificiale autonomi chiedevano più accesso del necessario. A novembre macOS 27.3 aveva già tolto la scorciatoia con cui un'app finiva da sola fra quelle autorizzate; la terza beta cambia ora la richiesta stessa.",
+      "Le cartelle private riducono l'ampiezza del permesso: un'app che deve leggere la posta può avere la posta e nient'altro. Il conteggio agisce sul modo in cui la richiesta si legge. Duecentocinquantamila email dall'ottobre 2014 danno la misura di quello che si sta per cedere, e sono una cifra che si capisce senza sapere che cosa sia una cartella protetta. Nel podcast Security Bite, Waichulis parla anche di un nuovo indicatore blu permanente nella barra dei menu, legato agli stessi cambiamenti.",
+      "I permessi già concessi restano validi: il nuovo avviso riguarda le richieste che arriveranno da qui in avanti, e chi vuole rivedere quelle vecchie lo fa, come sempre, da Privacy e sicurezza nelle Impostazioni di Sistema. Due domande sono ancora aperte: se il conteggio comparirà anche per altre cartelle protette oltre a Mail e Messaggi, e quando arriverà per tutti. Per iOS 27.3 la versione definitiva è attesa a metà dicembre."
+     ]
+    }
+   },
+   "micron-esce-nand-mobile": {
+    "title": "Micron lascia le memorie per smartphone. Le scorte sono quasi finite",
+    "sintesi": "Micron, fornitore di Apple, ha confermato di aver lasciato la memoria NAND per smartphone per gli SSD dei data center: le scorte rimaste sono quasi esaurite.",
+    "descrizione": "Micron, uno dei fornitori di memoria di Apple, non produce più la NAND destinata agli smartphone, la memoria in cui il telefono conserva app, foto e dati. Lo ha detto il 1° dicembre l'amministratore delegato Sanjay Mehrotra alla UBS Global Technology and AI Conference: l'azienda è «pretty much out of mobile NAND», dopo un lapsus in cui aveva parlato di DRAM. Ad agosto 2025 Micron aveva fermato lo sviluppo dei prodotti futuri, compreso il progetto UFS 5, e da allora vendeva le scorte esistenti; questa settimana ha confermato che sono quasi finite. Il motivo è la domanda di SSD per i data center dell'intelligenza artificiale.\n\nLa notizia arriva nei mesi in cui la memoria pesa sui listini. A ottobre la stessa Micron prevedeva una carenza di DRAM e NAND fino al 2028, e ieri un leaker cinese legava il rinvio della produzione di iPhone 18 anche al costo dei componenti.",
+    "approfondimento": {
+     "titolo": "Chi resta a fare memoria per i telefoni quando i data center comprano tutto",
+     "punto": "L'uscita di Micron non lascia l'iPhone senza memoria. Riduce però il numero di chi la produce per i telefoni, in un periodo in cui i data center dell'intelligenza artificiale assorbono sempre più capacità.",
+     "sotto": [
+      "Micron non ha deciso tutto in una volta. Nell'agosto 2025 aveva annunciato di voler dare meno peso alla NAND per smartphone e aveva fermato lo sviluppo dei prodotti futuri, compreso il progetto UFS 5, lo standard delle memorie veloci per telefoni. Da allora ha continuato a consegnare quello che aveva in magazzino. Le parole di Mehrotra di questa settimana chiudono il percorso: le scorte sono quasi finite e la capacità va agli SSD per i data center.",
+      "Sul mercato restano gli altri produttori. Samsung ha presentato a giugno la prima memoria UFS 5.0 del settore, puntando proprio sull'intelligenza artificiale eseguita sul dispositivo. Per ora non è noto quanta della memoria degli iPhone venisse da Micron, né se Apple dovrà cambiare fornitore per modelli già in produzione: i resoconti usciti finora non lo dicono.",
+      "La notizia arriva in mezzo ai rincari. Tom's Hardware ha raccontato di chip per iPhone 18 Pro, per un miliardo di dollari, fermi in attesa del confezionamento per la carenza di DRAM. Secondo il leaker Fixed Focus Digital, la produzione di iPhone 18 e 18e sarebbe slittata a gennaio anche per il prezzo della memoria, con il lancio sempre atteso in primavera. Il legame fra l'uscita di Micron e questi ritardi è una lettura, non un dato: nessuno dei racconti cita l'altro."
+     ]
+    }
+   },
+   "ios27-gesto-siri-notifiche": {
+    "title": "Su iPhone il gesto dall'alto ora apre Siri. Le notifiche stanno nell'angolo a sinistra",
+    "sintesi": "Con iOS 27 lo scorrimento dal centro in alto richiama Siri AI dove è attiva; il Centro Notifiche si apre scorrendo dall'angolo in alto a sinistra.",
+    "descrizione": "Chi non riesce più ad aprire le notifiche scorrendo dall'alto non ha un iPhone guasto. Con iOS 27 il gesto dal centro della parte alta dello schermo, che apriva il Centro Notifiche dai tempi di iOS 5, richiama la nuova Siri AI, sui modelli compatibili e nei paesi in cui è disponibile, se è stata attivata. Il Centro Notifiche si apre ora scorrendo dall'angolo in alto a sinistra; dall'angolo destro resta il Centro di Controllo.\n\nApple non ha spiegato perché abbia dato quel posto a Siri, che in iOS 27 si unisce alla ricerca Spotlight e si può già richiamare tenendo premuto il tasto laterale o con la voce. BGR ricorda il precedente del 2017: con iOS 11 e iPhone X il Centro di Controllo passò dal basso all'angolo in alto a destra.",
+    "approfondimento": {
+     "titolo": "Il gesto più vecchio dell'iPhone cambia padrone",
+     "punto": "Lo scorrimento dall'alto aveva lo stesso significato da quindici anni. Darlo a Siri vuol dire mettere l'assistente dove il pollice va per abitudine, e molti se ne accorgono solo quando le notifiche non si aprono più.",
+     "sotto": [
+      "Il Centro Notifiche è arrivato con iOS 5 e da allora si apriva tirando giù la parte alta dello schermo. Con iPhone X, nel 2017, Apple aveva già diviso quel bordo: lo schermo senza tasto Home aveva bisogno di un posto per il Centro di Controllo, che fino ad allora saliva dal basso, e lo trovò nell'angolo in alto a destra.",
+      "Con iOS 27 il bordo si divide in tre: a sinistra le notifiche, al centro Siri, a destra i controlli. Il cambiamento vale dove Siri AI c'è ed è stata attivata; sugli iPhone che non la supportano, o dove non è ancora disponibile, il gesto dovrebbe continuare ad aprire le notifiche. Per questo due persone con la stessa versione di iOS possono trovarsi davanti a comportamenti diversi.",
+      "Apple non ha spiegato la scelta. Si può leggere insieme all'unione fra Siri e Spotlight: in iOS 27 l'assistente diventa anche il punto da cui si cerca, e il gesto dall'alto è il più rapido da raggiungere. Per ora non è noto se ci sarà un modo per tornare al gesto di prima."
+     ]
+    }
+   },
+   "applecare-mac-nove-mesi": {
+    "title": "AppleCare+ per Mac in Italia costa fino al 40% in più rispetto a marzo",
+    "sintesi": "Sommando il ritocco di luglio a quello del 3 dicembre, assicurare un Mac in Italia costa fino a 120 euro in più rispetto a marzo: il 40% in nove mesi.",
+    "descrizione": "Ieri il conto era quello dell'ultimo ritocco, 5 euro in più sulle polizze annuali. Macitynet ha rifatto i calcoli sui listini italiani da marzo a oggi: le due revisioni, a luglio e il 3 dicembre, portano i rincari fino a 120 euro per Mac, il 40% in nove mesi. Tre anni di copertura per un Mac mini costavano 119 euro e ora 149; per un MacBook Air 13 pollici M5 si passa da 219 a 269 euro, per il 15 pollici da 249 a 299.\n\nIl ritocco di dicembre pesa di più, in proporzione, sui Mac meno cari: per il MacBook Neo la polizza annuale passa da 59,99 a 64,99 euro. Fra le coperture triennali pagate in anticipo, quella del MacBook Pro 14 pollici sale da 315 a 359 euro e quella del 16 pollici da 445 a 509, e per molti Mac sparisce il risparmio di chi paga tre anni subito. Negli Stati Uniti alcune polizze sono scese; in Italia nessuna variazione di dicembre va a favore di chi compra.",
+    "approfondimento": {
+     "titolo": "Pagare tre anni subito non fa più risparmiare",
+     "punto": "Il risparmio di chi paga in anticipo era la ragione per scegliere la polizza triennale. Su molti Mac quel vantaggio non c'è più, e fra le due formule resta da scegliere per altri motivi.",
+     "sotto": [
+      "AppleCare+ per Mac si compra in due modi: un abbonamento annuale oppure una copertura di tre anni pagata tutta all'inizio. Fino a oggi la seconda costava meno di tre annualità. Con il ritocco del 3 dicembre, scrive Macitynet, per molti Mac questo vantaggio è stato azzerato.",
+      "L'aumento di dicembre è uguale per tutti, 5 euro l'anno, e per questo in proporzione pesa di più sui modelli economici, dal MacBook Neo al Mac mini. Sulle coperture triennali di Mac mini e MacBook Air la somma dei due ritocchi da marzo supera il 20%. Il ritocco di dicembre risparmia invece iMac M6, i MacBook Pro 14 pollici M6, M5 Pro e M5 Max, i MacBook Pro con schermo PROLED XDR, Mac Pro e i monitor Apple.",
+      "Negli Stati Uniti Apple ha compensato alcuni rincari riducendo il prezzo di alcune polizze a durata prestabilita, e in Canada l'aumento di luglio è arrivato con cifre diverse. In Italia, secondo il confronto di Macitynet, nessuna delle variazioni di dicembre va nell'altra direzione."
+     ]
+    }
+   },
+   "homeview-widget-limiti": {
+    "title": "HomeView mostra solo quattro widget. E senza iPhone li perde",
+    "sintesi": "Dopo settimane d'uso 9to5Mac promuove HomeView come schermo per la casa, ma il quadrante dei widget ne mostra solo quattro e li perde se l'iPhone non è raggiungibile.",
+    "descrizione": "9to5Mac ha usato HomeView per alcune settimane e ne parla bene come schermo da tenere in casa: cornice per le foto, altoparlante, qualche chiamata FaceTime. Meno come centro di controllo della domotica. Il limite principale sta nel quadrante dei widget modulari, che ne mostra quattro alla volta, tutti equivalenti alla taglia piccola di iPhone, anche se più grandi; i widget medi, che la griglia potrebbe ospitare, non ci sono. Il quadrante Home di Apple arriva a nove widget piccoli, ma solo dell'app Casa.\n\nC'è poi la dipendenza dall'iPhone: i widget delle app di terze parti arrivano dal telefono, e quando non è raggiungibile spariscono tutti. 9to5Mac lo definisce un «massive blunder», tanto più per un apparecchio con 64 GB di memoria. Secondo 9to5Mac il prodotto è giovane, e il software deve ancora mettersi al passo con l'hardware.",
+    "approfondimento": {
+     "titolo": "HomeView resta legato all'iPhone",
+     "punto": "Quando l'iPhone non è raggiungibile, i widget delle altre app spariscono da HomeView. Lo schermo li prende dal telefono, e così un apparecchio pensato per restare in casa dipende da uno che sta in tasca.",
+     "sotto": [
+      "Non è la prima volta che HomeView arriva con il software indietro rispetto all'hardware. È uscito il 13 novembre con una versione del sistema vecchia di sei mesi; con la beta di iOS 27.3 Siri ha smesso di rispondere sui contenuti personali; il 3 dicembre è arrivato il secondo aggiornamento, senza che Apple dicesse che cosa correggeva. Intanto negli Stati Uniti chi lo ordina dall'Apple Store aspetta da otto a dieci settimane.",
+      "Il quadrante dei widget è il caso più evidente. Sull'iPhone gli stessi widget esistono in più taglie, e la griglia di HomeView, secondo 9to5Mac, potrebbe ospitare quelli medi; Apple però li ha lasciati fuori. Il quadrante Home sale a nove elementi ma resta chiuso all'app Casa: chi vuole le altre app sullo stesso schermo deve accontentarsi di quattro riquadri.",
+      "Per un apparecchio acceso in casa tutto il giorno, il risultato è uno schermo che cambia aspetto quando il telefono non è raggiungibile. 9to5Mac lo considera l'errore più grave, anche perché HomeView ha 64 GB di memoria. Per ora non è noto se Apple pensi di far funzionare i widget anche senza l'iPhone."
+     ]
+    }
+   },
+   "sonos-widget-iphone": {
+    "title": "Sonos porta i widget sulla schermata Home dell'iPhone",
+    "sintesi": "Con l'aggiornamento 27.5 l'app Sonos per iPhone ha widget in tre taglie per avviare con un tocco un preset, un preferito o l'ultimo ascolto, anche fuori casa.",
+    "descrizione": "Sonos ha aggiunto i widget alla sua app per iPhone con l'aggiornamento 27.5, uscito a inizio dicembre. Dalla schermata Home si fa partire con un tocco un preset, uno dei Preferiti Sonos o quello che si è ascoltato di recente, senza aprire l'app. I widget sono tre, ciascuno in formato piccolo, medio e grande; quello degli ascolti recenti può mostrare l'ultimo contenuto o uno scelto. I preset non hanno impostazioni proprie e si configurano nell'app.\n\nFunzionano anche fuori casa, via internet, purché gli altoparlanti siano accesi e collegati. Basta aggiornare l'app all'ultima versione."
+   },
+   "airpods-max-2-red-sconto": {
+    "title": "Gli AirPods Max 2 (RED) hanno già il primo sconto: 100 dollari su Amazon",
+    "sintesi": "Negli Stati Uniti Amazon vende gli AirPods Max 2 (RED), arrivati questa settimana, a 449 dollari invece di 549: è il primo sconto importante sulla nuova versione.",
+    "descrizione": "Gli AirPods Max 2 della collezione (RED), arrivati questa settimana, hanno già il primo sconto: su Amazon negli Stati Uniti la versione argento con i dettagli rossi passa da 549 a 449 dollari. Lo segnala MacRumors nella rassegna settimanale delle offerte, secondo cui i prezzi del Black Friday tengono anche dopo il Cyber Monday, con minimi storici sui MacBook Pro M6, sui MacBook Air M5 e sui MacBook Pro con schermo PROLED. Il MacBook Pro 14 pollici M6 con 16 GB e 1 TB scende a 1.749 dollari, 250 in meno; per i MacBook Air M5 la consegna entro Natale è garantita per gli ordini fino al 12 dicembre."
+   },
+   "tt-ntfs-native-mac": {
+    "title": "Un driver gratuito porta la scrittura sui dischi NTFS nel Finder del Mac",
+    "sintesi": "TT NTFS Native, gratuito e open source, fa scrivere il Mac sui dischi formattati per Windows senza abbassare la sicurezza di sistema; Paragon e Tuxera costano 29,95 e 23,73 euro.",
+    "descrizione": "macOS legge i dischi formattati in NTFS, il file system di Windows, ma non ci scrive. TT NTFS Native, una utility gratuita appena pubblicata, aggiunge la scrittura dal Finder e dal Terminale, senza riavvii. È costruita su FSKit, il framework che Apple ha introdotto con macOS Sequoia per far girare i file system come normali processi invece che come estensioni del kernel. Paragon e Tuxera, le alternative a pagamento da 29,95 e 23,73 euro, su Apple Silicon chiedono invece di passare alla modalità Sicurezza ridotta.\n\nLo sviluppatore è Karim Badawi, ricercatore dell'ETH di Zurigo con la società TechTag GmbH; il cuore del driver deriva da quello NTFS arrivato in Linux 7.1 a giugno, e per questo la licenza è GPL-2.0. Lui stesso invita alla cautela: è più lento dei prodotti commerciali, non ripara il disco dopo uno spegnimento non pulito ed è stato provato con una sola versione di Windows. Prima di usarlo conviene un backup. Per ora ne scrive solo Macitynet."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 6,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
