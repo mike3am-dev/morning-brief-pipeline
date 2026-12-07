@@ -1,0 +1,243 @@
+{
+ "giorno": "2026-12-07",
+ "prima": {
+  "intro": "Un lunedì senza annunci, in cui le notizie Apple arrivano quasi tutte dalla newsletter domenicale di Mark Gurman. Il filo è lo stesso dei giorni scorsi: gli agenti di intelligenza artificiale, e il modo in cui un'azienda costruita sulle app pensa di accoglierli senza rifare iOS. Attorno c'è soprattutto servizio: le prove della batteria di iPhone 18 Pro Max, gli sconti di dicembre negli Stati Uniti, un paio di guide.",
+  "top3": [
+   "Apple valuta un App Store per gli agenti di intelligenza artificiale",
+   "Federighi si è opposto all'idea di ricostruire iOS per gli agenti AI",
+   "Apple prova per le cover un materiale ricavato dai funghi"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa resta di un'app quando a usarla è un assistente?",
+   "testo": [
+    "Che cosa diventa un'app quando a usarla non è più una persona ma un assistente? La domanda attraversa la newsletter di Mark Gurman di ieri. Apple ha discusso un App Store per gli agenti di intelligenza artificiale, in cui l'agente di uno sviluppatore arriverebbe insieme alla sua app. Craig Federighi, secondo Gurman, si è opposto all'idea di ricostruire iOS da zero. E il 28 novembre Open Minis, un'app costruita attorno a un agente, è stata tolta dallo store per la presenza di codice eseguibile, che le regole vietano.",
+    "Messi insieme, questi fatti descrivono un'azienda che prova a far entrare una cosa nuova dalla porta che conosce. L'App Store vale oltre 20 miliardi di dollari l'anno, secondo Gurman, e più o meno altrettanto arriva dall'accordo con Google per la ricerca: un assistente che sbriga le cose senza aprire app né Safari li tocca entrambi. Tenere l'agente legato all'app, e iOS com'è, è un modo prudente di proteggere quel modello. Gurman lo chiama un approccio «legacy»; si può anche leggere come la scelta di non chiedere a un miliardo e mezzo di iPhone di cambiare abitudini da un giorno all'altro.",
+    "I tempi, però, non li decide solo Apple. Muse di Meta è al secondo posto della classifica dell'App Store, e l'agente di Apple potrebbe non arrivare prima della fine del 2027. Per chi usa un iPhone la differenza si vedrà nelle cose concrete: quali assistenti si potranno installare, cosa potranno fare dentro le app, chi deciderà dove passa il confine. Su questo, per ora, Apple non ha detto nulla."
+   ],
+   "notizie": [
+    "apple-app-store-agenti-ai",
+    "federighi-ios-agenti"
+   ]
+  },
+  "news": {
+   "apple-app-store-agenti-ai": {
+    "title": "Apple valuta un App Store per gli agenti di intelligenza artificiale",
+    "sintesi": "Secondo Mark Gurman, Apple ha discusso al suo interno uno store per gli agenti AI: scaricando un'app per iPhone si installerebbe anche l'assistente dello sviluppatore.",
+    "descrizione": "Apple ha discusso al suo interno l'idea di uno store dedicato agli agenti di intelligenza artificiale. Lo scrive Mark Gurman nella newsletter Power On di Bloomberg: in una delle ipotesi, chi scarica un'app per iPhone installerebbe insieme l'agente dello sviluppatore, come succede oggi con le estensioni di iMessage. Per ora è una discussione interna, senza una data.\n\nIl nodo è economico. Gurman stima che l'App Store valga oltre 20 miliardi di dollari l'anno, e che più o meno altrettanto arrivi dall'accordo con Google per la ricerca in Safari: se le persone cominciano a chiedere a un assistente quello che oggi fanno aprendo un'app o cercando sul web, ne risentirebbero entrambi. Intanto le regole attuali tengono fuori gli agenti: il 28 novembre Apple ha tolto dallo store Open Minis, un'app costruita attorno a un agente, e secondo lo sviluppatore ha citato la presenza di codice eseguibile.",
+    "approfondimento": {
+     "titolo": "Le regole dell'App Store sono state scritte per le app, non per gli agenti",
+     "punto": "Un agente che usa le app al posto di chi lo comanda oggi si scontra con le regole dell'App Store, come ha scoperto lo sviluppatore di Open Minis. Uno store dedicato permetterebbe di farlo entrare senza rinunciare al modello delle app.",
+     "sotto": [
+      "Le linee guida dell'App Store vietano alle app di scaricare o eseguire codice che aggiunge o cambia le loro funzioni. È la regola che Apple avrebbe citato togliendo Open Minis dallo store. Un assistente che naviga, scrive codice e lo esegue per conto di chi lo usa si trova facilmente in contrasto con questa norma, ed è anche per questo che l'idea di un canale a parte, legato alle app già scaricate, ha un senso pratico oltre che economico.",
+      "La strada che Apple ha già aperto passa da Siri. Con la beta di iOS 27.3 gli sviluppatori possono rendere azioni e contenuti delle loro app disponibili all'assistente attraverso App Intents, e la revisione di queste integrazioni per l'App Store parte nella primavera del 2027. In quel modello l'app resta al centro e Siri la usa. In uno store degli agenti, l'assistente dello sviluppatore arriverebbe sull'iPhone insieme all'app.",
+      "Intanto gli agenti degli altri sono già sull'iPhone. Muse di Meta è salita al secondo posto della classifica dell'App Store; Meta vende il Muse Charm a 299 dollari, e OpenAI prevede un dispositivo basato su ChatGPT Dots per il prossimo anno. L'agente di Apple, quello che dovrebbe navigare il web e svolgere compiti per l'utente, potrebbe non arrivare prima della fine del 2027. Se uno store per gli agenti degli altri seguirebbe gli stessi tempi, per ora non è noto."
+     ]
+    }
+   },
+   "federighi-ios-agenti": {
+    "title": "Federighi si è opposto all'idea di ricostruire iOS per gli agenti AI",
+    "sintesi": "Secondo Bloomberg il responsabile del software di Apple ha frenato l'idea di rifare iOS da zero: i progetti sugli agenti AI si appoggiano al sistema che c'è già.",
+    "descrizione": "Quest'anno Apple ha cominciato a discutere di come rispondere agli agenti di intelligenza artificiale, e la risposta non passerà da un iOS nuovo. Mark Gurman scrive in Power On che Craig Federighi, a capo del software, «pushed back internally on the idea of fundamentally rebuilding iOS»: i progetti in sviluppo si appoggiano al sistema operativo esistente. È lo stesso numero della newsletter in cui Gurman racconta l'ipotesi di uno store per gli agenti.\n\nNon tutti spingono nella stessa direzione. Secondo Gurman, John Ternus ha chiesto in privato una tabella di marcia più rapida e ambiziosa, con capacità che vadano oltre gli aggiornamenti di Siri già previsti. Il piano resta quello di rendere Siri più simile a un agente dal prossimo anno, in risposta a Muse di Meta e a ChatGPT Dots di OpenAI. The Verge riassume il giudizio di Gurman con una sua espressione: un «legacy approach to software».",
+    "approfondimento": {
+     "titolo": "HomeView, il prodotto con cui Gurman spiega la prudenza di Apple",
+     "punto": "Per raccontare la scelta di non rifare iOS, Gurman non parte da un documento interno ma da un prodotto in vendita: lo schermo per la casa di Apple, costruito con la griglia di app e i widget di un iPhone.",
+     "sotto": [
+      "Nella newsletter Gurman descrive come avrebbe potuto essere HomeView: un amministratore della casa costruito attorno agli agenti, capace di dare informazioni utili durante la giornata e di sbrigare compiti, anche percependo quello che succede nella stanza. Il sistema che ha davvero è una combinazione di iOS, tvOS e CarPlay, con la griglia di app, i widget e le interfacce touch dell'iPhone. È l'esempio concreto di quello che intende con un approccio «legacy» al software.",
+      "Bloomberg non riporta i motivi di Federighi. In genere, rifare da zero un sistema che gira su oltre un miliardo e mezzo di iPhone vuol dire chiedere a tutte le app di adattarsi, e a chi le usa di cambiare abitudini. La scelta di appoggiarsi a iOS ha quindi un costo più basso nell'immediato; quello che resta da capire è se basterà quando gli agenti degli altri saranno già installati sugli stessi telefoni.",
+      "Il lavoro sugli agenti, intanto, va avanti. A novembre un annuncio di lavoro descriveva l'agente generico di Apple come un software che naviga le app e il web, scrive e corregge codice, pianifica compiti su più strumenti e ne affida parti ad agenti specializzati; il 19 novembre Bloomberg aveva scritto che il progetto era nelle prime fasi. Per ora non è noto come un agente così convivrà con la griglia di app che Federighi vuole tenere."
+     ]
+    }
+   },
+   "apple-micelio-techwoven": {
+    "title": "Dopo FineWoven e TechWoven, Apple prova un materiale ricavato dai funghi",
+    "sintesi": "Secondo Bloomberg, Apple studia un sostituto di TechWoven a base di micelio, la rete di fibre dei funghi: al tatto somiglia di più alla pelle e si rovinerebbe meno.",
+    "descrizione": "Apple è nelle prime fasi di studio di un nuovo materiale per le cover, a base di micelio: la rete di fibre simili a radici che si trova nei funghi e che, lavorata, dà una superficie simile alla pelle. Lo scrive Mark Gurman nella newsletter Power On. Secondo lui il materiale «feels a lot more like real leather» ed è «more durable» di FineWoven e TechWoven, i due tessuti con cui Apple ha sostituito la pelle dal 2023.\n\nIl lavoro si fa in laboratorio: il gruppo che a Boulder, in Colorado, si occupa dei materiali morbidi sta coltivando il micelio, scrive iClarified. Le cover sono il primo obiettivo, ma il materiale potrebbe passare ad altri accessori. Apple non si è impegnata a produrlo, e per Gurman è troppo presto per dire se il progetto andrà avanti.",
+    "approfondimento": {
+     "titolo": "Tre anni per sostituire la pelle, e il problema resta la durata",
+     "punto": "Apple ha smesso di vendere pelle nel 2023 per ragioni ambientali, e da allora cerca un materiale che regga l'uso di tutti i giorni. Il micelio è biodegradabile come chiedevano quegli obiettivi; quanto duri, per ora, si sa solo dalla descrizione di Gurman.",
+     "sotto": [
+      "FineWoven, il tessuto arrivato nel 2023 al posto della pelle, si segnava e si macchiava con facilità. Apple non l'ha ritirato del tutto: resta sul portafoglio MagSafe e sul portachiavi per AirTag, ma non più sulle cover per iPhone. Sulle cover di iPhone e iPad è arrivato TechWoven, più resistente, debuttato con iPhone 17 Pro nel 2025 e ancora in uso sugli iPhone 18 Pro.",
+      "Il micelio risponde alla prima ragione dell'addio alla pelle: è biodegradabile, in linea con gli obiettivi ambientali dell'azienda. Sulla seconda, la durata, Gurman scrive che il nuovo materiale sarebbe meno soggetto a deteriorarsi dei due tessuti che lo hanno preceduto. Sono però descrizioni di una ricerca in laboratorio: per ora non ci sono prove su un prodotto finito.",
+      "Non tutti sono convinti della strada. Su 9to5Mac l'autore del pezzo contesta l'idea stessa di pelle vegana: le pelli vere esistono comunque, perché degli animali non si butta il resto, e le alternative, a base di petrolio o di funghi, secondo lui non durano quanto altri materiali. È un'opinione, ma riguarda proprio il difetto per cui FineWoven è stato criticato."
+     ]
+    }
+   },
+   "apple-crittografia-post-quantistica-oggi": {
+    "title": "Come Apple protegge già iPhone e Mac dai computer quantistici di domani",
+    "sintesi": "Dal 2024, a partire da iMessage, Apple porta con gli aggiornamenti ordinari una crittografia pensata per resistere ai computer quantistici, senza che l'utente debba fare nulla.",
+    "descrizione": "Chi manda un messaggio dall'iPhone o sincronizza un Apple Watch usa già, senza saperlo, protezioni pensate per computer quantistici che ancora non esistono. Apple ha cominciato a introdurle nel 2024 partendo da iMessage, e le ha estese ad altre funzioni con i normali aggiornamenti, senza chiedere niente a chi usa i dispositivi. Lo ricostruisce Macitynet, che lega il tema alle ultime settimane.\n\nIl 2 dicembre Apple era fra le aziende che hanno appoggiato l'invito del governo americano ad accelerare il passaggio alla crittografia post-quantistica. Pochi giorni dopo OpenAI e Anthropic hanno confermato che loro modelli non ancora pubblicati hanno trovato debolezze in una parte della crittografia di internet, e hanno anticipato la loro migrazione alla prima metà del 2027.",
+    "approfondimento": {
+     "titolo": "Il pericolo è nei dati che qualcuno sta già conservando",
+     "punto": "La minaccia dei computer quantistici non riguarda solo il futuro: un messaggio intercettato oggi può essere conservato e decifrato fra anni. È questo che rende urgente cambiare la crittografia adesso, prima che le macchine esistano.",
+     "sotto": [
+      "Un computer quantistico abbastanza potente renderebbe possibili operazioni oggi fuori portata, come ricostruire una chiave segreta partendo dalle informazioni pubbliche che due dispositivi si scambiano quando avviano una comunicazione cifrata. Nessuna macchina oggi ci riesce, ma chi intercetta il traffico non ha bisogno di aspettare: può raccogliere ora grandi quantità di dati cifrati e tentare di leggerli quando la tecnologia sarà pronta. La strategia ha un nome, «Harvest Now, Decrypt Later».",
+      "Per questo conta che cosa resta sensibile nel tempo. Una conversazione qualunque perde valore in pochi giorni; i dati sanitari, i segreti industriali, i documenti di lavoro e le conversazioni personali possono averne ancora a lungo. È per queste informazioni che serve la crittografia post-quantistica, una famiglia di algoritmi pensati per resistere anche a un computer quantistico.",
+      "Le debolezze annunciate da OpenAI e Anthropic sono un'altra cosa: riguardano la matematica di una parte della crittografia attuale, non i computer quantistici, e secondo i due laboratori non toccano gli standard post-quantistici del NIST. Quali algoritmi siano coinvolti, e se riguardino protocolli usati da Apple, per ora non è noto."
+     ]
+    }
+   },
+   "iphone-18-pro-max-autonomia-prove": {
+    "title": "Quanto dura davvero la batteria di iPhone 18 Pro Max: le prove a confronto",
+    "sintesi": "Apple dichiara fino a 30 ore di uso tipico per iPhone 18 Pro Max; nella prova di navigazione continua in 5G di Tom's Guide il telefono resta acceso 18 ore e 27 minuti in media.",
+    "descrizione": "Apple dichiara per iPhone 18 Pro Max fino a 30 ore di uso tipico con una carica, 45 ore di riproduzione di video scaricati e 40 in streaming; il modello venduto nel Regno Unito, con la SIM fisica, si ferma a 29 ore di uso tipico. Non dice invece quanto si possa registrare. iClarified ha messo insieme le prove indipendenti uscite finora, che misurano cose diverse e vanno lette una per una.\n\nNella navigazione web continua in 5G, a schermo acceso, Tom's Guide ha ottenuto in media 18 ore e 27 minuti. Expert Reviews, con un video in modalità aereo a 170 nit, è arrivato a 39 ore e 59 minuti, circa tre ore sotto le 43 dichiarate da Apple per quel modello. PhoneArena ha misurato 12 ore e 4 minuti di streaming in Wi-Fi e 14 ore e 34 di gioco 3D a 200 nit, e CNET lo ha messo primo fra i telefoni provati.",
+    "approfondimento": {
+     "titolo": "Perché tre prove sulla stessa batteria danno tre numeri diversi",
+     "punto": "Diciotto ore, quaranta, dodici: le cifre sull'autonomia di iPhone 18 Pro Max sembrano contraddirsi, ma ognuna risponde a una domanda diversa. Capire quale si avvicina al proprio uso conta più di una media.",
+     "sotto": [
+      "La differenza la fanno le condizioni. Una prova di navigazione in 5G tiene accesi lo schermo e la connessione cellulare per tutto il tempo, ed è in genere fra le più pesanti. Un video scaricato in modalità aereo, con la luminosità a 170 nit, lascia lavorare soprattutto lo schermo. Per questo Expert Reviews arriva vicino alle cifre di Apple sui video, mentre Tom's Guide resta ben sotto le 30 ore di uso tipico.",
+      "Anche le cifre di Apple seguono questa logica. L'uso tipico è un dato composto, mentre streaming e video scaricati misurano un'attività sola. Fra le prove raccolte, Expert Reviews è l'unica che si confronta direttamente con un dato ufficiale, quello del modello britannico, e resta circa tre ore sotto.",
+      "Le prove più vicine a una giornata vera sono quelle di CNET e PhoneArena. CNET ha alternato per 45 minuti video, una videochiamata, giochi e social, e alla fine il telefono era ancora al 99%. PhoneArena racconta giornate con il GPS acceso per ore, chiuse a mezzanotte con più del 20% di carica. Nessuna delle prove dice quanto regge la batteria dopo un anno di cariche: per ora non è noto."
+     ]
+    }
+   },
+   "airpods-5-89-pro-3-149": {
+    "title": "Negli Stati Uniti AirPods 5 scendono a 89 dollari, AirPods Pro 3 tornano a 149",
+    "sintesi": "Su Amazon USA gli AirPods 5 costano 89 dollari, il prezzo più basso di sempre, e gli AirPods Pro 3 tornano a 149 dopo una settimana a 199.",
+    "descrizione": "Le offerte valgono su Amazon negli Stati Uniti. Gli AirPods 5 scendono a 89 dollari dai 129 di listino, dieci in meno dello sconto visto pochi giorni fa: è il modello base, senza custodia con ricarica wireless ma con la cancellazione attiva del rumore, uscito a settembre. Gli AirPods Pro 3 tornano a 149 dollari invece di 249. Erano scesi a quel prezzo il 23 novembre, erano risaliti il 1° dicembre e fino a sabato costavano 199; la consegna è stimata fra il 12 e il 16 dicembre.\n\nChance Miller, che li porta ogni giorno da oltre un anno, scrive su 9to5Mac che gli AirPods Pro 3 sono «the best money you can spend on Apple gear»."
+   },
+   "apple-watch-series-12-sconto-100": {
+    "title": "Apple Watch Series 12 torna a 299 dollari su Amazon negli Stati Uniti",
+    "sintesi": "Su Amazon USA tutti gli Apple Watch Series 12 costano 100 dollari in meno: il 42 mm GPS scende a 299 dollari, il 46 mm a 349, con consegna garantita entro Natale.",
+    "descrizione": "Lo sconto di 100 dollari vale su Amazon negli Stati Uniti per tutte le versioni di Apple Watch Series 12, dall'alluminio alla ceramica, ed è lo stesso prezzo del Black Friday. Il 42 mm GPS costa 299 dollari invece di 399, il 46 mm 349; le versioni cellular partono da 399, quelle in titanio da 599 e quelle in ceramica da 799. Best Buy si è allineato.\n\nPer chi sceglie fra Series 12 e il più economico SE 3, 9to5Mac indica la differenza principale nel nuovo sistema di sensori per la salute: Series 12 misura il battito ogni 5 secondi, contro i 5 minuti dei modelli precedenti, e Apple lo presenta come «the most accurate heart rate sensing in a wearable», sulla base di uno studio con oltre 1.000 partecipanti."
+   },
+   "macbook-limite-carica-batteria": {
+    "title": "MacBook sempre collegato: il limite di carica che protegge la batteria",
+    "sintesi": "Sui Mac con Apple Silicon e macOS Tahoe 26.4 o successivi si può fissare un tetto di carica fra l'80 e il 100%, utile per chi tiene il portatile sempre collegato.",
+    "descrizione": "Una batteria al litio invecchia più in fretta se resta a lungo al 100%, ed è la situazione di chi usa il MacBook alla scrivania, sempre attaccato a monitor e alimentatore. Da macOS Big Sur c'è la ricarica ottimizzata, che impara le abitudini e rimanda il completamento oltre l'80% quando prevede che il computer resterà collegato a lungo.\n\nCon macOS Tahoe 26.4, sui Mac con Apple Silicon, il limite si sceglie a mano fra l'80 e il 100%, in Impostazioni di Sistema alla voce Batteria. Ogni tanto macOS carica comunque fino in fondo, per tenere precise le stime. Sui Mac Intel si può ottenere qualcosa di simile con app di terze parti come AlDente, controllando la compatibilità. La guida è di Macitynet."
+   },
+   "bgr-apple-2026-bilancio": {
+    "title": "Per BGR il 2026 di Apple è l'anno di iPhone Duo e di una Siri che serve davvero",
+    "sintesi": "Nel bilancio di fine anno BGR mette iPhone Duo, il pieghevole da 1.999 dollari, al primo posto fra i cambiamenti del 2026, seguito dal MacBook Pro touch e da Siri.",
+    "descrizione": "Il 2026 di Apple, per BGR, è stato un anno di cambi: un nuovo amministratore delegato, gli accessori e la casa rinnovati, tutta la gamma principale aggiornata e la fine del supporto ai Mac con processori Intel. Il salto più grande è iPhone Duo, il pieghevole da 1.999 dollari con la forma a passaporto e una pellicola nano-texture sullo schermo interno che nasconde la piega; la testata ricorda anche cosa manca, il teleobiettivo, e una fotocamera FaceTime modesta. Seguono il MacBook Pro con schermo touch e Siri, finalmente utile dopo anni in cui secondo BGR non valeva la pena usarla. Per il 2027 la testata guarda all'iPhone del ventesimo anniversario, agli AirPods con fotocamere e agli occhiali. Il pezzo è uscito identico su AOL."
+   },
+   "iphone-viaggio-wifi-automatico": {
+    "title": "Prima di partire, sull'iPhone conviene spegnere l'accesso automatico ai Wi-Fi",
+    "sintesi": "BGR consiglia di disattivare la connessione automatica alle reti già note, come quella dell'aeroporto: una rete falsa con lo stesso nome può servire a rubare le credenziali.",
+    "descrizione": "Fra le 10 impostazioni da cambiare prima di un viaggio, BGR mette in cima la connessione automatica alle reti Wi-Fi già usate. Un iPhone che conosce la rete di un aeroporto vi si collega da solo appena la trova, e chi vuole rubare le credenziali della banca o dei social può creare una rete gemella con lo stesso nome: è l'attacco che in inglese si chiama evil twin. Fra gli altri consigli della guida c'è la gestione del risparmio energetico quando non si ha una presa a portata di mano."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Un lunedì senza annunci, in cui le notizie Apple arrivano quasi tutte dalla newsletter domenicale di Mark Gurman. Il filo è lo stesso dei giorni scorsi: gli agenti di intelligenza artificiale, e il modo in cui un'azienda costruita sulle app pensa di accoglierli senza rifare iOS. Il resto sono notizie pratiche: le prove della batteria di iPhone 18 Pro Max, gli sconti di dicembre negli Stati Uniti, un paio di guide.",
+  "top3": [
+   "Apple valuta un App Store per gli agenti di intelligenza artificiale",
+   "Federighi si è opposto all'idea di ricostruire iOS per gli agenti AI",
+   "Apple prova per le cover un materiale ricavato dai funghi"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa resta di un'app quando a usarla è un assistente?",
+   "testo": [
+    "La domanda attraversa la newsletter che Mark Gurman ha pubblicato ieri. Apple ha discusso un App Store per gli agenti di intelligenza artificiale, in cui l'agente di uno sviluppatore arriverebbe insieme alla sua app. Craig Federighi, secondo Gurman, si è opposto all'idea di ricostruire iOS da zero. E il 28 novembre Open Minis, un'app costruita attorno a un agente, è stata tolta dallo store per la presenza di codice eseguibile, che le regole vietano.",
+    "Messi insieme, questi fatti descrivono un'azienda che prova a far entrare una cosa nuova dalla porta che conosce. L'App Store vale oltre 20 miliardi di dollari l'anno, secondo Gurman, e più o meno altrettanto arriva dall'accordo con Google per la ricerca: un assistente che sbriga le cose senza aprire app né Safari li tocca entrambi. Tenere l'agente legato all'app, e iOS com'è, sembra un modo prudente di proteggere quel modello. Gurman lo chiama un approccio «legacy»; si può anche leggere come la scelta di non chiedere a un miliardo e mezzo di iPhone di cambiare abitudini da un giorno all'altro.",
+    "I tempi, però, non li decide solo Apple. Muse di Meta è al secondo posto della classifica dell'App Store, e l'agente di Apple potrebbe non arrivare prima della fine del 2027. Per chi usa un iPhone la differenza si vedrà nelle cose concrete: quali assistenti si potranno installare, cosa potranno fare dentro le app, chi deciderà dove passa il confine. Su questo, per ora, Apple non ha detto nulla."
+   ],
+   "notizie": [
+    "apple-app-store-agenti-ai",
+    "federighi-ios-agenti"
+   ]
+  },
+  "news": {
+   "apple-app-store-agenti-ai": {
+    "title": "Apple valuta un App Store per gli agenti di intelligenza artificiale",
+    "sintesi": "Secondo Mark Gurman, Apple ha discusso al suo interno uno store per gli agenti AI: scaricando un'app per iPhone si installerebbe anche l'assistente dello sviluppatore.",
+    "descrizione": "Apple ha discusso al suo interno l'idea di uno store dedicato agli agenti di intelligenza artificiale. Lo scrive Mark Gurman nella newsletter Power On di Bloomberg: in una delle ipotesi, chi scarica un'app per iPhone installerebbe insieme l'agente dello sviluppatore, come succede oggi con le estensioni di iMessage. Per ora è una discussione interna, senza una data.\n\nIl nodo è economico. Gurman stima che l'App Store valga oltre 20 miliardi di dollari l'anno, e che più o meno altrettanto arrivi dall'accordo con Google per la ricerca in Safari: se le persone cominciano a chiedere a un assistente quello che oggi fanno aprendo un'app o cercando sul web, ne risentirebbero entrambi. Intanto le regole attuali tengono fuori gli agenti: il 28 novembre Apple ha tolto dallo store Open Minis, un'app costruita attorno a un agente, e secondo lo sviluppatore ha citato la presenza di codice eseguibile.",
+    "approfondimento": {
+     "titolo": "Le regole dell'App Store sono state scritte per le app, non per gli agenti",
+     "punto": "Oggi un agente che usa le app al posto di chi lo comanda si scontra con le regole dell'App Store, come ha scoperto lo sviluppatore di Open Minis. Uno store dedicato permetterebbe ad Apple di farlo entrare senza rinunciare al modello delle app.",
+     "sotto": [
+      "Le linee guida dell'App Store vietano alle app di scaricare o eseguire codice che aggiunge o cambia le loro funzioni. È la regola che Apple avrebbe citato togliendo Open Minis dallo store. Un assistente che naviga, scrive codice e lo esegue per conto di chi lo usa si trova facilmente in contrasto con questa norma, e per questo un canale a parte, legato alle app già scaricate, avrebbe anche una ragione pratica.",
+      "La strada che Apple ha già aperto passa da Siri. Con la beta di iOS 27.3 gli sviluppatori possono rendere azioni e contenuti delle loro app disponibili all'assistente attraverso App Intents, e la revisione di queste integrazioni per l'App Store parte nella primavera del 2027. In quel modello l'app resta al centro e Siri la usa. In uno store degli agenti, l'assistente dello sviluppatore arriverebbe sull'iPhone insieme all'app.",
+      "Intanto gli agenti degli altri sono già sull'iPhone. Muse di Meta è salita al secondo posto della classifica dell'App Store; Meta vende il Muse Charm a 299 dollari, e OpenAI prevede un dispositivo basato su ChatGPT Dots per il prossimo anno. L'agente di Apple, quello che dovrebbe navigare il web e svolgere compiti per l'utente, potrebbe non arrivare prima della fine del 2027. Non si sa ancora se uno store per gli agenti degli altri arriverebbe con gli stessi tempi."
+     ]
+    }
+   },
+   "federighi-ios-agenti": {
+    "title": "Federighi si è opposto all'idea di ricostruire iOS per gli agenti AI",
+    "sintesi": "Secondo Bloomberg il responsabile del software di Apple ha frenato l'idea di rifare iOS da zero: i progetti sugli agenti AI si appoggiano al sistema che c'è già.",
+    "descrizione": "Quest'anno Apple ha cominciato a discutere di come rispondere agli agenti di intelligenza artificiale, e la risposta non passerà da un iOS nuovo. Mark Gurman scrive in Power On che Craig Federighi, a capo del software, «pushed back internally on the idea of fundamentally rebuilding iOS»: i progetti in sviluppo si appoggiano al sistema operativo esistente. È lo stesso numero della newsletter in cui Gurman racconta l'ipotesi di uno store per gli agenti.\n\nNon tutti spingono nella stessa direzione. Secondo Gurman, John Ternus ha chiesto in privato una tabella di marcia più rapida e ambiziosa, con capacità che vadano oltre gli aggiornamenti di Siri già previsti. Il piano resta quello di rendere Siri più simile a un agente dal prossimo anno, in risposta a Muse di Meta e a ChatGPT Dots di OpenAI. The Verge riassume il giudizio di Gurman con una sua espressione: un «legacy approach to software».",
+    "approfondimento": {
+     "titolo": "HomeView, il prodotto con cui Gurman spiega la prudenza di Apple",
+     "punto": "Per spiegare la scelta di non rifare iOS, Gurman prende un prodotto già in vendita: lo schermo per la casa di Apple, costruito con la griglia di app e i widget di un iPhone.",
+     "sotto": [
+      "Nella newsletter Gurman descrive come avrebbe potuto essere HomeView: un amministratore della casa costruito attorno agli agenti, capace di dare informazioni utili durante la giornata e di sbrigare compiti, anche percependo quello che succede nella stanza. Il sistema che ha davvero è una combinazione di iOS, tvOS e CarPlay, con la griglia di app, i widget e le interfacce touch dell'iPhone. È l'esempio concreto di quello che intende con un approccio «legacy» al software.",
+      "Bloomberg non riporta i motivi di Federighi. In genere, rifare da zero un sistema che gira su oltre un miliardo e mezzo di iPhone vuol dire chiedere a tutte le app di adattarsi, e a chi le usa di cambiare abitudini. La scelta di appoggiarsi a iOS ha quindi un costo più basso nell'immediato; quello che resta da capire è se basterà quando gli agenti degli altri saranno già installati sugli stessi telefoni.",
+      "Il lavoro sugli agenti, intanto, va avanti. A novembre un annuncio di lavoro descriveva l'agente generico di Apple come un software che naviga le app e il web, scrive e corregge codice, pianifica compiti su più strumenti e ne affida parti ad agenti specializzati; il 19 novembre Bloomberg aveva scritto che il progetto era nelle prime fasi. Per ora non è noto come un agente così convivrà con la griglia di app che Federighi vuole tenere."
+     ]
+    }
+   },
+   "apple-micelio-techwoven": {
+    "title": "Dopo FineWoven e TechWoven, Apple prova un materiale ricavato dai funghi",
+    "sintesi": "Secondo Bloomberg, Apple studia un sostituto di TechWoven a base di micelio, la rete di fibre dei funghi: al tatto somiglia di più alla pelle e si rovinerebbe meno.",
+    "descrizione": "Apple è nelle prime fasi di studio di un nuovo materiale per le cover, a base di micelio: la rete di fibre simili a radici che si trova nei funghi e che, lavorata, dà una superficie simile alla pelle. Lo scrive Mark Gurman nella newsletter Power On. Secondo lui il materiale «feels a lot more like real leather» ed è «more durable» di FineWoven e TechWoven, i due tessuti con cui Apple ha sostituito la pelle dal 2023.\n\nIl lavoro si fa in laboratorio: il gruppo che a Boulder, in Colorado, si occupa dei materiali morbidi sta coltivando il micelio, scrive iClarified. Le cover sono il primo obiettivo, ma il materiale potrebbe passare ad altri accessori. Apple non si è impegnata a produrlo, e per Gurman è troppo presto per dire se il progetto andrà avanti.",
+    "approfondimento": {
+     "titolo": "Tre anni per sostituire la pelle, e il problema resta la durata",
+     "punto": "Apple ha smesso di vendere pelle nel 2023 per ragioni ambientali, e da allora cerca un materiale che regga l'uso di tutti i giorni. Il micelio è biodegradabile come chiedevano quegli obiettivi; quanto duri, per ora, si sa solo dalla descrizione di Gurman.",
+     "sotto": [
+      "FineWoven, il tessuto arrivato nel 2023 al posto della pelle, si segnava e si macchiava con facilità. Apple non l'ha ritirato del tutto: resta sul portafoglio MagSafe e sul portachiavi per AirTag, ma non più sulle cover per iPhone. Sulle cover di iPhone e iPad è subentrato TechWoven, più resistente, che ha debuttato con iPhone 17 Pro nel 2025 ed è ancora in uso sugli iPhone 18 Pro.",
+      "Il micelio risponde alla prima ragione dell'addio alla pelle: è biodegradabile, in linea con gli obiettivi ambientali dell'azienda. Sulla seconda, la durata, Gurman scrive che il nuovo materiale sarebbe meno soggetto a deteriorarsi dei due tessuti che lo hanno preceduto. Sono però descrizioni di una ricerca in laboratorio: per ora non ci sono prove su un prodotto finito.",
+      "Non tutti sono convinti della strada. Su 9to5Mac l'autore del pezzo contesta l'idea stessa di pelle vegana: le pelli vere esistono comunque, perché degli animali non si butta il resto, e le alternative, a base di petrolio o di funghi, secondo lui non durano quanto altri materiali. È un'opinione, ma riguarda proprio il difetto per cui FineWoven è stato criticato."
+     ]
+    }
+   },
+   "apple-crittografia-post-quantistica-oggi": {
+    "title": "Come Apple protegge già iPhone e Mac dai computer quantistici di domani",
+    "sintesi": "Dal 2024, a partire da iMessage, Apple porta con gli aggiornamenti ordinari una crittografia pensata per resistere ai computer quantistici, senza che l'utente debba fare nulla.",
+    "descrizione": "Chi manda un messaggio dall'iPhone o sincronizza un Apple Watch usa già, senza saperlo, protezioni pensate per computer quantistici che ancora non esistono. Apple ha cominciato a introdurle nel 2024 partendo da iMessage, e le ha estese ad altre funzioni con i normali aggiornamenti, senza chiedere niente a chi usa i dispositivi. Lo ricostruisce Macitynet, partendo da due notizie delle ultime settimane.\n\nIl 2 dicembre Apple era fra le aziende che hanno appoggiato l'invito del governo americano ad accelerare il passaggio alla crittografia post-quantistica. Pochi giorni dopo OpenAI e Anthropic hanno confermato che alcuni loro modelli non ancora pubblicati hanno trovato debolezze in una parte della crittografia di internet, e hanno anticipato la loro migrazione alla prima metà del 2027.",
+    "approfondimento": {
+     "titolo": "Il pericolo è nei dati che qualcuno sta già conservando",
+     "punto": "La minaccia dei computer quantistici non riguarda solo il futuro: un messaggio intercettato oggi può essere conservato e decifrato fra anni. Per questo la crittografia va cambiata adesso, prima che quelle macchine esistano.",
+     "sotto": [
+      "Un computer quantistico abbastanza potente renderebbe possibili operazioni oggi fuori portata, come ricostruire una chiave segreta partendo dalle informazioni pubbliche che due dispositivi si scambiano quando avviano una comunicazione cifrata. Nessuna macchina oggi ci riesce, ma chi intercetta il traffico non ha bisogno di aspettare: può raccogliere ora grandi quantità di dati cifrati e tentare di leggerli quando la tecnologia sarà pronta. La strategia ha un nome, «Harvest Now, Decrypt Later».",
+      "Per questo conta che cosa resta sensibile nel tempo. Una conversazione qualunque perde valore in pochi giorni; i dati sanitari, i segreti industriali, i documenti di lavoro e le conversazioni personali possono averne ancora a lungo. È per queste informazioni che serve la crittografia post-quantistica, una famiglia di algoritmi pensati per resistere anche a un computer quantistico.",
+      "Le debolezze annunciate da OpenAI e Anthropic sono un'altra cosa: riguardano la matematica di una parte della crittografia attuale, non i computer quantistici, e secondo i due laboratori non toccano gli standard post-quantistici del NIST. Quali algoritmi siano coinvolti, e se riguardino protocolli usati da Apple, per ora non è noto."
+     ]
+    }
+   },
+   "iphone-18-pro-max-autonomia-prove": {
+    "title": "Quanto dura davvero la batteria di iPhone 18 Pro Max: le prove a confronto",
+    "sintesi": "Apple dichiara fino a 30 ore di uso tipico per iPhone 18 Pro Max; nella prova di navigazione continua in 5G di Tom's Guide il telefono resta acceso 18 ore e 27 minuti in media.",
+    "descrizione": "Apple dichiara per iPhone 18 Pro Max fino a 30 ore di uso tipico con una carica, 45 ore di riproduzione di video scaricati e 40 in streaming; il modello venduto nel Regno Unito, con la SIM fisica, si ferma a 29 ore di uso tipico. Non dice invece quanto si possa registrare. iClarified ha messo insieme le prove indipendenti uscite finora, che misurano cose diverse e vanno lette una per una.\n\nNella navigazione web continua in 5G, a schermo acceso, Tom's Guide ha ottenuto in media 18 ore e 27 minuti. Expert Reviews, con un video in modalità aereo a 170 nit, è arrivato a 39 ore e 59 minuti, circa tre ore sotto le 43 dichiarate da Apple per quel modello. PhoneArena ha misurato 12 ore e 4 minuti di streaming in Wi-Fi e 14 ore e 34 di gioco 3D a 200 nit, e CNET lo ha messo primo fra i telefoni provati.",
+    "approfondimento": {
+     "titolo": "Perché tre prove sulla stessa batteria danno tre numeri diversi",
+     "punto": "Diciotto ore, quaranta, dodici: le cifre sull'autonomia di iPhone 18 Pro Max sembrano contraddirsi, ma ognuna risponde a una domanda diversa. Capire quale si avvicina al proprio uso conta più di una media.",
+     "sotto": [
+      "La differenza la fanno le condizioni. Una prova di navigazione in 5G tiene accesi lo schermo e la connessione cellulare per tutto il tempo, ed è in genere fra le più pesanti. Un video scaricato in modalità aereo, con la luminosità a 170 nit, lascia lavorare soprattutto lo schermo. Per questo Expert Reviews arriva vicino alle cifre di Apple sui video, mentre Tom's Guide resta ben sotto le 30 ore di uso tipico.",
+      "Anche le cifre di Apple seguono questa logica. L'uso tipico è un dato composto, mentre streaming e video scaricati misurano un'attività sola. Fra le prove raccolte, Expert Reviews è l'unica che si confronta direttamente con un dato ufficiale, quello del modello britannico, e resta circa tre ore sotto.",
+      "Le prove più vicine a una giornata vera sono quelle di CNET e PhoneArena. CNET ha alternato per 45 minuti video, una videochiamata, giochi e social, e alla fine il telefono era ancora al 99%. PhoneArena racconta giornate con il GPS acceso per ore, chiuse a mezzanotte con più del 20% di carica. Nessuna delle prove dice quanto regge la batteria dopo un anno di cariche."
+     ]
+    }
+   },
+   "airpods-5-89-pro-3-149": {
+    "title": "Negli Stati Uniti AirPods 5 scendono a 89 dollari. AirPods Pro 3 tornano a 149",
+    "sintesi": "Su Amazon USA gli AirPods 5 costano 89 dollari, il prezzo più basso di sempre, e gli AirPods Pro 3 tornano a 149 dopo una settimana a 199.",
+    "descrizione": "Le offerte valgono su Amazon negli Stati Uniti. Gli AirPods 5 scendono a 89 dollari dai 129 di listino, dieci in meno dello sconto visto pochi giorni fa: è il modello base, senza custodia con ricarica wireless ma con la cancellazione attiva del rumore, uscito a settembre. Gli AirPods Pro 3 tornano a 149 dollari invece di 249. Erano scesi a quel prezzo il 23 novembre, erano risaliti il 1° dicembre e fino a sabato costavano 199; la consegna è stimata fra il 12 e il 16 dicembre.\n\nChance Miller, che li porta ogni giorno da oltre un anno, scrive su 9to5Mac che gli AirPods Pro 3 sono «the best money you can spend on Apple gear»."
+   },
+   "apple-watch-series-12-sconto-100": {
+    "title": "Apple Watch Series 12 torna a 299 dollari su Amazon negli Stati Uniti",
+    "sintesi": "Su Amazon USA tutti gli Apple Watch Series 12 costano 100 dollari in meno: il 42 mm GPS scende a 299 dollari, il 46 mm a 349, con consegna garantita entro Natale.",
+    "descrizione": "Lo sconto di 100 dollari vale su Amazon negli Stati Uniti per tutte le versioni di Apple Watch Series 12, dall'alluminio alla ceramica, ed è lo stesso prezzo del Black Friday. Il 42 mm GPS costa 299 dollari invece di 399, il 46 mm 349; le versioni cellular partono da 399, quelle in titanio da 599 e quelle in ceramica da 799. Best Buy si è allineato.\n\nPer chi sceglie fra Series 12 e il più economico SE 3, 9to5Mac indica la differenza principale nel nuovo sistema di sensori per la salute: Series 12 misura il battito ogni 5 secondi, contro i 5 minuti dei modelli precedenti, e Apple lo presenta come «the most accurate heart rate sensing in a wearable», sulla base di uno studio con oltre 1.000 partecipanti."
+   },
+   "macbook-limite-carica-batteria": {
+    "title": "MacBook sempre collegato: il limite di carica che protegge la batteria",
+    "sintesi": "Sui Mac con Apple Silicon e macOS Tahoe 26.4 o successivi si può fissare un tetto di carica fra l'80 e il 100%, utile per chi tiene il portatile sempre collegato.",
+    "descrizione": "Una batteria al litio invecchia più in fretta se resta a lungo al 100%, ed è la situazione di chi usa il MacBook alla scrivania, sempre attaccato a monitor e alimentatore. Da macOS Big Sur c'è la ricarica ottimizzata, che impara le abitudini e rimanda il completamento oltre l'80% quando prevede che il computer resterà collegato a lungo.\n\nCon macOS Tahoe 26.4, sui Mac con Apple Silicon, il limite si sceglie a mano fra l'80 e il 100%, in Impostazioni di Sistema alla voce Batteria. Ogni tanto macOS carica comunque fino in fondo, per tenere precise le stime. Sui Mac Intel si può ottenere qualcosa di simile con app di terze parti come AlDente, controllando la compatibilità. La guida è di Macitynet."
+   },
+   "bgr-apple-2026-bilancio": {
+    "title": "Per BGR il 2026 di Apple è l'anno di iPhone Duo e di una Siri che serve davvero",
+    "sintesi": "Nel bilancio di fine anno BGR mette iPhone Duo, il pieghevole da 1.999 dollari, al primo posto fra i cambiamenti del 2026, seguito dal MacBook Pro touch e da Siri.",
+    "descrizione": "Il 2026 di Apple, per BGR, è stato un anno di cambiamenti: un nuovo amministratore delegato, gli accessori e la casa rinnovati, tutta la gamma principale aggiornata e la fine del supporto ai Mac con processori Intel. Il salto più grande è iPhone Duo, il pieghevole da 1.999 dollari con la forma a passaporto e una pellicola nano-texture sullo schermo interno che nasconde la piega. La testata ne ricorda anche i limiti: niente teleobiettivo e una fotocamera FaceTime modesta.\n\nDopo il Duo vengono il MacBook Pro con schermo touch e Siri, finalmente utile dopo anni in cui, secondo BGR, non valeva la pena usarla. Per il 2027 la testata guarda all'iPhone del ventesimo anniversario, agli AirPods con fotocamere e agli occhiali. Il pezzo è uscito identico su AOL."
+   },
+   "iphone-viaggio-wifi-automatico": {
+    "title": "Prima di partire, sull'iPhone conviene spegnere l'accesso automatico ai Wi-Fi",
+    "sintesi": "BGR consiglia di disattivare la connessione automatica alle reti già note, come quella dell'aeroporto: una rete falsa con lo stesso nome può servire a rubare le credenziali.",
+    "descrizione": "Fra le 10 impostazioni da cambiare prima di un viaggio, BGR mette in cima la connessione automatica alle reti Wi-Fi già usate. Un iPhone che conosce la rete di un aeroporto vi si collega da solo appena la trova, e chi vuole rubare le credenziali della banca o dei social può creare una rete gemella con lo stesso nome: è l'attacco che in inglese si chiama evil twin. Fra gli altri consigli della guida c'è la gestione del risparmio energetico quando non si ha una presa a portata di mano."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 11,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
