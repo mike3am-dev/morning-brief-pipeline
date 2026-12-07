@@ -1,0 +1,78 @@
+{
+ "ai": [
+  {
+   "id": "openai-poincare-4d",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI: un suo modello confuta la congettura di Poincaré in quattro dimensioni",
+   "sintesi": "OpenAI sostiene che un suo modello ha confutato la congettura di Poincaré liscia in quattro dimensioni, l'ultimo caso aperto: sei manoscritti, la revisione indipendente manca.",
+   "note": "I sei manoscritti sono datati 4 dicembre, uno è uscito come preprint su alphaXiv; secondo Nature, se il risultato regge si chiude un capitolo della topologia aperto nel 1904. Il matematico Paul Wedrich dice a Nature che uno dei due argomenti risulta già verificato in Lean, e Ciprian Manolescu (Stanford) che il lavoro parte in parte dalle sue ricerche ma «involves some new ideas». Levent Alpöge, di Anthropic, avrebbe risultati simili non ancora pubblicati; sulla sua dimostrazione dell'ipotesi di Riemann il Clay Mathematics Institute ha detto che la verifica formale non basta per il premio da un milione di dollari: i matematici devono capirla e accettarla.",
+   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "claude-elezioni-midterm",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Il giorno del voto di metà mandato, una conversazione americana su dieci con Claude parlava di politica",
+   "sintesi": "Anthropic ha studiato come si è usato Claude per le elezioni di metà mandato: meno un'elezione era coperta dai giornali, più spesso si chiedeva aiuto per decidere come votare.",
+   "note": "Anthropic ha esaminato circa un milione di conversazioni a settimana, fino a 125.000 al giorno nel periodo più intenso: il giorno del voto il 10% delle conversazioni statunitensi su Claude.ai toccava la politica, la quota più alta mai vista in un'elezione americana. Su un campione di 250.000 account, il 21% degli utenti attivi ha avuto almeno una conversazione politica e il 3,4% ha chiesto aiuto per decidere il voto; il 70% delle conversazioni sulle elezioni serviva a cercare informazioni, come registrarsi o che documento portare. Per l'elezione dei giudici chiedeva un consiglio il 73% delle conversazioni, per il Senato l'11%.",
+   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "pangram-testi-misti",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Il capo di Pangram avverte: il rilevatore di testi scritti con l'AI sbaglia sui testi misti",
+   "sintesi": "Max Spero, amministratore delegato di Pangram, ammette che sui testi scritti a quattro mani con l'AI il rilevatore li riconosce come misti solo nel 65% dei casi, nei test dell'azienda.",
+   "note": "Spero lo ha scritto su X rispondendo a Eric S. Raymond: «What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen». Sui testi interamente umani il rilevatore sbaglia una volta su 10.000, su quelli generati per intero meno del 2%. Sui testi misti, i più comuni nell'uso reale, il 65,17% è classificato correttamente, quasi il 28% passa per umano e circa il 7% per interamente generato.",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "anything-chiude",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Chiude Anything, la startup delle app fatte descrivendole, valutata 100 milioni un anno fa",
+   "sintesi": "Anything spegne il suo costruttore di app: l'editor si ferma l'11 dicembre, le app escono dalla rete il 4 gennaio e i progetti si possono esportare fino al 4 marzo.",
+   "note": "La startup di San Francisco, fondata da Dhruv Amin e Marcus Lowe, aveva raccolto 11 milioni di dollari a una valutazione di 100 milioni, dichiarando 2 milioni di ricavi annualizzati due settimane dopo il lancio; per il dominio Anything.com aveva speso 2 milioni. Ai clienti consiglia di passare a Replit, oppure di scaricare codice, database e segreti in un unico file ZIP. A fine novembre aveva chiuso l'indiana Rocket, altra rivale di Lovable e Replit.",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "dr-tulu-2-ai2",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Ai2 pubblica DR Tulu 2, agente di ricerca da 4 miliardi di parametri addestrato su un web finto",
+   "note": "Ai2 ha addestrato l'agente in un ambiente di ricerca simulato costruito con 17,52 dollari, invece dei circa 4.548 che sarebbero costate le oltre 9 milioni di ricerche fatte con un'API commerciale. Con 4 miliardi di parametri DR Tulu 2 batte gli altri agenti di ricerca aperti in nove test su dieci e resta 0,9 punti sotto Qwen3.5-397B, quasi cento volte più grande. I pesi sono su Hugging Face con licenza Apache 2.0.",
+   "prova": "Scarica allenai/DR-Tulu2-4B da Hugging Face: serve una scheda grafica da 24 GB.",
+   "passi": [
+    "Apri huggingface.co/allenai/DR-Tulu2-4B",
+    "Controlla di avere una GPU da 24 GB",
+    "Scarica i pesi, licenza Apache 2.0",
+    "Dagli una domanda di ricerca da sviluppare"
+   ],
+   "costo": "17,52 $ per l'ambiente di addestramento",
+   "link": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "source": "Ai2"
+  },
+  {
+   "id": "datasette-apps-pellicani",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Simon Willison costruisce dentro Datasette una dashboard sugli avvistamenti di pellicani",
+   "note": "Al sesto giorno del suo calendario dell'Avvento di Datasette, Willison presenta Datasette Apps: applicazioni in HTML e JavaScript che vivono dentro Datasette, in un recinto che permette loro di interrogare i database collegati in modo controllato. Nel video ne costruisce una sui dati degli avvistamenti di pellicani di iNaturalist.",
+   "prova": "Installa il plugin datasette-apps e segui il README del progetto su GitHub.",
+   "passi": [
+    "Apri github.com/datasette/datasette-apps",
+    "Installa il plugin datasette-apps",
+    "Collega un tuo database SQLite",
+    "Crea l'app che lo interroga"
+   ],
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-12-07"
+}
