@@ -1,0 +1,299 @@
+{
+ "giorno": "2026-12-08",
+ "prima": {
+  "intro": "Apple chiude le prove di iOS 27.3 e prepara l'uscita, mentre sull'iPhone trovano spazio soggetti che non sono Apple: un finanziatore che può limitarlo se una rata salta, un agente di Meta che arriva in auto e, forse presto, gli assistenti di altre aziende sullo schermo di casa. In New Hampshire, intanto, un ufficio pubblico chiede che cosa ascolti un Apple Watch.",
+  "top3": [
+   "iOS e macOS 27.3 alla versione candidata: ventidue novità, uscita attesa a giorni",
+   "iPhone a rate con Managed Financing: chi salta una rata trova il telefono limitato",
+   "Muse di Meta arriva su CarPlay e in Italia"
+  ],
+  "editoriale": {
+   "titolo": "Di chi è il telefono, quando lo usano anche gli altri?",
+   "testo": [
+    "Da lunedì, in Sudafrica, si può comprare un iPhone a rate attraverso un finanziatore che, se una rata salta, decide quali app restano accese. Lo stesso giorno Muse, l'agente di Meta, è arrivato su CarPlay e in Italia, e nel codice di iOS 27.3 è comparsa la strada per portare ChatGPT e Claude su HomeView. Sul Mac, macOS 27.3 aggiunge un'icona fissa che avvisa quando un'app ne controlla un'altra, e che non si può nascondere.",
+    "Sono fatti diversi, ma toccano la stessa domanda: quanto del dispositivo che teniamo in mano risponde ancora soltanto a noi? Accanto a chi lo possiede compaiono altri soggetti, un istituto di credito, un assistente che agisce da solo, un'app che ne guida un'altra. La risposta di Apple, almeno in questi rilasci, sembra passare dalla visibilità: permessi più stretti sui dati, un indicatore che resta acceso, regole scritte in un documento di supporto prima ancora che il programma arrivi in altri paesi.",
+    "Il caso del New Hampshire mostra l'altro lato. Le funzioni di Apple Watch che riassumono le conversazioni si attivano per scelta di chi le usa, ma non di chi sta parlando nella stessa stanza. La fiducia, qui, non dipende solo da quello che decide il proprietario: dipende anche da quanto le persone intorno capiscono che cosa sta succedendo. Per ora è una domanda aperta, ed è facile aspettarsi che torni con ogni nuovo assistente capace di agire da solo."
+   ],
+   "notizie": [
+    "managed-financing-iphone",
+    "muse-carplay-italia",
+    "homeview-assistenti-terze-parti",
+    "macos-27-3-rc-permessi",
+    "watch-live-rewind-new-hampshire"
+   ]
+  },
+  "news": {
+   "ios-27-3-rc": {
+    "title": "iOS 27.3 è alla versione candidata. Torna l'app Salute ridisegnata e Siri AI agisce in quattordici app",
+    "sintesi": "Apple ha distribuito agli sviluppatori le versioni candidate di tutti i sistemi 27.3: ventidue novità, con l'uscita per tutti attesa entro la prossima settimana.",
+    "descrizione": "Lunedì sera Apple ha distribuito agli sviluppatori le versioni candidate al rilascio di iOS e iPadOS 27.3, macOS 27.3 Golden Gate, watchOS, tvOS e visionOS 27.3, insieme a Xcode. È l'ultimo passaggio prima dell'uscita per tutti, che più testate collocano entro la prossima settimana. Nello stesso giro è uscito iPadOS 26.7.4, aggiornamento finale per chi è rimasto alla versione precedente.\n\nSu iPhone torna l'app Salute ridisegnata, tolta durante le prove di iOS 27.2: una scheda mostra gli andamenti dei dati, un'altra stima un'età di salute dalle misure di Apple Watch. Secondo iSpazio, al lancio non sarà disponibile in italiano. Siri AI può compiere azioni in quattordici app di Apple e rispondere sui dati di Salute. Safari porta le schede in colonna e una modalità scura che vale anche per i siti che non ne hanno una.",
+    "approfondimento": {
+     "titolo": "Su iPhone Duo, iOS 27.3 cambia i gesti di ogni giorno",
+     "punto": "Quattro delle ventidue novità riguardano solo il pieghevole, e toccano le azioni più comuni: sbloccarlo, chiuderlo, raggiungere la parte alta dello schermo esterno, leggere il web sullo schermo interno.",
+     "sotto": [
+      "Lo sblocco con il volto usa la fotocamera frontale e funziona anche a telefono chiuso, dallo schermo esterno. Ha due limiti dichiarati. Non autorizza Apple Pay né l'accesso alle password, che restano affidati a Touch ID o al codice, e si disattiva dopo 45 minuti di inattività, quando torna a servire il dito. Le testate che lo hanno provato non dicono perché Apple lo tenga fuori dai pagamenti.",
+      "La seconda novità riguarda la chiusura. Oggi, quando si chiude iPhone Duo, quello che si stava facendo passa sullo schermo esterno; con iOS 27.3 si potrà scegliere, in Schermo e luminosità, che il telefono si blocchi. Sullo schermo esterno arriva anche Raggiungibilità, attiva di serie: si richiama scorrendo da uno dei due bordi laterali.",
+      "Sul pieghevole aperto Safari può mostrare le schede in una colonna laterale, la stessa disposizione che con la versione 27.3 arriva su iPad e su Mac. La modalità scura adattiva, che 9to5Mac ha usato nelle ultime settimane, si propone da sola la prima volta che si apre un sito senza tema scuro, e si può applicare a tutti i siti o soltanto ad alcuni."
+     ]
+    }
+   },
+   "managed-financing-iphone": {
+    "title": "Apple apre all'acquisto di iPhone a rate tramite finanziatori. Chi salta una rata trova il telefono limitato",
+    "sintesi": "Con Managed Financing, partito in Sudafrica, il finanziatore può ridurre l'iPhone a poche app se una rata non viene pagata, e il vincolo resta anche dopo un ripristino.",
+    "descrizione": "Apple ha pubblicato lunedì un documento di supporto su Managed Financing, un nuovo modo di comprare iPhone a rate attraverso un rivenditore e un istituto di credito approvato. Il programma parte in Sudafrica, e l'estensione ad altri paesi è prevista nei prossimi mesi; per Stati Uniti e Regno Unito non ci sono date, e il documento non indica tassi né durate. Serve un iPhone 15 o successivo con iOS 27.2 o versioni più recenti.\n\nL'iscrizione avviene prima della configurazione del telefono, e il software del finanziatore non si può togliere finché il contratto è attivo. Se si salta un pagamento, il finanziatore può attivare la modalità con restrizioni: restano Telefono, Messaggi, Impostazioni, App Store, Salute, Casa, Wallet e poche altre, mentre le app bloccate compaiono oscurate. Il vincolo resiste anche al ripristino: per riattivare un iPhone azzerato prima della fine del contratto serve un codice di sei cifre del finanziatore.",
+    "approfondimento": {
+     "titolo": "Finché non è pagato, l'iPhone risponde anche a chi l'ha finanziato",
+     "punto": "Managed Financing porta dentro il telefono un controllo che di solito resta nel contratto: è il finanziatore a decidere quali app funzionano. Apple lo propone dove i suoi pagamenti a rate non arrivano.",
+     "sotto": [
+      "Negli Stati Uniti Apple vende già iPhone a rate in due modi, con iPhone Upgrade Program e con le rate mensili di Apple Card. Cult of Mac lo descrive come un terzo canale, pensato per i mercati in cui quei due non ci sono: per questo parte dal Sudafrica e passa da rivenditori e istituti di credito locali.",
+      "Il meccanismo sta tutto nella configurazione. L'iscrizione avviene prima che il telefono venga acceso e impostato, e il software del finanziatore resta installato finché il contratto è attivo; per questo un ripristino non basta a liberarlo. Durante il blocco, scrive iSpazio, si può chiedere al finanziatore uno sblocco temporaneo, ma la modalità si spegne solo quando i pagamenti tornano in regola. A contratto chiuso, gli strumenti vengono rimossi.",
+      "Anche a telefono limitato restano Telefono e Messaggi, insieme a Salute, Wallet, Password e all'app Supporto Apple: si può chiamare, scrivere e consultare i propri dati. Restano aperte le condizioni economiche. Il documento non dice quanto costano i finanziamenti né quanto durano, e non ci sono date per altri paesi."
+     ]
+    }
+   },
+   "muse-carplay-italia": {
+    "title": "Muse di Meta arriva su CarPlay e, lo stesso giorno, in Italia",
+    "sintesi": "Meta ha portato il suo agente Muse nell'Unione europea e su CarPlay: in auto si parla con l'assistente e si riprende una chat iniziata sull'iPhone, ma non controlla auto né telefono.",
+    "descrizione": "Lunedì Alexandr Wang, responsabile dell'intelligenza artificiale di Meta, ha annunciato che Muse «is live in Apple CarPlay». Lo stesso giorno l'agente è arrivato gratis sull'App Store in Italia e nel resto dell'Unione europea, dove alcuni utenti lo avevano trovato già prima dell'annuncio, il primo in Romania. Negli Stati Uniti era uscito a settembre e a fine novembre aveva superato i 10 milioni di download; nel Regno Unito è arrivato il 24 novembre.\n\nSu CarPlay l'interfaccia ha due pulsanti, per chiamare Muse o aprire una nuova chat, e le conversazioni si sincronizzano con l'iPhone. Si usa solo con la voce e senza una parola di attivazione: non naviga, non gestisce le chiamate e non controlla le funzioni dell'auto o del telefono. Muse si aggiunge a Gemini, Claude e Copilot, presenti su CarPlay da quando iOS 26.4 ha aperto alle app di intelligenza artificiale.",
+    "approfondimento": {
+     "titolo": "In auto Muse fa meno di quello che fa sul telefono",
+     "punto": "Sull'iPhone Muse trasforma una richiesta in un piano e lo porta avanti da solo, fra email, calendario e moduli. Su CarPlay, per ora, resta una conversazione a voce: la parte da agente rimane sul telefono.",
+     "sotto": [
+      "Muse si basa su Muse Spark, il modello di Meta Superintelligence Labs, e non si limita a rispondere: riceve una richiesta, la scompone in passaggi e li esegue, dalle email alle pratiche per un rimborso. Prima delle azioni importanti, come inviare un messaggio o fare un acquisto, chiede conferma. Secondo iSpazio ogni utente ha una propria macchina virtuale nel cloud, separata da quella degli altri.",
+      "In Canada Meta ha già allargato il campo: da novembre Muse può fare la spesa con la catena Loblaw, e TecnoAndroid racconta che gestisce anche budget e ricerca di offerte. L'agente è integrato anche in Muse Charm, un dispositivo di Meta. Su CarPlay queste capacità non ci sono: nessun controllo del veicolo, nessuna funzione dell'iPhone, solo la chat.",
+      "Per Apple la concorrenza passa anche da qui. CNET scrive che Siri AI punta a competere con Muse e con Dots di OpenAI, e il codice di iOS 27.3 contiene un indicatore che aprirebbe HomeView agli assistenti vocali di terze parti: secondo 9to5Mac potrebbe arrivarci anche Muse. Lo stesso giorno Gurman ha raccontato che Apple valuta un App Store dedicato agli agenti."
+     ]
+    }
+   },
+   "homeview-assistenti-terze-parti": {
+    "title": "Nel codice di iOS 27.3 c'è la strada per ChatGPT e Claude su HomeView",
+    "sintesi": "Nella versione candidata di iOS 27.3 è attivo un indicatore che porterebbe su HomeView app vocali come ChatGPT, Claude, Gemini e Copilot. Oggi non si può ancora usare.",
+    "descrizione": "L'esploratore di codice pdfu ha trovato attivo, nella versione candidata di iOS 27.3, un indicatore chiamato ConversationalApps che aprirebbe HomeView alle app di conversazione vocale di altre aziende. Le candidate sono ChatGPT, Claude, Gemini e Copilot. Per ora non si può usare: servirà l'aggiornamento del software di HomeView alla versione 27.3, che non è ancora in prova e che le testate aspettano la prossima settimana, insieme a iOS 27.3.\n\nSecondo 9to5Mac, che ne aveva scritto lunedì mattina, potrebbe arrivare su HomeView anche Muse di Meta, che dallo stesso giorno è su CarPlay. Apple non ha commentato.",
+    "approfondimento": {
+     "titolo": "HomeView potrebbe ospitare gli assistenti che fanno concorrenza a Siri",
+     "punto": "Se l'indicatore diventerà una funzione, sullo schermo per la casa di Apple si potrà parlare con ChatGPT o Claude, come in auto con CarPlay. Per ora è codice, e i tempi dipendono da un aggiornamento che non è ancora in prova.",
+     "sotto": [
+      "Gli assistenti di altre aziende sono arrivati su CarPlay con iOS 26.4: oggi ci sono Gemini, Claude, Copilot e, da lunedì, Muse. HomeView sembra destinato a seguire la stessa strada. L'indicatore si chiama ConversationalApps, cioè app di conversazione, e il nome fa pensare a un uso a voce; è una lettura del nome, perché nessuna delle testate descrive come apparirebbero sullo schermo.",
+      "I tempi dipendono dal software di HomeView, che si aggiorna separatamente dall'iPhone. La versione 27.3 non è ancora stata distribuita agli sviluppatori, e le testate la aspettano per la prossima settimana. Un indicatore attivo nel codice, però, non garantisce che la funzione sia pronta per tutti al primo aggiornamento.",
+      "Lo stesso codice contiene l'icona di un'app non annunciata, Soundscapes, trovata da Andreas Storm. Sam Matheson l'ha poi vista comparire nell'app Casa durante la configurazione delle automazioni audio: sembra un rinnovo dei suoni d'ambiente, e per ora non è chiaro se avrà un'app sua su HomeView."
+     ]
+    }
+   },
+   "macbook-pro-proled-sfarfallio": {
+    "title": "Lo schermo del MacBook Pro PROLED dà fastidio ad alcuni utenti. Apple raccoglie le segnalazioni",
+    "sintesi": "Il pannello OLED del nuovo MacBook Pro regola la luminosità con impulsi a 240Hz, e alcuni utenti lamentano disagio: il supporto Apple li ha richiamati per capire il problema.",
+    "descrizione": "Alcuni utenti del nuovo MacBook Pro con schermo PROLED XDR hanno raccontato sul forum di MacRumors di aver ricevuto una telefonata da un consulente del supporto Apple, che voleva approfondire il disagio agli occhi che avevano segnalato. All'origine c'è il modo in cui lo schermo OLED regola la luminosità: lo fa a impulsi, con una tecnica chiamata PWM, a 240Hz, una frequenza relativamente bassa che può dare fastidio alle persone più sensibili.\n\nNon è chiaro se Apple cambierà qualcosa. Se la correzione è possibile via software, potrebbe arrivare con un aggiornamento di macOS; se serve intervenire sul pannello, bisognerà aspettare la seconda generazione dello schermo. Su iPhone 17 e successivi esiste già un'opzione per attenuare l'effetto, che macOS non ha ancora.",
+    "approfondimento": {
+     "titolo": "Il fastidio del PROLED e l'interruttore che su iPhone c'è già",
+     "punto": "La causa è nota, e su iPhone c'è già un'opzione che attenua gli impulsi della luminosità. Sul Mac manca: resta da capire se basterà aggiungerla o se il limite sta nel pannello.",
+     "sotto": [
+      "In genere, con la modulazione a impulsi lo schermo regola la luminosità accendendo e spegnendo i pixel molto in fretta: l'occhio non vede l'intermittenza, ma alcune persone la avvertono come un disagio. MacRumors definisce i 240Hz del PROLED una frequenza relativamente bassa, cioè più facile da percepire.",
+      "Su iPhone 17 e sui modelli successivi Apple ha aggiunto un interruttore, «Display Pulse Smoothing», che interviene proprio su questo. macOS non ha un'opzione equivalente. Se il rimedio passa dal software potrebbe arrivare con un aggiornamento del sistema; se dipende dal pannello, la risposta sarà la seconda generazione del PROLED XDR.",
+      "Per ora non è noto quante persone siano coinvolte. Un lettore di MacRumors lo chiede in modo diretto, paragonando il caso agli schermi incrinati di iPhone Duo; un altro nota che sono due modelli di punta con problemi allo schermo. Le telefonate del supporto dicono che Apple sta raccogliendo informazioni, non cosa deciderà."
+     ]
+    }
+   },
+   "macos-27-3-rc-permessi": {
+    "title": "macOS 27.3 restringe i permessi delle app sul disco. E aggiunge un indicatore che non si può spegnere",
+    "sintesi": "Con macOS 27.3 un'app può leggere singole cartelle protette, come Mail e Messaggi, senza l'accesso completo al disco; un'icona fissa segnala le app che ne controllano altre.",
+    "descrizione": "La versione candidata di macOS 27.3 Golden Gate rende più precisi i permessi di accesso al disco. Un'app può ora ottenere l'accesso a singole cartelle protette, come quelle di Mail e Messaggi, senza ricevere l'accesso completo a tutto il disco: secondo 9to5Mac la modifica serve a contenere gli agenti di intelligenza artificiale che chiedono più dati personali di quanti ne servano.\n\nNella barra dei menu compare anche un indicatore fisso quando un'app usa i permessi per controllarne un'altra. Non c'è un'opzione per toglierlo, solo un comando da Terminale, che Apple aveva già reso inutile una volta durante la terza beta. Fra le altre novità, Apple Intelligence arriva per la prima volta sui Mac in Cina, Siri AI aggiunge quattro lingue e le attività in tempo reale compaiono nella barra dei menu anche sui Mac senza Dynamic Island."
+   },
+   "apple-2027-primi-prodotti": {
+    "title": "Bloomberg: i primi prodotti Apple del 2027 arrivano in due fasi, fra febbraio e aprile",
+    "sintesi": "Secondo Mark Gurman fra febbraio e marzo 2027 arrivano iPhone 18e, iPhone 18, un iPad di base, MacBook Neo e MacBook Air; più avanti iPhone Air 2, iPad Air e iPad Pro.",
+    "descrizione": "Mark Gurman, nella newsletter Power On di Bloomberg, mette in fila i primi prodotti Apple del 2027. Il primo gruppo arriverebbe fra febbraio e inizio marzo: iPhone 18e, iPhone 18, un nuovo iPad di base, un nuovo MacBook Neo e un MacBook Air aggiornato. Più avanti, perché la produzione è più indietro, toccherebbe a iPhone Air 2, iPad Air e iPad Pro, forse in una seconda fase fra fine marzo e aprile.\n\nRispetto a quanto scritto a inizio novembre sugli iPad, si aggiunge il calendario. L'iPad di base avrebbe il chip A19 con Apple Intelligence, Wi-Fi 7 e il modem C1X nei modelli cellulari; il MacBook Neo l'A19 Pro e 12GB di RAM. iPhone Air 2 passerebbe all'A20 Pro, con una fotocamera ultra grandangolare e il nuovo modem C2. L'iPad Air avrebbe chip M5 e schermo OLED, l'iPad Pro un M6 o M7 con raffreddamento a camera di vapore."
+   },
+   "ipados-27-3-pencil-intelligenza-visiva": {
+    "title": "Su iPad basta un doppio tocco della Pencil per chiedere a Siri cosa c'è sullo schermo",
+    "sintesi": "Con iPadOS 27.3 un doppio tocco su Apple Pencil Pro o di seconda generazione evidenzia un contenuto e lo passa all'intelligenza visiva, senza fare uno screenshot.",
+    "descrizione": "Nella versione candidata di iPadOS 27.3 Apple ha aggiunto una scorciatoia per l'intelligenza visiva: un doppio tocco sulla Pencil permette di evidenziare una parte dello schermo e chiedere a Siri di che cosa si tratta. Finora bisognava passare da uno screenshot. Funziona anche nelle app di altri sviluppatori.\n\nServono un iPad compatibile con Apple Intelligence, cioè con un chip della serie M o un iPad mini con A17 Pro o A20 Pro, e una Apple Pencil Pro o di seconda generazione. L'opzione si accende in Impostazioni, Apple Pencil, Doppio tocco."
+   },
+   "powermat-tribunale-uk": {
+    "title": "Un tribunale britannico respinge la richiesta di Powermat ad Apple: 100 milioni invece di 700",
+    "sintesi": "Nella causa sulla ricarica wireless il giudice ha fissato in 100 milioni di dollari la parte rimborsabile dell'acconto dovuto da Apple; Powermat ne chiedeva circa 700.",
+    "descrizione": "Il giudice Meade ha respinto lunedì la richiesta di Powermat, che voleva da Apple circa 700 milioni di dollari come pagamento provvisorio per una licenza temporanea sui suoi brevetti di ricarica wireless, quelli dello standard Qi. Il tribunale ha fissato la parte rimborsabile dell'acconto a 100 milioni; quella non rimborsabile va ancora calcolata, con il metodo proposto da Apple e con interessi e vendite a partire dal 2018. La licenza definitiva arriverà dopo il processo, previsto per la fine del 2027.\n\nApple aveva proposto 21,7 milioni e stima equo un prezzo di circa 3,6 milioni, in base alla piccola quota di brevetti Qi di Powermat. A MacRumors ha dichiarato che la richiesta «had no reasonable economic basis». La sentenza arriva pochi giorni dopo la vittoria di Apple in appello contro i 502 milioni chiesti da Optis."
+   },
+   "watch-live-rewind-new-hampshire": {
+    "title": "Il New Hampshire esamina due funzioni di Apple Watch che ascoltano le conversazioni",
+    "sintesi": "L'ufficio per la privacy del New Hampshire ha chiesto ad Apple come funzionano Live Rewind e Siri Recap, dopo prove in cui un Watch ha captato le parole di sconosciuti.",
+    "descrizione": "L'unità per la protezione dei dati del dipartimento di Giustizia del New Hampshire ha contattato Apple per capire se due funzioni di Apple Watch possano violare la legge dello Stato. Lo ha raccontato 404 Media, a cui il vice capo di gabinetto Michael S. Garrity ha detto che l'ufficio prende sul serio le tecnologie che registrano audio senza consenso. La verifica segue le prove della testata, in cui un Watch ha captato conversazioni di sconosciuti in un bar e parte di una telefonata nella stanza accanto.\n\nLe due funzioni vanno attivate da chi le usa e sono in prova su Series 12 e Ultra 4. Live Rewind mostra gli ultimi 15 secondi di parlato con un doppio clic sulla Digital Crown; Siri Recap riassume quello che si è detto in un orario o in un luogo. Apple sostiene che l'audio passa in una memoria protetta del chip e non viene salvato, ma i riassunti scritti si possono conservare ed esportare."
+   },
+   "iphone-20-pro-titanio-3d": {
+    "title": "Un leaker cinese: l'iPhone del ventennale avrà un telaio in titanio stampato in 3D",
+    "sintesi": "Secondo Fixed Focus Digital, il titanio stampato in 3D renderebbe iPhone 20 Pro oltre il 30% più rigido e i suoi componenti principali l'80% più resistenti agli urti.",
+    "descrizione": "Il leaker Fixed Focus Digital scrive su Weibo che i dati preliminari degli iPhone 20 Pro, i modelli del ventennale, indicano una rigidità superiore di oltre il 30% e una resistenza agli urti dei componenti principali migliorata dell'80%. Il merito sarebbe del telaio in titanio stampato in 3D, cioè polvere di titanio fusa strato per strato con il laser. Lo stesso leaker aveva già parlato di questa tecnica e di ordini di polvere di titanio in forte aumento per il 2027.\n\nUna struttura più rigida servirebbe a bilanciare lo schermo curvo previsto per quel modello, con vetro anteriore e posteriore curvi separati da una sottile fascia di metallo. Apple usa già la stampa 3D in titanio per Apple Watch Ultra 3, Series 11 e la porta USB-C di iPhone Air. Sugli iPhone Pro il titanio c'era con i modelli 15 e 16, prima del passaggio all'alluminio di iPhone 17 Pro."
+   },
+   "xbox-apple-account": {
+    "title": "Su Xbox ci si potrà iscrivere con l'Apple Account. Nintendo va nella direzione opposta",
+    "sintesi": "Da questa settimana Xbox permette a una parte degli adulti di creare il profilo con un Apple Account o un account Google; dall'inizio del 2027 varrà per tutti i nuovi iscritti.",
+    "descrizione": "Scott Van Vliet, responsabile tecnico di Xbox, ha annunciato che da questa settimana alcuni utenti adulti potranno creare un profilo Xbox con un Apple Account o un account Google già esistente. L'opzione si estende in modo graduale e, nei piani di Microsoft, varrà per tutti i nuovi iscritti dall'inizio del 2027. Funziona su console, PC, web e telefono, compreso Minecraft su PC e console.\n\nPoche settimane fa Nintendo ha annunciato la scelta contraria: dal 26 gennaio 2027 non si potrà più creare un account né accedere con Apple o Google, e l'azienda non ha spiegato perché."
+   },
+   "sf-symbols-schizzo": {
+    "title": "Nell'app SF Symbols ora si cerca un'icona disegnandola",
+    "sintesi": "L'ultima beta di SF Symbols, l'app con cui Apple mette a disposizione degli sviluppatori oltre 7.000 icone, trova il simbolo più simile a uno schizzo fatto a mano.",
+    "descrizione": "Nell'ultima beta di SF Symbols, l'app con cui Apple mette a disposizione degli sviluppatori la sua raccolta di icone, c'è un piccolo riquadro da disegno: si traccia uno schizzo e l'app propone il simbolo più simile. Finora si cercava per nome o scorrendo le categorie. La novità l'ha mostrata su X Aaron (@aaronp613).\n\nLa raccolta conta più di 7.000 icone disegnate nello stile del carattere San Francisco. Ognuna si può usare in nove spessori e tre dimensioni, cambiare di colore, animare e prendere come base per simboli personalizzati. L'app si scarica dal sito per sviluppatori di Apple."
+   },
+   "iphone-venduti-al-giorno": {
+    "title": "Quanti iPhone vende Apple ogni giorno: circa 690.000, secondo i conti di BGR",
+    "sintesi": "Partendo dai 251,7 milioni di iPhone venduti nel 2025 secondo IDC, BGR calcola una media di 689.589 iPhone al giorno, quasi otto al secondo.",
+    "descrizione": "Apple non comunica più quanti iPhone vende, e BGR ha rifatto il conto partendo dalle stime esterne. Per IDC nel 2025 ne sono stati venduti circa 251,7 milioni, per Business of Apps circa 247 milioni. Con la cifra più alta la media è di 689.589 iPhone al giorno, quasi otto al secondo. È una media sull'anno: le vendite reali si concentrano dopo il lancio d'autunno e nel periodo delle feste.\n\nIl confronto con Samsung mostra quanto queste cifre vadano lette con cautela. Il rapporto intermedio di Samsung parla di circa 214 milioni di telefoni prodotti nel 2025, mentre IDC ne stima 241,2 milioni venduti: la differenza, circa 27 milioni, verrebbe probabilmente dalle scorte prodotte nel 2024."
+   },
+   "watchos-ipod-nano": {
+    "title": "Uno sviluppatore fa girare watchOS su un iPod nano",
+    "sintesi": "Aaron Lau ha portato watchOS 2.1 sull'iPod nano di settima generazione, per ora in un emulatore: il lettore musicale diventa un piccolo Watch da tasca, senza iPhone.",
+    "descrizione": "Lo sviluppatore Aaron Lau ha pubblicato su GitHub un progetto che fa funzionare watchOS sull'iPod nano di settima generazione. La versione più completa è la 2.1; ha portato anche la 1.0, e la 3.0 è in lavorazione. Le prove finora sono avvenute nell'emulatore NanoEmu, non su un iPod vero. Non servono iPhone né app di accompagnamento: nelle intenzioni del progetto il nano diventa un dispositivo indipendente da tenere in tasca. «62 MB of RAM. 240×432 display. No iPhone, no Apple Watch, no pairing required», ha scritto l'autore su X. Il lavoro deriva da un progetto di una settimana fa che portava iOS sullo stesso iPod, su cui un altro sviluppatore ha fatto girare anche Android 7."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Apple ha chiuso le prove di iOS 27.3, e l'uscita per tutti è attesa a giorni. Intanto sull'iPhone entrano soggetti che non sono Apple: un finanziatore che può limitarlo se una rata salta, l'agente di Meta che arriva in auto e, forse presto, gli assistenti di altre aziende su HomeView. In New Hampshire, l'ufficio per la privacy chiede ad Apple come funzionano due funzioni di Apple Watch che ascoltano le conversazioni.",
+  "top3": [
+   "iOS e macOS 27.3 alla versione candidata: ventidue novità, uscita attesa a giorni",
+   "iPhone a rate con Managed Financing: chi salta una rata trova il telefono limitato",
+   "Muse di Meta arriva su CarPlay e in Italia"
+  ],
+  "editoriale": {
+   "titolo": "Di chi è il telefono, quando lo usano anche gli altri?",
+   "testo": [
+    "Da lunedì, in Sudafrica, si può comprare un iPhone a rate attraverso un finanziatore che, se una rata salta, decide quali app restano accese. Lo stesso giorno Muse, l'agente di Meta, è arrivato su CarPlay e in Italia, e nel codice di iOS 27.3 è comparsa la strada per portare ChatGPT e Claude su HomeView. Sul Mac, macOS 27.3 aggiunge un'icona fissa che avvisa quando un'app ne controlla un'altra, e che non si può nascondere.",
+    "Sono fatti diversi, ma toccano la stessa domanda: quanto del dispositivo che teniamo in mano risponde ancora soltanto a noi? Accanto a chi lo possiede compaiono altri soggetti, un istituto di credito, un assistente che agisce da solo, un'app che ne guida un'altra. La risposta di Apple, almeno in questi rilasci, sembra passare dalla visibilità: permessi più stretti sui dati, un indicatore che resta acceso, regole scritte in un documento di supporto prima ancora che il programma arrivi in altri paesi.",
+    "Il caso del New Hampshire mostra l'altro lato. Le funzioni di Apple Watch che riassumono le conversazioni le attiva chi le usa, non chi sta parlando nella stessa stanza. Qui la fiducia dipende anche da quanto le persone intorno capiscono che cosa sta succedendo. Per ora è una domanda aperta, ed è facile aspettarsi che torni con ogni nuovo assistente capace di agire da solo."
+   ],
+   "notizie": [
+    "managed-financing-iphone",
+    "muse-carplay-italia",
+    "homeview-assistenti-terze-parti",
+    "macos-27-3-rc-permessi",
+    "watch-live-rewind-new-hampshire"
+   ]
+  },
+  "news": {
+   "ios-27-3-rc": {
+    "title": "iOS 27.3 è alla versione candidata. Torna l'app Salute ridisegnata e Siri AI agisce in quattordici app",
+    "sintesi": "Apple ha distribuito agli sviluppatori le versioni candidate di tutti i sistemi 27.3: ventidue novità, con l'uscita per tutti attesa entro la prossima settimana.",
+    "descrizione": "Lunedì sera Apple ha distribuito agli sviluppatori le versioni candidate al rilascio di iOS e iPadOS 27.3, macOS 27.3 Golden Gate, watchOS, tvOS e visionOS 27.3, insieme a Xcode. È l'ultimo passaggio prima dell'uscita per tutti, che più testate collocano entro la prossima settimana. Nello stesso giro è uscito iPadOS 26.7.4, aggiornamento finale per chi è rimasto alla versione precedente.\n\nSu iPhone torna l'app Salute ridisegnata, tolta durante le prove di iOS 27.2: una scheda mostra gli andamenti dei dati, un'altra stima un'età di salute dalle misure di Apple Watch. Secondo iSpazio, al lancio non sarà disponibile in italiano. Siri AI può compiere azioni in quattordici app di Apple e rispondere sui dati di Salute. Safari porta le schede in colonna e una modalità scura che vale anche per i siti che non ne hanno una.",
+    "approfondimento": {
+     "titolo": "Su iPhone Duo, iOS 27.3 cambia i gesti di ogni giorno",
+     "punto": "Quattro delle ventidue novità riguardano solo il pieghevole, e toccano le azioni più comuni: sbloccarlo, chiuderlo, raggiungere la parte alta dello schermo esterno, leggere il web sullo schermo interno.",
+     "sotto": [
+      "Lo sblocco con il volto usa la fotocamera frontale e funziona anche a telefono chiuso, dallo schermo esterno. Ha due limiti dichiarati. Non autorizza Apple Pay né l'accesso alle password, che restano affidati a Touch ID o al codice, e si disattiva dopo 45 minuti di inattività, quando torna a servire il dito. Le testate che lo hanno provato non dicono perché Apple lo tenga fuori dai pagamenti.",
+      "La seconda novità riguarda la chiusura. Oggi, quando si chiude iPhone Duo, quello che si stava facendo passa sullo schermo esterno; con iOS 27.3 si potrà scegliere, in Schermo e luminosità, che il telefono si blocchi. Sullo schermo esterno arriva anche Raggiungibilità, attiva di serie: si richiama scorrendo da uno dei due bordi laterali.",
+      "Sul pieghevole aperto Safari può mostrare le schede in una colonna laterale, la stessa disposizione che con la versione 27.3 arriva su iPad e su Mac. La modalità scura adattiva, che 9to5Mac ha usato nelle ultime settimane, si propone da sola la prima volta che si apre un sito senza tema scuro, e si può applicare a tutti i siti o soltanto ad alcuni."
+     ]
+    }
+   },
+   "managed-financing-iphone": {
+    "title": "Apple apre all'acquisto di iPhone a rate tramite finanziatori. Chi salta una rata trova il telefono limitato",
+    "sintesi": "Con Managed Financing, partito in Sudafrica, il finanziatore può ridurre l'iPhone a poche app se una rata non viene pagata, e il vincolo resta anche dopo un ripristino.",
+    "descrizione": "Apple ha pubblicato lunedì un documento di supporto su Managed Financing, un nuovo modo di comprare iPhone a rate attraverso un rivenditore e un istituto di credito approvato. Il programma parte in Sudafrica, e l'estensione ad altri paesi è prevista nei prossimi mesi; per Stati Uniti e Regno Unito non ci sono date, e il documento non indica tassi né durate. Serve un iPhone 15 o successivo con iOS 27.2 o versioni più recenti.\n\nL'iscrizione avviene prima della configurazione del telefono, e il software del finanziatore non si può togliere finché il contratto è attivo. Se si salta un pagamento, il finanziatore può attivare la modalità con restrizioni: restano Telefono, Messaggi, Impostazioni, App Store, Salute, Casa, Wallet e poche altre, mentre le app bloccate compaiono oscurate. Il vincolo resiste anche al ripristino: per riattivare un iPhone azzerato prima della fine del contratto serve un codice di sei cifre del finanziatore.",
+    "approfondimento": {
+     "titolo": "Finché non è pagato, l'iPhone risponde anche a chi l'ha finanziato",
+     "punto": "Managed Financing porta dentro il telefono un controllo che di solito resta nel contratto: è il finanziatore a decidere quali app funzionano. Apple lo propone dove i suoi pagamenti a rate non arrivano.",
+     "sotto": [
+      "Negli Stati Uniti Apple vende già iPhone a rate in due modi, con iPhone Upgrade Program e con le rate mensili di Apple Card. Cult of Mac lo descrive come un terzo canale, pensato per i mercati in cui quei due non ci sono: per questo parte dal Sudafrica e passa da rivenditori e istituti di credito locali.",
+      "Il meccanismo sta tutto nella configurazione. L'iscrizione avviene prima che il telefono venga acceso e impostato, e il software del finanziatore resta installato finché il contratto è attivo; per questo un ripristino non basta a liberarlo. Durante il blocco, scrive iSpazio, si può chiedere al finanziatore uno sblocco temporaneo, ma la modalità si spegne solo quando i pagamenti tornano in regola. A contratto chiuso, gli strumenti vengono rimossi.",
+      "Anche a telefono limitato restano Telefono e Messaggi, insieme a Salute, Wallet, Password e all'app Supporto Apple: si può chiamare, scrivere e consultare i propri dati. Restano invece aperte le condizioni economiche, perché il documento non dice quanto costano i finanziamenti né quanto durano."
+     ]
+    }
+   },
+   "muse-carplay-italia": {
+    "title": "Muse di Meta arriva su CarPlay e, lo stesso giorno, in Italia",
+    "sintesi": "Meta ha portato il suo agente Muse nell'Unione europea e su CarPlay: in auto si parla con l'assistente e si riprende una chat iniziata sull'iPhone, ma non controlla auto né telefono.",
+    "descrizione": "Lunedì Alexandr Wang, responsabile dell'intelligenza artificiale di Meta, ha annunciato che Muse «is live in Apple CarPlay». Lo stesso giorno l'agente è arrivato gratis sull'App Store in Italia e nel resto dell'Unione europea, dove alcuni utenti lo avevano trovato già prima dell'annuncio, il primo in Romania. Negli Stati Uniti era uscito a settembre e a fine novembre aveva superato i 10 milioni di download; nel Regno Unito è arrivato il 24 novembre.\n\nSu CarPlay l'interfaccia ha due pulsanti, per chiamare Muse o aprire una nuova chat, e le conversazioni si sincronizzano con l'iPhone. Si usa solo con la voce e senza una parola di attivazione: non naviga, non gestisce le chiamate e non controlla le funzioni dell'auto o del telefono. Muse si aggiunge a Gemini, Claude e Copilot, presenti su CarPlay da quando iOS 26.4 ha aperto alle app di intelligenza artificiale.",
+    "approfondimento": {
+     "titolo": "In auto Muse fa meno di quello che fa sul telefono",
+     "punto": "Sull'iPhone Muse trasforma una richiesta in un piano e lo porta avanti da solo, fra email, calendario e moduli. Su CarPlay, per ora, resta una conversazione a voce: la parte da agente rimane sul telefono.",
+     "sotto": [
+      "Muse si basa su Muse Spark, il modello di Meta Superintelligence Labs, e non si limita a rispondere: riceve una richiesta, la scompone in passaggi e li esegue, dalle email alle pratiche per un rimborso. Prima delle azioni importanti, come inviare un messaggio o fare un acquisto, chiede conferma. Secondo iSpazio ogni utente ha una propria macchina virtuale nel cloud, separata da quella degli altri.",
+      "In Canada Meta ha già allargato il campo: da novembre Muse può fare la spesa con la catena Loblaw, e TecnoAndroid racconta che gestisce anche budget e ricerca di offerte. L'agente è integrato anche in Muse Charm, un dispositivo di Meta. Su CarPlay queste capacità non ci sono: nessun controllo del veicolo, nessuna funzione dell'iPhone, solo la chat.",
+      "CNET scrive che Siri AI punta a competere con Muse e con Dots di OpenAI, e il codice di iOS 27.3 contiene un indicatore che aprirebbe HomeView agli assistenti vocali di terze parti: secondo 9to5Mac potrebbe arrivarci anche Muse. Lo stesso giorno Gurman ha raccontato che Apple valuta un App Store dedicato agli agenti."
+     ]
+    }
+   },
+   "homeview-assistenti-terze-parti": {
+    "title": "Nel codice di iOS 27.3 c'è la strada per ChatGPT e Claude su HomeView",
+    "sintesi": "Nella versione candidata di iOS 27.3 è attivo un indicatore che porterebbe su HomeView app vocali come ChatGPT, Claude, Gemini e Copilot. Oggi non si può ancora usare.",
+    "descrizione": "L'esploratore di codice pdfu ha trovato attivo, nella versione candidata di iOS 27.3, un indicatore chiamato ConversationalApps che aprirebbe HomeView alle app di conversazione vocale di altre aziende. Le candidate sono ChatGPT, Claude, Gemini e Copilot. Per ora non si può usare: servirà l'aggiornamento del software di HomeView alla versione 27.3, che non è ancora in prova e che le testate aspettano la prossima settimana, insieme a iOS 27.3.\n\nSecondo 9to5Mac, che ne aveva scritto lunedì mattina, potrebbe arrivare su HomeView anche Muse di Meta, che dallo stesso giorno è su CarPlay. Apple non ha commentato.",
+    "approfondimento": {
+     "titolo": "HomeView potrebbe ospitare gli assistenti che fanno concorrenza a Siri",
+     "punto": "Se l'indicatore diventerà una funzione, sullo schermo per la casa di Apple si potrà parlare con ChatGPT o Claude, come in auto con CarPlay. Per ora è codice, e i tempi dipendono da un aggiornamento che non è ancora in prova.",
+     "sotto": [
+      "Gli assistenti di altre aziende sono arrivati su CarPlay con iOS 26.4: oggi ci sono Gemini, Claude, Copilot e, da lunedì, Muse. HomeView sembra destinato a seguire la stessa strada. L'indicatore si chiama ConversationalApps, cioè app di conversazione, e il nome fa pensare a un uso a voce; è una lettura del nome, perché nessuna delle testate descrive come apparirebbero sullo schermo.",
+      "I tempi dipendono dal software di HomeView, che si aggiorna separatamente dall'iPhone. La versione 27.3 non è ancora stata distribuita agli sviluppatori, e le testate la aspettano per la prossima settimana. Un indicatore attivo nel codice, però, non garantisce che la funzione sia pronta per tutti al primo aggiornamento.",
+      "Lo stesso codice contiene l'icona di un'app non annunciata, Soundscapes, trovata da Andreas Storm. Sam Matheson l'ha poi vista comparire nell'app Casa durante la configurazione delle automazioni audio: sembra un rinnovo dei suoni d'ambiente, e per ora non è chiaro se avrà un'app sua su HomeView."
+     ]
+    }
+   },
+   "macbook-pro-proled-sfarfallio": {
+    "title": "Lo schermo del MacBook Pro PROLED dà fastidio ad alcuni utenti. Apple raccoglie le segnalazioni",
+    "sintesi": "Il pannello OLED del nuovo MacBook Pro regola la luminosità con impulsi a 240Hz, e alcuni utenti lamentano disagio: il supporto Apple li ha richiamati per capire il problema.",
+    "descrizione": "Alcuni utenti del nuovo MacBook Pro con schermo PROLED XDR hanno raccontato sul forum di MacRumors di aver ricevuto una telefonata da un consulente del supporto Apple, che voleva approfondire il disagio agli occhi che avevano segnalato. All'origine c'è il modo in cui lo schermo OLED regola la luminosità: lo fa a impulsi, con una tecnica chiamata PWM, a 240Hz, una frequenza relativamente bassa che può dare fastidio alle persone più sensibili.\n\nNon è chiaro se Apple cambierà qualcosa. Se la correzione è possibile via software, potrebbe arrivare con un aggiornamento di macOS; se serve intervenire sul pannello, bisognerà aspettare la seconda generazione dello schermo. Su iPhone 17 e successivi esiste già un'opzione per attenuare l'effetto, che macOS non ha ancora.",
+    "approfondimento": {
+     "titolo": "Il fastidio del PROLED e l'interruttore che su iPhone c'è già",
+     "punto": "La causa è nota, e su iPhone c'è già un'opzione che attenua gli impulsi della luminosità. Sul Mac manca: resta da capire se basterà aggiungerla o se il limite sta nel pannello.",
+     "sotto": [
+      "Con la modulazione a impulsi lo schermo regola la luminosità accendendo e spegnendo i pixel molto in fretta: l'occhio non vede l'intermittenza, ma alcune persone la avvertono come un disagio. MacRumors definisce i 240Hz del PROLED una frequenza relativamente bassa, cioè più facile da percepire.",
+      "Su iPhone 17 e sui modelli successivi Apple ha aggiunto un interruttore, «Display Pulse Smoothing», che interviene proprio su questo. macOS non ha un'opzione equivalente. Se il rimedio passa dal software potrebbe arrivare con un aggiornamento del sistema; se dipende dal pannello, la risposta sarà la seconda generazione del PROLED XDR.",
+      "Per ora non è noto quante persone siano coinvolte. Un lettore di MacRumors lo chiede in modo diretto, paragonando il caso agli schermi incrinati di iPhone Duo; un altro nota che sono due modelli di punta con problemi allo schermo. Le telefonate del supporto dicono che Apple sta raccogliendo informazioni, non cosa deciderà."
+     ]
+    }
+   },
+   "macos-27-3-rc-permessi": {
+    "title": "macOS 27.3 restringe i permessi delle app sul disco. E aggiunge un indicatore che non si può spegnere",
+    "sintesi": "Con macOS 27.3 un'app può leggere singole cartelle protette, come Mail e Messaggi, senza l'accesso completo al disco; un'icona fissa segnala le app che ne controllano altre.",
+    "descrizione": "La versione candidata di macOS 27.3 Golden Gate rende più precisi i permessi di accesso al disco. Un'app può ora ottenere l'accesso a singole cartelle protette, come quelle di Mail e Messaggi, senza ricevere l'accesso completo a tutto il disco: secondo 9to5Mac la modifica serve a contenere gli agenti di intelligenza artificiale che chiedono più dati personali di quanti ne servano.\n\nNella barra dei menu compare anche un indicatore fisso quando un'app usa i permessi per controllarne un'altra. Non c'è un'opzione per toglierlo, solo un comando da Terminale, che Apple aveva già reso inutile una volta durante la terza beta. Fra le altre novità, Apple Intelligence arriva per la prima volta sui Mac in Cina, Siri AI aggiunge quattro lingue e le attività in tempo reale compaiono nella barra dei menu anche sui Mac senza Dynamic Island."
+   },
+   "apple-2027-primi-prodotti": {
+    "title": "Bloomberg: i primi prodotti Apple del 2027 arrivano in due fasi, fra febbraio e aprile",
+    "sintesi": "Secondo Mark Gurman fra febbraio e marzo 2027 arrivano iPhone 18e, iPhone 18, un iPad di base, MacBook Neo e MacBook Air; più avanti iPhone Air 2, iPad Air e iPad Pro.",
+    "descrizione": "Mark Gurman, nella newsletter Power On di Bloomberg, mette in fila i primi prodotti Apple del 2027. Il primo gruppo arriverebbe fra febbraio e inizio marzo: iPhone 18e, iPhone 18, un nuovo iPad di base, un nuovo MacBook Neo e un MacBook Air aggiornato. Più avanti, perché la produzione è più indietro, toccherebbe a iPhone Air 2, iPad Air e iPad Pro, forse in una seconda fase fra fine marzo e aprile.\n\nRispetto a quanto scritto a inizio novembre sugli iPad, si aggiunge il calendario. L'iPad di base avrebbe il chip A19 con Apple Intelligence, Wi-Fi 7 e il modem C1X nei modelli cellulari; il MacBook Neo l'A19 Pro e 12GB di RAM. iPhone Air 2 passerebbe all'A20 Pro, con una fotocamera ultra grandangolare e il nuovo modem C2. L'iPad Air avrebbe chip M5 e schermo OLED, l'iPad Pro un M6 o M7 con raffreddamento a camera di vapore."
+   },
+   "ipados-27-3-pencil-intelligenza-visiva": {
+    "title": "Su iPad basta un doppio tocco della Pencil per chiedere a Siri cosa c'è sullo schermo",
+    "sintesi": "Con iPadOS 27.3 un doppio tocco su Apple Pencil Pro o di seconda generazione evidenzia un contenuto e lo passa all'intelligenza visiva, senza fare uno screenshot.",
+    "descrizione": "Nella versione candidata di iPadOS 27.3 Apple ha aggiunto una scorciatoia per l'intelligenza visiva: un doppio tocco sulla Pencil permette di evidenziare una parte dello schermo e chiedere a Siri di che cosa si tratta. Finora bisognava passare da uno screenshot. Funziona anche nelle app di altri sviluppatori.\n\nServono un iPad compatibile con Apple Intelligence, cioè con un chip della serie M o un iPad mini con A17 Pro o A20 Pro, e una Apple Pencil Pro o di seconda generazione. L'opzione si accende in Impostazioni, Apple Pencil, Doppio tocco."
+   },
+   "powermat-tribunale-uk": {
+    "title": "Un tribunale britannico respinge la richiesta di Powermat ad Apple: 100 milioni invece di 700",
+    "sintesi": "Nella causa sulla ricarica wireless il giudice ha fissato in 100 milioni di dollari la parte rimborsabile dell'acconto dovuto da Apple; Powermat ne chiedeva circa 700.",
+    "descrizione": "Il giudice Meade ha respinto lunedì la richiesta di Powermat, che voleva da Apple circa 700 milioni di dollari come pagamento provvisorio per una licenza temporanea sui suoi brevetti di ricarica wireless, quelli dello standard Qi. Il tribunale ha fissato la parte rimborsabile dell'acconto a 100 milioni; quella non rimborsabile va ancora calcolata, con il metodo proposto da Apple e con interessi e vendite a partire dal 2018. La licenza definitiva arriverà dopo il processo, previsto per la fine del 2027.\n\nApple aveva proposto 21,7 milioni e stima equo un prezzo di circa 3,6 milioni, in base alla piccola quota di brevetti Qi di Powermat. A MacRumors ha dichiarato che la richiesta «had no reasonable economic basis». La sentenza arriva pochi giorni dopo la vittoria di Apple in appello contro i 502 milioni chiesti da Optis."
+   },
+   "watch-live-rewind-new-hampshire": {
+    "title": "Il New Hampshire esamina due funzioni di Apple Watch che ascoltano le conversazioni",
+    "sintesi": "L'ufficio per la privacy del New Hampshire ha chiesto ad Apple come funzionano Live Rewind e Siri Recap, dopo prove in cui un Watch ha captato le parole di sconosciuti.",
+    "descrizione": "L'unità per la protezione dei dati del dipartimento di Giustizia del New Hampshire ha contattato Apple per capire se due funzioni di Apple Watch possano violare la legge dello Stato. Lo ha raccontato 404 Media, a cui il vice capo di gabinetto Michael S. Garrity ha detto che l'ufficio prende sul serio le tecnologie che registrano audio senza consenso. La verifica segue le prove della testata, in cui un Watch ha captato conversazioni di sconosciuti in un bar e parte di una telefonata nella stanza accanto.\n\nLe due funzioni vanno attivate da chi le usa e sono in prova su Series 12 e Ultra 4. Live Rewind mostra gli ultimi 15 secondi di parlato con un doppio clic sulla Digital Crown; Siri Recap riassume quello che si è detto in un orario o in un luogo. Apple sostiene che l'audio passa in una memoria protetta del chip e non viene salvato, ma i riassunti scritti si possono conservare ed esportare."
+   },
+   "iphone-20-pro-titanio-3d": {
+    "title": "Un leaker cinese: l'iPhone del ventennale avrà un telaio in titanio stampato in 3D",
+    "sintesi": "Secondo Fixed Focus Digital, il titanio stampato in 3D renderebbe iPhone 20 Pro oltre il 30% più rigido e i suoi componenti principali l'80% più resistenti agli urti.",
+    "descrizione": "Il leaker Fixed Focus Digital scrive su Weibo che i dati preliminari degli iPhone 20 Pro, i modelli del ventennale, indicano una rigidità superiore di oltre il 30% e una resistenza agli urti dei componenti principali migliorata dell'80%. Il merito sarebbe del telaio in titanio stampato in 3D, cioè polvere di titanio fusa strato per strato con il laser. Lo stesso leaker aveva già parlato di questa tecnica e di ordini di polvere di titanio in forte aumento per il 2027.\n\nUna struttura più rigida servirebbe a bilanciare lo schermo curvo previsto per quel modello, con vetro anteriore e posteriore curvi separati da una sottile fascia di metallo. Apple usa già la stampa 3D in titanio per Apple Watch Ultra 3, Series 11 e la porta USB-C di iPhone Air. Sugli iPhone Pro il titanio c'era con i modelli 15 e 16, prima del passaggio all'alluminio di iPhone 17 Pro."
+   },
+   "xbox-apple-account": {
+    "title": "Su Xbox ci si potrà iscrivere con l'Apple Account. Nintendo va nella direzione opposta",
+    "sintesi": "Da questa settimana Xbox permette a una parte degli adulti di creare il profilo con un Apple Account o un account Google; dall'inizio del 2027 varrà per tutti i nuovi iscritti.",
+    "descrizione": "Scott Van Vliet, responsabile tecnico di Xbox, ha annunciato che da questa settimana alcuni utenti adulti potranno creare un profilo Xbox con un Apple Account o un account Google già esistente. L'opzione si estende in modo graduale e, nei piani di Microsoft, varrà per tutti i nuovi iscritti dall'inizio del 2027. Funziona su console, PC, web e telefono, compreso Minecraft su PC e console.\n\nPoche settimane fa Nintendo ha annunciato la scelta contraria: dal 26 gennaio 2027 non si potrà più creare un account né accedere con Apple o Google, e l'azienda non ha spiegato perché."
+   },
+   "sf-symbols-schizzo": {
+    "title": "Nell'app SF Symbols ora si cerca un'icona disegnandola",
+    "sintesi": "L'ultima beta di SF Symbols, l'app con cui Apple mette a disposizione degli sviluppatori oltre 7.000 icone, trova il simbolo più simile a uno schizzo fatto a mano.",
+    "descrizione": "Nell'ultima beta di SF Symbols, l'app con cui Apple mette a disposizione degli sviluppatori la sua raccolta di icone, c'è un piccolo riquadro da disegno: si traccia uno schizzo e l'app propone il simbolo più simile. Finora si cercava per nome o scorrendo le categorie. La novità l'ha mostrata su X Aaron (@aaronp613).\n\nLa raccolta conta più di 7.000 icone disegnate nello stile del carattere San Francisco. Ognuna si può usare in nove spessori e tre dimensioni, cambiare di colore, animare e prendere come base per simboli personalizzati. L'app si scarica dal sito per sviluppatori di Apple."
+   },
+   "iphone-venduti-al-giorno": {
+    "title": "Quanti iPhone vende Apple ogni giorno: circa 690.000 secondo i conti di BGR",
+    "sintesi": "Partendo dai 251,7 milioni di iPhone venduti nel 2025 secondo IDC, BGR calcola una media di 689.589 iPhone al giorno, quasi otto al secondo.",
+    "descrizione": "Apple non comunica più quanti iPhone vende, e BGR ha rifatto il conto partendo dalle stime esterne. Per IDC nel 2025 ne sono stati venduti circa 251,7 milioni, per Business of Apps circa 247 milioni. Con la cifra più alta la media è di 689.589 iPhone al giorno, quasi otto al secondo. È una media sull'anno: le vendite reali si concentrano dopo il lancio d'autunno e nel periodo delle feste.\n\nIl confronto con Samsung mostra quanto queste cifre vadano lette con cautela. Il rapporto intermedio di Samsung parla di circa 214 milioni di telefoni prodotti nel 2025, mentre IDC ne stima 241,2 milioni venduti: la differenza, circa 27 milioni, verrebbe probabilmente dalle scorte prodotte nel 2024."
+   },
+   "watchos-ipod-nano": {
+    "title": "Uno sviluppatore fa girare watchOS su un iPod nano",
+    "sintesi": "Aaron Lau ha portato watchOS 2.1 sull'iPod nano di settima generazione, per ora in un emulatore: il lettore musicale diventa un piccolo Watch da tasca, senza iPhone.",
+    "descrizione": "Lo sviluppatore Aaron Lau ha pubblicato su GitHub un progetto che fa funzionare watchOS sull'iPod nano di settima generazione. La versione più completa è la 2.1; ha portato anche la 1.0, e la 3.0 è in lavorazione. Le prove finora sono avvenute nell'emulatore NanoEmu, non su un iPod vero. Non servono iPhone né app di accompagnamento: nelle intenzioni del progetto il nano diventa un dispositivo indipendente da tenere in tasca. «62 MB of RAM. 240×432 display. No iPhone, no Apple Watch, no pairing required», ha scritto l'autore su X. Il lavoro deriva da un progetto di una settimana fa che portava iOS sullo stesso iPod, su cui un altro sviluppatore ha fatto girare anche Android 7."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 6,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
