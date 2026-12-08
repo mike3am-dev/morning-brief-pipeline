@@ -1054,5 +1054,29 @@
   "interazione": "un tocco su ogni pezzo dello schermo di HomeView (griglia di app, widget, interfaccia touch) rivela da quale sistema arriva",
   "dati": "Bloomberg (Gurman): HomeView mescola iOS, tvOS e CarPlay; l'agente generico di Apple è ancora nelle prime fasi (annuncio di lavoro, novembre)",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-08",
+  "notizia": "ios-27-3-rc",
+  "idea": "Le due facce del Duo con iOS 27.3: il volto sblocca lo schermo esterno ma non autorizza pagamenti né password e si disattiva dopo l'inattività; l'interno guadagna la colonna laterale di Safari",
+  "interazione": "tocca lo schermo esterno per vedere cosa succede dopo i 45 minuti di inattività, tocca l'interno per la vista Safari",
+  "dati": "45 minuti di inattività e le due funzioni escluse da Face ID, Raggiungibilità attiva di serie sull'esterno, Safari a colonne e tema scuro adattivo sull'interno (9to5Mac)",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-08",
+  "notizia": "homeview-assistenti-terze-parti",
+  "idea": "Dove gli assistenti di terze parti sono già accesi (CarPlay: Gemini, Claude, Copilot, Muse) e dove sono solo un indicatore nel codice non ancora attivo (HomeView)",
+  "interazione": "tocca CarPlay o HomeView per vedere lo stato di ogni assistente, acceso o solo annunciato",
+  "dati": "i 4 assistenti su CarPlay da iOS 26.4, l'indicatore ConversationalApps trovato in iOS 27.3 (9to5Mac)",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-08",
+  "notizia": "macbook-pro-proled-sfarfallio",
+  "idea": "L'impulso di luminosità a 240Hz del PROLED, con l'interruttore Display Pulse Smoothing che su iPhone c'è e su Mac manca",
+  "interazione": "un cursore che rallenta l'impulso per mostrare quando diventa percepibile, un interruttore da accendere che su Mac non esiste ancora",
+  "dati": "240Hz di frequenza (MacRumors); interruttore Display Pulse Smoothing su iPhone 17 e successivi, assente su macOS",
+  "stato": "aperta"
  }
 ]
