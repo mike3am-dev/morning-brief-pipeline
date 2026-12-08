@@ -1,0 +1,161 @@
+{
+ "ai": [
+  {
+   "id": "nsa-limiti-ricerca-crittografia",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "crittografia-ai",
+   "title": "La NSA valuta limiti alla ricerca dei laboratori AI sulla crittografia",
+   "sintesi": "Dopo le falle trovate da OpenAI, Anthropic e Google, la NSA pensa a controlli sul personale e a una revisione preventiva delle scoperte più importanti.",
+   "note": "Secondo Reuters, le restrizioni allo studio comprendono verifiche di sicurezza per chi lavora nei laboratori e l'esame anticipato dei risultati maggiori; per Axios le trattative riservate vanno avanti dall'estate, e il governo aveva chiesto ai laboratori di fermare il lavoro, senza che sia chiaro se tutti l'abbiano fatto. È il passo dopo la dichiarazione congiunta di OpenAI e Anthropic del 6 dicembre. Sul MIT Technology Review il crittografo Vinod Vaikuntanathan, che a novembre aveva ospitato al MIT la riunione a porte chiuse sulla ricerca di Anthropic, giudica la comunicazione al pubblico: «As dress rehearsals go, it was a disaster».",
+   "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "interoperable-context-agenti",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "OpenAI, Microsoft, Nvidia e Notion si impegnano a far parlare fra loro gli agenti",
+   "sintesi": "Con l'iniziativa Interoperable Context le quattro aziende promettono standard comuni per spostare abilità, plugin e istruzioni da un agente all'altro.",
+   "note": "L'annuncio di lunedì, anticipato da Bloomberg, impegna le aziende ad adottare ed estendere gli standard che esistono già (Model Context Protocol, AGENTS.md, Agent Skills, Agent Plugins) e a scriverne di nuovi dove mancano. L'argomento è che chi cambia agente non dovrebbe doverlo istruire di nuovo da capo. Fra le aziende citate da The Verge non ci sono Anthropic e Google.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge"
+  },
+  {
+   "id": "challenger-licenziamenti-ai-novembre",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "A novembre l'AI è la causa dichiarata di quasi 21.000 licenziamenti negli Stati Uniti",
+   "sintesi": "Secondo Challenger, Gray & Christmas le aziende americane hanno attribuito all'AI 20.992 tagli su 75.321, il 28%: a ottobre erano 1.265.",
+   "note": "Da inizio anno i tagli motivati con l'AI sono 142.393, il 160% in più dello stesso periodo del 2025, e ai tecnologici si sono aggiunti produttori di beni di consumo e assicurazioni (il rapporto cita Procter & Gamble e Allstate). Il totale dei licenziamenti annunciati però scende del 41%, e la prima causa dichiarata a novembre resta l'economia, con il 33%. In un sondaggio di Resume.org su mille responsabili del personale, il 59% ammetteva di aver gonfiato il ruolo dell'AI perché più facile da spiegare dei tagli ai costi.",
+   "conto": {
+    "parte": 20992,
+    "tutto": 75321,
+    "etichetta": "tagli di posti di lavoro attribuiti all'AI a novembre, su 75.321 annunciati negli Stati Uniti",
+    "fonte": "Challenger, Gray & Christmas"
+   },
+   "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "rli-fable-52-lavoro-remoto",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Claude Fable 5.2 porta a termine il 41,3% dei lavori da freelance del Remote Labor Index",
+   "sintesi": "Nel test del Center for AI Safety, fatto di progetti veri da piattaforme come Upwork, poco più di un anno fa il miglior modello si fermava al 2,5%.",
+   "note": "Il Remote Labor Index, creato con Scale AI nell'ottobre 2025 e non ancora sottoposto a revisione, fa giudicare a revisori umani se il lavoro consegnato dall'agente (siti web, grafici, progetti di architettura) varrebbe quanto quello di un professionista pagato. I dati sono di novembre. «The same things that last year were completely laughable in the AI's attempts to do them, now they're nearly perfect», dice a ZDNet Mantas Mazeika, che ha costruito il test.",
+   "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "pachocki-punto-di-arresto",
+   "lab": "openai",
+   "kind": "regole",
+   "title": "Il capo scienziato di OpenAI propone un metro comune per decidere quando fermarsi",
+   "sintesi": "Jakub Pachocki vuole usare la perplessità, la misura interna che i laboratori usano per seguire i modelli, per confrontare i progressi e far rispettare un rallentamento.",
+   "note": "In una rara intervista al MIT Technology Review, Pachocki dice di temere soprattutto una corsa agli armamenti fra laboratori: «I'm worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control». Secondo lui la perplessità misura l'avanzamento meglio dei benchmark pubblici, e i salti di quest'anno in matematica anticipano un'accelerazione nello sviluppo dell'AI stessa. Senza coordinamento fra aziende, in America e fuori, dice, si rischia il disastro.",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review"
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "lab": "aperti",
+   "kind": "funzione",
+   "title": "Cohere pubblica Transcribe 2, il primo fra i modelli aperti di trascrizione",
+   "sintesi": "Il modello da 2 miliardi di parametri sbaglia il 4,39% delle parole in inglese, e la versione Nano da 450 milioni gira sui dispositivi di casa.",
+   "note": "Transcribe 2 è primo fra i modelli aperti nella classifica Open ASR di Hugging Face, in inglese e nelle altre lingue; Nano eguaglia il primo Transcribe con un quarto delle dimensioni e, secondo Cohere, in inglese batte ElevenLabs Scribe v3 e Voxtral Mini Transcribe 3 di Mistral. Arrivano i tempi parola per parola, il riconoscimento automatico della lingua e una modalità che ripulisce il parlato per la dettatura, in 14 lingue. I pesi sono su Hugging Face con licenza Apache 2.0, e app di dettatura come Superwhisper e Handy li possono già usare.",
+   "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "suno-etichetta-intervento-umano",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Suno propone un'etichetta per le canzoni fatte con l'AI ma con più di un prompt",
+   "sintesi": "Per Suno basta più di un prompt a dire che c'è un intervento umano; da domani, 9 dicembre, Tidal comincia a togliere circa 29 milioni di brani interamente artificiali.",
+   "note": "Il cofondatore Mikey Shulman dà ragione a YouTube, che non paga più i brani generati per intero, e accetta un avviso obbligatorio per le canzoni nate da un solo prompt; ogni brano fatto con più richieste porterebbe invece l'etichetta nuova, anche se la musica è tutta generata. Più dell'80% dei brani su Suno, dice l'azienda, nasce con strumenti personalizzati. Su Tidal arrivavano 85.000 brani artificiali al giorno, e il 96% non è mai stato ascoltato.",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "instinct-doordash-ordini",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "agenti-personali",
+   "title": "L'agente di Instinct ordina su DoorDash con un messaggio",
+   "sintesi": "Collegato una volta l'account DoorDash, basta scrivere all'agente di Instinct per farsi portare a casa cibo, spesa e acquisti nei negozi.",
+   "note": "L'ha annunciato lunedì l'amministratore delegato di Instinct, Noah Shinn. L'agente prende i dettagli dal resto della vita digitale: «Ask it to send a bottle of wine to your friend's holiday party and it'll pull the date and address from the invite». Accetta anche la foto di una lista della spesa o di una ricetta e riempie il carrello. Lo stesso giorno DoorDash ha allargato l'accordo con Wing per le consegne con i droni.",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "helsinki-low-poly-opus",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Helsinki in 3D low-poly con i mezzi pubblici dal vivo, costruita con Claude Code",
+   "note": "Lo sviluppatore che firma wyozi su Hacker News ha unito i modelli 3D aperti della città di Helsinki alle posizioni in tempo reale di tram e autobus. Racconta che la maggior parte del codice e i modelli e le texture non pubblici li ha fatti Opus 5.5 su Claude Code, con Svelte e Threlte; i pezzi di città sono file .glb precalcolati serviti da una CDN. Ne è uscita una mappa che si esplora nel browser, con le stagioni da cambiare.",
+   "prova": "Apri helsinki.catjam.fi dal Mac e segui un tram mentre si muove.",
+   "passi": [
+    "Apri helsinki.catjam.fi",
+    "Gira e avvicina la città col mouse",
+    "Segui un mezzo pubblico in movimento",
+    "Cambia stagione"
+   ],
+   "strumento": "Claude Code con Opus 5.5, Svelte e Threlte",
+   "segnale": "133 punti e 41 commenti su Hacker News",
+   "link": "https://helsinki.catjam.fi/",
+   "source": "Hacker News"
+  },
+  {
+   "id": "willison-transcribe-2-dal-vivo",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Simon Willison fa trascrivere dal vivo Transcribe 2 di Cohere, lavorando dal telefono",
+   "note": "Letta la notizia sul telefono, Willison ha avviato una sessione remota di Claude Code sul MacBook Pro e ha fatto installare il modello a Claude Opus 5.5, vedendo l'app in anteprima attraverso Tailscale. Il modello non trascrive dal vivo: Claude ha pensato di tagliare l'audio alle piccole pause e rielaborare il pezzo man mano che cresce, fino a 20 secondi. Nel video ogni tanto una parola si corregge da sola, «ocean» che diventa «oceonography».",
+   "prova": "Scarica simonw/cohere-transcribe-ui da GitHub e prova la modalità dal vivo.",
+   "passi": [
+    "Apri github.com/simonw/cohere-transcribe-ui",
+    "Avvia l'app con Transcribe 2 o con Nano",
+    "Attiva la trascrizione dal vivo e parla"
+   ],
+   "strumento": "Claude Code Remote Control con Opus 5.5, Tailscale",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "llm-ui-smells-gist",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "L'elenco dei tic di Claude nelle interfacce, da far controllare all'agente",
+   "note": "Taylor Finley ha raccolto in un Gist i segni che tradiscono un'interfaccia disegnata da un modello: i minuscoli sottotitoli in maiuscolo sopra ogni sezione, le schede col bordo colorato in alto, la frase «All files processed locally in your browser» su ogni strumento che carica un file, i testi da pagina pubblicitaria di startup. Il Gist è fatto per essere incollato in un agente che passi in rassegna il progetto. Simon Willison l'ha provato su un suo lavoro e ha trovato un difetto che gli era sfuggito.",
+   "prova": "Incolla il Gist di Taylor Finley in Claude Code e chiedigli di rivedere la tua interfaccia.",
+   "passi": [
+    "Apri il post di Simon Willison e il Gist",
+    "Copia il testo del Gist",
+    "Incollalo nell'agente dentro il tuo progetto",
+    "Correggi quello che segnala"
+   ],
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "llm-cli-endpoint-locale",
+   "lab": "aperti",
+   "kind": "sapevi",
+   "title": "Con LLM un modello locale descrive una foto in un comando solo, senza installare niente",
+   "note": "Nel settimo video del suo calendario dell'avvento Simon Willison mostra le due novità di LLM 0.32, uscita ad agosto: i ragionamenti del modello in grigio nel terminale, e il comando «llm openai endpoint», che manda un prompt a qualunque server compatibile con l'API di OpenAI. Con uvx non serve installare LLM: lui fa descrivere a Qwen 4 35B-A3B, in locale con llama-server, una sua foto di pellicani.",
+   "prova": "Avvia un modello con llama-server e lancia il comando di Willison su una tua foto.",
+   "passi": [
+    "Avvia un modello locale con llama-server",
+    "Apri il Terminale",
+    "Lancia il comando con -a e il nome della foto"
+   ],
+   "prompt": "uvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses",
+   "prompt_lingua": "en",
+   "strumento": "LLM 0.32, uvx, llama-server, Qwen 4 35B-A3B",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-12-08"
+}
