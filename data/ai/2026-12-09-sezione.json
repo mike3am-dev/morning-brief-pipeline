@@ -1,0 +1,80 @@
+{
+ "ai": [
+  {
+   "id": "google-nano-banana-3",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Google pubblica Nano Banana 3, che divide un'immagine in livelli modificabili uno per uno",
+   "sintesi": "Nano Banana 3 separa un'immagine in tre-sei livelli, crea sfondi trasparenti ed esporta SVG modificabili; arriva in Gemini, nella Ricerca e in Adobe Firefly, a prezzi invariati.",
+   "note": "Il nuovo modello di immagini di Google riconosce oggetti, sfondi e testo e li lascia modificare separatamente: si cambia il colore con un codice esadecimale, il carattere di una scritta, la posizione di un oggetto, e il resto non si muove. Genera a 1K, arriva a 2K nativi e ingrandisce fino a 8K; ogni immagine porta la filigrana SynthID. Da ieri è nell'app Gemini, nella Ricerca (per chi ha più di 18 anni, dove c'è AI Mode), in Antigravity e Gemini Notebook, e fuori da Google in Adobe Firefly e Figma Weave.",
+   "apple": "La nuova interfaccia per le immagini in Gemini l'ha guidata Johnnie Manzari, che in sedici anni ad Apple ha disegnato per più di un decennio l'app Fotocamera di iPhone.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google"
+  },
+  {
+   "id": "anthropic-vieta-crittoanalisi",
+   "lab": "anthropic",
+   "kind": "regole",
+   "thread": "crittografia-ai",
+   "title": "Anthropic vieta di usare Claude per cercare nuovi modi di rompere la crittografia",
+   "sintesi": "Da ieri le regole di Claude vietano di cercare attacchi alla crittografia diffusa, anche post-quantistica; secondo Anthropic il filtro tocca meno dello 0,006% delle sessioni di Opus.",
+   "note": "È il seguito della settimana scorsa, quando OpenAI e Anthropic hanno confermato che i loro modelli inediti avevano trovato falle nella crittografia di internet. Il divieto copre gli attacchi agli algoritmi standard, ai loro sostituti post-quantistici e ai protocolli di comunicazione sicura, vale per Opus 5.5, Fable 5.2 e Mythos 5.2 e per tutti i clienti, compreso il Cyber Verification Program. Anthropic avverte che il filtro potrebbe bloccare anche ricerca di teoria dei numeri, mentre il suo matematico Levent Alpöge annuncia altre dimostrazioni ottenute con Claude.",
+   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nyt-causa-grok",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Il New York Times fa causa alla società di Musk che fa Grok, e chiede di distruggere i modelli",
+   "sintesi": "Il New York Times accusa la SpaceX di Musk di aver addestrato Grok sui suoi articoli e di copiarli in tempo reale, e chiede che i modelli addestrati così vengano distrutti.",
+   "note": "La causa, depositata lunedì sera, sostiene che Grok è venduto come sostituto delle notizie, copia gli articoli del Times mentre escono per costruire le risposte e spiega agli utenti come aggirare il paywall. Il giornale cita Musk che nel 2023 diceva che quando le cause sul copyright saranno decise «we'll have Digital God». Il Times ha già fatto causa a OpenAI, Microsoft e Perplexity.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "roblox-build-usa",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Roblox porta negli Stati Uniti Build, che fa un gioco da una frase",
+   "sintesi": "Build, lo strumento di Roblox che crea giochi da una descrizione sul telefono, arriva negli Stati Uniti: 1,3 milioni di giocatori l'hanno già usato per fare oltre 300.000 giochi.",
+   "note": "Finora c'era in Canada, Nuova Zelanda, Singapore, Serbia e Thailandia; nel resto del mondo arriva l'anno prossimo. Si scrive per esempio «Make a cozy adventure game set in a dense forest», poi si ritocca il gioco e lo si condivide. Roblox vuole che presto si possa indicare un oggetto e dire «make this bigger», o abbozzare una pianta, camminando nel mondo che si sta costruendo.",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "earshot-trascrizione-browser",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Earshot trascrive la voce dal vivo nel Safari dell'iPhone, senza mandare l'audio a nessun server",
+   "note": "Robert Wittams ha preso Transcribe 2 Nano di Cohere, che pesa 933 MB, e con l'aiuto di Opus 5.5 l'ha convertito e ridotto a 4 bit, a circa 290 MB: abbastanza per girare in WebAssembly dentro il browser. Simon Willison l'ha provato su Mobile Safari: il modello si carica e trascrive in tempo reale sul telefono.",
+   "prova": "Apri la demo su Hugging Face dal Safari dell'iPhone e parla: il testo compare mentre parli.",
+   "passi": [
+    "Apri huggingface.co/spaces/rjwittams/earshot",
+    "Aspetta che scarichi il modello, circa 290 MB",
+    "Concedi il microfono e comincia a parlare"
+   ],
+   "strumento": "Cohere Transcribe 2 Nano in ONNX a 4 bit, convertito con Opus 5.5",
+   "link": "https://huggingface.co/spaces/rjwittams/earshot",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "morpho-gaussian-splat",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Una farfalla Morpho in 3D da 178 punti di vista, da girare nel browser",
+   "note": "L'utente danylyon ha fotografato una Morpho didius da 178 angolazioni, con una sessantina di scatti a fuoco diverso per ciascuna uniti in OpenFocus, e ha addestrato la scena come Gaussian splat in Postshot. Il file pesa 291 MB e si esplora nel browser, girando intorno alla farfalla.",
+   "prova": "Apri la scena su SuperSplat e girale intorno col dito.",
+   "passi": [
+    "Apri superspl.at/scene/5a0f9818",
+    "Trascina per girare intorno alla farfalla",
+    "Avvicinati alle ali con due dita"
+   ],
+   "strumento": "Postshot, OpenFocus",
+   "segnale": "167 punti e 30 commenti su Hacker News",
+   "link": "https://superspl.at/scene/5a0f9818",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-09"
+}
