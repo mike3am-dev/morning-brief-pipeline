@@ -4,8 +4,8 @@
  "generated_at": "2026-12-10T06:28:31+00:00",
  "window": "Ultime 26 ore",
  "stats": {
-  "articoli_letti": 0,
-  "notizie_selezionate": 0
+  "articoli_letti": 203,
+  "notizie_selezionate": 15
  },
  "feed_notes": [
   "Anthropic cookbook, Guardian Environment, Guardian Science: parse-error, feed non leggibile. Everyeye, Google News GTA VI, Google News Health US, Google News Rockstar, Google News Science US, Google News Scienza: html-not-feed.",
@@ -143,10 +143,938 @@
    "source": "Apple Newsroom"
   }
  ],
- "news": [],
- "top3": [],
- "intro": "",
+ "news": [
+  {
+   "id": "app-store-classifiche-2026",
+   "tag": "DATI",
+   "reliability": "alta",
+   "reliability_note": "Classifiche pubblicate da Apple nella sezione Oggi dell'App Store, riprese con i dettagli da sette testate.",
+   "category": "app-store",
+   "reparto": "Servizi",
+   "title": "Le app più scaricate del 2026 su iPhone: ChatGPT resta prima, Gemini sale dal decimo al secondo posto",
+   "sintesi": "Apple ha pubblicato le classifiche dell'anno negli Stati Uniti: per la prima volta due assistenti di intelligenza artificiale occupano i primi due posti fra le app gratuite per iPhone.",
+   "descrizione": "Apple ha pubblicato nella sezione Oggi dell'App Store le app e i giochi più scaricati del 2026 negli Stati Uniti. Fra le app gratuite per iPhone ChatGPT è prima per il secondo anno di fila, e subito dietro c'è Google Gemini, salito dal decimo posto del 2025: è il salto più grande della classifica. Seguono TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail e CapCut, che entra per la prima volta. Threads scende dal secondo al sesto posto e Google Maps esce dai primi dieci. Claude di Anthropic è tredicesimo.\n\nÈ la prima volta che due assistenti di intelligenza artificiale superano le app social in cima alla classifica. Fra le app a pagamento comanda Shadowrocket, un'app per VPN e proxy; fra i giochi gratuiti Block Blast e Roblox, Minecraft fra quelli a pagamento. Su iPad i primi tre gratuiti sono YouTube, ChatGPT e Netflix, e PowerWash Simulator è il gioco più scaricato di Apple Arcade.",
+   "link": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
+   "sources": [
+    "9to5Mac",
+    "MacRumors",
+    "TechCrunch",
+    "iClarified",
+    "AppleInsider",
+    "GSMArena",
+    "Android Authority"
+   ],
+   "extra_links": [
+    {
+     "label": "MacRumors — Most downloaded iPhone apps 2026",
+     "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/"
+    },
+    {
+     "label": "TechCrunch — ChatGPT is once again Apple's most downloaded free iPhone app",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+     "label": "iClarified — ChatGPT and Gemini top Apple's 2026 charts",
+     "url": "https://www.iClarified.com/104271/chatgpt-and-gemini-top-apples-2026-us-iphone-download-charts"
+    },
+    {
+     "label": "AppleInsider — ChatGPT, Gemini beat social media",
+     "url": "https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings"
+    },
+    {
+     "label": "GSMArena — The most downloaded iPhone and iPad apps in 2026",
+     "url": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php"
+    },
+    {
+     "label": "Android Authority — Gemini among top free iPhone apps",
+     "url": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/"
+    }
+   ],
+   "origine": "Apple",
+   "approfondimento": {
+    "titolo": "Siri è stata rifatta, e su iPhone si scaricano gli assistenti degli altri",
+    "punto": "La classifica arriva dopo un anno in cui Apple ha rifatto Siri, presentata alla WWDC di giugno e arrivata a settembre. Eppure l'app che è cresciuta di più sull'iPhone è quella di Google, che con Siri fa concorrenza diretta.",
+    "numeri": [
+     {
+      "valore": "10° → 2°",
+      "etichetta": "Gemini fra le app gratuite per iPhone, dal 2025 al 2026",
+      "fonte": "TechCrunch"
+     },
+     {
+      "valore": "13°",
+      "etichetta": "il posto di Claude di Anthropic nella stessa classifica",
+      "fonte": "iClarified"
+     },
+     {
+      "valore": "2° → 6°",
+      "etichetta": "Threads, l'app che perde di più fra le prime dieci",
+      "fonte": "TechCrunch"
+     }
+    ],
+    "sotto": [
+     "Una classifica dei download misura le installazioni, non l'uso: dice quante persone hanno voluto provare un'app, non quanto la tengono aperta. Per ChatGPT il primo posto è una conferma, perché lo era già nel 2025. Il dato nuovo è Gemini, che in dodici mesi passa dal decimo al secondo posto e scavalca TikTok, WhatsApp e Instagram. Per ora Apple non dice quanti siano i download, solo l'ordine.",
+     "Android Authority legge il balzo come un segno che chi usa un iPhone cerca ancora un assistente diverso da quello di sistema, nonostante la nuova Siri. È un'interpretazione, ma trova appoggio in r/iphone, dove le lamentele sulla nuova Siri sono frequenti. La stessa Siri riceve con iOS 27.3, attesa fra circa una settimana, la capacità di agire dentro le app di Apple: le classifiche del 2026 si chiudono prima che quella funzione arrivi.",
+     "Il resto della classifica dice dove si sposta l'attenzione. Threads perde quattro posizioni, Google Maps esce dai primi dieci, CapCut entra per la prima volta. Su iPad la prima app gratuita resta YouTube, con ChatGPT al secondo posto e Netflix al terzo: anche lì un assistente di intelligenza artificiale sta fra le app di video."
+    ],
+    "voci": [
+     {
+      "chi": "Un utente di r/iphone",
+      "dove": "citato da Android Authority",
+      "tipo": "social",
+      "testo": "The new Siri is even dumber than the old Siri and idk how that is possible",
+      "link": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/",
+      "segnale": "una delle lamentele riportate dall'articolo"
+     },
+     {
+      "chi": "Un altro utente di r/iphone",
+      "dove": "citato da Android Authority",
+      "tipo": "social",
+      "testo": "Gemini works much better than Siri",
+      "link": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/",
+      "segnale": "risposta nello stesso thread"
+     },
+     {
+      "chi": "AppleInsider",
+      "dove": "testata",
+      "tipo": "testata",
+      "testo": "Per la prima volta due chatbot occupano le prime due posizioni fra le app gratuite per iPhone, davanti alle app social.",
+      "parafrasi": true,
+      "link": "https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings"
+     }
+    ],
+    "approfondire": [
+     {
+      "tipo": "leggi",
+      "titolo": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
+      "fonte": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "perche": "La top 10 completa e il confronto con il 2025"
+     },
+     {
+      "tipo": "leggi",
+      "titolo": "Gemini among the top free iPhone apps",
+      "fonte": "Android Authority",
+      "link": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/",
+      "perche": "La lettura sulla nuova Siri, con le reazioni da Reddit"
+     },
+     {
+      "tipo": "leggi",
+      "titolo": "These were the most downloaded iPhone and iPad apps in 2026",
+      "fonte": "GSMArena",
+      "link": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
+      "perche": "Tutte le classifiche, app e giochi, iPhone e iPad"
+     }
+    ],
+    "visivi": [],
+    "scritto": "2026-12-10"
+   },
+   "rank": 1
+  },
+  {
+   "id": "apple-ue-spotify-ricorso",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Udienza pubblica davanti al Tribunale dell'UE raccontata da Reuters; dichiarazione di Apple data direttamente a MacRumors.",
+   "category": "regolamentazione",
+   "reparto": "Regole",
+   "title": "Apple davanti al Tribunale dell'UE contro la multa del caso Spotify",
+   "sintesi": "A Lussemburgo Apple ha chiesto di annullare la sanzione di oltre 1,8 miliardi di euro decisa dalla Commissione europea nel caso nato dal reclamo di Spotify nel 2020.",
+   "descrizione": "Mercoledì Apple ha chiesto al Tribunale dell'Unione europea, a Lussemburgo, di annullare la multa che la Commissione europea le ha inflitto nel caso sulla musica in streaming. La sanzione è composta da circa 40 milioni di euro di base e da altri 1,8 miliardi aggiunti come deterrente. L'indagine era partita nel 2020 da un reclamo di Spotify.\n\nIl ricorso si regge su cinque motivi: fra questi, che la concorrenza fra dispositivi limita il potere di mercato di Apple, che la Commissione non ha giustificato la parte aggiuntiva della multa e che ha tenuto incompleti i verbali dei colloqui con Spotify. Secondo Reuters, l'avvocato di Apple, Daniel Beard, ha detto che nel 2025 Spotify non ha pagato commissioni ad Apple. Per la Commissione, le restrizioni hanno danneggiato economicamente gli utenti; per il legale di Spotify, Apple ha tratto vantaggio dal tenerli all'oscuro delle alternative.",
+   "link": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+   "sources": [
+    "MacRumors",
+    "iClarified"
+   ],
+   "extra_links": [
+    {
+     "label": "iClarified — Apple presses EU court to overturn $2 billion fine",
+     "url": "https://www.iClarified.com/104250/apple-presses-eu-court-to-overturn-2-billion-fine-in-spotify-case"
+    },
+    {
+     "label": "AppleInsider — Apple finally gets its day in EU court",
+     "url": "https://appleinsider.com/articles/26/12/09/apple-finally-gets-its-day-in-eu-court-to-appeal-2-billion-apple-music-fine"
+    }
+   ],
+   "origine": "Reuters",
+   "approfondimento": {
+    "titolo": "Una multa fatta quasi tutta di deterrenza",
+    "punto": "La parte della sanzione legata al danno vale circa 40 milioni di euro; il resto, 1,8 miliardi, la Commissione l'ha aggiunto perché la multa pesasse su un'azienda delle dimensioni di Apple. È su quella scelta che si gioca buona parte del ricorso.",
+    "numeri": [
+     {
+      "valore": "5",
+      "etichetta": "i motivi con cui Apple contesta la decisione",
+      "fonte": "MacRumors"
+     },
+     {
+      "valore": "quasi 60%",
+      "etichetta": "la quota di Spotify nello streaming musicale europeo, secondo Apple",
+      "fonte": "MacRumors"
+     },
+     {
+      "valore": "2020",
+      "etichetta": "l'anno del reclamo di Spotify che ha aperto l'indagine",
+      "fonte": "MacRumors"
+     }
+    ],
+    "sotto": [
+     "La Commissione aveva calcolato una sanzione di base di circa 40 milioni di euro, e poi l'aveva moltiplicata con un importo aggiuntivo di 1,8 miliardi, pensato come deterrente. Il secondo dei motivi di Apple riguarda proprio questo: secondo l'azienda, Bruxelles non ha spiegato in modo adeguato perché servisse una cifra così lontana da quella standard. Davanti ai giudici l'avvocato della Commissione, Giuseppe Conte, ha difeso l'importo sostenendo che le restrizioni hanno avuto un costo concreto per gli utenti.",
+     "Gli altri argomenti toccano il merito e il metodo. Apple sostiene che il suo potere di mercato è limitato dalla concorrenza fra dispositivi, e che la Commissione non ha verbalizzato per intero i colloqui avuti con Spotify. Il legale di Spotify, Thomas Vinje, ha risposto che Apple ha tratto vantaggio dal tenere gli utenti all'oscuro delle loro opzioni. Per ora non è nota la data della sentenza: in genere il Tribunale decide molti mesi dopo l'udienza."
+    ],
+    "voci": [
+     {
+      "chi": "Apple",
+      "dove": "dichiarazione a MacRumors",
+      "tipo": "apple",
+      "testo": "Neither the facts nor the law support this decision or the unprecedented fine. We look forward to making our case before the General Court.",
+      "link": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/"
+     },
+     {
+      "chi": "Daniel Beard",
+      "dove": "avvocato di Apple, in udienza (Reuters)",
+      "tipo": "apple",
+      "testo": "Nel 2025 Spotify non ha pagato commissioni ad Apple.",
+      "parafrasi": true,
+      "link": "https://www.iClarified.com/104250/apple-presses-eu-court-to-overturn-2-billion-fine-in-spotify-case"
+     },
+     {
+      "chi": "Thomas Vinje",
+      "dove": "avvocato di Spotify, in udienza (Reuters)",
+      "tipo": "esperto",
+      "testo": "Apple ha tratto vantaggio dal lasciare gli utenti all'oscuro delle alternative disponibili.",
+      "parafrasi": true,
+      "link": "https://www.iClarified.com/104250/apple-presses-eu-court-to-overturn-2-billion-fine-in-spotify-case"
+     }
+    ],
+    "approfondire": [
+     {
+      "tipo": "leggi",
+      "titolo": "Apple presses EU court to overturn $2 billion fine in Spotify case",
+      "fonte": "iClarified",
+      "link": "https://www.iClarified.com/104250/apple-presses-eu-court-to-overturn-2-billion-fine-in-spotify-case",
+      "perche": "La cronaca dell'udienza, con le parole degli avvocati"
+     }
+    ],
+    "visivi": [],
+    "scritto": "2026-12-10"
+   },
+   "rank": 2
+  },
+  {
+   "id": "ios-27-3-novita",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Funzioni osservate nella release candidate pubblica; le voci trovate nel codice (Soundscapes, app conversazionali) sono indicate come tali.",
+   "category": "ios",
+   "reparto": "Software",
+   "thread": "ios27",
+   "title": "iOS 27.3 è attesa fra una settimana. Siri AI comincia a lavorare dentro le app",
+   "sintesi": "È il più grande aggiornamento di iOS 27 finora: Siri AI agisce in 14 app di Apple, Safari porta le schede verticali e la modalità scura adattiva. Arrivano anche i limiti d'uso.",
+   "descrizione": "Apple dovrebbe distribuire iOS 27.3 fra circa una settimana, e la release candidate uscita in questi giorni mostra l'aggiornamento per intero. La novità principale è Siri AI, che per la prima volta compie azioni dentro 14 app di Apple: in Mail può annullare l'iscrizione a una newsletter o un invio appena fatto, in Safari cancellare la cronologia, in File spostare e riordinare i documenti. Con la stessa versione arrivano però anche i limiti d'uso per Siri AI e le altre funzioni di Apple Intelligence.\n\nSafari guadagna le schede in verticale, pensate per lo schermo di iPhone Duo, e una modalità scura che scurisce i siti che non ne hanno una. Nel codice della release candidate, 9to5Mac ha trovato tre tracce nuove: un'app Soundscapes non ancora uscita, un avviso di Dov'è per un dispositivo danneggiato e il supporto su HomeView ai chatbot di terze parti come ChatGPT, Claude e Gemini.",
+   "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+   "sources": [
+    "MacRumors",
+    "9to5Mac"
+   ],
+   "extra_links": [
+    {
+     "label": "9to5Mac — iOS 27.3 has three new changes just added this week",
+     "url": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    }
+   ],
+   "origine": "Apple",
+   "novita": [
+    {
+     "sistema": "iOS 27.3",
+     "area": "Safari",
+     "cosa": "Le schede si possono mettere in verticale, sul lato sinistro dello schermo",
+     "dettaglio": "Pensate per lo schermo grande di iPhone Duo; ci sono anche su iPad e Mac, non sugli iPhone tradizionali.",
+     "fonte": "MacRumors",
+     "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Safari",
+     "cosa": "Modalità scura adattiva: Safari scurisce i siti che non hanno un tema scuro",
+     "dettaglio": "Lavora sito per sito: scurisce lo sfondo, ritocca il testo, inverte loghi e grafiche quando serve.",
+     "fonte": "MacRumors",
+     "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Siri",
+     "cosa": "Siri AI agisce dentro 14 app di Apple, da Mail a Foto, Mappe e Comandi Rapidi",
+     "dettaglio": "In Mail annulla l'iscrizione alle newsletter e un invio recente; in Safari cancella la cronologia e chiude le schede doppie; in File sposta e riordina.",
+     "fonte": "MacRumors",
+     "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Siri",
+     "cosa": "Gli sviluppatori possono collegare le funzioni delle loro app a Siri con App Intents",
+     "dettaglio": "Siri può anche mettere insieme più azioni in un comando solo.",
+     "fonte": "MacRumors",
+     "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Apple Intelligence",
+     "cosa": "Limiti d'uso per Siri AI e per le altre funzioni di Apple Intelligence",
+     "dettaglio": "Ogni dispositivo ha una soglia di accesso, calcolata con una formula che MacRumors definisce un pò complicata.",
+     "fonte": "MacRumors",
+     "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "iPhone Duo",
+     "cosa": "Sblocco con il volto, Raggiungibilità e un'opzione per bloccare il telefono quando si chiude",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "HomeView",
+     "cosa": "Nel codice, il supporto alle «app conversazionali»: ChatGPT, Claude e Gemini su HomeView",
+     "dettaglio": "È il nome che Apple usa in CarPlay per i chatbot di terze parti; servirebbero iOS 27.3 e HomeView 27.3. Lo ha trovato pdfu.",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Casa",
+     "cosa": "Nel codice, le icone di un'app Soundscapes non ancora uscita",
+     "dettaglio": "Trovate da Andreas Storm: prenderebbe il posto dei suoni ambientali dell'app Casa.",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    },
+    {
+     "sistema": "iOS 27.3",
+     "area": "Dov'è",
+     "cosa": "Un nuovo avviso per un dispositivo danneggiato fisicamente, come un AirTag",
+     "dettaglio": "Lo ha segnalato Aaron Perris su X.",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    },
+    {
+     "sistema": "iPadOS 27.3",
+     "area": "Apple Pencil",
+     "cosa": "Si evidenzia con Apple Pencil per chiedere a Visual Intelligence",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    },
+    {
+     "sistema": "macOS 27.3",
+     "area": "Privacy",
+     "cosa": "Aggiornati i controlli per l'accesso completo al disco",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    },
+    {
+     "sistema": "tvOS 27.3",
+     "area": "Salvaschermo",
+     "cosa": "Una nuova categoria di salvaschermo con l'audio di Snoopy",
+     "fonte": "9to5Mac",
+     "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+    }
+   ],
+   "approfondimento": {
+    "titolo": "Siri impara a usare le app, e intanto Apple ne fissa i limiti",
+    "punto": "La funzione promessa a settembre arriva insieme a un tetto all'uso, ridotto nella release candidate fino al 94% secondo The Mac Observer. Quanto peserà è difficile dirlo: dipende dal dispositivo e da una formula che Apple non ha reso semplice.",
+    "numeri": [
+     {
+      "valore": "14",
+      "etichetta": "le app di Apple in cui Siri AI può compiere azioni",
+      "fonte": "MacRumors"
+     },
+     {
+      "valore": "fino al 94%",
+      "etichetta": "il taglio dei limiti giornalieri di Siri AI nella release candidate",
+      "fonte": "The Mac Observer"
+     }
+    ],
+    "sotto": [
+     "Quello che Siri impara a fare con iOS 27.3 è la parte più concreta delle promesse di settembre: non risponde soltanto, interviene. Può unire più passaggi in un comando solo, e con App Intents anche le app di altri sviluppatori potranno offrirle le proprie azioni. Per ora non è noto quante app lo faranno al lancio.",
+     "La stessa versione introduce un tetto all'uso di Siri AI e delle altre funzioni di Apple Intelligence. Già il 1° dicembre, sulle prime notizie di un taglio dei limiti giornalieri fino al 94%, anche con iCloud+, due discussioni su Hacker News avevano raccolto 17 commenti ciascuna. Resta da capire come i limiti si sentiranno nell'uso di tutti i giorni, perché variano da un dispositivo all'altro.",
+     "Fra le tracce trovate nel codice la più interessante riguarda HomeView: la categoria delle «app conversazionali», il nome che Apple usa in CarPlay per i chatbot di terze parti, renderebbe disponibili sullo schermo di casa ChatGPT, Claude e Gemini. È una possibilità tecnica, non ancora una funzione annunciata."
+    ],
+    "voci": [
+     {
+      "chi": "MacRumors",
+      "dove": "testata",
+      "tipo": "testata",
+      "testo": "Apple's formula is a little complicated, but basically every device has an Apple Intelligence access limit",
+      "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+     },
+     {
+      "chi": "MacRumors",
+      "dove": "testata",
+      "tipo": "testata",
+      "testo": "iOS 27.3 is the biggest update to iOS 27 we've had to date",
+      "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+     }
+    ],
+    "approfondire": [
+     {
+      "tipo": "leggi",
+      "titolo": "iOS 27.3 has three new changes just added this week",
+      "fonte": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/",
+      "perche": "Soundscapes, Dov'è e i chatbot su HomeView, dal codice"
+     }
+    ],
+    "visivi": [],
+    "scritto": "2026-12-10"
+   },
+   "rank": 3
+  },
+  {
+   "id": "apple-grenoble-laboratorio",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Visita organizzata da Apple, raccontata da tre testate che erano presenti o hanno avuto il materiale ufficiale.",
+   "category": "azienda",
+   "reparto": "Azienda",
+   "title": "Apple mostra per la prima volta il laboratorio di Grenoble, dove è nata la Dynamic Island più piccola",
+   "sintesi": "Il Grenoble Technology Center, aperto da oltre dieci anni, ha sviluppato la fotocamera a infrarossi sotto lo schermo di iPhone 18 Pro e il sensore di prossimità di iPhone Duo.",
+   "descrizione": "Apple ha aperto per la prima volta le porte del Grenoble Technology Center, il centro di ricerca francese dove si progettano sensori, lenti e sistemi laser per le prossime generazioni di iPhone. Il centro esiste da oltre dieci anni, ma da quando un giornale locale, Le Dauphiné Libéré, ne aveva dato notizia all'apertura, nessuno lo aveva più raccontato.\n\nDa Grenoble viene la fotocamera a infrarossi per Face ID nascosta sotto lo schermo di iPhone 18 Pro, che ha permesso di rimpicciolire la Dynamic Island; lo stesso gruppo ha lavorato al sensore di prossimità sotto lo schermo di iPhone Duo e allo scanner LiDAR. Nella camera bianca si ispezionano con microscopi confocali 3D wafer prototipo da 300 millimetri, con pixel circa 40 volte più piccoli della larghezza di un capello. Apple ha mostrato anche il Paris Security Lab, dove si cercano le falle del software e si attaccano fisicamente i chip prima che i dispositivi arrivino nei negozi.",
+   "link": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/",
+   "sources": [
+    "9to5Mac",
+    "MacRumors",
+    "iClarified"
+   ],
+   "extra_links": [
+    {
+     "label": "MacRumors — Apple camera sensor lab",
+     "url": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/"
+    },
+    {
+     "label": "iClarified — How Apple's French lab helped shrink the Dynamic Island",
+     "url": "https://www.iClarified.com/104247/apple-details-how-its-french-lab-helped-shrink-the-iphone-18-pros-dynamic-island"
+    },
+    {
+     "label": "AppleInsider — French Apple R&D facilities",
+     "url": "https://appleinsider.com/articles/26/12/09/french-apple-rd-facilities-are-at-the-heart-of-iphones-optical-magic"
+    }
+   ],
+   "origine": "Apple",
+   "approfondimento": {
+    "titolo": "Il viaggio europeo di Ternus passa per i laboratori",
+    "punto": "Grenoble arriva il giorno dopo l'apertura del Developer Center di Berlino e la tappa a Monaco: in pochi giorni Apple ha mostrato in Europa tre luoghi in cui lavora, uno dei quali era rimasto lontano dai riflettori per oltre dieci anni.",
+    "numeri": [
+     {
+      "valore": "300 mm",
+      "etichetta": "il diametro dei wafer prototipo ispezionati a Grenoble",
+      "fonte": "MacRumors"
+     },
+     {
+      "valore": "40 volte",
+      "etichetta": "quanto i pixel sono più piccoli della larghezza di un capello",
+      "fonte": "MacRumors"
+     },
+     {
+      "valore": "20",
+      "etichetta": "i negozi Apple in Francia",
+      "fonte": "iClarified"
+     }
+    ],
+    "sotto": [
+     "Il racconto di Grenoble si inserisce in un giro europeo di John Ternus. L'8 dicembre l'amministratore delegato ha inaugurato a Berlino il primo Developer Center di Apple in Europa, il giorno prima era a Monaco, dove l'azienda costruisce un nuovo centro di ricerca, e in Francia ha incontrato l'astronauta che ha usato un iPhone a bordo della Stazione spaziale internazionale. Messe in fila, le tappe raccontano un'Apple che in Europa progetta, oltre a vendere.",
+     "I lavori citati da Apple sono quelli che chi usa un iPhone vede ogni giorno senza saperlo. La Dynamic Island più piccola di iPhone 18 Pro esiste perché la fotocamera a infrarossi di Face ID è passata sotto lo schermo; su iPhone Duo il sensore di prossimità sta nello stesso posto. Il laboratorio parigino di sicurezza lavora sull'altro lato del problema: attacca fisicamente i chip per trovare i punti deboli prima che lo faccia qualcun altro.",
+     "In Francia Apple ha 20 negozi, uno studio di Apple Music dentro quello degli Champs-Élysées e un accordo pluriennale che porta Apple TV a milioni di abbonati Canal+. Per ora Apple non ha detto quante persone lavorino a Grenoble."
+    ],
+    "voci": [
+     {
+      "chi": "9to5Mac",
+      "dove": "testata",
+      "tipo": "testata",
+      "testo": "Il centro di Grenoble era aperto da oltre dieci anni e dopo il primo articolo di Le Dauphiné Libéré nessuno lo aveva più raccontato.",
+      "parafrasi": true,
+      "link": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/"
+     }
+    ],
+    "approfondire": [
+     {
+      "tipo": "leggi",
+      "titolo": "Apple camera sensor lab",
+      "fonte": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/",
+      "perche": "I dettagli sulla camera bianca e sul Paris Security Lab"
+     },
+     {
+      "tipo": "leggi",
+      "titolo": "How Apple's French lab helped shrink the iPhone 18 Pro's Dynamic Island",
+      "fonte": "iClarified",
+      "link": "https://www.iClarified.com/104247/apple-details-how-its-french-lab-helped-shrink-the-iphone-18-pros-dynamic-island",
+      "perche": "Il legame con l'apertura del Developer Center di Berlino"
+     }
+    ],
+    "visivi": [],
+    "scritto": "2026-12-10"
+   },
+   "rank": 4
+  },
+  {
+   "id": "iphone-duo-ritiro-negozi",
+   "tag": "DATI",
+   "reliability": "media",
+   "reliability_note": "Disponibilità misurata da siti indipendenti che interrogano il sito Apple; il video interno lo ha diffuso Aaron Perris, Apple non ha commentato.",
+   "category": "iphone",
+   "reparto": "iPhone",
+   "thread": "iphone-pieghevole",
+   "title": "iPhone Duo si trova in quasi tutti gli Apple Store degli Stati Uniti",
+   "sintesi": "Secondo PickupChecker 266 negozi americani su 269 hanno almeno una configurazione di iPhone Duo da ritirare. Online la consegna resta al 22 dicembre.",
+   "descrizione": "Dopo settimane di attese, iPhone Duo si trova nei negozi. Il 9 dicembre mattina PickupChecker, uno dei siti che controllano automaticamente le scorte degli Apple Store, ne contava 266 su 269 negli Stati Uniti con almeno una configurazione pronta per il ritiro. La disponibilità cambia molto con il colore: il bianco Star White da 256 e 512 GB era in 241 e 245 negozi, il Night Sky con le stesse capacità solo in 32 e 45. Chi ordina online riceve invece una data di consegna intorno al 22 dicembre.\n\nNello stesso giorno Aaron Perris ha pubblicato su X un video interno della piattaforma di formazione per i venditori, in cui una rappresentante di Apple parla di «even more inventory» e di più di 400.000 app ottimizzate per il Duo. Apple non ha risposto a TechCrunch. A novembre, presentando i conti, l'azienda aveva detto di non poter prevedere quando offerta e domanda si sarebbero equilibrate.",
+   "link": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/",
+   "sources": [
+    "9to5Mac",
+    "TechCrunch"
+   ],
+   "extra_links": [
+    {
+     "label": "TechCrunch — You might be able to get an iPhone Duo for the holidays after all",
+     "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"
+    }
+   ],
+   "origine": "PickupChecker",
+   "facts": [
+    {
+     "key": "iphone-duo-app-ottimizzate",
+     "value": 400000,
+     "unit": "app",
+     "kind": "dato",
+     "source": "video interno Apple diffuso da Aaron Perris (TechCrunch)"
+    }
+   ],
+   "approfondimento": {
+    "titolo": "Dal tutto esaurito al ritiro in negozio, in sette settimane",
+    "punto": "A ottobre il pieghevole era finito in poche ore e le consegne slittavano all'anno nuovo. Oggi i negozi ne hanno, anche se non in tutti i colori. Apple non spiega cosa sia cambiato; un suo video interno parla di scorte più ampie.",
+    "numeri": [
+     {
+      "valore": "266 su 269",
+      "etichetta": "gli Apple Store americani con almeno un Duo da ritirare",
+      "fonte": "PickupChecker"
+     },
+     {
+      "valore": "32",
+      "etichetta": "i negozi con il Night Sky da 256 GB, contro 241 per il bianco",
+      "fonte": "9to5Mac"
+     },
+     {
+      "valore": "1.999 $",
+      "etichetta": "il prezzo di partenza negli Stati Uniti, con 256 GB",
+      "fonte": "9to5Mac"
+     }
+    ],
+    "sotto": [
+     "Il Duo è stato presentato il 9 settembre ed è in vendita dal 23 ottobre. Il primo giorno il sito di Apple lo ha esaurito in poche ore, e chi non aveva ordinato all'alba vedeva date di consegna nel 2027. A ottobre Apple aveva definito l'interesse per il pieghevole fuori dal comune; a novembre aveva detto agli investitori di non sapere quando le scorte sarebbero tornate regolari.",
+     "I dati di oggi vengono da siti indipendenti come PickupChecker, StoreStoreChecker e AppleInventoryCheck, che interrogano a intervalli regolari il sito di Apple: non sono numeri ufficiali, ma vanno tutti nella stessa direzione. Secondo AppleInventoryCheck, nelle ultime 24 ore tutti i 269 negozi hanno avuto il Duo almeno una volta. Lo squilibrio fra i colori resta, e chi cerca il Night Sky ha ancora poca scelta.",
+     "Per ora non è noto se la stessa disponibilità valga fuori dagli Stati Uniti: i siti che contano le scorte seguono solo i negozi americani."
+    ],
+    "voci": [
+     {
+      "chi": "Una rappresentante di Apple",
+      "dove": "video interno di Sales Coach, diffuso da Aaron Perris su X",
+      "tipo": "apple",
+      "testo": "more customers can take it home this holiday season",
+      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "segnale": "piattaforma di formazione per i venditori"
+     },
+     {
+      "chi": "Apple",
+      "dove": "al Financial Times, ottobre",
+      "tipo": "apple",
+      "testo": "nothing short of extraordinary",
+      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "segnale": "sull'interesse per il pieghevole"
+     }
+    ],
+    "approfondire": [
+     {
+      "tipo": "leggi",
+      "titolo": "You might be able to get an iPhone Duo for the holidays after all",
+      "fonte": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "perche": "Il video interno e i siti che contano le scorte"
+     }
+    ],
+    "visivi": [],
+    "scritto": "2026-12-10"
+   },
+   "rank": 5
+  },
+  {
+   "id": "tang-tan-600-file",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Ordinanza del giudice Edward J. Davila, riportata da due testate.",
+   "category": "legale",
+   "reparto": "Regole",
+   "thread": "apple-openai-causa",
+   "title": "Causa Apple-OpenAI, il giudice ordina a Tang Tan di riesaminare 600 file entro il 21 dicembre",
+   "sintesi": "L'ex dirigente Apple passato a OpenAI dovrà ricostruire cosa ha fatto di circa 600 file aziendali. Il giudice ha respinto l'idea che quelli copiati su un disco esterno fossero esclusi.",
+   "descrizione": "Il giudice distrettuale Edward J. Davila ha ordinato a Tang Tan, ex dirigente di Apple che ha poi lavorato per OpenAI e io Products, i convenuti nella causa, di riesaminare come ha trattato circa 600 file dell'azienda, con scadenza il 21 dicembre. Tan aveva chiesto tempo fino al 23.\n\nApple sostiene, con prove forensi, che Tan abbia fatto un backup del suo Mac di lavoro prima di andarsene, che abbia aperto più volte quei file mentre lavorava per i convenuti e che poi li abbia cancellati. Nella risposta del 10 novembre Tan ha ammesso di aver talvolta cercato ed eliminato documenti Apple tenuti per errore, senza ricordare quali né quando. I suoi legali sostenevano che i file spostati su un disco esterno non rientrassero nella richiesta, perché le copie esistevano ancora altrove: il giudice non è stato d'accordo.",
+   "link": "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/",
+   "sources": [
+    "9to5Mac",
+    "iClarified"
+   ],
+   "extra_links": [
+    {
+     "label": "iClarified — Judge orders Tang Tan to review 600 files",
+     "url": "https://www.iClarified.com/104286/judge-orders-tang-tan-to-review-600-files-in-apple-openai-case"
+    },
+    {
+     "label": "AppleInsider — Apple's ex-employee ordered to review 600 files",
+     "url": "https://appleinsider.com/articles/26/12/10/apples-ex-employee-ordered-to-review-600-files-in-openai-trade-secrets-case"
+    },
+    {
+     "label": "Gizbot — Tang Tan ordered to review 600 files",
+     "url": "https://www.gizbot.com/artificial-intelligence/apple-openai-trade-secrets-lawsuit-tang-tan-ordered-review-600-files-130233.html"
+    }
+   ],
+   "origine": "Tribunale distrettuale USA",
+   "rank": 6
+  },
+  {
+   "id": "apple-maps-look-around-flyover",
+   "tag": "CONFERMATO",
+   "reliability": "media",
+   "reliability_note": "Espansione documentata da utenti di r/applemaps e verificata dalle testate; Apple non l'ha annunciata.",
+   "category": "mappe",
+   "reparto": "Servizi",
+   "title": "Mappe estende Look Around a tutto il Regno Unito e Flyover a oltre 150 località, più di 40 in Italia",
+   "sintesi": "La vista dalla strada di Apple Mappe copre ora Inghilterra, Scozia, Galles e Irlanda del Nord; le viste aeree 3D sono arrivate in più di 40 città italiane, da Arezzo a Viterbo.",
+   "descrizione": "Apple Mappe ha allargato senza annunci due delle sue funzioni più vistose. Look Around, la vista a livello della strada simile a Street View di Google, fino a poco fa nel Regno Unito copriva solo Londra ed Edimburgo: ora arriva in Inghilterra, Scozia, Galles e Irlanda del Nord. Il mese scorso aveva debuttato in India.\n\nFlyover, la vista aerea in 3D fotorealistica, si è estesa dal mese scorso a oltre 150 località in cinque continenti. In Italia sono più di 40 città, da Arezzo a Viterbo; in Francia 18, in Repubblica Ceca 10, in Giappone 9, in Germania 7. Ad accorgersene sono stati gli utenti di r/applemaps, in particolare uno che ha documentato l'espansione in almeno sette post, e i lettori di MacRumors.",
+   "link": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide/",
+   "sources": [
+    "9to5Mac",
+    "MacRumors"
+   ],
+   "extra_links": [
+    {
+     "label": "MacRumors — Apple Maps Look Around UK",
+     "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/"
+    },
+    {
+     "label": "AppleInsider — Look Around expands to rest of UK",
+     "url": "https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk"
+    }
+   ],
+   "origine": "Reddit",
+   "rank": 7
+  },
+  {
+   "id": "youtube-video-spaziali-iphone",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Pagina di supporto di YouTube aggiornata, segnalata da FlatPanelsHD e verificata da tre testate.",
+   "category": "vision",
+   "reparto": "Servizi",
+   "title": "YouTube accetta i video spaziali girati con iPhone e Apple Vision Pro",
+   "sintesi": "I video 3D registrati con iPhone o Vision Pro si caricano senza conversioni: sugli schermi normali si vedono in 2D, sui visori in rilievo. Su Vision Pro la riproduzione ha ancora problemi.",
+   "descrizione": "YouTube ha aggiornato la sua pagina di supporto: fra i formati accettati per i video 3D ora compare il Multi-View HEVC, quello dei video spaziali registrati con iPhone e Apple Vision Pro. Finora servivano i formati stereo affiancati o sovrapposti, e chi caricava un video spaziale da un dispositivo Apple si ritrovava un filmato piatto, a meno di convertirlo con strumenti di terze parti. Se n'è accorto FlatPanelsHD.\n\nNon sono video a 360 gradi, ma immagini in rilievo dentro un fotogramma rettangolare, come al cinema. Su uno schermo normale si vedono in 2D, solo i visori compatibili li mostrano in 3D. Secondo Android Authority, le prime prove mostrano ancora problemi di riproduzione proprio su Apple Vision Pro e sui visori Viture. Su iPhone si girano con l'app Fotocamera in modalità spaziale, a 1080p e 30 fotogrammi al secondo, da iPhone 15 Pro in poi.",
+   "link": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
+   "sources": [
+    "9to5Google",
+    "Android Authority",
+    "iThinkDifferent"
+   ],
+   "extra_links": [
+    {
+     "label": "Android Authority — YouTube spatial video support",
+     "url": "https://www.androidauthority.com/youtube-iphone-apple-vision-pro-spatial-video-support-3744535/"
+    },
+    {
+     "label": "iThinkDifferent — Spatial video on YouTube",
+     "url": "https://www.ithinkdiff.com/spatial-video-on-youtube-iphone-apple-vision-pro/"
+    }
+   ],
+   "origine": "FlatPanelsHD",
+   "rank": 8
+  },
+  {
+   "id": "iphone-vetro-brevetto-ive",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Brevetto concesso dall'ufficio brevetti americano; i piani per il 2027 sono un report di Gurman e restano indiscrezioni.",
+   "category": "iphone",
+   "reparto": "iPhone",
+   "title": "Apple ottiene il decimo brevetto per un iPhone tutto di vetro, firmato anche da Jony Ive",
+   "sintesi": "Il brevetto, concesso l'8 dicembre, descrive un telefono con fronte, retro e lati in vetro fusi senza giunture. La prima domanda risale al gennaio 2012.",
+   "descrizione": "L'ufficio brevetti degli Stati Uniti ha concesso ad Apple l'8 dicembre il brevetto «Glass device housings», il decimo della stessa famiglia: la prima domanda era stata depositata nel gennaio 2012. Fra gli inventori ci sono Jony Ive, Peter Russell-Clarke e Michael Pilliod. Il documento descrive un dispositivo in cui fronte, retro e lati sono pezzi di vetro fusi insieme e lucidati fino a non lasciare giunture visibili, più spessi ai bordi e sottili al centro, con uno schermo OLED flessibile che segue la curva e la struttura metallica chiusa dentro il vetro.\n\nUn brevetto non dice cosa Apple metterà in vendita. Ad agosto Mark Gurman aveva scritto che l'iPhone del ventesimo anniversario, nel 2027, avrà vetro curvo davanti e dietro con una sottile cornice di metallo, e che un progetto ancora più radicale, con più vetro, era stato abbandonato presto per le difficoltà di unire i pannelli in produzione.",
+   "link": "https://www.ispazio.net/2307308/iphone-tutto-vetro-brevetto-apple-jony-ive",
+   "sources": [
+    "iSpazio",
+    "MacRumors",
+    "TecnoAndroid"
+   ],
+   "extra_links": [
+    {
+     "label": "MacRumors — Apple, Jony Ive and the all-glass iPhone",
+     "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/"
+    },
+    {
+     "label": "TecnoAndroid — iPhone tutto in vetro, il decimo brevetto",
+     "url": "https://www.tecnoandroid.it/news/iphone-tutto-in-vetro-apple-ottiene-il-decimo-brevetto-2030085/"
+    }
+   ],
+   "origine": "USPTO",
+   "rank": 9
+  },
+  {
+   "id": "neuromancer-teaser-vitals",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Teaser pubblicato da Apple TV; date confermate da Apple.",
+   "category": "apple-tv",
+   "reparto": "Servizi",
+   "title": "Neuromancer, nuovo teaser della serie di Apple TV a sei settimane dal debutto",
+   "sintesi": "«Vitals», 38 secondi, è il primo materiale nuovo dall'anteprima di luglio. La serie tratta da William Gibson parte il 22 gennaio con due episodi.",
+   "descrizione": "Apple TV ha pubblicato «Vitals», un teaser di 38 secondi di Neuromancer, la serie tratta dal romanzo di William Gibson del 1984. Sono le prime immagini nuove dall'anteprima mostrata al Comic-Con di San Diego a luglio: Case, interpretato da Callum Turner, è disteso su una poltrona con gli occhi coperti, mentre scorrono lampi dell'insegna di Sense/Net, di una stazione spaziale e di Freeside.\n\nLa serie, dieci episodi, debutta in tutto il mondo venerdì 22 gennaio con i primi due, poi uno a settimana fino al 19 marzo: è la stessa collocazione che Apple aveva dato alla seconda stagione di Scissione nel 2025. Nel cast ci sono anche Briana Middleton, Mark Strong, Peter Sarsgaard e Clémence Poésy.",
+   "link": "https://9to5mac.com/2026/12/09/apple-tv-debuts-neuromancer-teaser-the-future-that-defined-all-futures/",
+   "sources": [
+    "9to5Mac",
+    "iClarified"
+   ],
+   "extra_links": [
+    {
+     "label": "iClarified — Apple shares new 'Neuromancer' teaser titled 'Vitals'",
+     "url": "https://www.iClarified.com/104268/apple-shares-new-neuromancer-teaser-titled-vitals-video"
+    },
+    {
+     "label": "AppleInsider — Neuromancer tease",
+     "url": "https://appleinsider.com/articles/26/12/09/if-youre-hungry-for-a-neuromancer-tease-apple-tv-has-you-covered"
+    },
+    {
+     "label": "Engadget — The new teaser for Neuromancer",
+     "url": "https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/"
+    }
+   ],
+   "origine": "Apple",
+   "rank": 10
+  },
+  {
+   "id": "memoria-prezzi-picco",
+   "tag": "ANALISI",
+   "reliability": "media",
+   "reliability_note": "Dato sui prezzi da Bloomberg e previsione degli analisti Bernstein; lo scrive solo 9to5Mac, e nessuno parla di listini Apple.",
+   "category": "componenti",
+   "reparto": "Mercato",
+   "thread": "listini-in-salita",
+   "title": "Il prezzo della memoria potrebbe essere vicino al picco. Per i listini Apple è presto per dirlo",
+   "sintesi": "A novembre un chip NAND è sceso di prezzo per la prima volta in quasi due anni. Per Bernstein il picco arriverà entro 6-12 mesi; SK Hynix parla di scarsità fino al 2030.",
+   "descrizione": "Il mese scorso, secondo Bloomberg, il prezzo di un chip di memoria NAND è sceso per la prima volta in quasi due anni. Gli analisti di Bernstein si aspettano che i prezzi della memoria tocchino il massimo entro 6-12 mesi, e che la discesa della NAND flash cominci fra circa sei mesi. Le cause indicate sono una domanda che rallenta per i dubbi sulla tenuta finanziaria delle aziende di intelligenza artificiale, per le regole americane più severe sull'esportazione di chip in Cina e per l'incertezza ai vertici di Nvidia.\n\nIl quadro non è univoco: a novembre SK Hynix, uno dei fornitori di memoria di Apple, aveva avvertito che la scarsità di RAM e memoria flash durerà almeno fino al 2030. Se e quando i prezzi dei prodotti Apple ne risentiranno, per ora nessuno lo sa: lo scrive solo 9to5Mac.",
+   "link": "https://9to5mac.com/2026/12/09/memory-pricing-may-be-peaking-but-will-apple-product-prices-fall/",
+   "sources": [
+    "9to5Mac"
+   ],
+   "extra_links": [],
+   "origine": "Bloomberg",
+   "rank": 11
+  },
+  {
+   "id": "sensor-tower-app-2027",
+   "tag": "DATI",
+   "reliability": "media",
+   "reliability_note": "Previsione di Sensor Tower riportata da 9to5Mac; il report originale non è stato aperto.",
+   "category": "app-store",
+   "reparto": "Servizi",
+   "title": "Sensor Tower prevede quasi 2,9 milioni di nuove app sull'App Store nel 2027",
+   "sintesi": "Gli strumenti che scrivono codice con l'intelligenza artificiale moltiplicano le app: nel terzo trimestre 2026 l'App Store ne ha ricevute circa 390.000, un record.",
+   "descrizione": "Secondo il rapporto di Sensor Tower sulle previsioni per il 2027, gli strumenti di programmazione basati sull'intelligenza artificiale porteranno un aumento senza precedenti delle app per smartphone. Sull'App Store il terzo trimestre del 2026 si è chiuso con circa 390.000 app nuove, un record; per il trimestre in corso la stima è di circa 550.000, e nel quarto trimestre del 2027 si supererebbero le 900.000.\n\nIn tutto il 2027 l'App Store riceverebbe quasi 2,9 milioni di app e giochi nuovi, quasi cinque volte il 2025, per l'85% app che non sono giochi. Contando anche Google Play, le app pubblicate nel 2027 sarebbero oltre 6,7 milioni, il 90% in più dell'anno precedente. Lo riporta 9to5Mac.",
+   "link": "https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027/",
+   "sources": [
+    "9to5Mac"
+   ],
+   "extra_links": [],
+   "origine": "Sensor Tower",
+   "facts": [
+    {
+     "key": "app-store-nuove-app-2027",
+     "value": 2900000,
+     "unit": "app",
+     "kind": "stima",
+     "source": "Sensor Tower (via 9to5Mac)"
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "id": "apple-kukatpally-apertura",
+   "tag": "CONFERMATO",
+   "reliability": "alta",
+   "reliability_note": "Comunicato Apple con la dichiarazione di Deirdre O'Brien.",
+   "category": "retail",
+   "reparto": "Azienda",
+   "title": "Apple apre oggi a Hyderabad il settimo negozio in India, il primo progettato per l'accessibilità",
+   "sintesi": "Apple Kukatpally apre alle 17 ora locale: corsie più larghe per le sedie a rotelle, tavoli a più altezze e più sistemi di ascolto assistito.",
+   "descrizione": "Apple Kukatpally, il primo negozio Apple di Hyderabad e il settimo in India, apre oggi alle 17 ora locale nel Lake Shore Mall. Apple precisa che è il primo costruito secondo i principi del design universale: corsie più larghe per le sedie a rotelle, tavoli e sedute ad altezze diverse, più sistemi di ascolto assistito. Accetta i pagamenti UPI e RuPay, con rate fino a sei mesi senza interessi su alcuni prodotti, ed è alimentato al 100% da energia rinnovabile. «We're delighted to open Apple Kukatpally, our first store in Hyderabad», ha detto Deirdre O'Brien, che guida la vendita al dettaglio di Apple.",
+   "link": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/",
+   "sources": [
+    "MacRumors",
+    "iClarified",
+    "Mactrast"
+   ],
+   "extra_links": [
+    {
+     "label": "iClarified — Apple to open its first Hyderabad store",
+     "url": "https://www.iClarified.com/104262/apple-to-open-its-first-hyderabad-store-on-december-10"
+    },
+    {
+     "label": "Mactrast — Apple Store in Hyderabad opens tomorrow",
+     "url": "https://www.mactrast.com/2026/12/apple-store-in-hyderabad-opens-tomorrow-special-mac-iphone-and-ipad-wallpapers-avaiable-for-download/"
+    },
+    {
+     "label": "iThinkDifferent — Apple Kukatpally",
+     "url": "https://www.ithinkdiff.com/apple-kukatpally-store-hyderabad/"
+    }
+   ],
+   "origine": "Apple",
+   "rank": 13
+  },
+  {
+   "id": "apple-fastframes-video",
+   "tag": "CONFERMATO",
+   "reliability": "media",
+   "reliability_note": "Paper di ricerca di Apple e Cornell; lo racconta solo iSpazio, e il paper non è stato aperto.",
+   "category": "ricerca",
+   "reparto": "AI",
+   "title": "FastFrames, la ricerca di Apple che genera video mentre li si comanda",
+   "sintesi": "Il modello di Apple e Cornell genera video a 480p un fotogramma alla volta: in una demo il ritardo fra il tasto premuto e il movimento scende da 827 a 52 millisecondi.",
+   "descrizione": "Ricercatori di Apple e della Cornell University hanno pubblicato «FastFrames: Video Generation at Interactive Latency», un lavoro su un modello che genera video a 480p un fotogramma dopo l'altro, seguendo i comandi appena ricevuti: spostare l'inquadratura, spingere un oggetto. Ne esistono due versioni, FastFrames-L con 14 miliardi di parametri e FastFrames-S con 1,3 miliardi. Nella demo, applicate al modello LingBot, le ottimizzazioni portano il ritardo fra la pressione di un tasto e il movimento della telecamera da 827 a 52 millisecondi. Il riferimento citato è Project Genie di Google. Lo racconta, per ora, solo iSpazio.",
+   "link": "https://www.ispazio.net/2307163/apple-fastframes-modello-ai-video-interattivo",
+   "sources": [
+    "iSpazio"
+   ],
+   "extra_links": [],
+   "origine": "Apple",
+   "rank": 14
+  },
+  {
+   "id": "apple-card-quattro-passi",
+   "tag": "SERVIZIO",
+   "reliability": "alta",
+   "reliability_note": "Email inviata da Apple ai titolari di Apple Card; la riporta solo 9to5Mac.",
+   "category": "sicurezza",
+   "reparto": "Servizi",
+   "title": "Apple scrive ai titolari di Apple Card: quattro impostazioni per difendersi dalle truffe",
+   "sintesi": "Protezione avanzata dalle frodi, protezione del dispositivo rubato, controllo dei dispositivi collegati e una password nuova per l'Apple Account.",
+   "descrizione": "Apple ha cominciato a mandare un'email ai titolari di Apple Card, la carta di credito disponibile negli Stati Uniti, con quattro consigli contro le truffe. Il primo è attivare la protezione avanzata dalle frodi, che cambia a intervalli il codice di sicurezza a tre cifre della carta virtuale. Il secondo è la protezione del dispositivo rubato, che chiede Face ID o Touch ID per cambiare le impostazioni di sicurezza principali anche a chi conosce il codice dell'iPhone. Poi controllare i dispositivi collegati all'Apple Account, togliendo quelli che non si riconoscono, e aggiornare la password. Le email sospette vanno girate a reportphishing@apple.com. Lo riporta 9to5Mac.",
+   "link": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/",
+   "sources": [
+    "9to5Mac"
+   ],
+   "extra_links": [],
+   "origine": "Apple",
+   "rank": 15
+  }
+ ],
+ "top3": [
+  "ChatGPT e Gemini in testa alle app più scaricate del 2026 su iPhone",
+  "Apple contesta davanti ai giudici UE la multa del caso Spotify",
+  "iOS 27.3 è attesa fra una settimana: Siri AI entra nelle app"
+ ],
+ "intro": "Una giornata in cui l'intelligenza artificiale passa da promessa a misura. Le classifiche dell'App Store dicono che su iPhone si scaricano soprattutto gli assistenti degli altri, mentre la Siri rifatta si prepara a fare di più con iOS 27.3, e con dei limiti. Intorno, Apple si mostra in Europa fra tribunali e laboratori, e il Duo smette di essere introvabile.",
  "citazione": {},
- "editoriale": {},
- "prossimo": []
+ "editoriale": {
+  "titolo": "Che spazio resta a Siri, se l'iPhone apre la porta agli altri?",
+  "testo": [
+   "Le classifiche del 2026 dicono che fra le app gratuite più scaricate su iPhone negli Stati Uniti le prime due sono assistenti di intelligenza artificiale, ChatGPT e Gemini, e che Gemini è salito dal decimo al secondo posto. È successo nell'anno in cui Apple ha presentato e distribuito la nuova Siri. Fra circa una settimana, con iOS 27.3, Siri AI imparerà a compiere azioni dentro 14 app di Apple; con la stessa versione arriveranno anche i limiti d'uso.",
+   "Nello stesso aggiornamento, nel codice, c'è una traccia che va nella direzione opposta: il supporto alle «app conversazionali» su HomeView, che porterebbe ChatGPT, Claude e Gemini sullo schermo di casa. Non è una funzione annunciata, ed è giusto trattarla come un'ipotesi. Ma se arrivasse, Apple accoglierebbe sui suoi dispositivi gli stessi assistenti con cui Siri si misura ogni giorno nelle classifiche.",
+   "Può darsi che sia semplicemente il modo più onesto di dare a chi usa un iPhone quello che cerca. Resta una domanda che riguarda la fiducia: se le funzioni più ambiziose di Siri arrivano con un tetto e gli assistenti degli altri trovano posto accanto a lei, su quale dei due ci si abituerà a contare?"
+  ],
+  "notizie": [
+   "app-store-classifiche-2026",
+   "ios-27-3-novita"
+  ]
+ },
+ "prossimo": [
+  {
+   "titolo": "Hyderabad",
+   "data": "2026-12-10",
+   "tipo": "evento",
+   "notizia": "apple-kukatpally-apertura"
+  },
+  {
+   "titolo": "Battersea",
+   "data": "2026-12-10",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Timberlake",
+   "data": "2026-12-11",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Chermside",
+   "data": "2026-12-11",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Sasquatch",
+   "data": "2026-12-15",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Rimborso Siri",
+   "data": "2026-12-21",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Critics Choice",
+   "data": "2027-01-03",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Epic in Corte",
+   "data": "2027-01-11",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Neuromancer",
+   "data": "2027-01-22",
+   "tipo": "lancio",
+   "notizia": "neuromancer-teaser-vitals"
+  },
+  {
+   "titolo": "She's Fine",
+   "data": "2027-01-27",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Swift Student",
+   "data": "2027-02-08",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Presunto inn.",
+   "data": "2027-02-19",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Berlin ER",
+   "data": "2027-02-24",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "F1 Academy",
+   "data": "2027-03-19",
+   "tipo": "evento"
+  },
+  {
+   "titolo": "Morning Show",
+   "data": "2027-03-31",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Wild Things",
+   "data": "2027-04-16",
+   "tipo": "lancio"
+  },
+  {
+   "titolo": "Processo HOP",
+   "data": "2027-06-17",
+   "tipo": "evento"
+  }
+ ]
 }
