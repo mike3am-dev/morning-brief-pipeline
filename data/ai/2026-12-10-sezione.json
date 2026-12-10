@@ -1,0 +1,118 @@
+{
+ "ai": [
+  {
+   "id": "gemini-agente-aziende-minis",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Google apre a tutte le aziende l'agente Gemini, che può usare anche Claude",
+   "sintesi": "Dal 9 dicembre l'agente Gemini per le aziende sceglie il modello per ogni compito, compresi quelli di Anthropic; i modelli di OpenAI arrivano in prova dal 14 dicembre.",
+   "note": "L'agente lavora dentro Google Workspace e si collega anche a Microsoft 365, Salesforce e Slack; i modelli Claude si accendono solo se l'amministratore li abilita. Con lui arrivano i «Minis», assistenti per i lavori di contorno: quelli di squadra hanno un indirizzo email aziendale, entrano nelle chat di gruppo e seguono i progetti. L'anteprima dei Minis si apre in dieci giorni; si paga a consumo o con un abbonamento a tetto.",
+   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+   "source": "The Decoder",
+   "thread": "agenti-personali"
+  },
+  {
+   "id": "nvidia-10q-rischi-huang",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Nvidia elenca undici rischi nei conti trimestrali, e Jensen Huang scende a un dollaro di stipendio",
+   "sintesi": "Nel rapporto trimestrale depositato il 9 dicembre Nvidia scrive che le multe per l'export sono «reasonably possible and could be material»; i rischi elencati erano tre, ora sono undici.",
+   "note": "È il documento rinviato la settimana scorsa: Nvidia ripete che i suoi controlli finanziari interni «should no longer be relied upon» e cita fra i rischi lo scandalo personale di Huang. Al centro c'è la revisione delle consegne a un cliente di Taiwan, dove i clienti valgono 30,3 miliardi di dollari, circa un quarto dei ricavi del trimestre. In un altro documento Huang accetta uno stipendio di un dollaro fino a fine esercizio 2028; Colette Kress, amministratrice ad interim, riceve 250.000 dollari e 20 milioni in azioni.",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired",
+   "thread": "nvidia-huang"
+  },
+  {
+   "id": "chatgpt-violenza-avvisi-sospensioni",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "ChatGPT avvisa, chiude la conversazione o sospende l'account di chi insiste sulla violenza",
+   "sintesi": "OpenAI introduce avvisi in chat, conversazioni interrotte e sospensioni temporanee: nei test gli account con le protezioni hanno mandato il 43% di messaggi pericolosi in meno.",
+   "note": "Le misure sono state costruite con Moonshot, un'organizzazione che si occupa di prevenzione della violenza online, e si aggiungono ai rifiuti del modello e alle segnalazioni alla polizia. Arrivano un giorno dopo i nuovi atti nelle cause per la sparatoria di Tumbler Ridge, in Canada: otto morti e almeno 25 feriti. Secondo il Wall Street Journal, la presunta autrice aggirava i rifiuti rigenerando le risposte, a volte con un altro modello.",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI"
+  },
+  {
+   "id": "openai-modello-interno-ingegneria",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Un modello interno di OpenAI raddoppia il punteggio nei progetti di ingegneria simulati",
+   "sintesi": "Con più tempo per ragionare, il modello interno passa da 0,26 a 0,52 su compiti di progettazione mai visti; Astra, sugli stessi compiti, resta fra 0,21 e 0,25.",
+   "note": "OpenAI lo ha addestrato a migliorare progetti dentro simulazioni di fluidodinamica, meccanica delle strutture e robotica, poi lo ha messo davanti a compiti nuovi: ridurre la resistenza aerodinamica di un'auto, disegnare un telaio di bicicletta, costruire una mano robotica. La società lo presenta come un passo verso «exciting frontier capabilities» della prossima generazione. The Decoder nota che non si sa se Astra sia stato addestrato su compiti simili.",
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "claude-quickbooks-intuit",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Claude entra nella contabilità di QuickBooks, con l'accesso al libro mastro",
+   "sintesi": "Con il plugin di Intuit, Claude categorizza le transazioni, riconcilia i conti e gestisce le fatture di QuickBooks; ogni modifica va approvata da chi lo usa.",
+   "note": "Secondo Intuit è la prima volta che concede a un partner AI l'accesso al libro mastro. Il plugin, costruito insieme dai tecnici delle due aziende, comunica con QuickBooks via MCP; ricevute ed estratti conto finiscono nel programma come allegati, e ogni modifica porta un codice che rimanda alla conversazione da cui è nata. Il recensore di ZDNet, che usa entrambi da tempo, preferisce aspettare prima di affidargli i suoi conti.",
+   "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "ramp-citadel-spesa-token",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Le aziende consumano l'89% di token in più, ma da luglio spendono uguale",
+   "sintesi": "Secondo Citadel Securities e Ramp il prezzo medio pagato per token è sceso del 47%, e la spesa complessiva delle aziende in AI è ferma da fine luglio.",
+   "note": "È il dato che mette in dubbio il paradosso di Jevons, l'idea che l'AI più economica faccia crescere la domanda abbastanza da giustificare gli investimenti in chip e data center. Secondo Ramp la spesa di un'azienda cresce del 23,6% al mese nel primo anno e scende al 6,8% al diciottesimo mese. Entro un anno quasi il 70% delle aziende usa più fornitori, e ogni mese circa l'8% cambia.",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "willison-datasette-qwen-locale",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Simon Willison fa analizzare un database a Qwen sul Mac, senza rete",
+   "note": "Nel nono giorno del suo calendario dell'Avvento Willison presenta datasette-llama-server, un plugin che avvia il llama-server di llama.cpp e fa interrogare i dati da Datasette Agent con un modello locale. Nel video prova Qwen 3.5 4B (2,7 GB) e Qwen 4 35B-A3B (58,8 GB), risponde a domande sui dati e costruisce una dashboard con Datasette Apps. Una volta scaricati i modelli, funziona tutto offline.",
+   "prova": "Sul Mac, lancia il comando uvx del post: avvia Datasette, l'agente e il server dei modelli in un colpo.",
+   "passi": [
+    "Installa uv sul Mac",
+    "Lancia il comando uvx dal post di Willison",
+    "Scegli un modello Qwen da scaricare",
+    "Fai una domanda ai tuoi dati"
+   ],
+   "strumento": "Datasette Agent + llama-server (llama.cpp)",
+   "apple": "Gira sul Mac: un plugin a parte porta il llama-server già compilato per macOS.",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "mazda-astra-crash-can",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Mazda fa ridisegnare ad Astra il pezzo che assorbe gli urti dietro il paraurti",
+   "note": "Gli ingegneri di Mazda e di OpenAI hanno messo le regole di progettazione della casa in skill di Codex; Astra ha poi modellato il pezzo in Siemens NX, lo ha preparato con HyperMesh e ha lanciato da solo le simulazioni d'urto, correggendo la forma dopo ogni prova. Dopo decine di iterazioni il pezzo assorbe in simulazione quasi il doppio dell'energia del blocco rettangolare di partenza, pesa meno e trasmette la stessa forza al resto dell'auto.",
+   "prova": "In Codex, scrivi le regole del tuo lavoro in una skill e chiedi ad Astra di iterare sui risultati.",
+   "passi": [
+    "Apri Codex",
+    "Scrivi le tue regole di progetto in una skill",
+    "Dai ad Astra un obiettivo misurabile",
+    "Fallo ripartire dai risultati di ogni prova"
+   ],
+   "strumento": "Astra + skill di Codex, Siemens NX, HyperMesh",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI"
+  },
+  {
+   "id": "gemini-ultra-agenti-programmazione",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "L'abbonamento Google AI Ultra ora funziona anche in OpenCode, Amp e altri agenti",
+   "note": "Fino al 9 gennaio 2027 Google prova a far usare il piano Ultra fuori da Antigravity: in Amp, fx di Vercel, Hermes Agent, omp, OpenClaw, OpenCode e Pi si collega l'account e si scelgono quattro modelli Gemini 4. Esaurita la quota mensile per le app esterne, si può aggiungere una chiave API e usare i crediti compresi nell'abbonamento. L'app riceve solo il permesso di far girare i modelli, non Gmail né Drive.",
+   "prova": "Nelle impostazioni dei modelli del tuo agente, scegli «Google AI Ultra plan» e collega l'account.",
+   "passi": [
+    "Apri le impostazioni dei modelli dell'agente",
+    "Scegli Google AI Ultra plan",
+    "Nel browser, scegli l'account e premi Connect",
+    "Torna nell'app e scegli un modello Gemini 4"
+   ],
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google"
+  }
+ ],
+ "scritto": "2026-12-10"
+}
