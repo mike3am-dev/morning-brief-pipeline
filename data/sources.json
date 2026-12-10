@@ -678,14 +678,15 @@
   "state": "panchina",
   "tier": "tech",
   "since": "2026-11-05",
-  "reason": "scheda Tech tolta il 5 novembre 2026",
+  "reason": "scheda Tech tolta il 5 novembre 2026; verificata e scartata il 10 dicembre, vedi history",
   "checked": "2026-12-07",
   "history": [
    "2026-11-05 panchina: scheda Tech tolta il 5 novembre 2026",
    "2026-11-16 riprova: 35 articoli, 5 su Apple, 5 che non avevamo",
    "2026-11-23 riprova: 36 articoli, 8 su Apple, 7 che non avevamo",
    "2026-11-30 riprova: 32 articoli, 6 su Apple, 5 che non avevamo",
-   "2026-12-07 riprova: 26 articoli, 10 su Apple, 10 che non avevamo"
+   "2026-12-07 riprova: 26 articoli, 10 su Apple, 10 che non avevamo",
+   "2026-12-10 verificata a mano le voci dietro il punteggio: sono lanci di app indie su Product Hunt che citano 'Mac' o 'iPhone' di striscio (es. 'Programmable Tooltip for Mac', 'TakTakBeam: iPhone to Android', 'Paranormal Activity Monitor' - 'kill what your agent left running on your Mac'), non notizie Apple. APPLE_WORDS prende 'mac' a prescindere dal contesto, e 'nuovo' e' quasi sempre vero perche' nessuno copre questi lanci. Il punteggio alto di cinque settimane di fila e' un artefatto della misura, non un segnale vero: non riprendere senza rivedere prima il filtro o leggendo a mano un campione di voci"
   ]
  },
  "Push Square": {
