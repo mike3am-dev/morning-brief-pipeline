@@ -1,0 +1,117 @@
+{
+ "ai": [
+  {
+   "id": "claude-duet-150-paesi",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "thread": "agenti-personali",
+   "title": "Claude Duet esce dalla prova in oltre 150 paesi, ma non in Italia",
+   "sintesi": "Anthropic toglie la lista d'attesa a Claude Duet, l'agente che lavora da solo su posta e calendario: è in oltre 150 paesi, ma non nell'Unione europea, nel Regno Unito e in Svizzera.",
+   "note": "Duet è un'app a sé, su iOS, Android, Mac e web, che gira su Claude Opus 5.5 con un computer e un browser suoi nel cloud: continua a lavorare quando l'utente non c'è. Ogni mattina manda un riassunto di priorità e sovrapposizioni in agenda, e di giorno segnala le richieste urgenti anche nei canali in cui l'utente non è citato. In Europa Anthropic dice che arriverà, senza una data; Muse di Meta e Dots di OpenAI ci sono già.",
+   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nvidia-tiene-proprieta-sistemi",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "Nvidia non venderà più i sistemi ai cloud regionali: ne resterà proprietaria",
+   "sintesi": "Davanti alla commissione Intelligence della Camera, Jensen Huang annuncia che Nvidia terrà la proprietà dei sistemi forniti ai cloud regionali, per sapere sempre dove sono e chi li usa.",
+   "note": "Era la terza audizione di Huang al Congresso questo mese, a porte chiuse. Il nuovo modello parte subito con Vera Rubin: Nvidia fornisce sistemi completi, li ispeziona, e i fornitori devono dichiararle tutti gli utenti finali. «A cloud provider cannot resell systems it does not own», dice il testo di Huang a proposito di Megaspeed. Lo stesso giovedì il titolo ha chiuso a 125,57 dollari, 4 centesimi sopra il livello del 23 novembre, quando Huang era tornato al comando, e Nscale ha fermato il campus da 8 gigawatt in West Virginia che costruiva per Anthropic, in attesa di finanziamenti.",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+   "source": "Wired"
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Google pubblica Gemini Transcribe 1, che trascrive fino a otto ore e distingue otto voci",
+   "sintesi": "Gemini Transcribe 1 e Transcribe Live 1 sostituiscono i modelli di agosto: la versione dal vivo scende al 2,58% di parole sbagliate e costa il 29% in meno.",
+   "note": "Sono due modelli di trascrizione: uno per le registrazioni lunghe fino a otto ore, con i tempi parola per parola, l'altro per le telefonate e gli agenti vocali in tempo reale. Si possono aggiungere fino a 1.000 termini propri, come i nomi dei farmaci. Oltre che agli sviluppatori arrivano nell'app Gemini, nei sottotitoli automatici di YouTube e in Chrome.",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "Google DeepMind"
+  },
+  {
+   "id": "getty-stability-appello",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Getty perde in appello contro Stability AI nel Regno Unito",
+   "sintesi": "Per la Corte d'appello di Inghilterra e Galles i pesi di Stable Diffusion non sono una copia illecita delle foto di Getty: senza una copia, dice la sentenza unanime, non c'è violazione.",
+   "note": "Getty sosteneva che il modello importato nel Regno Unito fosse esso stesso una copia illecita, perché addestrato anche sulle sue foto. Il giudice Arnold ha risposto che quelle norme del 1988 valgono per gli oggetti fisici, e che una cosa che non contiene copie non può essere una copia. La causa di GEMA contro OpenAI in Germania mostra che la questione resta aperta altrove.",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "black-forest-labs-mimic",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "Black Forest Labs, quella di FLUX, compra mimic e si mette a fare robot",
+   "sintesi": "La società di Friburgo che fa i modelli d'immagine FLUX compra mimic robotics, startup di Zurigo delle mani robotiche: oltre 60 persone, e una divisione nuova per le fabbriche.",
+   "note": "mimic, nata nel 2024 da ricercatori dell'ETH, costruisce mani robotiche e dispositivi da indossare per raccogliere i movimenti umani. Diventa Black Forest Labs Robotics e venderà sistemi completi ai produttori; i modelli FLUX per i robot saranno anche a pesi aperti. Lo stesso giorno la società ha pubblicato Flung 8B, il suo primo modello di linguaggio, che scrive il testo partendo dal rumore come fa con le immagini.",
+   "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+   "source": "The Robot Report"
+  },
+  {
+   "id": "gemini-notebook-gemini4",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Gemini Notebook passa a Gemini 4, e Google dice che inventa il 93% in meno",
+   "sintesi": "Con Gemini 4 dentro Gemini Notebook le risposte inventate scendono del 93% nel test interno di Google, e le fonti caricabili salgono a 600.",
+   "note": "Il dato viene da NotebookBench, un test della stessa Google; la precisione delle citazioni sale del 21%. Le risposte complesse arrivano il 33% più in fretta, e il quaderno scrive ed esegue codice il doppio delle volte per fare i calcoli sulle fonti. Nelle prossime settimane arriva anche la Gemini Decisions API.",
+   "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "claude-pianeta-nano",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Con Claude, un ricercatore trova in meno di cinque ore un candidato pianeta nano",
+   "note": "Un ricercatore ha fatto scrivere a Claude Fable 5.2 il codice per sovrapporre le immagini del telescopio TESS lungo fino a 25.000 traiettorie possibili, cercando segnali deboli nella fascia della Via Lattea. Ne è uscito un oggetto di 700-900 chilometri, circa un terzo di Plutone; altri archivi lo hanno confermato, e un gruppo del MIT guidato da Te Han l'aveva visto per conto suo. Le misure sono andate al Minor Planet Center.",
+   "prova": "Fai scrivere a Claude il codice per analizzare un archivio di dati pubblici del tuo campo.",
+   "passi": [
+    "Scegli un archivio di dati pubblico",
+    "Descrivi a Claude cosa cerchi e come",
+    "Fagli scrivere ed eseguire il codice",
+    "Controlla i risultati su un'altra fonte"
+   ],
+   "strumento": "Claude Fable 5.2",
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "chrome-skill-automatiche",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "In Chrome Gemini applica da solo le skill salvate, e le crea parlandoci",
+   "note": "Le skill sono istruzioni riusabili: ora Gemini in Chrome le usa da sé quando servono alla pagina aperta. L'esempio di Google è una skill con i propri testi, che fa scrivere le email con il tuo stile senza chiederlo, o una con le intolleranze di famiglia, che segnala la ricetta sbagliata. Si creano descrivendole a Gemini, che fa qualche domanda, e accettano file di riferimento.",
+   "prova": "In Gemini in Chrome descrivi una skill, per esempio il tuo modo di scrivere le email.",
+   "passi": [
+    "Apri Gemini in Chrome",
+    "Descrivi la skill che vuoi creare",
+    "Rispondi alle domande e allega un file d'esempio",
+    "Attiva l'uso automatico per quella skill"
+   ],
+   "strumento": "Gemini in Chrome",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "alphafold-kinome",
+   "lab": "google",
+   "kind": "demo",
+   "title": "AlphaFold Kinome mette in rete 150 milioni di previsioni su come le cellule si passano i segnali",
+   "note": "DeepMind ha costruito su AlphaFold 3 un modello che prevede quali chinasi, gli enzimi che accendono e spengono le proteine, agiscono su quali bersagli. Con l'EMBL-EBI ha pubblicato oltre 150 milioni di previsioni per l'uomo e cinque organismi modello, nell'AlphaFold Database. Oggi confermarle una per una richiede esperimenti di laboratorio lunghi.",
+   "prova": "Cerca una proteina nell'AlphaFold Database e guarda le previsioni sulle sue chinasi.",
+   "passi": [
+    "Apri l'AlphaFold Database",
+    "Cerca una proteina umana",
+    "Guarda le previsioni di AlphaFold Kinome"
+   ],
+   "strumento": "AlphaFold Database, o la Science Skill per Google Antigravity",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind"
+  }
+ ],
+ "scritto": "2026-12-11"
+}

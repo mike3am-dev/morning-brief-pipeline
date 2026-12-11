@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-11",
+  "title": "The Morning Brief – 11 dicembre 2026",
+  "generated_at": "2026-12-11T04:51:45Z",
+  "window": "Ultime 26 ore",
+  "stats": {},
+  "feed_notes": [
+    "Anthropic cookbook, Guardian Environment, Guardian Science: parse-error, feed non leggibile. Everyeye: html-not-feed, nessuna data leggibile.",
+    "Feed troncati entro la finestra di 26 ore: Tom's Hardware IT, GSMArena, GamesRadar, Gematsu, HDblog, IGN, Insider Gaming, Nintendo Everything, Nintendo Life, Polygon, Push Square, TechRadar, VGC.",
+    "Pagine in più lette per coprire la finestra: Gizmodo, Kotaku, PlayStation LifeStyle, TechCrunch."
+  ],
+  "radar": [
+    {
+      "id": "nemesiis-windows-exploit",
+      "topic": "sicurezza-infrastrutture",
+      "title": "Una falla critica di Windows è sotto attacco da decine di gruppi diversi",
+      "note": "La vulnerabilità CVE-2026-142748 (\"NemesIIS\"), punteggio di gravità 9,8 su 10, colpisce ASP.NET su IIS, incluso in quasi tutte le versioni di Windows. Microsoft l'ha corretta martedì, ma nelle ore successive dozzine di gruppi diversi l'hanno già usata per rubare credenziali cloud, installare cryptominer e ransomware: secondo la società di sicurezza Huntress, oltre 3.000 server in 2.724 organizzazioni erano già colpiti giovedì mattina.",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "usa-stop-auto-connesse-cinesi",
+      "topic": "regolamentazione-tech",
+      "title": "La Camera USA vota per bandire le auto connesse cinesi, russe, nordcoreane e iraniane",
+      "note": "Il Connected Vehicle Security Act of 2026, approvato per voce unanime dalla Camera e inserito anche nel pacchetto di spesa per la difesa, vieterebbe la vendita negli Stati Uniti di veicoli connessi dei quattro paesi fino al 2042, per i rischi di sorveglianza del software a bordo. Potrebbe entrare in vigore già dal 1° gennaio se passa al Senato e Trump la firma: le auto cinesi, già gravate da tariffe oltre il 100%, sono comunque quasi assenti dal mercato USA.",
+      "link": "https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/",
+      "source": "Engadget"
+    }
+  ],
+  "social": [
+    {
+      "id": "social-golden-gate-analitiche",
+      "origine": "nuovo",
+      "title": "Uno sviluppatore scrive che macOS \"Golden Gate\" invia dati ad Apple anche con le analitiche disattivate",
+      "note": "Jeff Johnson, su Lapcat Software, dice di aver visto con il firewall Little Snitch connessioni ripetute del processo SubmitDiagInfo verso i server Apple (radarsubmissions.apple.com) sulla build di cantiere \"Golden Gate\", nonostante ogni voce del pannello Analitiche e miglioramenti fosse disattivata, incluso \"Condividi dati Mac\". Il thread discusso su Hacker News ha 131 punti e 17 commenti; Apple non ha commentato.",
+      "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "source": "Hacker News (Jeff Johnson, Lapcat Software)"
+    },
+    {
+      "id": "social-managed-financing-reazioni",
+      "origine": "eco",
+      "title": "Su Hacker News, 261 punti per la notizia sul blocco dell'iPhone per le rate saltate",
+      "note": "Il thread più commentato del giorno riprende il \"managed financing\" di Apple, che permette ai finanziatori di limitare l'iPhone a chi salta le rate: nei commenti il paragone più ricorrente è con il blocco da remoto già usato dagli operatori telefonici sui piani a rate.",
+      "link": "https://news.ycombinator.com/item?id=50835942",
+      "source": "Hacker News"
+    }
+  ],
+  "banco": [
+    {
+      "id": "banco-huawei-pura-x-max",
+      "kind": "recensione",
+      "topic": "pieghevoli",
+      "title": "Huawei Pura X Max alla prova: punta tutto sulle fotocamere contro iPhone Duo e Galaxy Z Fold8",
+      "orig": "Huawei Pura X Max review",
+      "note": "GSMArena recensisce il pieghevole \"a passaporto\" di Huawei, che porta la sfida globale dopo che il Pura X originale era rimasto solo in Cina. A differenza di iPhone Duo e Galaxy Z Fold8, ha un tele dedicato: periscopico 50MP con zoom ottico 7x, oltre al principale 50MP e il grandangolo 12,5MP. Display pieghevole OLED da 7,7 pollici con piega minima, schermo esterno da 5,4 pollici, chip Kirin 9030 Pro, batteria 5.300mAh con ricarica 66W.",
+      "perche": "Sì, e punta soprattutto sulle fotocamere: a differenza del Duo e del Fold8 di Samsung, il Pura X Max ha anche un teleobiettivo dedicato con zoom ottico 7x, non solo il grandangolo e il principale.",
+      "link": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "banco-huawei-freebuds-7",
+      "kind": "recensione",
+      "topic": "auricolari",
+      "title": "HUAWEI FreeBuds 7: auricolari da 140 sterline contro le AirPods 5",
+      "orig": "HUAWEI FreeBuds 7 review: Impressive value buds",
+      "note": "Android Authority le prova per due settimane: cancellazione del rumore, audio spaziale, equalizzatore a 10 bande, doppia connessione, buona autonomia, ricarica wireless Qi, a 139,99 sterline (circa 190$). Competono direttamente con le AirPods 5, le AirPods più economiche di Apple attuali. Funzionano bene anche su iPhone, con l'app disponibile sull'App Store; restano però fuori dal mercato USA per il bando commerciale a Huawei.",
+      "perche": "Sì, a un prezzo più basso delle AirPods 5: cancellazione del rumore, audio spaziale e un equalizzatore a 10 bande, con l'app disponibile anche sull'App Store. Non si comprano negli Stati Uniti, dove Huawei resta sotto bando commerciale.",
+      "link": "https://www.androidauthority.com/huawei-freebuds-7-review-3743204/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-google-intelligent-eyewear",
+      "kind": "recensione",
+      "topic": "occhiali intelligenti",
+      "title": "Gli occhiali smart di Google funzionano anche su iPhone, e sono più maturi di quelli di Meta",
+      "orig": "Google Intelligent Eyewear (Gentle Monster) review: A very strong work in progress",
+      "note": "Android Authority li ha indossati una settimana: niente schermo, solo audio e fotocamera, ma comfort per tutto il giorno, autonomia molto superiore alla concorrenza e un assistente AI, scrive la recensione, più privato di quello di Meta. Costano 449$, servono però un iPhone con iOS 26.6 o successivo (oppure Pixel o Galaxy selezionati): niente modo di ricaricarli senza l'astuccio, e la traduzione in tempo reale resta a senso unico fino al 2027.",
+      "perche": "Sì, e funzionano anche con l'iPhone, a patto che abbia iOS 26.6 o successivo: costano 449$, durano tutto il giorno, ma per ora si ricaricano solo con l'astuccio e la traduzione in tempo reale va in una direzione sola.",
+      "link": "https://www.androidauthority.com/google-intelligent-eyewear-review-3744660/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-huawei-watch-air",
+      "kind": "curiosità",
+      "topic": "smartwatch",
+      "title": "Huawei Watch Air: lo smartwatch da 27 grammi con la cassa a specchio",
+      "orig": "Huawei Watch Air hands-on",
+      "note": "GSMArena lo prova in anteprima: cassa in titanio con finitura a specchio dopo 27 lavorazioni, 6,9mm di spessore e 27,2 grammi senza cinturino (contro i 30,4 del Watch Fit 5 Pro), vetro zaffiro, schermo LTPO2 AMOLED da 1,92 pollici fino a 3.500 nit. Gira su HarmonyOS 7, non su Wear OS, con oltre 150 modalità sportive. Prezzo da 430€ con cinturino in silicone.",
+      "perche": "Sì, appena uscito: è lo smartwatch più sottile di Huawei, 6,9mm, con una cassa in titanio lucidata come uno specchio. Gira sul suo sistema HarmonyOS, non è compatibile con le app Apple Watch.",
+      "link": "https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php",
+      "source": "GSMArena"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-berlino-developer-center",
+      "when": "2026-12-09",
+      "ref": {
+        "date": "2026-12-09",
+        "id": "berlino-developer-center"
+      },
+      "title": "Apple apre a Berlino il suo primo Developer Center in Europa",
+      "note": "Il nuovo centro offre agli sviluppatori europei sessioni individuali con gli ingegneri Apple, pensate per chi lavora su app più complesse. È il primo del suo genere fuori dagli Stati Uniti.",
+      "signal": "37 testate",
+      "link": "https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-homeview-robotico-2027",
+      "when": "2026-12-09",
+      "ref": {
+        "date": "2026-12-09",
+        "id": "homeview-robotico-2027"
+      },
+      "title": "Bloomberg: l'HomeView con il braccio robotico arriverebbe entro la fine del 2027",
+      "note": "Mark Gurman scrive che Apple lavorerebbe a una versione di HomeView con un braccio robotico mobile, parte della strategia sulla robotica domestica, con un arrivo stimato entro fine 2027.",
+      "signal": "20 testate",
+      "link": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+      "source": "9to5Mac"
+    }
+  ]
+}
