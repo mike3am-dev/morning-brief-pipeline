@@ -1118,5 +1118,29 @@
   "interazione": "tocchi un punto e vedi lo stato di quel negozio",
   "dati": "266 negozi su 269 con almeno una configurazione disponibile (PickupChecker); nessuna lista dei 3 negozi senza stock",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-11",
+  "notizia": "homeview-27-3",
+  "idea": "Le 4 modalità della fotocamera di HomeView (Off, Detect Activity, Stream, Stream & Allow Recording) già nel codice da un mese, tradotte ora in 7 lingue nuove, ma nessuna accesa da Apple",
+  "interazione": "un interruttore a gradini che si prova a scorrere ma resta sempre su Off, per mostrare cosa farebbe ogni livello senza poterlo attivare davvero — diverso da esploso (è software, non hardware) e da catena (non c'è un aggiornamento che rompe qualcosa: qui nulla ha mai funzionato)",
+  "dati": "le 4 modalità con una nota su cosa fa ciascuna (9to5Mac/esploratore pdfu), le 7 lingue aggiunte, gli 8 paesi di vendita contro almeno 30 di HomePod mini 2",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-11",
+  "notizia": "iphone-duo-milione-pieghe",
+  "idea": "La progressione del test di CNET sulla cerniera del Duo: la cerniera perde forza a 390.000 pieghe, lo schermo non si apre più del tutto a 440.300, il test si ferma verso il milione, a confronto con la durata dichiarata dei pieghevoli di oggi (200-500 mila)",
+  "interazione": "un cursore che scorre il numero di pieghe e mostra cosa succede a ogni soglia, fino al limite del test — diverso da stime (non ci sono date, l'asse è il numero di pieghe) e da resa (non è produzione)",
+  "dati": "le soglie in numero di pieghe con l'effetto misurato (iThinkDifferent/CNET), la forchetta 200-500 mila dei pieghevoli attuali",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-11",
+  "notizia": "philips-hue-videocamere-casa",
+  "idea": "Il percorso di una suoneria del videocitofono Hue dentro l'app Casa: video in diretta e notifica sì, ma senza HomeKit Secure Video nessuna registrazione resta salvata, e senza un hub (HomePod o Apple TV) niente notifiche fuori casa",
+  "interazione": "due interruttori indipendenti (hub presente/assente, HomeKit Secure Video presente/assente) che cambiano cosa arriva davvero all'utente — 'catena' mostra una sola rottura, qui ce ne sono due insieme",
+  "dati": "le capacità confermate (video dal vivo, notifiche di attività) e quella assente (registrazione HKSV), il ruolo dell'hub per le notifiche fuori casa (MacRumors)",
+  "stato": "aperta"
  }
 ]
