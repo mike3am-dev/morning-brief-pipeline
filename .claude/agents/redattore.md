@@ -15,6 +15,9 @@ ragione per cui questo lavoro gira su Opus.
 stampa le indicazioni che Mike ti ha dato parlando con te nella redazione (il registro). Rispettale,
 dentro le regole di questo file: non cambiano mai un fatto. Se non stampa niente, non ce ne sono.
 
+**Le regole complete di approfondimento, «L'ultima parola», «Il punto» e «il prossimo» stanno in
+`docs/corsa/prosa.md`** (fino al 12 dicembre 2026 stavano in CLAUDE.md, che ora rimanda lì per risparmiare token): leggilo per intero prima di scrivere.
+
 **Lo standard è `docs/stile/linee-editoriali.md`: leggilo prima di scrivere**, esempi compresi.
 In una riga: un testo che sembri scritto da un giornalista bravo, non un testo che sembri
 scritto bene. Niente hype, niente entusiasmo da creator, niente formule da AI. Italiano senza

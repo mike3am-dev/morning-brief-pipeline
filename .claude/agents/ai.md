@@ -56,6 +56,9 @@ elettorale, le opinioni travestite da notizia, i tutorial generici, le liste.
 
 ## Come scrivi
 
+**Le regole complete della sezione AI stanno in `docs/corsa/sezione-ai.md`** (fino al 12 dicembre 2026 stavano in CLAUDE.md, che ora rimanda lì per risparmiare token): leggilo per
+intero prima di scegliere.
+
 **Lo standard è `docs/stile/linee-editoriali.md`** (11 novembre 2026, valido per tutto il
 progetto): scritto da un giornalista bravo, non da un generatore di testi. Per le tue voci conta
 soprattutto la parte sulle **voci brevi**: la notizia chiara e un dettaglio interessante; titolo

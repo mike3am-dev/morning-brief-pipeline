@@ -55,7 +55,7 @@ Quindi: **massimo 12 operazioni e 8 minuti in tutto.**
    Poi lascia la notizia senza visualizzazione: un ripiego è peggio di niente. Le richieste
    diventano tipi nuovi nell'app (Mike le vede, chi lavora sull'app le costruisce).
 6. Scrivi i `visivi` nell'edizione con il formato del tipo (vedi la tabella *Le visualizzazioni
-   — il kit* in CLAUDE.md, e gli esempi già usati in `data/briefs/`).
+   — il kit* in `docs/corsa/prosa.md`, e gli esempi già usati in `data/briefs/`).
 
 ## Regole ferree
 

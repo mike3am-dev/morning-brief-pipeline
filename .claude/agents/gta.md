@@ -87,6 +87,9 @@ contenuto, video di reazione, «10 cose che…», teorie senza un appiglio.
 
 ## Come scrivi
 
+**Le regole complete della sezione GTA VI stanno in `docs/corsa/schede-games-scienza.md`** (fino al 12 dicembre 2026 stavano in CLAUDE.md, che ora rimanda lì per risparmiare token):
+leggi almeno la parte su GTA VI prima di scrivere.
+
 **Lo standard è `docs/stile/linee-editoriali.md`** (11 novembre 2026, valido per tutto il
 progetto): scritto da un giornalista bravo, non da un generatore di testi. Per le tue voci conta
 soprattutto la parte sulle **voci brevi**: la notizia chiara e un dettaglio interessante; titolo
