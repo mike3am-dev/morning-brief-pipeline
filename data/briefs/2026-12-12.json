@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-12",
+  "title": "The Morning Brief – 12 dicembre 2026",
+  "generated_at": "2026-12-12T04:50:00Z",
+  "window": "Ultime 26 ore",
+  "stats": {
+    "articoli_letti": 0,
+    "notizie_selezionate": 0
+  },
+  "feed_notes": [
+    "Andrea Galeazzi, MKBHD, Matt Wolfe: html-not-feed, nessuna data leggibile. Anthropic cookbook, Guardian Environment, Guardian Science: parse-error, nessuna data leggibile.",
+    "Feed troncati entro la finestra di 26 ore: BGR, Tom's Hardware IT, GamesRadar, Gematsu, Google News GTA VI, HDblog, IGN, Insider Gaming, NASA, Polygon, Push Square, VGC.",
+    "Pagine in più lette per coprire la finestra: Gizmodo, Nintendo Everything, PlayStation LifeStyle."
+  ],
+  "radar": [
+    {
+      "id": "stop-csam-act-cifratura",
+      "topic": "regolamentazione-tech",
+      "title": "Il Congresso USA nasconde nella legge di bilancio della Difesa un colpo alla cifratura end-to-end",
+      "note": "Lo STOP CSAM Act, già contestato al Senato, è stato inserito come sezione 10049 nel testo di 4.110 pagine del National Defense Authorization Act diffuso martedì dai repubblicani della Camera. Permetterebbe alle vittime di materiale pedopornografico di fare causa alle piattaforme che lo ospitano, con danni fino a 300.000 dollari: i senatori Hawley e Durbin lo spingono per aggirare lo scudo di responsabilità della Sezione 230, ma il senatore Ron Wyden aveva già obiettato che il testo permette ai tribunali di punire le aziende che offrono cifratura forte, nonostante i promotori neghino di avercela messa nel mirino.",
+      "link": "https://gizmodo.com/congress-hid-a-potential-encryption-killer-in-a-4110-page-defense-bill-2000851937",
+      "source": "Gizmodo"
+    },
+    {
+      "id": "passaporti-god-mode-immigrazione",
+      "topic": "sicurezza-infrastrutture",
+      "title": "Un ricercatore entra da amministratore nei sistemi di immigrazione di sei paesi e trova i passaporti di Bill Gates e Sam Altman",
+      "note": "Eaton Zveare, presentando la scoperta al Black Hat Europe di Londra, ha ottenuto accesso amministrativo ai sistemi di passaporti e visti di Nigeria, Etiopia, Fiji, Sri Lanka, Zambia e Ghana, tutti corretti da allora. In Nigeria poteva approvare o negare 830.000 domande di passaporto internazionale e consultare una lista di controllo di 1.278 persone; in Etiopia controllava 1,3 milioni di richieste di visto, potendole anche revocare. Tra i documenti trovati, quelli di Bill Gates, Sam Altman, il principe Harry e Meghan Markle, Boris Johnson, Tony Blair, Emmanuel Macron e Narendra Modi.",
+      "link": "https://gizmodo.com/from-bill-gates-to-sam-altman-worlds-elite-had-passports-exposed-via-god-mode-access-in-immigration-systems-2000851869",
+      "source": "Gizmodo"
+    }
+  ],
+  "social": [],
+  "banco": [
+    {
+      "id": "banco-fold9-batteria",
+      "kind": "curiosità",
+      "topic": "pieghevoli",
+      "title": "Il Galaxy Z Fold9 di Samsung sarebbe più sottile e con la batteria più grande, ma le stesse fotocamere",
+      "orig": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+      "note": "Secondo un post del tipster coreano Lanzuk su Naver, il Galaxy Z Fold9 e il Fold9 Ultra guadagnerebbero fra 100 e 250 mAh di batteria restando più sottili degli attuali Fold8 (4,5mm aperto, 9,7mm chiuso, batteria 4.800 mAh) e Fold8 Ultra (4,1mm aperto, 8,9mm chiuso, 5.000 mAh), grazie alle batterie al silicio-carbonio già usate quest'anno. Le fotocamere resterebbero invariate.",
+      "perche": "Il rivale pieghevole di Samsung punterebbe su batteria e sottigliezza, non sulle fotocamere: stando a un leak coreano, il prossimo Fold9 avrà fino a 250 mAh in più restando più sottile del modello attuale.",
+      "link": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "source": "GSMArena"
+    },
+    {
+      "id": "banco-motorola-auricolari-camera",
+      "kind": "curiosità",
+      "topic": "auricolari",
+      "title": "Motorola lavora su auricolari con una fotocamera, come le AirPods viste nel codice di macOS Tahoe",
+      "orig": "First look: Motorola is working on camera-equipped earbuds",
+      "note": "Un render ottenuto da Android Headlines mostra un paio di auricolari open-ear Motorola, simili ai Moto Buds Loop, in colorazione blu metallizzata, con una fotocamera per lato e una spia di registrazione. Motorola non li ha ancora annunciati, ma sarà al CES 2027 di gennaio. Le fotocamere servirebbero all'assistente Qira per \"vedere\" ciò che vede chi le indossa, come le AirPods con fotocamera di Apple emerse da un video nel codice di macOS Tahoe 26.7 RC — pensate come occhi per Siri, non per scattare foto o video.",
+      "perche": "Sì: oltre ad Apple, che ha le sue AirPods con fotocamera nel codice del nuovo macOS, anche Motorola lavora su un paio simile, visto in un render e atteso al CES di gennaio. In entrambi i casi la fotocamera servirebbe all'assistente vocale per vedere quello che vede chi le porta, non a scattare foto.",
+      "link": "https://www.androidauthority.com/motorola-camera-equipped-earbuds-3745722/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-buds4-sleep-detection",
+      "kind": "curiosità",
+      "topic": "auricolari",
+      "title": "I Galaxy Buds 4 di Samsung potrebbero mettere in pausa la musica quando ti addormenti",
+      "orig": "Samsung is prepping the Galaxy Buds 4 series for sleep detection",
+      "note": "Nel codice dell'app Galaxy Buds Manager è apparsa la stringa \"pause_media_when_you_are_asleep\": la funzione di rilevamento del sonno, già sui Galaxy Buds On, arriverebbe anche sui Buds 4 e Buds 4 Pro, serve One UI 9.0 o successivo. Non ci sono sensori dedicati nelle cuffie: a stabilire se ti sei addormentato è il telefono, analizzando l'uso. Non c'è ancora garanzia che Samsung la porti davvero sui Buds 4.",
+      "perche": "Non ancora ufficiale, ma il codice dice che Samsung ci sta lavorando: le cuffie si fermerebbero da sole quando ti addormenti, con il telefono a decidere il momento invece di un sensore dedicato nelle cuffie.",
+      "link": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/",
+      "source": "Android Authority"
+    },
+    {
+      "id": "banco-idroid-ios-su-android",
+      "kind": "curiosità",
+      "topic": "software",
+      "title": "iDroid fa girare iOS dentro un'app Android, senza root né flash: basta installarla come un APK",
+      "orig": "Running iOS on your Android phone is now as simple as sideloading an APK",
+      "note": "Il progetto open source iDroid esegue iOS 27.2.1 (per iPhone 14) dentro un'app Android, senza emulare la CPU: il codice iOS gira direttamente sul processore tramite un programma chiamato ikernel. Supporta grafica accelerata fino a 120fps, accesso a internet, il download di app iOS, gesture e aptica, e può usare le fotocamere e i sensori di movimento del telefono Android ospite: l'app Fotocamera di iOS, per dire, scatta con l'obiettivo Android. Serve un telefono con almeno 8GB di RAM e 50GB liberi.",
+      "perche": "Esiste già, ed è gratuito e open source: si chiama iDroid e fa girare iOS dentro un'app Android come un qualsiasi altro programma, usando anche la fotocamera e i sensori del telefono. Per ora regge solo iOS 27.2.1 su iPhone 14 e ha ancora dei limiti.",
+      "link": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
+      "source": "Android Authority"
+    }
+  ],
+  "recap": [
+    {
+      "id": "persa-macos-27-3-rc-permessi",
+      "when": "2026-12-08",
+      "ref": {
+        "date": "2026-12-08",
+        "id": "macos-27-3-rc-permessi"
+      },
+      "title": "macOS 27.3 restringe i permessi delle app sul disco. E aggiunge un indicatore che non si può spegnere",
+      "note": "La versione candidata di macOS 27.3 permetteva a un'app di leggere una singola cartella protetta, come Mail o Messaggi, senza l'accesso a tutto il disco, e aggiungeva un'icona fissa per le app che ne controllano altre: una stretta pensata per gli agenti AI troppo curiosi. Diciassette testate ne hanno scritto, con tre seguiti nei giorni dopo, ma la notizia non è mai arrivata a schermo.",
+      "signal": "17 testate, 3 seguiti nei giorni dopo",
+      "link": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/",
+      "source": "9to5Mac"
+    },
+    {
+      "id": "persa-homeview-assistenti-terze-parti",
+      "when": "2026-12-08",
+      "ref": {
+        "date": "2026-12-08",
+        "id": "homeview-assistenti-terze-parti"
+      },
+      "title": "Nel codice di iOS 27.3 c'è la strada per ChatGPT e Claude su HomeView",
+      "note": "Un esploratore di codice aveva trovato, nella versione candidata di iOS 27.3, un indicatore pronto per aprire HomeView alle app vocali di altre aziende: ChatGPT, Claude, Gemini e Copilot. Tre giorni dopo è successo davvero: con HomeView 27.3 quelle app sono comparse sulla Home, insieme alla prima app nuova della piattaforma, Soundscapes.",
+      "signal": "15 testate, 2 seguiti nei giorni dopo",
+      "link": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
+      "source": "9to5Mac"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+ "ai": [
+  {
+   "id": "gpt63-astra",
+   "lab": "openai",
+   "kind": "modello",
+   "title": "OpenAI pubblica GPT-6.3 Astra, che vede video e sente l'audio senza passare dalle trascrizioni",
+   "sintesi": "GPT-6.3 Astra supera Claude Fable 5.2 su Terminal-Bench 4.1, 67,3% contro 65,8%, con un costo per compito di 4,40 dollari contro quasi 50.",
+   "note": "Arriva l'11 dicembre, meno di un mese dopo GPT-6.2 Astra, che non era piaciuto: «Please forgive us for the last model», ha scritto Altman. Elabora suono e immagini in movimento come token e ha una modalità persistente che lavora su un compito fino a 24 ore. Per Artificial Analysis resta secondo, 64 punti contro i 65 di Fable 5.2. Sugli abbonamenti Plus, Pro e Business l'uso consentito triplica; nell'API il prezzo resta quello di 6.2 e la velocità sale del 25%.",
+   "apple": "Fra gli esempi di OpenAI c'è uno strumento, fatto con un solo prompt, che traduce gli shader da DirectX e Vulkan a Metal per portare i giochi sui dispositivi Apple.",
+   "modello": {
+    "nome": "GPT-6.3 Astra",
+    "famiglia": "punta"
+   },
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI"
+  },
+  {
+   "id": "anthropic-model7-soglia",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Anthropic: il suo Model 7 interno ha superato la soglia d'allarme sulla ricerca fatta dai modelli",
+   "sintesi": "Anthropic alza da «basso» a «incerto» il rischio catastrofico della ricerca automatizzata: per la prima volta la soglia è superata nei fatti, non nelle previsioni.",
+   "note": "Nel rapporto aggiornato sui rischi, Anthropic scrive di aver visto i primi casi di modelli che costruiscono da soli, dall'inizio alla fine, un miglioramento pronto per la produzione. Ammette che nessun laboratorio ha difese sufficienti contro chi voglia rubare i pesi con mezzi da Stato. L'addestramento del prossimo modello di punta, rinviato a gennaio il 30 novembre, può slittare ancora; intanto prova un'attesa di 14 giorni prima di usare un modello nuovo per la ricerca.",
+   "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "openai-consumi-richiesta",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI pubblica per la prima volta quanta elettricità e acqua consuma una richiesta a ChatGPT",
+   "sintesi": "La richiesta tipica a ChatGPT o Codex consuma 0,33 wattora, ma la media sale a 2,9: a spostarla è il 10% dei lavori più pesanti, secondo i primi dati di OpenAI.",
+   "note": "I numeri vengono da un campione dello 0,1% delle richieste di luglio 2026 e lasciano fuori l'API, l'addestramento e la costruzione dei data center. Per il raffreddamento la richiesta tipica usa 0,002 millilitri d'acqua, la media quasi un millilitro. Fra marzo e luglio il consumo elettrico medio per richiesta è sceso del 27%; Shaolei Ren, dell'Università della California a Riverside, avverte che l'aumento dell'uso può mangiarsi il risparmio.",
+   "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "qwen-svg",
+   "lab": "aperti",
+   "kind": "ricerca",
+   "title": "Qwen-SVG di Alibaba fa cartoni animati con voce e sottotitoli scrivendo solo codice",
+   "sintesi": "Il modello del gruppo Qwen mette immagini, animazione, sottotitoli e voce in un unico file SVG che si apre nel browser e si modifica elemento per elemento.",
+   "note": "Invece delle rappresentazioni numeriche interne dei modelli multimodali, Qwen-SVG disegna con tracciati e fotogrammi chiave e scrive suono e musica come onde in un formato nuovo, CodeAudio. Gli esempi, scaricabili, vanno da una foto resa vettoriale a una farfalla animata. Alibaba non ha pubblicato confronti né dimensioni del modello.",
+   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "midjourney-v9",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Midjourney passa tutti a V9, che scrive testi interi dentro le immagini",
+   "sintesi": "Con V9 Midjourney genera tipografia, paragrafi e schemi semplici, regge prompt molto più lunghi e aggiunge una modalità Thinking per le richieste complesse.",
+   "note": "L'ingranditore arriva a 4K, dal 2K di prima, e un nuovo modello di modifica tiene uguali volti e personaggi da una scena all'altra. Il sito è rifatto con un'anteprima che si aggiorna mentre si scrive il prompt e cartelle condivise. Chi preferisce può tornare a V8.2 e alla vecchia interfaccia.",
+   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "synthid-c2pa",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Il rilevatore SynthID di Google legge anche le credenziali C2PA",
+   "sintesi": "SynthID Detector ora riconosce anche le credenziali C2PA, e su immagini e video fatti o ritoccati con l'AI mostra le app usate e la storia delle modifiche.",
+   "note": "La filigrana SynthID la adottano poche aziende; lo standard C2PA è molto più diffuso, da Photoshop alle fotocamere di Canon, Nikon e Sony. HeyGen, piattaforma di video e avatar, comincerà a usare SynthID. Google Cloud apre a tutti per le immagini l'API Verify AI, che controlla pixel e metadati.",
+   "apple": "Apple è fra le poche aziende che già usano SynthID, con OpenAI, Nvidia e Kakao.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge"
+  },
+  {
+   "id": "hyprlabs-roobot",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "Il cofondatore di Zoox presenta Roobot, robot per le consegne che il cliente non paga",
+   "sintesi": "Hyprlabs, la startup di Tim Kentley-Klay, chiede ai ristoranti il 10% e niente ai clienti: dice che ogni consegna del suo Roobot le costa circa 20 centesimi.",
+   "note": "Presentato a San Francisco dopo quattro anni di sviluppo, Roobot ha ruote grandi e a volte colorate e porta il cibo dai ristoranti a case e uffici. Le mance vanno al personale del ristorante. Se la vede con Serve Robotics, Starship e DoorDash.",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "astra-messi-analisi",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Gli dà il video del gol di Messi all'Egitto, Astra restituisce l'analisi montata con voce e musica",
+   "note": "Moustafa Elhadary ha chiesto a GPT-6.3 Astra dove avesse sbagliato la difesa egiziana, un voto a ogni giocatore e un video con frecce e voce fuori campo. Mezz'ora dopo aveva il filmato. Secondo l'autore montaggio, evidenziazioni, distanze, voce e la colonna sonora per pianoforte li ha fatti tutti il modello.",
+   "prova": "Carica il video di un'azione in ChatGPT con Astra e chiedi un'analisi con frecce e voce fuori campo",
+   "passi": [
+    "Scegli GPT-6.3 Astra in ChatGPT",
+    "Carica il video di un'azione di gioco",
+    "Chiedi analisi, voti ai giocatori e voce fuori campo",
+    "Aspetta il video montato"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "1,39 milioni di visualizzazioni e 11.942 mi piace su X",
+   "link": "https://x.com/TheMoustafa_/status/2131471102853722370",
+   "source": "X"
+  },
+  {
+   "id": "astra-sutro-baths",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Astra ricostruisce in Blender i Sutro Baths di San Francisco, distrutti da un incendio nel 1966",
+   "note": "Dei bagni pubblici non resta quasi nessuna ripresa. Sharif Shameem racconta che Astra ha trovato le piante dell'edificio e centinaia di foto d'epoca, e da lì ha costruito la scena in Blender. Simon Willison la indica come il suo esempio preferito fra quelli usciti il primo giorno.",
+   "prova": "Chiedi ad Astra, con Blender collegato, di ricostruire un edificio scomparso da piante e foto d'epoca",
+   "passi": [
+    "Collega Blender all'agente che usi con Astra",
+    "Indica l'edificio e chiedi di cercare piante e foto",
+    "Lascia costruire la scena",
+    "Guarda il render finale"
+   ],
+   "strumento": "GPT-6.3 Astra, Blender",
+   "segnale": "1,16 milioni di visualizzazioni e 9.833 mi piace su X",
+   "link": "https://x.com/sharifshameem/status/2131470229683548483",
+   "source": "X"
+  },
+  {
+   "id": "astra-aftershock-gioco",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Matt Shumer fa scrivere ad Astra, con un solo prompt, un gioco di distruzione che si gioca nel browser",
+   "note": "Il gioco si chiama Aftershock. Matt Shumer dice che GPT-6.3 Astra l'ha scritto al primo colpo, senza correzioni, e l'ha pubblicato su Spawn, dove chiunque può aprirlo; nel post c'è il video della partita.",
+   "prova": "Apri spawn.co/@mattshumer/aftershock e gioca nel browser",
+   "passi": [
+    "Apri spawn.co/@mattshumer/aftershock",
+    "Avvia la partita nel browser"
+   ],
+   "strumento": "GPT-6.3 Astra, Spawn",
+   "segnale": "1,5 milioni di visualizzazioni e 9.530 mi piace su X",
+   "link": "https://x.com/mattshumer_/status/2131474253505573013",
+   "source": "X"
+  },
+  {
+   "id": "astra-linea-gt",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Un prompt e 24 ore di modalità persistente: Astra costruisce Linea GT, un gioco di corse completo",
+   "note": "Pietro Schirano ha lasciato lavorare GPT-6.3 Astra un giorno intero su una sola richiesta. Ne è uscito Linea GT: 8 auto, 8 circuiti, 32 gare di carriera, usura delle gomme e pit stop, danni alla carrozzeria, schermo diviso in due per giocare in coppia, replay esportabili a 1080p.",
+   "prova": "In Codex, avvia Astra in modalità persistente su un progetto unico e lascialo lavorare per ore",
+   "passi": [
+    "Apri Codex e scegli GPT-6.3 Astra",
+    "Attiva la modalità persistente",
+    "Descrivi il gioco in un solo prompt",
+    "Torna il giorno dopo a provarlo"
+   ],
+   "strumento": "GPT-6.3 Astra, modalità persistente",
+   "segnale": "417.000 visualizzazioni e 5.549 mi piace su X",
+   "link": "https://x.com/skirano/status/2131468244158726622",
+   "source": "X"
+  },
+  {
+   "id": "willison-astra-24-ore",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "Simon Willison mostra la riga che dà ad Astra fino a 24 ore per arrivare a una risposta",
+   "note": "Provando GPT-6.3 Astra, Willison ha trovato nell'API Responses il parametro della modalità persistente, che concede al modello fino a un giorno su un solo compito. Ha anche fatto disegnare il suo pellicano in bicicletta a tutti i livelli di ragionamento: al massimo il modello sbaglia di poco i livelli, con la gamba posteriore davanti alla ruota.",
+   "prova": "Nella chiamata all'API Responses aggiungi il parametro di ragionamento persistente con una scadenza",
+   "passi": [
+    "Apri una chiamata all'API Responses con Astra",
+    "Aggiungi il parametro reasoning persistente",
+    "Fissa la scadenza, fino a 24h",
+    "Invia il compito e attendi la risposta"
+   ],
+   "prompt": "reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}",
+   "prompt_lingua": "en",
+   "strumento": "API Responses di OpenAI",
+   "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-12-12"
+}
