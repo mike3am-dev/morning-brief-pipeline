@@ -252,8 +252,10 @@ Sonnet più incisivo nel titolo: la differenza è piccola, e se Opus non ripaga 
 cancellando una riga dal prompt della routine. La regia resta alla sessione principale (Sonnet):
 
 1. la **lettura** va a un sottoagente, che scrive `/tmp/lettura-<giorno>.md` (non è nel repo);
-2. la regia scrive nell'edizione `date`, `title`, `window`, `stats`, `feed_notes` e le sezioni
-   `ai`, `banco`, `social`, `radar`, `recap`;
+2. la regia scrive nell'edizione `date`, `title`, `window`, `stats`, `feed_notes`; dal 13 dicembre
+   2026 `radar`, `social`, `banco` e `recap` li scrive il sottoagente **`cronista`** (Sonnet,
+   `.claude/agents/cronista.md`) in `data/cronista/<giorno>-sezioni.json`, e la regia li porta
+   nell'edizione con `pipeline/cronista.py fondi` prima del redattore (se non consegna, li scrive lei);
 3. il **redattore** aggiunge `news`, `top3`, `intro`, gli approfondimenti, `citazione`,
    `editoriale`, `prossimo`, senza cancellare niente di quello che c'è;
 4. se non consegna, la regia scrive le notizie da sé: un'edizione in Sonnet batte nessuna.
@@ -282,9 +284,9 @@ tre punti fissi). In più `aspetta.py` blocca finché la lettura non scrive `<!-
 dell'edizione (base: 3 novembre 2026). `costo.py` divide il conto per registro e per modello,
 e `costo.py --confronto 2026-11-06` mostra il prima e il dopo. Il prompt della routine sta in
 `routine/prompt.md` (quello di prima in `routine/prompt-pre-risparmio.md`, e il codice nel tag
-`corsa-pre-risparmio`). Piano, pareri e stime: `docs/risparmio-token/`. La fase 2 (un
-sottoagente «cronista» per ai, banco, social, radar e recap) parte solo dopo cinque corse
-pulite e una prova a vuoto.
+`corsa-pre-risparmio`). Piano, pareri e stime: `docs/risparmio-token/`. La fase 2, il
+«cronista» per radar, social, banco e recap, è accesa dal 13 dicembre 2026 dopo una prova a vuoto
+(il prompt di prima: `routine/prompt-pre-cronista.md`).
 
 Lo stesso giorno, due correzioni alle fonti: il feed ufficiale dei rilasci Apple («Apple
 Developer Releases», girone primaria: ogni iOS/macOS, beta o finale, entra nel grezzo) e la
