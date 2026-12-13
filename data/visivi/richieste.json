@@ -1174,5 +1174,21 @@
   "interazione": "si trascina per inclinare lo sguardo: solo il riquadro della Dynamic Island sparisce, il resto resta visibile",
   "dati": "nessun dato tecnico (angolo di visione, luminosità); solo l'immagine di Ice Universe e il riferimento di Omdia al 2029 per i MacBook",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-13",
+  "notizia": "claude-duet-carplay-homeview",
+  "idea": "Un'app pensata per CarPlay che compare in automatico anche sullo schermo di HomeView, condizionata dalla versione iOS",
+  "interazione": "Interruttore iOS 27.3 acceso/spento che fa comparire o sparire l'icona dell'app sullo schermo di HomeView",
+  "dati": "Una sola condizione dichiarata (iOS 27.3 sull'iPhone abbinato), nessuna serie numerica o confronto da piegare",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-13",
+  "notizia": "hackintosh-arm-snapdragon",
+  "idea": "Mappa a strati che confronta Apple Silicon e Snapdragon X Elite: cosa condividono (architettura ARM64, core Oryon discendenti da Nuvia/ex Apple) e cosa resta diverso (firmware, gestione memoria, grafica, periferiche)",
+  "interazione": "Tocco su ogni strato che mostra 'uguale' o 'diverso' fra le due piattaforme",
+  "dati": "Solo le affermazioni qualitative dell'articolo, nessun dato quantitativo da confrontare",
+  "stato": "aperta"
  }
 ]
