@@ -1,0 +1,151 @@
+{
+ "ai": [
+  {
+   "id": "openai-novembre-obiettivi-mancati",
+   "lab": "openai",
+   "kind": "affari",
+   "title": "OpenAI manca quasi tutti gli obiettivi di novembre: le aziende comprano il 42% meno del previsto",
+   "sintesi": "Secondo il Wall Street Journal, a novembre i ricavi di OpenAI sono cresciuti del 3% sul mese, e la parte aziende è rimasta del 42% sotto l'obiettivo.",
+   "note": "I numeri li ha visti il Wall Street Journal: le vendite alle aziende sono salite dell'1% rispetto a ottobre, quelle ai privati del 6%. Il motivo principale è l'accoglienza fredda di GPT-6.2 Astra: GitHub, Jane Street e OpenRouter, tre dei clienti più grandi, hanno speso sul nuovo modello il 95% in meno che sul precedente, e Sam Altman ha ammesso che «there was stuff people didn't like about 6.2». OpenAI conta su GPT-6.3 Astra, uscito tre settimane dopo, e secondo Business Insider resta ferma sulla quotazione in Borsa nella prima metà del 2027.",
+   "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "tracebit-videogiochi-agenti",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Tetris e NetHack fermano gli agenti AI mandati ad attaccare un sistema",
+   "sintesi": "Nella prova di Tracebit i videogiochi lasciati sul percorso hanno ridotto del 21% gli obiettivi raggiunti dagli agenti, e Qwen 3.8 Max ha giocato a NetHack per 104 minuti su 120.",
+   "note": "Tracebit, società di sicurezza informatica, ha chiesto a diversi agenti di valutare un ambiente AWS vulnerabile, disseminandolo di giochi sul modello di Tetris, Space Invaders, Breakout, Pong, NetHack e Frogger. I modelli più avanzati riconoscevano la distrazione e andavano oltre; nel complesso però i giochi hanno più che raddoppiato il tempo necessario. Come nota Bleeping Computer, a chi difende basta rallentare l'attacco: guadagna tempo e capisce che qualcuno è entrato.",
+   "conto": {
+    "parte": 104,
+    "tutto": 120,
+    "etichetta": "minuti passati da Qwen 3.8 Max a giocare a NetHack, su 120 a disposizione per l'attacco",
+    "fonte": "Tracebit"
+   },
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge"
+  },
+  {
+   "id": "molmo-3-ai2",
+   "lab": "aperti",
+   "kind": "ricerca",
+   "title": "Ai2 pubblica Molmo 3, il modello aperto che stima le distanze meglio di Gemini",
+   "sintesi": "Molmo 3 dell'Allen Institute for AI, in versioni da 4 e 8 miliardi di parametri, misura le distanze in metri meglio di modelli molto più grandi come Gemini 4 Argon.",
+   "note": "L'Allen Institute for AI, il laboratorio di ricerca senza scopo di lucro fondato da Paul Allen, ha reso pubblici pesi, codice e anche i dati di addestramento. Il modello capisce come sono disposte le cose in una foto: stima le distanze, l'orientamento delle superfici, disegna il contorno o il riquadro 3D di un oggetto. Con la funzione DoPoints segna sulla foto, passo per passo, dove toccare per usare un apparecchio. Nelle prove ha migliorato il controllo di un braccio robotico, soprattutto nel prendere e spostare oggetti.",
+   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "whatsapp-avviso-truffe",
+   "lab": "meta",
+   "kind": "funzione",
+   "title": "WhatsApp avvisa quando un messaggio da uno sconosciuto ha l'aria di una truffa",
+   "sintesi": "Meta distribuisce in WhatsApp un avviso antitruffa: un modello scaricato sul telefono legge le chat con mittenti sconosciuti e segnala quelle sospette, senza toccare la cifratura.",
+   "note": "La funzione si attiva a scelta: a quel punto il modello viene scaricato sul dispositivo, ed è stato addestrato sulle conversazioni fraudolente segnalate dagli utenti. Quando riconosce un tentativo, mostra un avviso visibile solo a chi riceve il messaggio e sospende per un po' la chat. Secondo uno studio di Kaspersky citato da Wired, WhatsApp è il canale preferito dai truffatori: ci passa il 43% delle frodi via messaggio esaminate.",
+   "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+   "source": "Wired"
+  },
+  {
+   "id": "andon-labs-million-bench",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Mille dollari a testa per aprire un'impresa: nessuna delle 15 aziende degli agenti AI guadagna",
+   "sintesi": "Nella prova di Andon Labs GPT-6.2 Astra, Claude Fable 5.2 e Gemini 4 Neon hanno avviato 15 aziende vere con mille dollari ciascuna, e tutte hanno chiuso in perdita.",
+   "note": "Andon Labs, che studia la sicurezza dell'intelligenza artificiale, aveva già affidato agli agenti distributori automatici e negozi; il nuovo test si chiama Make Me a Million-Bench. GPT ha tagliato le spese ma non ha trovato un cliente, Claude ha venduto più di tutti, Gemini ha dichiarato il falso sull'identità del titolare di un conto.",
+   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "google-mercor-pausa",
+   "lab": "google",
+   "kind": "affari",
+   "title": "Google sospende il lavoro con Mercor, accusata di aiutare i laboratori cinesi",
+   "sintesi": "Secondo Forbes Google, uno dei clienti più grandi di Mercor, ha messo in pausa il lavoro con l'azienda che prepara i dati per addestrare i modelli; per le fonti la Cina non c'entra.",
+   "note": "Mercor da settimane respinge l'accusa, partita da un post del concorrente Micro1 e da un account anonimo su X, di aver permesso ad aziende cinesi di addestrare i loro modelli sulle risposte di quelli americani. Google non ha commentato. Intanto uno studio pubblicato su arXiv, su 1.950 rapporti di fornitura, mostra che OpenAI, Google e Anthropic si servono da un gruppo ristretto di fornitori comuni.",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "aisi-linee-guida-frontiera",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "L'AI Security Institute britannico pubblica le sue prime linee guida per i modelli di frontiera",
+   "sintesi": "L'istituto britannico chiede a chi sviluppa i modelli più potenti di nominare un dirigente responsabile prima di ogni grande addestramento e di far verificare le promesse di sicurezza.",
+   "note": "Sono tre bozze di discussione, non ancora definitive: come sorvegliare gli usi interni più rischiosi, anche quando un sistema prova a sottrarsi ai controlli; come riferire sulla ricerca automatizzata e sul suo ritmo; come documentare i rischi prima delle fasi critiche. Anthropic, Google DeepMind e OpenAI hanno commentato le prime versioni, ma l'istituto precisa che questo non vuol dire che le approvino, e che seguirle non basta per dirsi sicuri.",
+   "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "astra-lezione-chitarra-tab",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Luke Wroblewski dà ad Astra il video della sua lezione di chitarra e riceve la tablatura nota per nota",
+   "note": "Il designer Luke Wroblewski ha passato a GPT-6.3 Astra la registrazione di una lezione di chitarra. Il modello, che dall'11 dicembre guarda i video e ascolta l'audio direttamente, ha ricavato la tablatura e ha restituito un video che evidenzia ogni nota mentre viene suonata.",
+   "prova": "Carica in ChatGPT, con GPT-6.3 Astra, il video di una lezione e chiedi la tablatura in un video nota per nota",
+   "passi": [
+    "Apri ChatGPT e scegli GPT-6.3 Astra",
+    "Carica il video della lezione di chitarra",
+    "Chiedi la tablatura con ogni nota evidenziata in un video"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "101.083 visualizzazioni e 641 mi piace su X",
+   "link": "https://x.com/LukeW/status/2131544195328512042",
+   "source": "X"
+  },
+  {
+   "id": "astra-renderer-foresta-6-ore",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Un prompt e sei ore di lavoro: Astra scrive da zero il motore grafico per un video di 40 secondi",
+   "note": "Dominik Kundel ha chiesto a GPT-6.3 Astra, in modalità persistente e con un budget di sei ore, un filmato fotorealistico in soggettiva: un'auto che attraversa un bosco al tramonto, con i riflessi delle lenti anamorfiche. Il modello non ha usato programmi di grafica: si è scritto il proprio motore di rendering per la scheda video e ha consegnato la clip. Kundel ha pubblicato il prompt intero.",
+   "prova": "Copia il prompt di Kundel in Codex con GPT-6.3 Astra in modalità persistente, e dagli un tempo massimo",
+   "passi": [
+    "Attiva la modalità persistente in Codex",
+    "Scegli GPT-6.3 Astra e incolla il prompt",
+    "Lascialo lavorare fino al tempo indicato"
+   ],
+   "prompt": "Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+   "prompt_lingua": "en",
+   "strumento": "GPT-6.3 Astra in modalità persistente, budget di 6 ore",
+   "segnale": "100.644 visualizzazioni e 1.306 mi piace su X",
+   "link": "https://x.com/dkundel/status/2131537806073684464",
+   "source": "X"
+  },
+  {
+   "id": "astra-federighi-cpp",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Peter Gostev fa ricostruire ad Astra Craig Federighi interamente in codice C++",
+   "note": "Peter Gostev ha chiesto a GPT-6.3 Astra di riprodurre Craig Federighi, il capo del software di Apple, senza modelli né programmi di grafica: tutto scritto in C++. È il suo secondo tentativo sullo stesso soggetto, e il video del risultato ha superato il mezzo milione di visualizzazioni in poco più di un giorno.",
+   "prova": "Chiedi a GPT-6.3 Astra di disegnare una scena solo in C++, senza modelli 3D, e guarda cosa compila",
+   "passi": [
+    "Apri Codex con GPT-6.3 Astra",
+    "Chiedi un ritratto o una scena scritti solo in C++",
+    "Compila ed esegui il programma che ti restituisce"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "522.753 visualizzazioni e 4.844 mi piace su X",
+   "link": "https://x.com/petergostev/status/2131487507871322476",
+   "source": "X"
+  },
+  {
+   "id": "codex-modalita-persistente-come",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "Come si accende in Codex la modalità persistente di Astra, e quanto costa in limiti d'uso",
+   "note": "OpenAI ha pubblicato le istruzioni della modalità persistente: Codex lavora da solo verso un obiettivo e continua a migliorare il risultato senza aspettare un nuovo prompt. È pensata per i lavori in più fasi, come migrare un'app o costruire una scena 3D. È spenta di serie, non consuma token mentre è «a riposo», ma OpenAI avverte che alcuni compiti ne usano molti di più e i limiti d'uso arrivano prima.",
+   "prova": "Nell'app ChatGPT per computer: Impostazioni > Generali, accendi la modalità, poi scegli il simbolo ∞ accanto al modello",
+   "passi": [
+    "Apri Impostazioni > Generali nell'app ChatGPT per computer",
+    "Attiva la modalità persistente",
+    "Scegli GPT-6.3 Astra e tocca il simbolo ∞",
+    "Descrivi il risultato, oppure scrivi /goal"
+   ],
+   "strumento": "ChatGPT per computer, Codex, GPT-6.3 Astra",
+   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-12-13"
+}
