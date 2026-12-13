@@ -1,0 +1,227 @@
+{
+ "giorno": "2026-12-13",
+ "prima": {
+  "intro": "Una domenica con poche novità da Apple e qualcuna in più da chi lavora dentro i suoi prodotti. PayPal entra in Wallet con le rate che Apple ha smesso di offrire in proprio, Anthropic arriva sullo schermo di HomeView passando da CarPlay, e un'analisi di 9to5Mac mostra quanto una regola di tvOS pesi più del chip. Per il resto il fine settimana torna su storie già raccontate nei giorni scorsi.",
+  "top3": [
+   "PayPal porta le rate su Apple Pay negli Stati Uniti",
+   "Claude Duet entra in CarPlay e, da lì, in HomeView",
+   "Apple TV ha 8 GB di memoria, ma ai giochi ne lascia 2"
+  ],
+  "editoriale": {
+   "titolo": "Quanto spazio lascia Apple a chi lavora dentro i suoi prodotti?",
+   "testo": [
+    "Fra le notizie di oggi, quelle che toccano più da vicino chi usa un iPhone o un Mac non vengono da Apple. Il pagamento a rate in Wallet ora passa anche da PayPal, dopo che nel 2024 Apple ha chiuso Apple Pay Later e lasciato il credito a Klarna, Affirm e Synchrony. Claude Duet, l'agente di Anthropic, arriva su CarPlay e da lì sulla schermata di HomeView, perché con la versione 27.3 le app conversazionali dell'auto compaiono anche in casa. Sul Mac, un'app di terze parti abbassa la musica quando si accende il microfono, cosa che macOS non fa.",
+    "In questi casi Apple ha lasciato uno spazio e qualcun altro lo ha occupato. Con Apple TV succede il contrario: l'apparecchio ha il chip di un iPhone, ma tvOS concede a ogni app 2 GB di memoria su 8, e secondo 9to5Mac è questo a tenere lontani i giochi più impegnativi. Lì gli sviluppatori possono fare poco, perché la regola dipende solo da Apple, e finché non cambia l'hardware resta in parte inutilizzato.",
+    "È presto per dire se dietro ci sia un disegno o solo scelte separate. Per chi usa questi prodotti, però, una conseguenza pratica si vede già: sempre più spesso la funzione che si cerca c'è, ma porta il nome di qualcun altro, con le sue condizioni. Nelle rate di PayPal, per esempio, i piani mensili possono arrivare al 35,99% di interesse annuo, e conviene saperlo prima di sceglierle in Wallet."
+   ],
+   "notizie": [
+    "paypal-pay-later-apple-pay",
+    "claude-duet-carplay-homeview",
+    "apple-tv-giochi-limite-memoria",
+    "auto-ducking-mac"
+   ]
+  },
+  "news": {
+   "paypal-pay-later-apple-pay": {
+    "title": "PayPal porta il pagamento a rate su Apple Pay negli Stati Uniti. Anche in negozio",
+    "sintesi": "Negli Stati Uniti chi paga con Apple Pay può scegliere PayPal per dividere la spesa: quattro rate senza interessi fra 10 e 2.000 dollari, oppure un piano mensile fino a 24 mesi.",
+    "descrizione": "PayPal ha cominciato a portare Pay Later su Apple Pay. L'opzione arriva ai clienti idonei degli Stati Uniti nelle prossime settimane: online e nelle app su iPhone e iPad, alla voce «Other Cards & Pay Later Options», e nei negozi con l'iPhone. L'annuncio è di PayPal, che lo aveva dato il 9 dicembre.\n\nI piani sono due. Pay in 4 divide in quattro rate senza interessi gli acquisti fra 10 e 2.000 dollari: la prima subito, le altre ogni due settimane. Pay Monthly dura 3, 6, 12 o 24 mesi, con un tasso annuo fisso che va dallo 0 al 35,99% secondo l'importo e il profilo di credito di chi lo chiede, come precisa iClarified. Serve sempre l'approvazione, e la disponibilità cambia da uno stato all'altro e da un esercente all'altro.",
+    "approfondimento": {
+     "titolo": "Apple ha chiuso il suo credito. Ora le rate in Wallet le offrono gli altri",
+     "punto": "Nel 2024 Apple ha chiuso Apple Pay Later e ha lasciato le rate ai partner. PayPal si aggiunge a Klarna, Affirm e Synchrony: Apple non presta più soldi, ma il pagamento a rate passa comunque dal suo portafoglio.",
+     "sotto": [
+      "In negozio il percorso è diverso da quello online. Come spiega 9to5Mac, si apre Wallet, si tocca il pulsante +, si sceglie «Pay Later Options» e poi PayPal. Se la richiesta viene approvata, Wallet crea una carta virtuale che si può usare una volta sola e vale 24 ore: si avvicina l'iPhone al terminale come con qualsiasi carta, mentre il piano di rimborso resta con PayPal.",
+      "Apple Pay Later era il tentativo di Apple di gestire il credito in proprio. Dopo la chiusura nel 2024 l'azienda si è limitata a mettere a disposizione lo spazio: chi paga sceglie il finanziatore dentro Wallet, e il rapporto di credito resta fra lui e Klarna, Affirm, Synchrony o, da adesso, PayPal. Non è noto se e quando l'opzione arriverà fuori dagli Stati Uniti: MacRumors scrive solo che la disponibilità varia da paese a paese.",
+      "La differenza fra i due piani è la parte da guardare. Le quattro rate brevi sono senza interessi, mentre quelle mensili possono arrivare al 35,99% annuo per chi ha un profilo di credito debole. Nel forum di MacRumors, dove la notizia ha raccolto circa 24 risposte, il tono è in prevalenza critico verso le rate in sé, più che verso PayPal o Apple."
+     ]
+    }
+   },
+   "claude-duet-carplay-homeview": {
+    "title": "Claude Duet arriva su CarPlay. E da lì sullo schermo di HomeView",
+    "sintesi": "Anthropic porta su CarPlay Claude Duet, il suo agente per il lavoro. Con HomeView 27.3 e iOS 27.3 l'app compare da sola anche nella schermata di HomeView.",
+    "descrizione": "Su CarPlay le app di Anthropic adesso sono due. All'app Claude, che supporta l'auto da settembre, si aggiunge Claude Duet, l'agente che legge posta e calendario per portare avanti dei compiti e continua a lavorare nel cloud anche quando l'app è chiusa. Questa settimana Anthropic ha tolto la lista d'attesa agli abbonati Pro, Max, Ultra e Team in oltre 150 paesi.\n\nIl supporto a CarPlay porta Duet anche in casa. Con HomeView 27.3, uscito giovedì, le app CarPlay della categoria delle app conversazionali compaiono da sole nella schermata principale di HomeView, purché l'iPhone abbia iOS 27.3. Duet è arrivato anche su Mac, accanto all'app Claude per computer.",
+    "approfondimento": {
+     "titolo": "Per arrivare su HomeView, a un assistente basta passare dall'auto",
+     "punto": "Con la versione 27.3 ogni app conversazionale pensata per CarPlay compare anche sullo schermo di casa. Claude Duet è fra le prime a sfruttare questa strada, che vale per chiunque sviluppi per l'auto.",
+     "sotto": [
+      "Il meccanismo sta tutto nell'iPhone. Un'app che supporta CarPlay nella categoria delle app conversazionali, con HomeView 27.3, compare in automatico anche nella schermata principale di HomeView, a condizione che l'iPhone abbia iOS 27.3. Per chi sviluppa vuol dire che un solo lavoro copre due schermi, quello dell'auto e quello di casa. L'11 dicembre, raccontando l'aggiornamento, avevamo scritto che HomeView 27.3 permette di parlare con ChatGPT, Claude e Gemini: Duet si aggiunge per la stessa via.",
+      "Duet però non è un assistente a cui fare domande. È pensato per il lavoro: legge posta e calendario, porta avanti compiti e continua nel cloud dopo che l'app è stata chiusa. Resta da capire cosa si possa fare a voce, in auto e in casa, con un agente di questo tipo: 9to5Mac non entra nel dettaglio di come funzioni sui due schermi.",
+      "Anthropic intanto allarga la sua presenza sui prodotti Apple. A inizio dicembre è arrivata la prima app Claude per Apple Watch, che funziona anche con il piano gratuito, e questa settimana anche xAI ha portato Grok Bot sull'orologio. La lista d'attesa di Duet è stata tolta in oltre 150 paesi, ma l'11 dicembre l'Italia non era fra questi."
+     ]
+    }
+   },
+   "apple-tv-giochi-limite-memoria": {
+    "title": "Apple TV ha il chip di un iPhone, ma ogni gioco può usare solo 2 GB di memoria",
+    "sintesi": "Apple TV 4K ha il chip A19 e 8 GB di memoria, ma tvOS concede a ogni app al massimo 2 GB: secondo 9to5Mac è il motivo per cui i giochi più pesanti non ci arrivano.",
+    "descrizione": "L'Apple TV 4K di quarta generazione ha lo stesso chip A19 di molti iPhone e iPad, 8 GB di memoria e 128 GB di spazio. Eppure i giochi, che su iPhone, iPad e Mac hanno un ruolo importante, su Apple TV restano marginali. In un'analisi, 9to5Mac indica la causa nel software: tvOS limita ogni app a 2 GB di memoria, un tetto che aveva senso quando il vecchio Apple TV con chip A10X ne aveva 3 in tutto.\n\nC'era anche un secondo ostacolo, che invece è stato tolto. Fino a tvOS 26 i contenuti scaricati da un gioco potevano essere cancellati dal sistema quando serviva spazio; con Background Assets le app possono scaricarne di più senza questo rischio. Il limite dei 2 GB, però, è rimasto.",
+    "approfondimento": {
+     "titolo": "Una regola nata per un Apple TV con 3 GB di memoria in tutto",
+     "punto": "Il limite di 2 GB per app aveva senso quando Apple TV ne aveva 3 in tutto. Oggi ne ha 8, ma la regola è la stessa: per 9to5Mac è questo, più della potenza del chip, a tenere lontani i giochi più impegnativi.",
+     "sotto": [
+      "Un gioco per Apple TV può pesare fino a 4 GB quando viene caricato sull'App Store, lo stesso limite di iOS. In genere i giochi grandi scaricano il resto dopo l'installazione, ed è qui che tvOS era più fragile. Fino a tvOS 26 quei contenuti passavano da On-Demand Resources, un sistema che poteva cancellarli in background quando tvOS aveva bisogno di spazio: per un gioco, una base poco affidabile. Background Assets, il sistema più recente, ha tolto questo rischio.",
+      "Resta la memoria. Con 2 GB disponibili per ogni app su 8 installati, gran parte della memoria dell'Apple TV resta riservata al sistema. L'autore dell'analisi fa notare che su Apple TV non c'è un vero multitasking, come invece su iPad o Mac, e che quindi tenere da parte tutto quello spazio ha poco senso.",
+      "La speranza di 9to5Mac è che tvOS 28 alzi il limite, almeno in parte. Apple, per ora, non ha annunciato cambiamenti."
+     ]
+    }
+   },
+   "brevetto-foto-pelle-iphone": {
+    "title": "Un brevetto di Apple insegna all'iPhone a fotografare nei e irritazioni sempre allo stesso modo",
+    "sintesi": "In una domanda di brevetto pubblicata il 10 dicembre, Apple descrive un iPhone che controlla distanza, luce e messa a fuoco prima di scattare una foto della pelle da mostrare al medico.",
+    "descrizione": "L'ufficio brevetti degli Stati Uniti ha pubblicato il 10 dicembre una domanda di Apple intitolata «Systems and methods for capturing a health-related photo», basata su una richiesta provvisoria del giugno 2025. Descrive un sistema che usa fotocamere, flash, sensori di movimento e di profondità per ottenere foto della pelle confrontabili nel tempo: lo stesso neo, fotografato con una luce diversa, può sembrare cambiato anche quando non lo è.\n\nNell'esempio del brevetto si inquadra la zona, per esempio il dorso di una mano con un'irritazione, e si tocca la lesione sullo schermo. Prima di consentire lo scatto il telefono verifica distanza, messa a fuoco, luce ambientale, riflessi e movimento, del telefono e della parte del corpo. Per le distanze può usare il LiDAR degli iPhone Pro. È una domanda di brevetto: non dice se e quando diventerà una funzione.",
+    "approfondimento": {
+     "titolo": "Perché fotografare un neo due volte nello stesso modo è difficile",
+     "punto": "Chi segue un neo nel tempo confronta foto scattate a settimane di distanza, con luci e angoli diversi. Il sistema descritto da Apple prova a togliere queste differenze prima dello scatto.",
+     "sotto": [
+      "Le foto fatte con il telefono, quando servono a un medico, hanno un difetto: cambiano con le condizioni. Una luce più calda, un riflesso o qualche centimetro di distanza in più bastano a far sembrare diverso un neo che non è cambiato. Il sistema descritto da Apple interviene prima: non permette lo scatto finché distanza, messa a fuoco, luce, riflessi e movimento non rientrano nei parametri.",
+      "Per misurare distanza e geometria il brevetto indica sensori come il LiDAR, già presente sugli iPhone Pro. Se l'idea diventasse una funzione, almeno su quei modelli non servirebbe un sensore nuovo. Il numero della domanda è US20260400280A1.",
+      "Come in genere succede, la pubblicazione non vuol dire che il brevetto sia stato concesso, e ancora meno che Apple lo userà. Dice che cosa l'azienda ha studiato e voluto proteggere: in questo caso un modo per rendere confrontabili nel tempo le foto della pelle, che oggi dipendono da come e dove le si scatta."
+     ]
+    }
+   },
+   "hackintosh-arm-snapdragon": {
+    "title": "macOS 27 avviato su un portatile Lenovo con chip Snapdragon. Lo mostra un video su Reddit",
+    "sintesi": "Un utente di r/hackintosh dice di aver avviato macOS 27.2.1 su un Lenovo Yoga Slim 7x con Snapdragon X Elite, direttamente dal disco interno, con grafica accelerata e touch.",
+    "descrizione": "Su r/hackintosh un utente ha pubblicato un video, con una descrizione tecnica, in cui macOS 27.2.1 si avvia su un Lenovo Yoga Slim 7x, l'ultraportatile del 2024 con il primo Snapdragon X Elite a 12 core e uno schermo OLED da 14,5 pollici. Il sistema partirebbe da una partizione sul disco interno, senza Windows o Linux a fare da ospite, anche se entrambi restano installati sullo stesso disco. La procedura usa DarwinBoot, un programma di avvio derivato dal progetto UniXNU, e una versione modificata del kernel di macOS. Secondo l'autore funzionano anche l'accelerazione grafica e il touchscreen.\n\nIl risultato non è stato verificato in modo indipendente. Arriva dopo che macOS 26 Tahoe è stato l'ultimo a supportare i processori Intel: con macOS 27 la strada classica degli Hackintosh, costruiti su PC Intel, si è chiusa.",
+    "approfondimento": {
+     "titolo": "Dopo Intel, l'Hackintosh riparte da un chip con radici in Apple",
+     "punto": "I core del primo Snapdragon X Elite vengono dal lavoro di Nuvia, fondata da ex ingegneri Apple. Avere la stessa architettura dei chip Apple aiuta, ma non basta a fare di un PC un Mac.",
+     "sotto": [
+      "Per anni l'Hackintosh si è retto su un fatto semplice: Mac e PC usavano processori Intel. Con il passaggio ai chip Apple quella base si è assottigliata, e con macOS 27, che ha abbandonato del tutto l'architettura x86, è sparita. Chi vuole ancora far girare macOS su un computer non Apple deve partire da un chip ARM.",
+      "Snapdragon X Elite è la scelta più vicina. I suoi core Oryon derivano da Nuvia, la società fondata da ex ingegneri Apple e comprata da Qualcomm nel 2021, e usano la stessa architettura ARM64 dei chip Apple. Firmware, gestione della memoria, grafica e periferiche però sono diversi: per questo servono un programma di avvio apposito e un kernel modificato.",
+      "Restano domande aperte. L'autore non si è fatto conoscere, il video non è stato riprodotto da altri e non si sa quanto altro funzioni oltre a grafica e touch. A novembre su r/apple era circolato un tentativo diverso: un progetto open source che puntava a far girare macOS su PC x86 traducendone il codice."
+     ]
+    }
+   },
+   "apple-2026-tutto-costo": {
+    "title": "Comprare tutto quello che Apple ha lanciato nel 2026 costerebbe 73.203 dollari",
+    "sintesi": "BGR ha sommato i prezzi di base di tutti i prodotti Apple usciti nel 2026: 73.203 dollari, di cui 51.681 solo per Mac e monitor. Gli ultimi dell'anno sono i cinque (RED) di dicembre.",
+    "descrizione": "BGR ha fatto il conto di quanto costerebbe avere ogni prodotto lanciato da Apple nel 2026, nella configurazione più economica e contando come prodotti distinti chip e misure diverse, tranne che per Apple Watch. Il totale, ai prezzi americani, è di 73.203 dollari. Quasi tutto viene da Mac e monitor, 51.681 dollari; gli iPhone, dall'iPhone 17e di marzo all'iPhone 18 Pro di settembre, si fermano a 5.196, gli accessori arrivano a 7.990, Apple Watch a 4.096, i due iPad a 2.397.\n\nIl conto dovrebbe essere chiuso. Secondo MacRumors i cinque prodotti (RED) presentati a inizio dicembre, dagli AirPods Max 2 all'HomePod mini 2, sono con ogni probabilità gli ultimi del 2026. Quest'anno Apple e (RED) arrivano a vent'anni di collaborazione, con oltre 250 milioni di dollari raccolti per il Global Fund."
+   },
+   "auto-ducking-mac": {
+    "title": "Auto Ducking abbassa la musica del Mac quando si accende il microfono",
+    "sintesi": "Auto Ducking, app di terze parti per Mac, abbassa il volume del sistema quando il microfono è in uso e lo riporta su dopo: una funzione che macOS non offre.",
+    "descrizione": "Auto Ducking è un'app per Mac che fa una cosa sola. Quando il microfono si attiva, per una chiamata, una dettatura, una registrazione o una conversazione a voce con un assistente, abbassa il volume del sistema fino al livello scelto, e lo riporta dov'era dopo un intervallo che si può impostare. Si regolano anche quanto abbassare e la velocità della dissolvenza.\n\nmacOS non ha una funzione simile. Secondo lo sviluppatore l'app non registra e non trascrive l'audio e non manda dati a server esterni: controlla soltanto se il microfono è attivo."
+   },
+   "fleet-5-ai-gestione-mac": {
+    "title": "Fleet 5 porta l'intelligenza artificiale nella gestione dei Mac aziendali",
+    "sintesi": "Fleet, piattaforma open source per gestire i computer delle aziende, genera profili di configurazione per Mac e iPad descritti a parole e apre i dati dei dispositivi agli assistenti AI.",
+    "descrizione": "Fleet, piattaforma open source che le aziende usano per gestire i propri computer, ha pubblicato la versione 5, costruita quasi tutta attorno all'intelligenza artificiale. Chi amministra i dispositivi descrive a parole cosa vuole ottenere, e Fleet genera profili di configurazione già validati per i dispositivi Apple e per Windows. Un server integrato permette agli assistenti AI di leggere i dati dei dispositivi, e un'estensione dedicata funziona con Claude, Cursor, ChatGPT e Copilot per preparare profili, regole e report.\n\n«Most of the IT teams I speak with are already busy enough, without spending hours clicking through configuration pages», ha detto Mike McNeil, cofondatore e amministratore delegato di Fleet, presentando la nuova versione."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Una domenica con poche novità da Apple e qualcuna in più da chi lavora dentro i suoi prodotti. PayPal entra in Wallet con le rate che Apple ha smesso di offrire in proprio, Anthropic arriva sullo schermo di HomeView passando da CarPlay, e un'analisi di 9to5Mac spiega che a tenere lontani i giochi da Apple TV è un limite di tvOS, non il chip. Per il resto il fine settimana torna su storie già raccontate nei giorni scorsi.",
+  "top3": [
+   "PayPal porta le rate su Apple Pay negli Stati Uniti",
+   "Claude Duet entra in CarPlay e, da lì, in HomeView",
+   "Apple TV ha 8 GB di memoria, ma ai giochi ne lascia 2"
+  ],
+  "editoriale": {
+   "titolo": "Quanto spazio lascia Apple a chi lavora dentro i suoi prodotti?",
+   "testo": [
+    "Fra le notizie di oggi, quelle che toccano più da vicino chi usa un iPhone o un Mac non vengono da Apple. Il pagamento a rate in Wallet ora passa anche da PayPal, dopo che nel 2024 Apple ha chiuso Apple Pay Later e lasciato il credito a Klarna, Affirm e Synchrony. Claude Duet, l'agente di Anthropic, arriva su CarPlay e da lì sulla schermata di HomeView, perché con la versione 27.3 le app conversazionali dell'auto compaiono anche in casa. Sul Mac, un'app di terze parti abbassa la musica quando si accende il microfono, cosa che macOS non fa.",
+    "In questi casi Apple ha lasciato uno spazio e qualcun altro lo ha occupato. Con Apple TV succede il contrario: l'apparecchio ha il chip di un iPhone, ma tvOS concede a ogni app 2 GB di memoria su 8, e secondo 9to5Mac è questo a tenere lontani i giochi più impegnativi. Lì gli sviluppatori possono fare poco, perché la regola dipende solo da Apple, e finché non cambia, l'hardware resta in parte inutilizzato.",
+    "È presto per dire se dietro ci sia un disegno o solo scelte separate. Per chi usa questi prodotti, però, una conseguenza pratica si vede già: sempre più spesso la funzione che si cerca c'è, ma porta il nome di qualcun altro, con le sue condizioni. Nelle rate di PayPal, per esempio, i piani mensili possono arrivare al 35,99% di interesse annuo, e conviene saperlo prima di sceglierle in Wallet."
+   ],
+   "notizie": [
+    "paypal-pay-later-apple-pay",
+    "claude-duet-carplay-homeview",
+    "apple-tv-giochi-limite-memoria",
+    "auto-ducking-mac"
+   ]
+  },
+  "news": {
+   "paypal-pay-later-apple-pay": {
+    "title": "PayPal porta il pagamento a rate su Apple Pay negli Stati Uniti. Si potrà usare anche in negozio",
+    "sintesi": "Negli Stati Uniti chi paga con Apple Pay può scegliere PayPal per dividere la spesa: quattro rate senza interessi fra 10 e 2.000 dollari, oppure un piano mensile fino a 24 mesi.",
+    "descrizione": "PayPal ha cominciato a portare Pay Later su Apple Pay. L'opzione arriva agli utenti idonei degli Stati Uniti nelle prossime settimane: online e nelle app su iPhone e iPad, alla voce «Other Cards & Pay Later Options», e nei negozi con l'iPhone. L'annuncio è di PayPal, che lo aveva dato il 9 dicembre.\n\nI piani sono due. Pay in 4 divide in quattro rate senza interessi gli acquisti fra 10 e 2.000 dollari: la prima subito, le altre ogni due settimane. Pay Monthly dura 3, 6, 12 o 24 mesi, con un tasso annuo fisso che va dallo 0 al 35,99% secondo l'importo e il profilo di credito di chi lo chiede, come precisa iClarified. Serve sempre l'approvazione, e la disponibilità cambia da uno stato all'altro e da un esercente all'altro.",
+    "approfondimento": {
+     "titolo": "Apple ha chiuso il suo credito. Ora le rate in Wallet le offrono gli altri",
+     "punto": "Nel 2024 Apple ha chiuso Apple Pay Later e ha lasciato le rate ai partner. PayPal si aggiunge a Klarna, Affirm e Synchrony: Apple non presta più soldi, ma il pagamento a rate passa comunque dal suo portafoglio.",
+     "sotto": [
+      "In negozio il percorso è diverso da quello online. Come spiega 9to5Mac, si apre Wallet, si tocca il pulsante +, si sceglie «Pay Later Options» e poi PayPal. Se la richiesta viene approvata, Wallet crea una carta virtuale che si può usare una volta sola e vale 24 ore: si avvicina l'iPhone al terminale come con qualsiasi carta, mentre il piano di rimborso resta con PayPal.",
+      "Apple Pay Later era il tentativo di Apple di gestire il credito in proprio. Dopo la chiusura nel 2024 l'azienda si è limitata a mettere a disposizione lo spazio: chi paga sceglie il finanziatore dentro Wallet, e il rapporto di credito resta fra lui e Klarna, Affirm, Synchrony o, da adesso, PayPal. Non è noto se e quando l'opzione arriverà fuori dagli Stati Uniti: MacRumors scrive solo che la disponibilità varia da paese a paese.",
+      "Prima di scegliere conviene guardare la differenza fra i due piani. Le quattro rate brevi sono senza interessi, mentre quelle mensili possono arrivare al 35,99% annuo per chi ha un profilo di credito debole. Nel forum di MacRumors, dove la notizia ha raccolto circa 24 risposte, il tono è in prevalenza critico verso le rate in sé, più che verso PayPal o Apple."
+     ]
+    }
+   },
+   "claude-duet-carplay-homeview": {
+    "title": "Claude Duet arriva su CarPlay. E da lì sullo schermo di HomeView",
+    "sintesi": "Anthropic porta su CarPlay Claude Duet, il suo agente per il lavoro. Con HomeView 27.3 e iOS 27.3 l'app compare da sola anche nella schermata di HomeView.",
+    "descrizione": "Su CarPlay le app di Anthropic adesso sono due. All'app Claude, che supporta l'auto da settembre, si aggiunge Claude Duet, l'agente che legge posta e calendario per portare avanti dei compiti e continua a lavorare nel cloud anche quando l'app è chiusa. Questa settimana Anthropic ha tolto la lista d'attesa agli abbonati Pro, Max, Ultra e Team in oltre 150 paesi.\n\nIl supporto a CarPlay porta Duet anche in casa. Con HomeView 27.3, uscito giovedì, le app CarPlay della categoria delle app conversazionali compaiono da sole nella schermata principale di HomeView, purché l'iPhone abbia iOS 27.3. Duet è arrivato anche su Mac, accanto all'app Claude per computer.",
+    "approfondimento": {
+     "titolo": "Per arrivare su HomeView, a un assistente basta passare dall'auto",
+     "punto": "Con la versione 27.3 ogni app conversazionale pensata per CarPlay compare anche sullo schermo di casa. Claude Duet è fra le prime a sfruttare questa strada, che vale per chiunque sviluppi per l'auto.",
+     "sotto": [
+      "Il meccanismo sta tutto nell'iPhone. Un'app che supporta CarPlay nella categoria delle app conversazionali, con HomeView 27.3, compare in automatico anche nella schermata principale di HomeView, a condizione che l'iPhone abbia iOS 27.3. Per chi sviluppa vuol dire che un solo lavoro copre due schermi, quello dell'auto e quello di casa. L'11 dicembre, raccontando l'aggiornamento, avevamo scritto che HomeView 27.3 permette di parlare con ChatGPT, Claude e Gemini: Duet si aggiunge per la stessa via.",
+      "Duet però non è un assistente a cui fare domande. È pensato per il lavoro: legge posta e calendario, porta avanti compiti e continua nel cloud dopo che l'app è stata chiusa. Resta da capire cosa si possa fare a voce, in auto e in casa, con un agente di questo tipo: 9to5Mac non entra nel dettaglio di come funzioni sui due schermi.",
+      "Anthropic intanto allarga la sua presenza sui prodotti Apple. A inizio dicembre è arrivata la prima app Claude per Apple Watch, che funziona anche con il piano gratuito, e questa settimana anche xAI ha portato Grok Bot sull'orologio. La lista d'attesa di Duet è stata tolta in oltre 150 paesi, ma l'11 dicembre l'Italia non era fra questi."
+     ]
+    }
+   },
+   "apple-tv-giochi-limite-memoria": {
+    "title": "Apple TV ha 8 GB di memoria. Ogni gioco può usarne solo 2",
+    "sintesi": "Apple TV 4K ha il chip A19 e 8 GB di memoria, ma tvOS concede a ogni app al massimo 2 GB: secondo 9to5Mac è il motivo per cui i giochi più pesanti non ci arrivano.",
+    "descrizione": "L'Apple TV 4K di quarta generazione ha lo stesso chip A19 di molti iPhone e iPad, 8 GB di memoria e 128 GB di spazio. Eppure i giochi, che su iPhone, iPad e Mac hanno un ruolo importante, su Apple TV restano marginali. In un'analisi, 9to5Mac indica la causa nel software: tvOS limita ogni app a 2 GB di memoria, un tetto che aveva senso quando il vecchio Apple TV con chip A10X ne aveva 3 in tutto.\n\nC'era anche un secondo ostacolo, che invece è stato tolto. Fino a tvOS 26 i contenuti scaricati da un gioco potevano essere cancellati dal sistema quando serviva spazio; con Background Assets le app possono scaricarne di più senza questo rischio. Il limite dei 2 GB, però, è rimasto.",
+    "approfondimento": {
+     "titolo": "Una regola nata per un Apple TV con 3 GB di memoria in tutto",
+     "punto": "Il limite di 2 GB per app aveva senso quando Apple TV ne aveva 3 in tutto. Oggi ne ha 8, ma la regola è la stessa: per 9to5Mac è questo, più della potenza del chip, a tenere lontani i giochi più impegnativi.",
+     "sotto": [
+      "Un gioco per Apple TV può pesare fino a 4 GB quando viene caricato sull'App Store, lo stesso limite di iOS. In genere i giochi grandi scaricano il resto dopo l'installazione, ed è qui che tvOS era più fragile. Fino a tvOS 26 quei contenuti passavano da On-Demand Resources, un sistema che poteva cancellarli in background quando tvOS aveva bisogno di spazio: per un gioco, una base poco affidabile. Background Assets, il sistema più recente, ha tolto questo rischio.",
+      "Resta la memoria. Con 2 GB disponibili per ogni app su 8 installati, gran parte della memoria dell'Apple TV resta riservata al sistema. L'autore dell'analisi fa notare che su Apple TV non c'è un vero multitasking, come invece su iPad o Mac, e che quindi tenere da parte tutto quello spazio ha poco senso.",
+      "La speranza di 9to5Mac è che tvOS 28 alzi il limite, almeno in parte. Apple, per ora, non ha annunciato cambiamenti."
+     ]
+    }
+   },
+   "brevetto-foto-pelle-iphone": {
+    "title": "Una domanda di brevetto di Apple descrive un iPhone che fotografa nei e irritazioni sempre allo stesso modo",
+    "sintesi": "In una domanda di brevetto pubblicata il 10 dicembre, Apple descrive un iPhone che controlla distanza, luce e messa a fuoco prima di scattare una foto della pelle da mostrare al medico.",
+    "descrizione": "L'ufficio brevetti degli Stati Uniti ha pubblicato il 10 dicembre una domanda di Apple intitolata «Systems and methods for capturing a health-related photo», basata su una richiesta provvisoria del giugno 2025. Descrive un sistema che usa fotocamere, flash, sensori di movimento e di profondità per ottenere foto della pelle confrontabili nel tempo: lo stesso neo, fotografato con una luce diversa, può sembrare cambiato anche quando non lo è.\n\nNell'esempio del brevetto si inquadra la zona, per esempio il dorso di una mano con un'irritazione, e si tocca la lesione sullo schermo. Prima di consentire lo scatto il telefono verifica distanza, messa a fuoco, luce ambientale, riflessi e movimento, del telefono e della parte del corpo. Per le distanze può usare il LiDAR degli iPhone Pro. È una domanda di brevetto: non dice se e quando diventerà una funzione.",
+    "approfondimento": {
+     "titolo": "Perché fotografare un neo due volte nello stesso modo è difficile",
+     "punto": "Chi segue un neo nel tempo confronta foto scattate a settimane di distanza, con luci e angoli diversi. Il sistema descritto da Apple prova a togliere queste differenze prima dello scatto.",
+     "sotto": [
+      "Le foto fatte con il telefono, quando servono a un medico, hanno un difetto: cambiano con le condizioni. Una luce più calda, un riflesso o qualche centimetro di distanza in più bastano a far sembrare diverso un neo che non è cambiato. Il sistema descritto da Apple interviene prima: non permette lo scatto finché distanza, messa a fuoco, luce, riflessi e movimento non rientrano nei parametri.",
+      "Per misurare distanza e geometria il brevetto indica sensori come il LiDAR, già presente sugli iPhone Pro. Se l'idea diventasse una funzione, almeno su quei modelli non servirebbe un sensore nuovo. Il numero della domanda è US20260400280A1.",
+      "Come in genere succede, la pubblicazione non vuol dire che il brevetto sia stato concesso, e ancora meno che Apple lo userà. Dice che cosa l'azienda ha studiato e voluto proteggere: in questo caso un modo per rendere confrontabili nel tempo le foto della pelle, che oggi dipendono da come e dove le si scatta."
+     ]
+    }
+   },
+   "hackintosh-arm-snapdragon": {
+    "title": "macOS 27 avviato su un portatile Lenovo con chip Snapdragon. Lo mostra un video su Reddit",
+    "sintesi": "Un utente di r/hackintosh dice di aver avviato macOS 27.2.1 su un Lenovo Yoga Slim 7x con Snapdragon X Elite, direttamente dal disco interno, con grafica accelerata e touch.",
+    "descrizione": "Su r/hackintosh un utente ha pubblicato un video, con una descrizione tecnica, in cui macOS 27.2.1 si avvia su un Lenovo Yoga Slim 7x, l'ultraportatile del 2024 con il primo Snapdragon X Elite a 12 core e uno schermo OLED da 14,5 pollici. Il sistema partirebbe da una partizione sul disco interno, senza Windows o Linux a fare da ospite, anche se entrambi restano installati sullo stesso disco. La procedura usa DarwinBoot, un programma di avvio derivato dal progetto UniXNU, e una versione modificata del kernel di macOS. Secondo l'autore funzionano anche l'accelerazione grafica e il touchscreen.\n\nIl risultato non è stato verificato in modo indipendente. Arriva dopo che macOS 26 Tahoe è stato l'ultimo a supportare i processori Intel: con macOS 27 la strada classica degli Hackintosh, costruiti su PC Intel, si è chiusa.",
+    "approfondimento": {
+     "titolo": "Dopo Intel, l'Hackintosh riparte da un chip con radici in Apple",
+     "punto": "I core del primo Snapdragon X Elite vengono dal lavoro di Nuvia, fondata da ex ingegneri Apple. Avere la stessa architettura dei chip Apple aiuta, ma non basta a fare di un PC un Mac.",
+     "sotto": [
+      "Per anni l'Hackintosh si è retto su un fatto semplice: Mac e PC usavano processori Intel. Con il passaggio ai chip Apple quella base si è assottigliata, e con macOS 27, che ha abbandonato del tutto l'architettura x86, è sparita. Chi vuole ancora far girare macOS su un computer non Apple deve partire da un chip ARM.",
+      "Snapdragon X Elite è la scelta più vicina. I suoi core Oryon derivano da Nuvia, la società fondata da ex ingegneri Apple e comprata da Qualcomm nel 2021, e usano la stessa architettura ARM64 dei chip Apple. Firmware, gestione della memoria, grafica e periferiche però sono diversi: per questo servono un programma di avvio apposito e un kernel modificato.",
+      "Restano domande aperte. L'autore non si è fatto conoscere, il video non è stato riprodotto da altri e non si sa quanto altro funzioni oltre a grafica e touch. A novembre su r/apple era circolato un tentativo diverso: un progetto open source che puntava a far girare macOS su PC x86 traducendone il codice."
+     ]
+    }
+   },
+   "apple-2026-tutto-costo": {
+    "title": "Comprare tutto quello che Apple ha lanciato nel 2026 costerebbe 73.203 dollari",
+    "sintesi": "BGR ha sommato i prezzi di base di tutti i prodotti Apple usciti nel 2026: 73.203 dollari, di cui 51.681 solo per Mac e monitor. Gli ultimi dell'anno sono i cinque (RED) di dicembre.",
+    "descrizione": "BGR ha fatto il conto di quanto costerebbe avere ogni prodotto lanciato da Apple nel 2026, nella configurazione più economica e contando come prodotti distinti chip e misure diverse, tranne che per Apple Watch. Il totale, ai prezzi americani, è di 73.203 dollari. Quasi tutto viene da Mac e monitor, 51.681 dollari; gli iPhone, dall'iPhone 17e di marzo all'iPhone 18 Pro di settembre, si fermano a 5.196, gli accessori arrivano a 7.990, Apple Watch a 4.096, i due iPad a 2.397.\n\nIl conto dovrebbe essere chiuso. Secondo MacRumors i cinque prodotti (RED) presentati a inizio dicembre, dagli AirPods Max 2 all'HomePod mini 2, sono con ogni probabilità gli ultimi del 2026. Quest'anno Apple e (RED) arrivano a vent'anni di collaborazione, con oltre 250 milioni di dollari raccolti per il Global Fund."
+   },
+   "auto-ducking-mac": {
+    "title": "Auto Ducking abbassa la musica del Mac quando si accende il microfono",
+    "sintesi": "Auto Ducking, app di terze parti per Mac, abbassa il volume del sistema quando il microfono è in uso e lo riporta su dopo: una funzione che macOS non offre.",
+    "descrizione": "Auto Ducking è un'app per Mac che fa una cosa sola. Quando il microfono si attiva, per una chiamata, una dettatura, una registrazione o una conversazione a voce con un assistente, abbassa il volume del sistema fino al livello scelto, e lo riporta dov'era dopo un intervallo che si può impostare. Si regolano anche quanto abbassare e la velocità della dissolvenza.\n\nmacOS non ha una funzione simile. Secondo lo sviluppatore l'app non registra e non trascrive l'audio e non manda dati a server esterni: controlla soltanto se il microfono è attivo."
+   },
+   "fleet-5-ai-gestione-mac": {
+    "title": "Fleet 5 porta l'intelligenza artificiale nella gestione dei Mac aziendali",
+    "sintesi": "Fleet, piattaforma open source per gestire i computer delle aziende, genera profili di configurazione per Mac e iPad descritti a parole e apre i dati dei dispositivi agli assistenti AI.",
+    "descrizione": "Fleet, piattaforma open source che le aziende usano per gestire i propri computer, ha pubblicato la versione 5, costruita quasi tutta attorno all'intelligenza artificiale. Chi amministra i dispositivi descrive a parole cosa vuole ottenere, e Fleet genera profili di configurazione già validati per i dispositivi Apple e per Windows. Un server integrato permette agli assistenti AI di leggere i dati dei dispositivi, e un'estensione dedicata funziona con Claude, Cursor, ChatGPT e Copilot per preparare profili, regole e report.\n\n«Most of the IT teams I speak with are already busy enough, without spending hours clicking through configuration pages», ha detto Mike McNeil, cofondatore e amministratore delegato di Fleet, presentando la nuova versione."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 7,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
