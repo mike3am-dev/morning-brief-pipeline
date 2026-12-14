@@ -1,23 +1,99 @@
 {
-  "date": "2026-12-14",
-  "title": "The Morning Brief – 14 dicembre 2026",
-  "generated_at": "2026-12-14T04:36:32Z",
-  "window": "Ultime 26 ore",
-  "stats": {
-    "articoli_letti": 0,
-    "notizie_selezionate": 0
+ "date": "2026-12-14",
+ "title": "The Morning Brief – 14 dicembre 2026",
+ "generated_at": "2026-12-14T04:36:32Z",
+ "window": "Ultime 26 ore",
+ "stats": {
+  "articoli_letti": 0,
+  "notizie_selezionate": 0
+ },
+ "feed_notes": [
+  "Anthropic cookbook: parse-error, nessuna data leggibile",
+  "Everyeye: html-not-feed, nessuna data leggibile",
+  "Guardian Environment: parse-error, nessuna data leggibile",
+  "Guardian Science: parse-error, nessuna data leggibile",
+  "One Useful Thing: ultimo articolo 318.5h fa",
+  "The Verge: ultimo articolo 78.6h fa",
+  "Ars Technica Gadget: ultimo articolo 54.2h fa",
+  "feed troncato BGR (redazionale): 20 voci, la piu' vecchia di 13.5h su una finestra di 26h",
+  "feed troncato Tom's Hardware IT (redazionale): 20 voci, la piu' vecchia di 16.6h su una finestra di 26h",
+  "feed troncato Engadget (larga): 20 voci, la piu' vecchia di 8.6h su una finestra di 26h",
+  "feed troncato Polygon (games): 10 voci, la piu' vecchia di 9.6h su una finestra di 26h"
+ ],
+ "radar": [],
+ "social": [
+  {
+   "id": "hn-iforgot-503",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute del tool per reimpostare la password Apple, rimasto giù con errore 503",
+   "note": "iforgot.apple.com, la pagina per reimpostare la password dell'Apple Account, ha risposto per ore con l'errore 503: diversi commenti raccontano di essersi convinti di aver sbagliato loro la password, prima di capire che il problema era del servizio.",
+   "signal": "375 punti e 219 commenti su Hacker News",
+   "link": "https://news.ycombinator.com/item?id=50875702",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "banco-ricarica-iphone18-galaxy-pixel",
+   "kind": "confronto",
+   "topic": "ricarica",
+   "title": "iPhone 18 Pro Max alla prova di ricarica: adesso tiene il passo del Galaxy, batte il Pixel",
+   "orig": "I tested the iPhone 18 Pro Max's 60W charging, and Google's Pixel looks embarrassingly slow",
+   "note": "Nel test di Android Authority l'iPhone 18 Pro Max tocca un picco di 52,7W, storicamente alto per un iPhone, e lo mantiene abbastanza a lungo da arrivare al 50% in meno di 15 minuti e al 75% in meno di 25, alla pari del Galaxy S26 Ultra. Il Pixel 11 Pro XL resta sotto i 40W per gran parte della carica. Per la carica completa l'iPhone rallenta a 10W dopo l'85% e impiega 57 minuti, contro i 42 del Samsung.",
+   "perche": "Sì, con il caricatore giusto adesso carica più in fretta. Nei test di Android Authority il suo iPhone 18 Pro Max arriva al 50% in meno di 15 minuti e al 75% in meno di 25, alla pari del Galaxy S26 Ultra e decisamente davanti al Pixel 11 Pro XL. Per la carica completa resta però più lento del Samsung: 57 minuti contro 42.",
+   "link": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+   "source": "Android Authority"
   },
-  "feed_notes": [
-    "Anthropic cookbook: parse-error, nessuna data leggibile",
-    "Everyeye: html-not-feed, nessuna data leggibile",
-    "Guardian Environment: parse-error, nessuna data leggibile",
-    "Guardian Science: parse-error, nessuna data leggibile",
-    "One Useful Thing: ultimo articolo 318.5h fa",
-    "The Verge: ultimo articolo 78.6h fa",
-    "Ars Technica Gadget: ultimo articolo 54.2h fa",
-    "feed troncato BGR (redazionale): 20 voci, la piu' vecchia di 13.5h su una finestra di 26h",
-    "feed troncato Tom's Hardware IT (redazionale): 20 voci, la piu' vecchia di 16.6h su una finestra di 26h",
-    "feed troncato Engadget (larga): 20 voci, la piu' vecchia di 8.6h su una finestra di 26h",
-    "feed troncato Polygon (games): 10 voci, la piu' vecchia di 9.6h su una finestra di 26h"
-  ]
+  {
+   "id": "banco-buds4-sleep-detection",
+   "kind": "curiosità",
+   "topic": "auricolari",
+   "title": "Le Galaxy Buds4 impareranno a fermare la musica quando ti addormenti",
+   "orig": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
+   "note": "Nel codice della app Buds Manager è comparsa la stringa \"pause_media_when_you_are_asleep\": la funzione, già sulle Buds On a clip, userebbe i dati di utilizzo del telefono per capire quando ti sei addormentato, non un sensore nelle cuffie. Serve un Galaxy con One UI 9 o successivo; per ora il codice riguarda solo la serie Buds4, senza una data di arrivo.",
+   "perche": "Pare di sì: nel codice dell'app che gestisce le cuffie è comparsa una funzione che mette in pausa musica, podcast o audiolibri quando ti addormenti, come già succede sulle Buds On. Non c'è un sensore nelle cuffie: capisce che ti sei addormentato dai dati di utilizzo del telefono, quindi serve un Galaxy con One UI 9 o più recente. Non c'è ancora una data di arrivo.",
+   "link": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "banco-whatsapp-call-screening",
+   "kind": "curiosità",
+   "topic": "app",
+   "title": "WhatsApp prova lo screening delle chiamate: senti chi chiama prima di rispondere",
+   "orig": "WhatsApp starts testing call screening feature",
+   "note": "Nella beta Android, WhatsApp chiede a chi chiama di spiegare il motivo e te lo fa ascoltare prima che tu risponda; funziona solo sulle chiamate vocali singole, non su video o di gruppo, e per ora trascrive in inglese, spagnolo, francese e portoghese.",
+   "perche": "Sì, è in prova: nella beta Android di WhatsApp puoi far chiedere al chiamante perché sta telefonando e ascoltare la sua risposta prima di decidere se rispondere. Funziona solo con le chiamate vocali singole, non su video o di gruppo, e per ora trascrive in inglese, spagnolo, francese e portoghese. Non si sa ancora quando arriverà a tutti gli utenti.",
+   "link": "https://www.gsmarena.com/whatsapp_call_screening_android_beta_users-news-75895.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-iphone-2027-otto-modelli",
+   "when": "2026-12-12",
+   "ref": {
+    "date": "2026-12-12",
+    "id": "iphone-2027-otto-modelli"
+   },
+   "title": "Un secondo leaker conferma i quattro iPhone Pro del 2027. In tutto gli iPhone nuovi sarebbero otto",
+   "note": "Oltre a ETNews, anche il leaker cinese Digital Chat Station aveva scritto che Apple sta provando quattro iPhone Pro per il 2027 — due con schermo curvo su tutti i lati per il ventennale, due piatti. Con i modelli d'inizio anno si arriverebbe a otto iPhone nuovi nell'anno.",
+   "signal": "24 testate in 2 giorni",
+   "link": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
+   "source": "MacRumors"
+  },
+  {
+   "id": "persa-homeview-27-3",
+   "when": "2026-12-11",
+   "ref": {
+    "date": "2026-12-11",
+    "id": "homeview-27-3"
+   },
+   "title": "HomeView 27.3 fa parlare con ChatGPT, Claude e Gemini. E arriva Soundscapes, la prima app nuova",
+   "note": "Il terzo aggiornamento di HomeView in meno di un mese aveva portato le app vocali di terze parti — ChatGPT, Gemini, Claude e altre — direttamente sulla Home, e Soundscapes, la prima app del tutto nuova dal lancio del prodotto, con sette ambienti sonori.",
+   "signal": "22 testate in 3 giorni",
+   "link": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+   "source": "MacRumors"
+  }
+ ]
 }

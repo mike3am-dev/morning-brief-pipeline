@@ -1,0 +1,143 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-sondaggio-490mila",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic intervista 490.074 utenti di Claude: chiedono soprattutto un'AI più sicura",
+   "sintesi": "Nel sondaggio di Anthropic su 490.074 utenti di Claude in 180 paesi, il 32% chiede di sviluppare l'AI in modo più sicuro e il 27% un accesso più ampio.",
+   "note": "Anthropic ha pubblicato il 13 dicembre i risultati di interviste di 15 minuti a 490.074 utenti di Claude e Claude Code, e lo definisce «the largest qualitative study ever conducted». Senza che nessuno lo chiedesse, 215.038 hanno parlato di dipendenza dall'AI: il 62% di loro dice di averne già visto i segni, in sé o negli altri, e la paura più citata è perdere l'abitudine di ragionare da soli. Nei paesi più ricchi si chiede più sicurezza, in quelli più poveri si lamenta il prezzo. È la stessa Anthropic ad ammettere che il campione non rappresenta il pubblico: risponde solo chi usa Claude e ha scelto di partecipare.",
+   "conto": {
+    "parte": 215038,
+    "tutto": 490074,
+    "etichetta": "intervistati che hanno parlato da soli di dipendenza dall'AI, su 490.074",
+    "fonte": "Anthropic"
+   },
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "openai-riemann-esteso",
+   "lab": "openai",
+   "kind": "ricerca",
+   "thread": "riemann-claude",
+   "title": "OpenAI pubblica una dimostrazione dell'ipotesi di Riemann estesa, e un matematico la chiama «un sogno psichedelico»",
+   "sintesi": "Fra i 12 manoscritti pubblicati da OpenAI il 12 dicembre c'è una dimostrazione di circa 150 pagine dell'ipotesi di Riemann estesa, che supera i controlli in Lean.",
+   "note": "Dopo la dimostrazione di Levent Alpöge con Claude, OpenAI ha pubblicato altri 12 manoscritti matematici; quello sull'ipotesi di Riemann estesa si appoggia a due articoli scritti dall'AI, di oltre 200 e oltre 100 pagine. Abhishek Saha, professore di matematica, scrive che si legge come «a psychedelic dream conjured up by a superhuman AI», lontano dalla teoria dei numeri che si riconosce. Andrew Sutherland del MIT ha ricontrollato con Claude Code le versioni in Lean: la dimostrazione e diverse forme della congettura abc passano tutti i test, ma resta da verificare che gli enunciati in Lean dicano esattamente quello che sostengono i manoscritti.",
+   "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nvidia-nanolize",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Nvidia fa riscrivere da zero i programmi agli agenti, con quasi metà del codice",
+   "sintesi": "Con Nanolize, il metodo di Nvidia Research, gli agenti riscrivono progetti open source con il 45-59% di codice in meno in media, senza perdere funzioni.",
+   "note": "Secondo il gruppo di Nvidia Research, i progetti software accumulano negli anni funzioni opzionali, livelli di compatibilità e funzioni di servizio sparse, e il codice scritto dall'AI accelera la crescita. Nanolize affida la riscrittura a un agente e i test a un altro, tenuti separati perché chi scrive il codice non possa aggirare le prove. Il codice è su GitHub.",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "agenti-squadre-management",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Stanford organizza gli agenti come un'azienda, e risolvono il 78% dei problemi di matematica",
+   "sintesi": "Un sistema di agenti costruito sui principi degli studi d'organizzazione risolve il 78% di un gruppo di problemi difficili, contro il 35% degli agenti che lavorano da soli.",
+   "note": "Ricercatori di Stanford e della Northeastern University applicano agli agenti decenni di studi sul management, partendo dall'idea che quando lavorano insieme incontrano gli stessi problemi delle organizzazioni umane. I primi risultati, in un rapporto dell'Agent Sciences Research Initiative, hanno un prezzo: il sistema costa quasi tre volte una squadra di quattro agenti.",
+   "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "astra-microfilm-humphries",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Uno storico fa digitalizzare ad Astra le bobine di microfilm, a 50 centesimi l'una",
+   "note": "Lo storico Mark Humphries ha collegato GPT-6.3 Astra a uno scanner robotico ScanPro 3000: con Computer Use il modello ha imparato in una ventina di minuti a far scorrere la pellicola e regolare fuoco, zoom, luminosità e contrasto, poi si è scritto uno script e una «skill» da riusare. Scansiona una pagina in 3,7 secondi e una bobina in meno di due ore, dà ai file nomi sensati e li ordina in cartelle; secondo Humphries senza errori. Fra il 2014 e il 2017 i suoi studenti avevano scansionato a mano 10 milioni di pagine di pensioni della Prima guerra mondiale.",
+   "prova": "In Codex, con Computer Use attivo, chiedi ad Astra di imparare da solo il programma che comanda uno strumento collegato al computer",
+   "passi": [
+    "Apri Codex con GPT-6.3 Astra",
+    "Attiva Computer Use",
+    "Chiedi di imparare il software dello strumento",
+    "Fagli salvare il procedimento come skill"
+   ],
+   "strumento": "GPT-6.3 Astra con Computer Use, in Codex",
+   "costo": "Circa 5 milioni di token a bobina, mezzo dollaro con l'abbonamento",
+   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "astra-sagrada-familia",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Un prompt e 20 ore: Astra ricostruisce in Blender i 144 anni di cantiere della Sagrada Família",
+   "note": "L'utente krish (@krishnerkar) ha chiesto a GPT-6.3 Astra, con un solo prompt, un timelapse cinematografico e storicamente accurato della costruzione della basilica di Gaudí. In 20 ore il modello ha cercato archivi, immagini, progetti e foto satellitari e ha costruito il modello 3D dentro Blender. Il risultato è il video nel post.",
+   "prova": "Dai ad Astra in Codex un edificio famoso da ricostruire in Blender, lasciandogli cercare le fonti da solo",
+   "passi": [
+    "Installa Blender sul computer",
+    "Apri Codex con GPT-6.3 Astra",
+    "Chiedi il timelapse di un edificio storico",
+    "Lascialo lavorare in modalità persistente"
+   ],
+   "strumento": "GPT-6.3 Astra + Blender",
+   "segnale": "916.177 visualizzazioni e 6.270 mi piace su X",
+   "link": "https://x.com/krishnerkar/status/2131877531280347304",
+   "source": "X"
+  },
+  {
+   "id": "astra-afterlight-dimillian",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Afterlight, una piscina abbandonata da esplorare nel browser, scritta da Astra",
+   "note": "Thomas Ricouard (@Dimillian) voleva far scrivere a GPT-6.3 Astra una versione da zero dell'illuminazione globale, la tecnica che simula come la luce rimbalza fra le superfici. Il progetto è cresciuto fino a diventare Afterlight, una piscina abbandonata in 3D che si visita dal browser, ospitata su un sito di ChatGPT. Simon Willison la cita fra i progetti fatti con Astra che lo hanno colpito nei primi due giorni.",
+   "prova": "Apri il link di Afterlight dal post e muoviti nella piscina dal browser",
+   "passi": [
+    "Apri il post di @Dimillian",
+    "Tocca il link afterlight-piscine-des-ormes",
+    "Esplora la piscina nel browser"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "1.393.500 visualizzazioni e 12.149 mi piace su X",
+   "link": "https://x.com/Dimillian/status/2131676819099361417",
+   "source": "X"
+  },
+  {
+   "id": "astra-video-codice-willison",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Simon Willison scopre come Astra fa i video senza un modello video: li programma in C++",
+   "note": "Willison ha ripreso il prompt con cui Matthew Berman aveva ottenuto il video più kitsch possibile, e lo ha lanciato dall'app ChatGPT per iOS con Astra Ultra. Il video di 30 secondi nasce da sei immagini generate e da un motore d'animazione scritto apposta: 1.635 righe di C++, 660 di Python e 158 di JavaScript, con una simulazione dei fluidi per le lacrime, la voce sintetizzata con Flite e la musica con FluidSynth. Il codice è su GitHub; nello stesso articolo prova Astra su Blender e su un suo gioco di strategia.",
+   "prova": "Incolla il prompt in una sessione Work di ChatGPT con Astra e chiedigli poi lo zip del codice",
+   "passi": [
+    "Apri ChatGPT con GPT-6.3 Astra",
+    "Avvia una sessione Work",
+    "Incolla il prompt",
+    "Chiedi lo zip con il codice usato"
+   ],
+   "prompt": "Make the most AI-slop video you possibly can",
+   "prompt_lingua": "en",
+   "strumento": "App ChatGPT per iOS, sessione Work, GPT-6.3 Astra Ultra",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "astra-shader-mollick",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "Ethan Mollick ripete lo stesso prompt di un anno fa: una città gotica sommersa, in uno shader",
+   "note": "Il professore della Wharton School ha dato a GPT-6.3 Astra, in modalità persistente, gli stessi due prompt usati esattamente un anno prima: uno shader che gira su twigl.app, con una città infinita di torri neogotiche semisommerse da un oceano in tempesta, e poi «make it better». Il risultato è il video nel post.",
+   "prova": "Incolla il prompt in Astra, poi scrivi «make it better» e apri il codice su twigl.app",
+   "passi": [
+    "Incolla il prompt in GPT-6.3 Astra",
+    "Scrivi «make it better»",
+    "Copia lo shader su twigl.app"
+   ],
+   "prompt": "create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves",
+   "prompt_lingua": "en",
+   "strumento": "GPT-6.3 Astra in modalità persistente, twigl.app",
+   "segnale": "65.604 visualizzazioni su X",
+   "link": "https://x.com/emollick/status/2131606595498893821",
+   "source": "X"
+  }
+ ],
+ "scritto": "2026-12-14"
+}
