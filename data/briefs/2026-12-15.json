@@ -548,5 +548,119 @@
    "precisione": "anno",
    "id": "alien-trilogy-nightdive"
   }
+ ],
+ "radar": [
+  {
+   "id": "arc-browser-chiusura",
+   "topic": "browser-web",
+   "title": "Arc Browser chiude il 22 dicembre: The Browser Company spinge verso l'IA di Dia",
+   "orig": "Arc Browser for Mac Will Stop Working on December 22",
+   "note": "Dal 22 dicembre Arc smette di funzionare su Mac e Windows. Entro il 15 dicembre si può ancora chiedere una copia dei propri dati (esclusi cronologia e password salvate in locale), oppure importare spazi, schede fissate, cronologia e password in Dia, il browser più recente dell'azienda con l'IA integrata, o esportare spazi e schede come lista di link. Arc Search per iPhone resta attivo come browser di base.",
+   "link": "https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/",
+   "source": "MacRumors"
+  },
+  {
+   "id": "whatsapp-ai-agenti-regno-unito",
+   "topic": "regolamentazione-tech",
+   "title": "Il Regno Unito ordina a Meta di aprire WhatsApp agli assistenti IA rivali di Muse",
+   "orig": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "note": "La Competition and Markets Authority britannica, nell'ambito dell'indagine antitrust aperta questo mese, ha imposto a Meta come misura temporanea di non bloccare più su WhatsApp gli assistenti IA concorrenti di Muse: vuole capire se l'azienda ha abusato della sua posizione dominante limitando la scelta degli utenti e frenando la nascita di un mercato concorrenziale di agenti IA. È la stessa richiesta fatta dalla Commissione Europea a giugno.",
+   "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "source": "Engadget"
+  },
+  {
+   "id": "artex-attacchi-siti-governativi-usa",
+   "topic": "sicurezza-infrastrutture",
+   "title": "Una nuova ondata di attacchi guidati dall'IA colpisce decine di siti del governo USA",
+   "orig": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "note": "Sfruttando la falla NemesIIS nei server Microsoft IIS, corretta l'8 dicembre ma già colpita entro poche ore dalla divulgazione, gli attaccanti hanno usato Artex, uno strumento che automatizza gli attacchi senza bisogno di credenziali, contro almeno 80 sistemi governativi. I ricercatori di SOCRadar e InfraWatch li hanno scoperti perché i pannelli di controllo di Artex erano esposti online; le note lasciate dagli attaccanti sono scritte in cinese.",
+   "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "source": "TechCrunch"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-microsoft-winui-apple-apps",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute del video Microsoft che vanta WinUI mostrando le app di Apple, non le proprie",
+   "note": "Il team sviluppatori di Windows ha pubblicato un promo di 92 secondi su WinUI, il suo framework per app native, ma le vere protagoniste del video sono Apple Music, Apple TV e iCloud per Windows: le app Microsoft restano Paint, Foto, Blocco note e la nuova Ricerca, mentre Teams, Outlook, OneDrive e Meteo sono ancora app web. Nei commenti più votati si nota l'ironia di Microsoft che fatica a usare la propria tecnologia nei propri prodotti.",
+   "signal": "124 punti e 63 commenti su Hacker News",
+   "link": "https://news.ycombinator.com/item?id=50891433",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "motorola-razrflex-iphoneduo-foto",
+   "kind": "confronto",
+   "topic": "pieghevoli",
+   "title": "Il Razr Flex di Motorola a confronto con iPhone Duo in foto rubate",
+   "orig": "Motorola's Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos",
+   "note": "Una foto reale trapelata su Reddit mostra il Razr Flex 27 accanto a iPhone Duo: chiuso è visibilmente più corto e un po' più stretto, ma una volta aperto lo schermo interno è più piccolo e con cornici più spesse. Motorola punta a presentarlo al CES 2027 con schermo interno a 165Hz, chip Snapdragon 8, batteria da 5.000 mAh e supporto alla penna.",
+   "perche": "\"Sì, l'ho visto anch'io: è il pieghevole nuovo di Motorola messo accanto al tuo iPhone Duo. Chiuso è più compatto, ma aperto lo schermo interno è più piccolo e con i bordi più spessi del tuo. Motorola lo presenta a gennaio, al CES, con uno schermo più fluido, batteria da 5.000 mAh e il supporto alla penna che iPhone Duo non ha.\"",
+   "link": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "apple-homeview-vs-nest-hub",
+   "kind": "confronto",
+   "topic": "casa intelligente",
+   "title": "Un recensore Android confronta Apple HomeView con il Nest Hub di Google: vince Apple",
+   "orig": "Apple HomeView vs Google Nest Hub: An Android user's verdict after weeks of use",
+   "note": "Dopo settimane di prova il recensore di Android Authority dice che il display da 299 dollari di Apple sembra un accessorio premium, non un tablet riadattato: esistono una versione da tavolo e una da muro, entrambe con schermo quadrato da 7 pollici Liquid Retina True Tone (1088x1088, fino a 50 nit extra) e, nella versione da tavolo, una cerniera in acciaio che si inclina. Critica invece che le due versioni costino uguale nonostante quella da muro abbia meno altoparlanti e richieda un supporto venduto a parte.",
+   "perche": "\"Chi viene dal mondo Google lo dice chiaro: il tuo HomeView da 299 dollari sembra un accessorio vero, non un tablet riciclato come il suo Nest Hub. Ha lo schermo che si inclina verso di te e una cerniera in acciaio che Google non offre. L'unico neo, dice: se lo vuole a muro, costa uguale a quello da tavolo ma ha meno altoparlanti e serve un supporto che si paga a parte.\"",
+   "link": "https://www.androidauthority.com/apple-homeview-vs-nest-hub-3744941/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "openai-dispositivo-ive-rinviato",
+   "kind": "curiosità",
+   "topic": "hardware IA",
+   "title": "Il dispositivo di OpenAI con Jony Ive slitta al 2027, niente presentazione quest'anno",
+   "note": "OpenAI ha confermato in esclusiva a Fortune che non mostrerà quest'anno il dispositivo progettato con Jony Ive, l'ex capo del design Apple: le vendite restano previste per il 2027. Le indiscrezioni raccolte finora lo descrivono senza schermo, a forma di ciambella metallica con parti in movimento, pensato per lavorare con Dots, l'assistente IA di OpenAI. Non è chiaro se il rinvio dipenda dalle difficoltà con i fornitori di cui OpenAI ha parlato nella causa con Apple per la presunta sottrazione di segreti industriali.",
+   "perche": "\"No, quest'anno non lo vedrà: OpenAI ha confermato che il dispositivo disegnato con Jony Ive slitta al 2027, anche se le vendite restano previste per l'anno prossimo. Dalle indiscrezioni finora è uno speaker senza schermo, a forma di ciambella metallica, pensato per lavorare con il suo assistente IA Dots.\"",
+   "link": "https://www.dday.it/redazione/59843/il-dispositivo-di-openai-non-sara-presentato-questanno",
+   "source": "DDay.it"
+  },
+  {
+   "id": "samsung-z-flex-trademark",
+   "kind": "curiosità",
+   "topic": "pieghevoli",
+   "title": "Samsung deposita il marchio «Z Flex»: potrebbe essere il nome del suo telefono arrotolabile",
+   "orig": "This is what Samsung's rollable/slidable display phone will probably be called",
+   "note": "Samsung ha depositato in Corea del Sud una domanda di marchio per il nome «Z Flex», in linea con la Z della sua linea di pieghevoli. La descrizione del prodotto nella domanda è generica, come è normale per coprire più dispositivi possibili, e non è detto che il marchio finisca davvero su un telefono in vendita.",
+   "perche": "\"Se ne parla, sì: un telefono Samsung con schermo arrotolabile o scorrevole, e ora c'è anche il possibile nome, Z Flex, depositato come marchio in Corea del Sud. Per ora è solo un deposito: non conferma che il telefono arriverà, né quando.\"",
+   "link": "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-federighi-ios-agenti",
+   "when": "2026-12-07",
+   "ref": {
+    "date": "2026-12-07",
+    "id": "federighi-ios-agenti"
+   },
+   "title": "Federighi si è opposto all'idea di ricostruire iOS per gli agenti AI",
+   "note": "Bloomberg aveva scritto che Craig Federighi aveva frenato internamente l'idea di rifare iOS da zero per gli agenti IA, mentre John Ternus spingeva per un piano più ambizioso: i progetti restano appoggiati al sistema esistente, con Siri più simile a un agente dal prossimo anno. Da allora iOS 27.3, uscito questa settimana, ha già ampliato Siri AI dentro altre app dell'iPhone: un primo passo in quella direzione.",
+   "signal": "12 testate, 3 seguiti nei giorni dopo",
+   "link": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+   "source": "MacRumors"
+  },
+  {
+   "id": "persa-app-store-classifiche-2026",
+   "when": "2026-12-10",
+   "ref": {
+    "date": "2026-12-10",
+    "id": "app-store-classifiche-2026"
+   },
+   "title": "ChatGPT è ancora l'app più scaricata del 2026 su iPhone. Gemini sale dal decimo al secondo posto",
+   "note": "Apple aveva pubblicato le classifiche dell'anno negli Stati Uniti: per la prima volta due assistenti IA occupano i primi due posti fra le app gratuite per iPhone, con ChatGPT primo per il secondo anno di fila e Gemini balzato dal decimo al secondo posto, davanti a TikTok e WhatsApp.",
+   "signal": "12 testate",
+   "link": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
+   "source": "9to5Mac"
+  }
  ]
 }
