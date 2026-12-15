@@ -1,0 +1,297 @@
+{
+ "giorno": "2026-12-15",
+ "prima": {
+  "intro": "È la giornata di iOS 27.3, l'aggiornamento più corposo dell'anno, e di quello che non contiene: le due funzioni di Apple Watch che ascoltano l'ambiente restano in prova. Apple Intelligence arriva in Cina con un modello di Alibaba, mentre sul Mac OpenAI mostra un assistente che usa le app al posto nostro. In mezzo, John Ternus difende la strada scelta da Apple sull'intelligenza artificiale.",
+  "top3": [
+   "iOS 27.3 è disponibile: Siri AI agisce nelle app e torna la nuova Salute",
+   "Apple rinvia Siri Recap e Live Rewind dopo le critiche sulla privacy",
+   "OpenAI porta Skydive sul Mac: ChatGPT usa il computer a voce"
+  ],
+  "editoriale": {
+   "titolo": "Quando è pronta una funzione che ascolta?",
+   "testo": [
+    "Lunedì Apple ha pubblicato il suo aggiornamento più corposo dell'anno e, nello stesso giorno, ha tenuto fuori due funzioni presentate a settembre insieme ai nuovi Apple Watch. Siri Recap e Live Rewind restano in prova: un'inchiesta di 404 Media ha mostrato che riassumono anche chi sta vicino a chi porta l'orologio, e due Stati americani hanno cominciato a farsi domande. Poche ore dopo OpenAI ha messo a disposizione Skydive, che guarda lo schermo del Mac e lo usa a voce, con i numeri sulla velocità dichiarati dall'azienda stessa e un elenco di condizioni sulla privacy.",
+    "John Ternus, in Germania, aveva detto una frase che si adatta a entrambe le notizie: «We don't want to ship technology for technology's sake». Detta da chi è accusato di essere indietro, può suonare come una giustificazione. Letta accanto al rinvio, somiglia anche a un criterio: una funzione che riassume le conversazioni degli altri non è pronta solo perché funziona. Resta il fatto che il rinvio è arrivato dopo l'inchiesta, non prima.",
+    "Il 2027 renderà la domanda più concreta. Secondo Bloomberg, Apple prepara occhiali e AirPods con fotocamere, e i timori sulla privacy hanno già fatto ripensare il progetto degli occhiali. Per chi userà questi prodotti, e per chi starà loro accanto, conterà sapere che cosa vedono e sentono. È probabile che la risposta, più dei tempi di lancio, decida quanta fiducia riceveranno."
+   ],
+   "notizie": [
+    "watch-siri-recap-rinvio",
+    "openai-skydive-mac",
+    "ternus-ai-non-passivi",
+    "apple-quattro-dispositivi-ai-2027"
+   ]
+  },
+  "news": {
+   "ios-27-3-rilascio": {
+    "title": "iOS 27.3 è disponibile per tutti. Siri AI lavora dentro le app e torna l'app Salute ridisegnata",
+    "sintesi": "Apple ha pubblicato iOS 27.3 e gli aggiornamenti di tutti i suoi sistemi: Siri AI agisce dentro quattordici app, arriva la nuova Salute e si correggono oltre 125 vulnerabilità.",
+    "descrizione": "Lunedì Apple ha rilasciato iOS 27.3 insieme alle versioni 27.3 di iPadOS, macOS Golden Gate, watchOS, tvOS, visionOS e del software di HomePod. È il secondo aggiornamento maggiore del ciclo. Siri AI ora agisce dentro quattordici app di Apple, da Mail a Note a Comandi rapidi, e in una sola richiesta può spostare, etichettare o condividere fino a mille email, messaggi, foto o file. Nell'Unione europea, però, su iPhone Siri AI non è ancora disponibile.\n\nL'app Salute ridisegnata, tolta dalle beta di iOS 27.2, arriva ora con la stima chiamata Health Age. Safari aggiunge le schede verticali e una modalità scura per i siti che non ne hanno una, e iPhone Duo si sblocca col volto anche da chiuso, senza Face ID. Secondo 9to5Mac l'aggiornamento corregge oltre 125 vulnerabilità. Su Apple Watch mancano Siri Recap e Live Rewind, rinviati.",
+    "approfondimento": {
+     "titolo": "Siri AI adesso ha un contatore, e per allargarlo serve iCloud+",
+     "punto": "Con iOS 27.3 le richieste a Siri AI che passano dai server di Apple hanno un tetto giornaliero. Per alzarlo serve un piano iCloud+ più grande, e quanto valga il tetto di base Apple non lo dice.",
+     "sotto": [
+      "Le funzioni che Siri AI esegue sul dispositivo non hanno limiti; quelle che passano dai server di Apple sì, con una quota giornaliera. Con iCloud+ da 200 GB la quota raddoppia, con il piano da 2 TB diventa cinque volte quella di base. Quante richieste valga la quota di base per ora non è noto, e non è chiaro che cosa succeda quando la si esaurisce: è facile aspettarsi che lo dicano le prime settimane d'uso.",
+      "L'aggiornamento è lungo anche sul fronte della sicurezza. 9to5Mac conta oltre 125 vulnerabilità corrette in iOS 27.3, e secondo il sito tedesco MacGadget macOS 27.3 e gli aggiornamenti per Tahoe e Sequoia ne correggono più di 200 ciascuno. Apple ha aggiornato anche i sistemi più vecchi, con macOS 26.7.4, macOS 15.8.4 e iPadOS 26.7.4, solo per la sicurezza: chi non vuole ancora passare alla versione 27 ha comunque un motivo per aggiornare.",
+      "Un dettaglio riguarda chi aveva installato la versione candidata: secondo Tecnología Geek quella data agli sviluppatori era la build 24C65, mentre la definitiva è la 24C69, e chi aveva la prima deve scaricare di nuovo l'aggiornamento completo. Sul Mac cambia anche il modo di concedere i permessi. Secondo BGR l'accesso completo al disco ora spiega nel dettaglio che cosa si autorizza e si può limitare a singole cartelle, un controllo utile ora che strumenti come Skydive di OpenAI chiedono di vedere e usare il computer."
+     ]
+    }
+   },
+   "watch-siri-recap-rinvio": {
+    "title": "Apple rinvia Siri Recap e Live Rewind. Le funzioni di Apple Watch che ascoltano restano in beta",
+    "sintesi": "Le due funzioni di Apple Watch che ascoltano l'ambiente non sono in watchOS 27.3: restano nelle beta, senza una data, dopo le critiche sulla privacy e le verifiche di due Stati americani.",
+    "descrizione": "Siri Recap e Live Rewind, presentate il 9 settembre con Apple Watch Series 12 e Ultra 4, non sono arrivate con watchOS 27.3. Restano nelle beta per sviluppatori e in quella pubblica, e Apple non indica una nuova data. La portavoce Nikki Rothberg lo ha spiegato a 9to5Mac e a The Verge: «We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community».\n\nIl rinvio arriva dopo l'inchiesta di Joseph Cox su 404 Media, secondo cui le due funzioni riassumono anche le conversazioni di chi sta vicino. Nelle prove di The Verge, Siri Recap ha scambiato un video di TikTok per una conversazione da riassumere. Dopo l'inchiesta il Dipartimento di giustizia del New Hampshire ha avviato una verifica sulle leggi che chiedono il consenso di chi viene registrato, e l'Illinois ha invitato i cittadini a presentare reclami.",
+    "approfondimento": {
+     "titolo": "Le persone che Siri Recap ascolta senza saperlo",
+     "punto": "Apple ha costruito le due funzioni attorno a una promessa: l'audio non esce dal chip e viene cancellato subito. Le domande di queste settimane riguardano altro, cioè le persone che vengono ascoltate senza saperlo.",
+     "sotto": [
+      "Secondo MacRumors l'audio viene elaborato nella Secure Exclave del chip S11, una zona isolata dal resto del sistema, e cancellato subito dopo. Non resta una trascrizione completa, e Siri Recap non attribuisce mai una frase a chi l'ha detta. Live Rewind, quando si attiva, suona un segnale e mostra un'animazione a tutto schermo, visibile anche a chi sta vicino. Sono protezioni pensate soprattutto per i dati di chi porta l'orologio, e rispondono solo in parte a chi gli sta accanto e non ha scelto di finire in un riassunto.",
+      "È il punto su cui intervengono le leggi di alcuni Stati americani, che chiedono il consenso di tutte le persone coinvolte in una conversazione registrata. iDrop News racconta anche quanto il sistema possa sbagliare: un riassunto su una gravidanza da tenere segreta veniva in realtà da una replica della sitcom «Mad About You» accesa in sottofondo. Le funzioni sono solo in inglese, chiedono un iPhone 16 o successivo e nell'Unione europea non ci sono: per chi vive qui il rinvio non cambia nulla nell'immediato.",
+      "Resta da capire che forma avranno quando usciranno dalla beta. Apple parla di rifinirle e di tenere conto dei commenti, ma non dice che cosa cambierà, né se ci sarà un segnale per chi sta intorno anche con Siri Recap. Il tema non riguarda solo l'orologio: secondo Bloomberg, i timori sulla privacy dei dispositivi con fotocamera hanno già spinto Apple a ripensare i suoi occhiali."
+     ]
+    }
+   },
+   "openai-skydive-mac": {
+    "title": "OpenAI porta Skydive sul Mac: ChatGPT guarda lo schermo e lo usa a comando vocale",
+    "sintesi": "Con Skydive l'app ChatGPT per Mac segue lo schermo come un video e ubbidisce alla voce; per OpenAI è fino a 26 volte più veloce del suo strumento precedente. Per ora solo sui piani più cari.",
+    "descrizione": "OpenAI ha aggiunto all'app ChatGPT per Mac Skydive, una modalità che controlla il computer guardando lo schermo come un flusso video continuo, invece che per immagini successive. Intanto ascolta la voce e distingue gli ordini dalla conversazione. Secondo i numeri di OpenAI, non verificati da terzi, è 17 volte più veloce del suo strumento precedente alla velocità standard e fino a 26 volte alla massima; su OSWorld 2.1, un test di riferimento, il tempo medio per completare un compito scende da circa 11 minuti a circa 2, scrive SiliconANGLE. Usa GPT-6.1 Terra, il modello per l'uso del computer uscito a ottobre.\n\nÈ disponibile da oggi per gli abbonati Pro e per i piani Business Premium, non per Free, Go e Plus; gli abbonati Pro di Regno Unito, Spazio economico europeo e Svizzera restano esclusi. Il gruppo che l'ha costruita è guidato da Ari Weinstein, che con Conrad Kramer aveva creato Workflow, l'app comprata da Apple nel 2017 e diventata Comandi rapidi.",
+    "approfondimento": {
+     "titolo": "Chi ha inventato Comandi rapidi ora porta un assistente rivale sul Mac",
+     "punto": "Skydive fa sul Mac quello che Apple vorrebbe far fare a Siri: usare le app a voce, al posto di chi le usa. L'hanno costruito le persone che avevano inventato l'automazione oggi presente in ogni iPhone.",
+     "sotto": [
+      "Ari Weinstein e Conrad Kramer avevano fondato Workflow, che Apple ha comprato nel 2017 e trasformato in Comandi rapidi. Più tardi hanno creato Sky, una startup per il Mac che OpenAI ha acquisito nell'ottobre 2025, portandosi dietro il gruppo. Skydive nasce da lì e riprende un'idea che Comandi rapidi chiedeva di costruire a mano, un passaggio alla volta: qui basta dire che cosa si vuole ottenere.",
+      "L'accesso costa. Skydive non c'è sui piani Free, Go e Plus, e anche sui piani Pro le ore sono contate: circa 5 a settimana su Pro 100 e 10 su Pro 200. Per funzionare chiede il permesso permanente di registrare lo schermo. OpenAI dice di non salvare immagini, video o audio e di non usarli per addestrare i modelli, ma può conservare una trascrizione, un riepilogo testuale dello schermo o l'elenco delle azioni se i suoi controlli di sicurezza segnalano un problema.",
+      "Lo stesso giorno è uscito macOS 27.3, in cui Siri AI può ordinare i file per tipo o eliminare quelli non aperti da oltre un mese. Sono compiti più circoscritti, svolti dentro le app di Apple e con i permessi che Apple concede, mentre Skydive chiede di vedere tutto lo schermo."
+     ]
+    }
+   },
+   "ternus-ai-non-passivi": {
+    "title": "Ternus: Apple non è passiva sull'intelligenza artificiale. E racconta come usa Siri AI",
+    "sintesi": "In un podcast tedesco il CEO di Apple respinge l'idea di un'azienda ferma sull'AI: Apple costruisce Siri AI, ma vuole anche che i suoi dispositivi siano i migliori per ogni forma di AI.",
+    "descrizione": "John Ternus, alla prima visita in Germania da amministratore delegato, ha parlato con Philipp Westermeyer nell'OMR Podcast, nei giorni in cui Apple apriva a Berlino il suo primo European Developer Center, inaugurato l'8 dicembre. Sull'intelligenza artificiale ha risposto così: «I don't think we're taking on a passive role. We don't want to ship technology for technology's sake».\n\nTernus ha descritto una strategia su due binari: Apple costruisce Siri AI, «which we think is a uniquely capable system», ma vuole anche che i suoi dispositivi siano i migliori per ogni forma di intelligenza artificiale. Ha detto di usare Siri AI molte volte al giorno, soprattutto per trovare foto e messaggi, e di averle chiesto come accendere la macchina del caffè nella camera d'albergo. A Monaco ha incontrato uno studio di architettura che fa girare i propri modelli sul Mac, per tenere i dati sensibili sul dispositivo.",
+    "approfondimento": {
+     "titolo": "La difesa di Ternus passa dal Mac più che da Siri",
+     "punto": "Ternus non promette di raggiungere i concorrenti sui modelli. Sposta il discorso sui dispositivi: se l'intelligenza artificiale degli altri gira meglio su un Mac, per lui anche quella conta.",
+     "sotto": [
+      "La seconda metà della risposta è la più concreta. «We also want Apple devices to be the best devices for all forms of AI», ha detto Ternus, e l'esempio che ha scelto non riguarda Siri: è lo studio di architettura di Monaco che costruisce strumenti propri e fa girare i modelli sul Mac, per non far uscire i dati dei clienti. È un uso dell'intelligenza artificiale che Apple non controlla, ma che passa dal suo hardware.",
+      "Le notizie dello stesso giorno rendono la frase meno astratta. OpenAI ha portato sul Mac Skydive, che usa le app al posto di chi le usa, e Anthropic ha aperto a Claude la costruzione di widget per iPhone e iPad: prodotti di altri che girano sui dispositivi di Apple, il caso che Ternus descrive come un obiettivo. Resta aperta l'altra metà, quanto Siri AI riesca a tenere il passo, con funzioni che nell'Unione europea non sono ancora arrivate e limiti d'uso giornalieri appena introdotti.",
+      "Nella stessa conversazione, riportata da 9to5Mac, Ternus ha raccontato di aver esitato quando Tim Cook gli ha chiesto di diventare amministratore delegato, e che a convincerlo è stata la moglie, sapendo quanto Apple contasse per lui."
+     ]
+    }
+   },
+   "apple-intelligence-cina-qwen": {
+    "title": "Apple Intelligence arriva in Cina con Qwen di Alibaba. Siri AI resta fuori",
+    "sintesi": "Dal 15 dicembre iPhone, iPad e Mac in Cina hanno Apple Intelligence, con il modello Qwen di Alibaba dentro Siri e gli Strumenti di scrittura; le funzioni di iOS 27 restano escluse.",
+    "descrizione": "Con iOS 27.3, iPadOS 27.3 e macOS 27.3 Apple Intelligence arriva per la prima volta in Cina continentale, su iPhone, iPad e Mac compatibili. Negli Stati Uniti era uscita con iOS 18.1; in Cina, ricorda MacRumors, Apple ha dovuto prima trovare un partner locale, Alibaba, e ottenere il via libera delle autorità. Bloomberg lo aveva anticipato a ottobre, compresa l'assenza di Siri AI.\n\nIl modello Qwen di Alibaba lavora dentro Siri, gli Strumenti di scrittura e Visual Intelligence: Siri può passargli le domande più ampie e quelle su foto e documenti, PDF compresi, e negli Strumenti di scrittura Qwen può anche generare un testo da una richiesta. Ci sono la traduzione dal vivo in Messaggi, FaceTime e Telefono, la Pulizia nelle Foto, i riepiloghi di posta e notifiche. Mancano Siri AI, l'app Siri e le funzioni più recenti di iOS 27. Serve un iPhone 15 Pro o successivo, un iPad o un Mac con chip M, oppure il MacBook Neo.",
+    "approfondimento": {
+     "titolo": "In Cina l'intelligenza di Apple passa da Alibaba",
+     "punto": "Il lancio cinese arriva molto dopo quello americano e con un pacchetto diverso: le domande più ampie le gestisce Qwen di Alibaba, e Siri AI, la novità principale presentata da Apple quest'anno, resta fuori.",
+     "sotto": [
+      "Secondo MacRumors, Apple non ha potuto lanciare Apple Intelligence in Cina finché non ha trovato un'azienda locale con cui allearsi e non ha ottenuto l'approvazione delle autorità. Il risultato è un'Apple Intelligence in cui le funzioni di base sono quelle conosciute altrove, dalla Pulizia nelle Foto ai riepiloghi delle notifiche, mentre le risposte che chiedono un modello più grande passano da Qwen. In Cina Qwen può anche generare un testo a partire da una richiesta, oltre a correggere e riassumere.",
+      "Anche il calendario è cambiato strada facendo. A ottobre Apple aveva parlato di un'uscita prima su iPhone, con le altre piattaforme a seguire; il primo pacchetto arriva invece su iPhone, iPad e Mac nello stesso giorno. Per usarlo, dispositivo e lingua di Siri devono essere impostati in inglese o in cinese semplificato.",
+      "Restano fuori anche altri pezzi dell'aggiornamento: Gym Strength, il nuovo programma di allenamento di Fitness+, per esempio, non è disponibile in Cina continentale. Per ora non è noto se e quando arriverà Siri AI, né con quale partner."
+     ]
+    }
+   },
+   "corte-suprema-ossigeno-watch": {
+    "title": "La Corte Suprema non riesamina il caso dell'ossigeno nel sangue su Apple Watch. Il divieto resta",
+    "sintesi": "I giudici americani non ascolteranno il ricorso di Apple contro il divieto di importazione nato dai brevetti di Masimo; la misurazione resta possibile perché il calcolo lo fa l'iPhone.",
+    "descrizione": "La Corte Suprema degli Stati Uniti ha deciso di non esaminare il ricorso di Apple contro il divieto di importazione legato alla misurazione dell'ossigeno nel sangue di Apple Watch. La decisione non entra nel merito, ma lascia in vigore il divieto. Nel 2023 la Commissione per il commercio internazionale aveva stabilito che Apple violava brevetti di Masimo e Cercacor Laboratories, e a marzo la Corte d'appello federale aveva confermato. Apple sosteneva che gli investimenti di Masimo non soddisfacessero il requisito dell'industria nazionale necessario per un divieto: i giudici non hanno voluto valutarlo.\n\nPer chi ha un Apple Watch negli Stati Uniti non cambia nulla nell'immediato. Da gennaio 2024 Apple aveva disattivato la funzione su Series 9 e Ultra 2, e nell'agosto 2025 l'ha riportata con una modifica approvata dalla dogana: l'orologio raccoglie il dato, il calcolo lo fa l'iPhone abbinato e il risultato compare in Salute, nella sezione Respiratorio."
+   },
+   "apple-quattro-dispositivi-ai-2027": {
+    "title": "Bloomberg: nel 2027 Apple presenterebbe quattro dispositivi per l'AI a pochi mesi l'uno dall'altro",
+    "sintesi": "Secondo Gurman arriverebbero occhiali smart, AirPods con fotocamere, un robot da tavolo e un hub per la sicurezza di casa; gli occhiali potrebbero essere presentati alla WWDC di giugno.",
+    "descrizione": "Mark Gurman scrive su Bloomberg che Apple punta a presentare nel 2027 quattro nuovi dispositivi costruiti attorno a Siri AI, a pochi mesi di distanza l'uno dall'altro, un ritmo che definisce praticamente senza precedenti per l'azienda. I primi sarebbero gli occhiali smart, attesi alla WWDC di giugno, che userebbero le fotocamere per dare a Siri informazioni su quello che circonda chi li indossa. Seguirebbero gli AirPods con fotocamere, una versione robotica di HomeView con lo schermo che ruota sopra la base, e un hub di sicurezza domestica che lavorerebbe con HomeView e con la nuova Apple Home Collection. Apple valuterebbe di mostrare il robot in anteprima già alla WWDC.\n\nSecondo Gurman alcuni di questi prodotti hanno già avuto problemi di sviluppo, anche se nessuno risulta rinviato, e i timori sulla privacy dei dispositivi con fotocamera hanno già spinto Apple a ripensare gli occhiali. Resta da vedere, scrive, se i modelli di Apple saranno pronti in tempo e quanta domanda ci sarà."
+   },
+   "app-salute-ridisegnata": {
+    "title": "La nuova app Salute arriva con iOS 27.3. Negli Stati Uniti si prenotano anche le analisi",
+    "sintesi": "L'app Salute ridisegnata ha tre sezioni e una stima chiamata Health Age; Fitness+ aggiunge Gym Strength, con piani di quattro settimane per allenarsi in palestra.",
+    "descrizione": "Tolta dalle prime beta di iOS 27.2, l'app Salute ridisegnata arriva con iOS 27.3 e iPadOS 27.3. Si divide in tre sezioni. Insights mostra riepiloghi che cambiano nel corso della giornata, dal sonno al mattino agli anelli Attività più tardi. Longevity segue l'andamento di lungo periodo, dalla frequenza cardiaca a riposo al colesterolo LDL, e lo riassume in una stima chiamata Health Age. Browse serve a sfogliare i dati. Dodici test da fare a casa misurano flessibilità, forza, equilibrio e VO2 max con la fotocamera dell'iPhone, e il video non viene salvato. Negli Stati Uniti si può comprare un pannello di analisi da 119 dollari, con oltre 50 biomarcatori, e prenotare il prelievo in circa 2.000 sedi Quest Diagnostics.\n\nFitness+ aggiunge Gym Strength, piani di quattro settimane per la palestra adattati agli obiettivi e agli attrezzi disponibili. È compreso nell'abbonamento."
+   },
+   "verizon-iphone-handoff": {
+    "title": "Verizon attiva iPhone Handoff, ma lo fa pagare il doppio di T-Mobile",
+    "sintesi": "Negli Stati Uniti il numero condiviso fra due iPhone arriva sul secondo operatore a 10 dollari al mese, contro i 5 di T-Mobile; serve iOS 27.3. AT&T non si è impegnata.",
+    "descrizione": "Verizon è il secondo operatore degli Stati Uniti, dopo T-Mobile, a supportare iPhone Handoff, la funzione di iOS 27 che sposta lo stesso numero di telefono fra due iPhone. Costa 10 dollari al mese, il doppio dei 5 chiesti da T-Mobile, e richiede iOS 27.3 più un aggiornamento delle impostazioni dell'operatore: non tutti la vedranno subito.\n\nIl numero è attivo su un solo iPhone alla volta. Quando lo si sposta, chiamate, segreteria, messaggi e posizione in Dov'è passano al telefono attivo, mentre i dati sincronizzati con iCloud restano aggiornati su entrambi. L'Apple Watch abbinato non segue il numero, e inoltro di chiamata e identificativo del chiamante restano legati all'iPhone principale. AT&T non ha preso impegni: a settembre aveva indicato le opzioni già esistenti per trasferire la eSIM. A ottobre Allison Johnson di The Verge, dopo averla provata, si chiedeva per chi fosse davvero pensata."
+   },
+   "iphone-duo-500mila-app": {
+    "title": "Le app adattate a iPhone Duo superano le 500.000",
+    "sintesi": "Apple dice che le app pronte per iPhone Duo sono oltre mezzo milione: erano più di 200.000 il 16 novembre e il doppio il 3 dicembre, secondo Greg Joswiak.",
+    "descrizione": "Il numero è comparso in una riga del comunicato di Apple sulle novità di iOS 27.3, non in un annuncio dedicato: le app ottimizzate per iPhone Duo sono più di 500.000. Fra gli esempi Apple cita Fantastical, Netflix, Zoom e Asphalt Legends. La crescita è rapida: il 16 novembre Greg Joswiak, responsabile del marketing mondiale, aveva scritto su X che erano oltre 200.000, e il 3 dicembre che erano raddoppiate.\n\nLa scarsità di app adattate era uno dei limiti indicati nelle prime recensioni. Una ragione, ricorda 9to5Mac, sta nei tempi: Apple ha pubblicato la prima beta di Xcode 27.1 con il supporto a iPhone Duo solo a metà settembre, e ha cominciato ad accettare le app meno di tre settimane prima del lancio."
+   },
+   "claude-widget-iphone": {
+    "title": "Claude costruisce widget per la schermata Home di iPhone e iPad, descritti a parole",
+    "sintesi": "Nell'app di Anthropic si descrive il widget che si vuole e Claude lo crea; è in beta per i piani Pro, Max e Ultra, e ogni widget può interrogare Claude 30 volte al giorno.",
+    "descrizione": "Anthropic ha aggiunto all'app Claude per iPhone e iPad la possibilità di costruire widget per la schermata Home descrivendoli a parole. Gli esempi dell'azienda sono il prossimo impegno in agenda con il pulsante per collegarsi, il conto alla rovescia per un lancio con le cose ancora da fare e un tabellone in stile retrò per il punteggio di una partita di pickleball. Ogni widget può collegarsi a una sola app connessa a Claude o a siti approvati, e non funziona con la maggior parte delle app di finanza e di salute né con i siti che chiedono una chiave API.\n\nIl widget si aggiorna ogni 15-60 minuti anche ad app chiusa, ma si ferma se Claude non viene aperto per sette giorni. Può contattare Claude 30 volte al giorno per dispositivo, e sia la creazione sia le richieste consumano i limiti del piano. È in beta per Pro, Max e Ultra e richiede iOS o iPadOS 26.4."
+   },
+   "sanzioni-ue-sviluppatori-russia": {
+    "title": "Le sospensioni per le sanzioni UE colpiscono sviluppatori che hanno lasciato la Russia da anni",
+    "sintesi": "Secondo Ars Technica Apple ha sospeso gli account di sviluppatori legati alla Russia anche quando vivono altrove da tempo; alcuni aspettano una risposta da mesi.",
+    "descrizione": "Circa sei mesi fa l'Unione europea ha vietato le transazioni con società di Russia e Bielorussia che offrono servizi legati alle criptovalute, e Apple ha cominciato a sospendere gli account sviluppatore collegati a quei paesi e coinvolti in attività di questo tipo. Secondo un'inchiesta di Ars Technica, ripresa da 9to5Mac, l'applicazione è stata troppo larga: sono stati sospesi anche sviluppatori che hanno lasciato la Russia o la Bielorussia anni fa e vivono stabilmente altrove.\n\nApple promette una revisione in 14 giorni, ma almeno tre sviluppatori hanno detto ad Ars di non essere riusciti a far esaminare i documenti di residenza. Dmitrii Spichakov, che vive in Argentina, ha scritto su Hacker News dopo 69 giorni di silenzio che «no human will respond»; Ivan Grachev, in Turchia, ha spedito ad Apple una lettera con tutti i documenti, senza risposta. In serata Apple ha fornito a 9to5Mac ulteriore contesto, e l'articolo è stato aggiornato."
+   },
+   "macbook-neo-air-2027": {
+    "title": "Nei primi mesi del 2027 due MacBook nuovi: il Neo con 12 GB di memoria e l'Air con M6",
+    "sintesi": "Secondo 9to5Mac il MacBook Neo passerebbe al chip A19 Pro e a 12 GB di RAM fra febbraio e marzo; l'Air cambierebbe solo il chip, con l'M6.",
+    "descrizione": "9to5Mac mette in fila le voci sui primi Mac del 2027. Il MacBook Neo avrebbe la sua prima revisione fra febbraio e marzo, con il chip A19 Pro e 12 GB di RAM invece di 8, uno dei limiti più citati del modello attuale. Per 9to5Mac non è un aggiornamento pensato per chi ha già un Neo, ma per continuare ad attirare chi arriva per la prima volta al Mac.\n\nIl MacBook Air arriverebbe nei primi mesi dell'anno con il chip M6, più core e più banda di memoria, come il MacBook Pro aggiornato di recente, senza cambiare aspetto. Un Air ridisegnato con schermo OLED potrebbe arrivare più avanti nel 2027 o all'inizio del 2028. Bloomberg aveva già indicato un nuovo Neo e un Air aggiornato fra i prodotti attesi entro aprile."
+   },
+   "siri-ai-dieci-consigli": {
+    "title": "Dieci cose da chiedere a Siri AI dopo l'aggiornamento, secondo Apple",
+    "sintesi": "Apple pubblica dieci esempi d'uso di Siri AI, dalle schede di Safari al calendario riempito con la fotocamera fino ai file del Mac. Nell'Unione europea su iPhone non c'è ancora.",
+    "descrizione": "Lo stesso giorno di iOS 27.3 Apple ha pubblicato nella sua newsroom dieci esempi di cose da chiedere a Siri AI. Si possono gestire le schede di Safari e farsi dire i dettagli importanti di una pagina; su iPad, aggiungere più eventi al calendario in una volta inquadrando qualcosa con la fotocamera; su Mac, far ordinare i file per tipo o eliminare quelli non aperti da oltre un mese. Siri AI risponde anche a domande sui dati di Salute, come il punteggio medio del sonno.\n\nIn fondo alla pagina Apple ricorda che nell'Unione europea Siri AI non è disponibile su iPhone, iPad, Apple Watch e Apple TV, e che l'azienda sta cercando una strada con la UE. Sotto i 13 anni le funzioni sono limitate, e quelle che usano i server hanno limiti giornalieri."
+   },
+   "siri-voce-australiana-ios-27-4": {
+    "title": "Con iOS 27.4 la voce espressiva di Siri AI imparerebbe l'accento australiano",
+    "sintesi": "Nel codice di iOS 27.4, atteso a febbraio, pdfu ha trovato l'inglese australiano fra gli accenti della voce espressiva di Siri AI; in lavorazione anche l'irlandese e il sudafricano.",
+    "descrizione": "Con iOS 27 la voce di Siri AI si può regolare per espressività e ritmo, ma solo con gli accenti americano e britannico e solo su iPhone 17 Pro, iPhone Air e iPhone 18 Pro. Secondo pdfu, che analizza il codice delle versioni di prova, iOS 27.4 aggiungerebbe l'inglese australiano; nel codice ci sono anche voci con accento irlandese e sudafricano. iOS 27.4 è atteso a febbraio."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "È la giornata di iOS 27.3, l'aggiornamento più corposo dell'anno, e di quello che non contiene: le due funzioni di Apple Watch che ascoltano l'ambiente restano in prova. Apple Intelligence arriva in Cina con un modello di Alibaba, mentre sul Mac OpenAI mostra un assistente che usa le app al posto nostro. E in un podcast tedesco John Ternus difende la strada scelta da Apple sull'intelligenza artificiale.",
+  "top3": [
+   "iOS 27.3 è disponibile: Siri AI agisce nelle app e torna la nuova Salute",
+   "Apple rinvia Siri Recap e Live Rewind dopo le critiche sulla privacy",
+   "OpenAI porta Skydive sul Mac: ChatGPT usa il computer a voce"
+  ],
+  "editoriale": {
+   "titolo": "Quando è pronta una funzione che ascolta?",
+   "testo": [
+    "Lunedì Apple ha pubblicato il suo aggiornamento più corposo dell'anno e, nello stesso giorno, ha tenuto fuori due funzioni presentate a settembre insieme ai nuovi Apple Watch. Siri Recap e Live Rewind restano in prova: un'inchiesta di 404 Media ha mostrato che riassumono anche chi sta vicino a chi porta l'orologio, e due Stati americani hanno cominciato a farsi domande. Poche ore dopo OpenAI ha messo a disposizione Skydive, che guarda lo schermo del Mac e lo usa a voce, con i numeri sulla velocità dichiarati dall'azienda stessa e un elenco di condizioni sulla privacy.",
+    "John Ternus, in Germania, aveva detto una frase che si adatta a entrambe le notizie: «We don't want to ship technology for technology's sake». Pronunciata da chi è accusato di essere indietro può sembrare una giustificazione, ma accanto al rinvio somiglia anche a un criterio: una funzione che riassume le conversazioni degli altri non è pronta solo perché funziona. Resta il fatto che il rinvio è arrivato dopo l'inchiesta, non prima.",
+    "Il 2027 renderà la domanda più concreta. Secondo Bloomberg, Apple prepara occhiali e AirPods con fotocamere, e i timori sulla privacy hanno già fatto ripensare il progetto degli occhiali. Per chi userà questi prodotti, e per chi starà loro accanto, conterà sapere che cosa vedono e sentono. È probabile che la risposta, più dei tempi di lancio, decida quanta fiducia riceveranno."
+   ],
+   "notizie": [
+    "watch-siri-recap-rinvio",
+    "openai-skydive-mac",
+    "ternus-ai-non-passivi",
+    "apple-quattro-dispositivi-ai-2027"
+   ]
+  },
+  "news": {
+   "ios-27-3-rilascio": {
+    "title": "iOS 27.3 è disponibile. Siri AI lavora dentro le app e arriva la nuova Salute",
+    "sintesi": "Apple ha pubblicato iOS 27.3 e gli aggiornamenti di tutti i suoi sistemi: Siri AI agisce dentro quattordici app, arriva la nuova Salute e si correggono oltre 125 vulnerabilità.",
+    "descrizione": "Lunedì Apple ha rilasciato iOS 27.3 insieme alle versioni 27.3 di iPadOS, macOS Golden Gate, watchOS, tvOS, visionOS e del software di HomePod. È il secondo aggiornamento maggiore del ciclo. Siri AI ora agisce dentro quattordici app di Apple, da Mail a Note a Comandi rapidi, e in una sola richiesta può spostare, etichettare o condividere fino a mille email, messaggi, foto o file. Nell'Unione europea, però, su iPhone Siri AI non è ancora disponibile.\n\nL'app Salute ridisegnata, tolta dalle beta di iOS 27.2, arriva ora con la stima chiamata Health Age. Safari aggiunge le schede verticali e una modalità scura per i siti che non ne hanno una, e iPhone Duo si sblocca col volto anche da chiuso, senza Face ID. Secondo 9to5Mac l'aggiornamento corregge oltre 125 vulnerabilità. Su Apple Watch mancano Siri Recap e Live Rewind, rinviati.",
+    "approfondimento": {
+     "titolo": "Siri AI ha un limite giornaliero. Per alzarlo serve iCloud+",
+     "punto": "Con iOS 27.3 le richieste a Siri AI che passano dai server di Apple hanno un tetto giornaliero. Per alzarlo serve un piano iCloud+ più grande, e quanto valga il tetto di base Apple non lo dice.",
+     "sotto": [
+      "Le funzioni che Siri AI esegue sul dispositivo non hanno limiti; quelle che passano dai server di Apple sì, con una quota giornaliera. Con iCloud+ da 200 GB la quota raddoppia, con il piano da 2 TB diventa cinque volte quella di base. Quante richieste valga la quota di base per ora non è noto, e non è chiaro che cosa succeda quando la si esaurisce: è facile aspettarsi che lo dicano le prime settimane d'uso.",
+      "Anche sul fronte della sicurezza l'aggiornamento è corposo. 9to5Mac conta oltre 125 vulnerabilità corrette in iOS 27.3, e secondo il sito tedesco MacGadget macOS 27.3 e gli aggiornamenti per Tahoe e Sequoia ne correggono più di 200 ciascuno. Apple ha aggiornato anche i sistemi più vecchi, con macOS 26.7.4, macOS 15.8.4 e iPadOS 26.7.4, solo per la sicurezza: chi non vuole ancora passare alla versione 27 ha comunque un motivo per aggiornare.",
+      "Un dettaglio riguarda chi aveva installato la versione candidata: secondo Tecnología Geek quella data agli sviluppatori era la build 24C65, mentre la definitiva è la 24C69, e chi aveva la prima deve scaricare di nuovo l'aggiornamento completo. Sul Mac cambia anche il modo di concedere i permessi. Secondo BGR l'accesso completo al disco ora spiega nel dettaglio che cosa si autorizza e si può limitare a singole cartelle, un controllo utile ora che strumenti come Skydive di OpenAI chiedono di vedere e usare il computer."
+     ]
+    }
+   },
+   "watch-siri-recap-rinvio": {
+    "title": "Apple rinvia Siri Recap e Live Rewind. Le funzioni di Apple Watch che ascoltano restano in beta",
+    "sintesi": "Le due funzioni di Apple Watch che ascoltano l'ambiente non sono in watchOS 27.3: restano nelle beta, senza una data, dopo le critiche sulla privacy e le verifiche di due Stati americani.",
+    "descrizione": "Siri Recap e Live Rewind, presentate il 9 settembre con Apple Watch Series 12 e Ultra 4, non sono arrivate con watchOS 27.3. Restano nelle beta per sviluppatori e in quella pubblica, e Apple non indica una nuova data. La portavoce Nikki Rothberg lo ha spiegato a 9to5Mac e a The Verge: «We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community».\n\nIl rinvio arriva dopo l'inchiesta di Joseph Cox su 404 Media, secondo cui le due funzioni riassumono anche le conversazioni di chi sta vicino. Nelle prove di The Verge, Siri Recap ha scambiato un video di TikTok per una conversazione da riassumere. Dopo l'inchiesta il Dipartimento di giustizia del New Hampshire ha avviato una verifica sulle leggi che chiedono il consenso di chi viene registrato, e l'Illinois ha invitato i cittadini a presentare reclami.",
+    "approfondimento": {
+     "titolo": "Le persone che Siri Recap ascolta senza saperlo",
+     "punto": "Apple ha costruito le due funzioni attorno a una promessa: l'audio non esce dal chip e viene cancellato subito. Le domande di queste settimane riguardano altro, cioè le persone che vengono ascoltate senza saperlo.",
+     "sotto": [
+      "Secondo MacRumors l'audio viene elaborato nella Secure Exclave del chip S11, una zona isolata dal resto del sistema, e cancellato subito dopo. Non resta una trascrizione completa, e Siri Recap non attribuisce mai una frase a chi l'ha detta. Live Rewind, quando si attiva, suona un segnale e mostra un'animazione a tutto schermo, visibile anche a chi sta vicino. Sono protezioni pensate soprattutto per i dati di chi porta l'orologio, e rispondono solo in parte a chi gli sta accanto e non ha scelto di finire in un riassunto.",
+      "È il punto su cui intervengono le leggi di alcuni Stati americani, che chiedono il consenso di tutte le persone coinvolte in una conversazione registrata. iDrop News racconta anche quanto il sistema possa sbagliare: un riassunto su una gravidanza da tenere segreta veniva in realtà da una replica della sitcom «Mad About You» accesa in sottofondo. Le funzioni sono solo in inglese, chiedono un iPhone 16 o successivo e nell'Unione europea non ci sono: per chi vive qui il rinvio non cambia nulla nell'immediato.",
+      "Resta da capire che forma avranno quando usciranno dalla beta. Apple parla di rifinirle e di tenere conto dei commenti, ma non dice che cosa cambierà, né se ci sarà un segnale per chi sta intorno anche con Siri Recap. Il tema non riguarda solo l'orologio: secondo Bloomberg, i timori sulla privacy dei dispositivi con fotocamera hanno già spinto Apple a ripensare i suoi occhiali."
+     ]
+    }
+   },
+   "openai-skydive-mac": {
+    "title": "OpenAI porta Skydive sul Mac: ChatGPT guarda lo schermo e lo usa con la voce",
+    "sintesi": "Con Skydive l'app ChatGPT per Mac segue lo schermo come un video e ubbidisce alla voce; per OpenAI è fino a 26 volte più veloce del suo strumento precedente. Per ora solo sui piani più cari.",
+    "descrizione": "OpenAI ha aggiunto all'app ChatGPT per Mac Skydive, una modalità che controlla il computer guardando lo schermo come un flusso video continuo, invece che per immagini successive. Intanto ascolta la voce e distingue gli ordini dalla conversazione. Secondo i numeri di OpenAI, non verificati da terzi, è 17 volte più veloce del suo strumento precedente alla velocità standard e fino a 26 volte alla massima; su OSWorld 2.1, un test di riferimento, il tempo medio per completare un compito scende da circa 11 minuti a circa 2, scrive SiliconANGLE. Usa GPT-6.1 Terra, il modello per l'uso del computer uscito a ottobre.\n\nÈ disponibile da oggi per gli abbonati Pro e per i piani Business Premium, non per Free, Go e Plus; gli abbonati Pro di Regno Unito, Spazio economico europeo e Svizzera restano esclusi. Il gruppo che l'ha costruita è guidato da Ari Weinstein, che con Conrad Kramer aveva creato Workflow, l'app comprata da Apple nel 2017 e diventata Comandi rapidi.",
+    "approfondimento": {
+     "titolo": "Chi ha inventato Comandi rapidi ora porta un assistente rivale sul Mac",
+     "punto": "Skydive usa le app del Mac a voce, al posto di chi le usa, nella stessa direzione presa da Siri AI. L'hanno costruito le persone che avevano inventato l'automazione oggi presente in ogni iPhone.",
+     "sotto": [
+      "Ari Weinstein e Conrad Kramer avevano fondato Workflow, che Apple ha comprato nel 2017 e trasformato in Comandi rapidi. Più tardi hanno creato Sky, una startup per il Mac che OpenAI ha acquisito nell'ottobre 2025, portandosi dietro il gruppo. Skydive nasce da lì e riprende un'idea che Comandi rapidi chiedeva di costruire a mano, un passaggio alla volta: qui basta dire che cosa si vuole ottenere.",
+      "L'accesso costa. Skydive non c'è sui piani Free, Go e Plus, e anche sui piani Pro le ore sono contate: circa 5 a settimana su Pro 100 e 10 su Pro 200. Per funzionare chiede il permesso permanente di registrare lo schermo. OpenAI dice di non salvare immagini, video o audio e di non usarli per addestrare i modelli, ma può conservare una trascrizione, un riepilogo testuale dello schermo o l'elenco delle azioni se i suoi controlli di sicurezza segnalano un problema.",
+      "Lo stesso giorno è uscito macOS 27.3, in cui Siri AI può ordinare i file per tipo o eliminare quelli non aperti da oltre un mese. Sono compiti più circoscritti, svolti dentro le app di Apple e con i permessi che Apple concede, mentre Skydive chiede di vedere tutto lo schermo."
+     ]
+    }
+   },
+   "ternus-ai-non-passivi": {
+    "title": "Ternus: Apple non è passiva sull'intelligenza artificiale. E racconta come usa Siri AI",
+    "sintesi": "In un podcast tedesco il CEO di Apple respinge l'idea di un'azienda ferma sull'AI: Apple costruisce Siri AI, ma vuole anche che i suoi dispositivi siano i migliori per ogni forma di AI.",
+    "descrizione": "John Ternus, alla prima visita in Germania da amministratore delegato, ha parlato con Philipp Westermeyer nell'OMR Podcast, nei giorni in cui Apple apriva a Berlino il suo primo European Developer Center, inaugurato l'8 dicembre. Sull'intelligenza artificiale ha risposto così: «I don't think we're taking on a passive role. We don't want to ship technology for technology's sake».\n\nTernus ha descritto una strategia su due binari: Apple costruisce Siri AI, «which we think is a uniquely capable system», ma vuole anche che i suoi dispositivi siano i migliori per ogni forma di intelligenza artificiale. Ha detto di usare Siri AI molte volte al giorno, soprattutto per trovare foto e messaggi, e di averle chiesto come accendere la macchina del caffè nella camera d'albergo. A Monaco ha incontrato uno studio di architettura che fa girare i propri modelli sul Mac, per tenere i dati sensibili sul dispositivo.",
+    "approfondimento": {
+     "titolo": "La difesa di Ternus passa dal Mac più che da Siri",
+     "punto": "Ternus non promette di raggiungere i concorrenti sui modelli. Sposta il discorso sui dispositivi: se l'intelligenza artificiale degli altri gira meglio su un Mac, per lui anche quella conta.",
+     "sotto": [
+      "«We also want Apple devices to be the best devices for all forms of AI», ha aggiunto Ternus. L'esempio che ha scelto non riguarda Siri: è lo studio di architettura di Monaco che costruisce strumenti propri e fa girare i modelli sul Mac, per non far uscire i dati dei clienti. È un uso dell'intelligenza artificiale che Apple non controlla, ma che passa dal suo hardware.",
+      "Le notizie dello stesso giorno rendono la frase meno astratta. OpenAI ha portato sul Mac Skydive, che usa le app al posto di chi le usa, e Anthropic ha aperto a Claude la costruzione di widget per iPhone e iPad: prodotti di altri che girano sui dispositivi di Apple, il caso che Ternus descrive come un obiettivo. Resta aperta l'altra metà, quanto Siri AI riesca a tenere il passo, con funzioni che nell'Unione europea non sono ancora arrivate e limiti d'uso giornalieri appena introdotti.",
+      "Nella stessa conversazione, riportata da 9to5Mac, Ternus ha raccontato di aver esitato quando Tim Cook gli ha chiesto di diventare amministratore delegato, e che a convincerlo è stata la moglie, sapendo quanto Apple contasse per lui."
+     ]
+    }
+   },
+   "apple-intelligence-cina-qwen": {
+    "title": "Apple Intelligence arriva in Cina con Qwen di Alibaba. Siri AI resta fuori",
+    "sintesi": "Dal 15 dicembre iPhone, iPad e Mac in Cina hanno Apple Intelligence, con il modello Qwen di Alibaba dentro Siri e gli Strumenti di scrittura; le funzioni di iOS 27 restano escluse.",
+    "descrizione": "Con iOS 27.3, iPadOS 27.3 e macOS 27.3 Apple Intelligence arriva per la prima volta in Cina continentale, su iPhone, iPad e Mac compatibili. Negli Stati Uniti era uscita con iOS 18.1; in Cina, ricorda MacRumors, Apple ha dovuto prima trovare un partner locale, Alibaba, e ottenere il via libera delle autorità. Bloomberg lo aveva anticipato a ottobre, compresa l'assenza di Siri AI.\n\nIl modello Qwen di Alibaba lavora dentro Siri, gli Strumenti di scrittura e Visual Intelligence: Siri può passargli le domande più ampie e quelle su foto e documenti, PDF compresi, e negli Strumenti di scrittura Qwen può anche generare un testo da una richiesta. Ci sono la traduzione dal vivo in Messaggi, FaceTime e Telefono, la Pulizia nelle Foto, i riepiloghi di posta e notifiche. Mancano Siri AI, l'app Siri e le funzioni più recenti di iOS 27. Serve un iPhone 15 Pro o successivo, un iPad o un Mac con chip M, oppure il MacBook Neo.",
+    "approfondimento": {
+     "titolo": "In Cina l'intelligenza di Apple passa da Alibaba",
+     "punto": "Il lancio cinese arriva molto dopo quello americano e con un pacchetto diverso: le domande più ampie le gestisce Qwen di Alibaba, e Siri AI, la novità principale presentata da Apple quest'anno, resta fuori.",
+     "sotto": [
+      "Secondo MacRumors, Apple non ha potuto lanciare Apple Intelligence in Cina finché non ha trovato un'azienda locale con cui allearsi e non ha ottenuto l'approvazione delle autorità. Il risultato è un'Apple Intelligence in cui le funzioni di base sono quelle conosciute altrove, dalla Pulizia nelle Foto ai riepiloghi delle notifiche, mentre le risposte che chiedono un modello più grande passano da Qwen. In Cina Qwen può anche generare un testo a partire da una richiesta, oltre a correggere e riassumere.",
+      "Anche il calendario è cambiato strada facendo. A ottobre Apple aveva parlato di un'uscita prima su iPhone, con le altre piattaforme a seguire; il primo pacchetto arriva invece su iPhone, iPad e Mac nello stesso giorno. Per usarlo, dispositivo e lingua di Siri devono essere impostati in inglese o in cinese semplificato.",
+      "Restano fuori anche altri pezzi dell'aggiornamento: Gym Strength, il nuovo programma di allenamento di Fitness+, per esempio, non è disponibile in Cina continentale. Per ora non è noto se e quando arriverà Siri AI, né con quale partner."
+     ]
+    }
+   },
+   "corte-suprema-ossigeno-watch": {
+    "title": "La Corte Suprema non riesamina il caso dell'ossigeno nel sangue su Apple Watch. Il divieto resta",
+    "sintesi": "I giudici americani non ascolteranno il ricorso di Apple contro il divieto di importazione nato dai brevetti di Masimo; la misurazione resta possibile perché il calcolo lo fa l'iPhone.",
+    "descrizione": "La Corte Suprema degli Stati Uniti ha deciso di non esaminare il ricorso di Apple contro il divieto di importazione legato alla misurazione dell'ossigeno nel sangue di Apple Watch. La decisione non entra nel merito, ma lascia in vigore il divieto. Nel 2023 la Commissione per il commercio internazionale aveva stabilito che Apple violava brevetti di Masimo e Cercacor Laboratories, e a marzo la Corte d'appello federale aveva confermato. Apple sosteneva che gli investimenti di Masimo non soddisfacessero il requisito dell'industria nazionale necessario per un divieto: i giudici non hanno voluto valutarlo.\n\nPer chi ha un Apple Watch negli Stati Uniti non cambia nulla nell'immediato. Da gennaio 2024 Apple aveva disattivato la funzione su Series 9 e Ultra 2, e nell'agosto 2025 l'ha riportata con una modifica approvata dalla dogana: l'orologio raccoglie il dato, il calcolo lo fa l'iPhone abbinato e il risultato compare in Salute, nella sezione Respiratorio."
+   },
+   "apple-quattro-dispositivi-ai-2027": {
+    "title": "Bloomberg: nel 2027 Apple presenterebbe quattro dispositivi per l'AI a pochi mesi l'uno dall'altro",
+    "sintesi": "Secondo Gurman arriverebbero occhiali smart, AirPods con fotocamere, un robot da tavolo e un hub per la sicurezza di casa; gli occhiali potrebbero essere presentati alla WWDC di giugno.",
+    "descrizione": "Mark Gurman scrive su Bloomberg che Apple punta a presentare nel 2027 quattro nuovi dispositivi costruiti attorno a Siri AI, a pochi mesi di distanza l'uno dall'altro, un ritmo che definisce praticamente senza precedenti per l'azienda. I primi sarebbero gli occhiali smart, attesi alla WWDC di giugno, che userebbero le fotocamere per dare a Siri informazioni su quello che circonda chi li indossa. Seguirebbero gli AirPods con fotocamere, una versione robotica di HomeView con lo schermo che ruota sopra la base, e un hub di sicurezza domestica che lavorerebbe con HomeView e con la nuova Apple Home Collection. Apple valuterebbe di mostrare il robot in anteprima già alla WWDC.\n\nSecondo Gurman alcuni di questi prodotti hanno già avuto problemi di sviluppo, anche se nessuno risulta rinviato, e i timori sulla privacy dei dispositivi con fotocamera hanno già spinto Apple a ripensare gli occhiali. Resta da vedere, scrive, se i modelli di Apple saranno pronti in tempo e quanta domanda ci sarà."
+   },
+   "app-salute-ridisegnata": {
+    "title": "La nuova app Salute arriva con iOS 27.3. Negli Stati Uniti si prenotano anche le analisi",
+    "sintesi": "L'app Salute ridisegnata ha tre sezioni e una stima chiamata Health Age; Fitness+ aggiunge Gym Strength, con piani di quattro settimane per allenarsi in palestra.",
+    "descrizione": "Tolta dalle prime beta di iOS 27.2, l'app Salute ridisegnata arriva con iOS 27.3 e iPadOS 27.3. Si divide in tre sezioni. Insights mostra riepiloghi che cambiano nel corso della giornata, dal sonno al mattino agli anelli Attività più tardi. Longevity segue l'andamento di lungo periodo, dalla frequenza cardiaca a riposo al colesterolo LDL, e lo riassume in una stima chiamata Health Age. Browse serve a sfogliare i dati. Dodici test da fare a casa misurano flessibilità, forza, equilibrio e VO2 max con la fotocamera dell'iPhone, e il video non viene salvato. Negli Stati Uniti si può comprare un pannello di analisi da 119 dollari, con oltre 50 biomarcatori, e prenotare il prelievo in circa 2.000 sedi Quest Diagnostics.\n\nFitness+ aggiunge Gym Strength, piani di quattro settimane per la palestra adattati agli obiettivi e agli attrezzi disponibili. È compreso nell'abbonamento."
+   },
+   "verizon-iphone-handoff": {
+    "title": "Verizon attiva iPhone Handoff e lo fa pagare il doppio di T-Mobile",
+    "sintesi": "Negli Stati Uniti il numero condiviso fra due iPhone arriva sul secondo operatore a 10 dollari al mese, contro i 5 di T-Mobile; serve iOS 27.3. AT&T non si è impegnata.",
+    "descrizione": "Verizon è il secondo operatore degli Stati Uniti, dopo T-Mobile, a supportare iPhone Handoff, la funzione di iOS 27 che sposta lo stesso numero di telefono fra due iPhone. Costa 10 dollari al mese, il doppio dei 5 chiesti da T-Mobile, e richiede iOS 27.3 più un aggiornamento delle impostazioni dell'operatore: non tutti la vedranno subito.\n\nIl numero è attivo su un solo iPhone alla volta. Quando lo si sposta, chiamate, segreteria, messaggi e posizione in Dov'è passano al telefono attivo, mentre i dati sincronizzati con iCloud restano aggiornati su entrambi. L'Apple Watch abbinato non segue il numero, e inoltro di chiamata e identificativo del chiamante restano legati all'iPhone principale. AT&T non ha preso impegni: a settembre aveva indicato le opzioni già esistenti per trasferire la eSIM. A ottobre Allison Johnson di The Verge, dopo averla provata, si chiedeva per chi fosse davvero pensata."
+   },
+   "iphone-duo-500mila-app": {
+    "title": "Le app adattate a iPhone Duo superano le 500.000",
+    "sintesi": "Apple dice che le app pronte per iPhone Duo sono oltre mezzo milione: erano più di 200.000 il 16 novembre e il doppio il 3 dicembre, secondo Greg Joswiak.",
+    "descrizione": "Il numero è comparso in una riga del comunicato di Apple sulle novità di iOS 27.3, non in un annuncio dedicato: le app ottimizzate per iPhone Duo sono più di 500.000. Fra gli esempi Apple cita Fantastical, Netflix, Zoom e Asphalt Legends. La crescita è rapida: il 16 novembre Greg Joswiak, responsabile del marketing mondiale, aveva scritto su X che erano oltre 200.000, e il 3 dicembre che erano raddoppiate.\n\nLa scarsità di app adattate era uno dei limiti indicati nelle prime recensioni. Una ragione, ricorda 9to5Mac, sta nei tempi: Apple ha pubblicato la prima beta di Xcode 27.1 con il supporto a iPhone Duo solo a metà settembre, e ha cominciato ad accettare le app meno di tre settimane prima del lancio."
+   },
+   "claude-widget-iphone": {
+    "title": "Claude costruisce widget per la schermata Home di iPhone e iPad, descritti a parole",
+    "sintesi": "Nell'app di Anthropic si descrive il widget che si vuole e Claude lo crea; è in beta per i piani Pro, Max e Ultra, e ogni widget può interrogare Claude 30 volte al giorno.",
+    "descrizione": "Anthropic ha aggiunto all'app Claude per iPhone e iPad la possibilità di costruire widget per la schermata Home descrivendoli a parole. Gli esempi dell'azienda sono il prossimo impegno in agenda con il pulsante per collegarsi, il conto alla rovescia per un lancio con le cose ancora da fare e un tabellone in stile retrò per il punteggio di una partita di pickleball. Ogni widget può collegarsi a una sola app connessa a Claude o a siti approvati, e non funziona con la maggior parte delle app di finanza e di salute né con i siti che chiedono una chiave API.\n\nIl widget si aggiorna ogni 15-60 minuti anche ad app chiusa, ma si ferma se Claude non viene aperto per sette giorni. Può contattare Claude 30 volte al giorno per dispositivo, e sia la creazione sia le richieste consumano i limiti del piano. È in beta per Pro, Max e Ultra e richiede iOS o iPadOS 26.4."
+   },
+   "sanzioni-ue-sviluppatori-russia": {
+    "title": "Le sospensioni per le sanzioni UE colpiscono sviluppatori che hanno lasciato la Russia da anni",
+    "sintesi": "Secondo Ars Technica Apple ha sospeso gli account di sviluppatori legati alla Russia anche quando vivono altrove da tempo; alcuni aspettano una risposta da mesi.",
+    "descrizione": "Circa sei mesi fa l'Unione europea ha vietato le transazioni con società di Russia e Bielorussia che offrono servizi legati alle criptovalute, e Apple ha cominciato a sospendere gli account sviluppatore collegati a quei paesi e coinvolti in attività di questo tipo. Secondo un'inchiesta di Ars Technica, ripresa da 9to5Mac, l'applicazione è stata troppo larga: sono stati sospesi anche sviluppatori che hanno lasciato la Russia o la Bielorussia anni fa e vivono stabilmente altrove.\n\nApple promette una revisione in 14 giorni, ma almeno tre sviluppatori hanno detto ad Ars di non essere riusciti a far esaminare i documenti di residenza. Dmitrii Spichakov, che vive in Argentina, ha scritto su Hacker News dopo 69 giorni di silenzio che «no human will respond»; Ivan Grachev, in Turchia, ha spedito ad Apple una lettera con tutti i documenti, senza risposta. In serata Apple ha dato a 9to5Mac altri chiarimenti, e l'articolo è stato aggiornato."
+   },
+   "macbook-neo-air-2027": {
+    "title": "Nei primi mesi del 2027 due MacBook nuovi: il Neo con 12 GB di memoria e l'Air con M6",
+    "sintesi": "Secondo 9to5Mac il MacBook Neo passerebbe al chip A19 Pro e a 12 GB di RAM fra febbraio e marzo; l'Air cambierebbe solo il chip, con l'M6.",
+    "descrizione": "9to5Mac mette in fila le voci sui primi Mac del 2027. Il MacBook Neo avrebbe la sua prima revisione fra febbraio e marzo, con il chip A19 Pro e 12 GB di RAM invece di 8, uno dei limiti più citati del modello attuale. Per 9to5Mac non è un aggiornamento pensato per chi ha già un Neo, ma per continuare ad attirare chi arriva per la prima volta al Mac.\n\nIl MacBook Air arriverebbe nei primi mesi dell'anno con il chip M6, più core e più banda di memoria, come il MacBook Pro aggiornato di recente, senza cambiare aspetto. Un Air ridisegnato con schermo OLED potrebbe arrivare più avanti nel 2027 o all'inizio del 2028. Bloomberg aveva già indicato un nuovo Neo e un Air aggiornato fra i prodotti attesi entro aprile."
+   },
+   "siri-ai-dieci-consigli": {
+    "title": "Dieci cose da chiedere a Siri AI dopo l'aggiornamento, secondo Apple",
+    "sintesi": "Apple pubblica dieci esempi d'uso di Siri AI, dalle schede di Safari al calendario riempito con la fotocamera fino ai file del Mac. Nell'Unione europea su iPhone non c'è ancora.",
+    "descrizione": "Lo stesso giorno di iOS 27.3 Apple ha pubblicato nella sua newsroom dieci esempi di cose da chiedere a Siri AI. Si possono gestire le schede di Safari e farsi dire i dettagli importanti di una pagina; su iPad, aggiungere più eventi al calendario in una volta inquadrando qualcosa con la fotocamera; su Mac, far ordinare i file per tipo o eliminare quelli non aperti da oltre un mese. Siri AI risponde anche a domande sui dati di Salute, come il punteggio medio del sonno.\n\nIn fondo alla pagina Apple ricorda che nell'Unione europea Siri AI non è disponibile su iPhone, iPad, Apple Watch e Apple TV, e che l'azienda sta cercando una strada con la UE. Sotto i 13 anni le funzioni sono limitate, e quelle che usano i server hanno limiti giornalieri."
+   },
+   "siri-voce-australiana-ios-27-4": {
+    "title": "Con iOS 27.4 la voce espressiva di Siri AI imparerebbe l'accento australiano",
+    "sintesi": "Nel codice di iOS 27.4, atteso a febbraio, pdfu ha trovato l'inglese australiano fra gli accenti della voce espressiva di Siri AI; in lavorazione anche l'irlandese e il sudafricano.",
+    "descrizione": "Con iOS 27 la voce di Siri AI si può regolare per espressività e ritmo, ma solo con gli accenti americano e britannico e solo su iPhone 17 Pro, iPhone Air e iPhone 18 Pro. Secondo pdfu, che analizza il codice delle versioni di prova, iOS 27.4 aggiungerebbe l'inglese australiano; nel codice ci sono anche voci con accento irlandese e sudafricano. iOS 27.4 è atteso a febbraio."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 10,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
