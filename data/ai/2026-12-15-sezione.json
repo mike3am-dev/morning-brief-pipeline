@@ -1,0 +1,150 @@
+{
+ "ai": [
+  {
+   "id": "openai-skydive-mac",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "OpenAI presenta Skydive: ChatGPT guarda lo schermo del Mac in diretta e lo usa al posto tuo",
+   "sintesi": "Skydive comanda il Mac a voce o per iscritto guardando lo schermo in video continuo, e secondo OpenAI reagisce 17 volte più in fretta del vecchio uso del computer di ChatGPT.",
+   "note": "Fino a ieri il modello chiedeva una schermata, la analizzava, agiva e ne chiedeva un'altra; Skydive invece riceve il video dell'intera scrivania e la voce nello stesso momento, sposta il puntatore, scrive, passa da un'app all'altra e disegna sullo schermo per mostrare cosa sta facendo. Nella modalità più rapida arriva a 300 clic al minuto, 26 volte il vecchio sistema; nel test OSWorld 2.1 un compito ha richiesto circa due minuti invece di undici. È per gli abbonati Pro fuori da Unione europea, Regno Unito e Svizzera e per i clienti Business Premium, e consuma molti token.",
+   "apple": "Per ora funziona solo nell'app ChatGPT per macOS; OpenAI promette Windows e l'arrivo in Europa più avanti.",
+   "link": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI"
+  },
+  {
+   "id": "gemini-agent-gratis",
+   "lab": "google",
+   "kind": "funzione",
+   "thread": "agenti-personali",
+   "title": "Google trasforma Gemini in un agente gratuito che lavora in una sola conversazione e scrive per primo",
+   "sintesi": "Il nuovo agente di Gemini è gratuito, tiene domande e incarichi in un'unica conversazione e ogni mattina prepara un riepilogo; parte da Stati Uniti, Canada, Australia e Corea del Sud.",
+   "note": "Sta in una nuova scheda «Agent» dell'app, su Android, iOS, macOS, Windows e web: legge e manda email, apre i file di Drive, gestisce il calendario, ordina con il protocollo UCP e telefona ai negozi per chiedere disponibilità e prezzi. I compiti in background girano in macchine virtuali isolate. È la risposta di Google a Muse di Meta, che secondo Wired ha superato i 35 milioni di download da settembre; insieme arrivano nuove funzioni di Gemini Live in più di 70 lingue, già in tutto il mondo.",
+   "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "source": "Wired"
+  },
+  {
+   "id": "chatgpt-work-in-chat",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "ChatGPT abolisce la modalità Work: gli agenti entrano nella chat normale",
+   "sintesi": "Spariscono le schede Chat e Work: ChatGPT parte in modalità Instant e alza da solo il ragionamento quando serve, con un limite di token condiviso con Codex.",
+   "note": "Work era uscita in estate e molti non capivano quale modalità usare per cosa. Ora una richiesta come «disdici il mio abbonamento allo streaming» fa salire il ragionamento nella stessa conversazione, o ChatGPT propone di farlo. Le chat di solo testo in Instant restano illimitate, i livelli più alti pescano dal limite comune a ChatGPT e Codex. Il cambio è in distribuzione per Plus, Pro e Business, Enterprise nelle prossime settimane. Anthropic aveva unito Cowork e chat a fine settembre.",
+   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "meta-project-vellum",
+   "lab": "meta",
+   "kind": "regole",
+   "title": "Meta voleva scansionare fino a 20 milioni di libri per addestrare Muse Spark",
+   "sintesi": "Documenti della causa degli editori, riportati da Politico, descrivono il «Project Vellum»: per due mesi Meta e i fornitori hanno comprato o prenotato tutti gli scanner nuovi.",
+   "note": "Il piano prevedeva di comprare e digitalizzare fino a 20 milioni di libri cartacei in pochi mesi, con una «Golden List» dei titoli più ricercati e un interesse particolare per i manuali scientifici. Editori e centinaia di autori accusano Meta di aver usato copie piratate e di aver scansionato i volumi senza licenza; fra i coinvolti sono indicati il capo dell'AI Alexandr Wang e la direttrice finanziaria Susan Li. Non è chiaro se i libri siano stati distrutti, ma un documento cita la sentenza del caso Anthropic, che ha ritenuto lecito tagliare e scansionare copie acquistate.",
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "source": "The Verge"
+  },
+  {
+   "id": "perplexity-35-miliardi",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Perplexity raccoglie a una valutazione di 35 miliardi di dollari, con Nvidia fra gli investitori",
+   "sintesi": "L'amministratore delegato Aravind Srinivas ha annunciato su LinkedIn un round a 35 miliardi di valutazione, senza dirne l'entità: a settembre 2025 l'azienda ne valeva 20.",
+   "note": "Il motore di ricerca con l'AI si è spostato sulle aziende, che oggi fanno il 48% dei ricavi; fra i clienti ci sono 52 società della Fortune 100. Srinivas dice che da inizio anno Perplexity ha elaborato più di un milione di miliardi di token, il 74% per compiti degli agenti Computer e Teammates. Nvidia partecipa al round con una quota che lui definisce «sostanziale».",
+   "conto": {
+    "parte": 52,
+    "tutto": 100,
+    "etichetta": "aziende della Fortune 100 clienti di Perplexity, su 100",
+    "fonte": "Perplexity"
+   },
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "artex-81-agenzie",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Un attacco automatizzato con l'AI entra in 81 server della pubblica amministrazione americana in 13 ore",
+   "sintesi": "Fra il 9 e il 10 dicembre due hacker hanno usato una falla di Microsoft IIS per aprire accessi nascosti in 81 server pubblici, NASA compresa, secondo Reuters e Infrawatch.",
+   "note": "Su 31 server gli aggressori hanno ottenuto il controllo completo del sistema. Infrawatch ritiene che abbiano usato ARTEX, uno strumento AI open source che automatizza gli attacchi, già impiegato il mese scorso contro il College Board: avrebbe eseguito almeno 928 operazioni, più di una al minuto. Fra i colpiti ci sono sette agenzie federali, tre tribunali federali e dieci amministrazioni statali. Microsoft aveva pubblicato una correzione urgente la settimana scorsa.",
+   "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "deepseek-v41-flash-1214",
+   "lab": "aperti",
+   "kind": "funzione",
+   "title": "DeepSeek aggiorna V4.1-Flash: gli agenti usano più strumenti insieme",
+   "sintesi": "Il nuovo V4.1-Flash-1214 chiama più strumenti in parallelo invece che uno dopo l'altro; i pesi sono su Hugging Face con licenza MIT, ma resta lontano dai modelli chiusi migliori.",
+   "note": "È disponibile sul sito, nell'app e nell'API. DeepSeek dichiara risultati migliori e tempi molto più brevi nei test di programmazione e nei compiti lunghi, e lo mette alla pari di modelli aperti molto più grandi. The Decoder osserva che il distacco dai modelli di OpenAI e Anthropic non si chiude, e forse cresce: l'aggiornamento arriva tardi, mentre i due laboratori preparano una nuova generazione di modelli intermedi. I prezzi restano molto sotto quelli occidentali.",
+   "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "xikhar-unreal-astra",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Shikhar mostra una scena di gioco fatta in 12 ore con GPT-6.3 Astra, Unreal e Blender",
+   "note": "Il 12 dicembre il creatore Shikhar ha pubblicato su X l'anteprima di un ambiente in stile cyberpunk, con la riga «GPT 6.3 Astra. 12 hours of work». Ha messo insieme Unreal Engine 5, Blender e la piattaforma fal; secondo Wccftech i personaggi vengono da Tripo, un generatore di modelli 3D. Il video ha superato i 13 milioni di visualizzazioni.",
+   "prova": "Guarda l'anteprima su X, poi chiedi ad Astra in Codex una scena per Blender",
+   "passi": [
+    "Apri il post di Shikhar e guarda il video",
+    "Scegli GPT-6.3 Astra in Codex",
+    "Chiedi una scena in Blender, poi portala in Unreal"
+   ],
+   "strumento": "GPT-6.3 Astra + Unreal Engine 5 + Blender + fal",
+   "costo": "Il 20% dei limiti del piano Pro 20x, più un altro 30% in modalità persistente",
+   "segnale": "43.277 mi piace e 13 milioni di visualizzazioni su X",
+   "link": "https://x.com/xikhar/status/2131710174582960467",
+   "source": "X"
+  },
+  {
+   "id": "seed3d-3-jimeng",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Seed3D 3.0 di ByteDance fa oggetti 3D da stampare partendo da una a sei foto",
+   "note": "ByteDance ha pubblicato Seed3D 3.0, che genera oggetti con geometria fino a 4K e texture fino a 8K, in cinque livelli di dettaglio dallo schizzo al modello per la stampa 3D. Divide gli oggetti complessi in parti che si modificano una per una e si rimontano; in una prova interna con 120 professionisti ha battuto gli altri modelli. Fatica ancora con i volti e le scritte molto piccole.",
+   "prova": "Si prova su Jimeng, l'app creativa di ByteDance, caricando le foto di riferimento",
+   "passi": [
+    "Apri Jimeng e scegli Seed3D 3.0",
+    "Carica da una a sei foto dell'oggetto",
+    "Scegli il livello di dettaglio, fino alla stampa 3D"
+   ],
+   "strumento": "Seed3D 3.0 su Jimeng",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "willison-sqlite-utils-astra",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Simon Willison aggiunge a sqlite-utils una funzione suggerita da GPT-6.3 Astra",
+   "note": "Lavorando allo strumento che estrae colonne da una tabella di Datasette, Willison ha incontrato un caso limite e Astra gli ha proposto una soluzione. È diventata una novità di sqlite-utils 4.4, uscita il 14 dicembre: un richiamo before_swap che permette di controllare o modificare la tabella nuova dopo la copia delle righe, prima che prenda il posto della vecchia.",
+   "prova": "Aggiorna sqlite-utils e passa before_swap a table.transform()",
+   "passi": [
+    "Esegui pip install -U sqlite-utils",
+    "Apri un database con sqlite_utils.Database",
+    "Passa before_swap= a table.transform()"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "grad-show-hn",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Grad, il programma open source per addestrare modelli piccoli che fanno un solo lavoro",
+   "note": "Grad prende i dati raccolti da un'applicazione e ne ricava un modello da 100 milioni a 27 miliardi di parametri dedicato a un compito, come smistare le richieste o filtrare i contenuti. Gli autori sostengono che, ben addestrato, batte Astra e Fable su quel compito costando da 100 a 1.000 volte meno. È in beta, con licenza MIT, e gira in locale, su Kubernetes o sul loro servizio.",
+   "prova": "Installalo con Homebrew e addestra il modello d'esempio sulle frasi di Yoda",
+   "passi": [
+    "brew install gradiated/tap/grad",
+    "grad login",
+    "grad datasets import hf gradiated/yoda"
+   ],
+   "strumento": "Grad (CLI)",
+   "segnale": "174 punti e 16 commenti su Hacker News",
+   "link": "https://github.com/gradiated/grad",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-15"
+}
