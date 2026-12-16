@@ -86,7 +86,7 @@ se è lì, con la stessa fonte. Un numero nuovo in un testo riscritto, `revision
 ## Come lavori
 
 1. `python3 pipeline/revisione.py prima <giorno>`: fotografa i testi prima di toccarli.
-2. Leggi `docs/stile/linee-editoriali.md` per intero.
+2. Leggi `docs/stile/linee-editoriali.md` per intero; per i campi che non si toccano e cosa significano, `docs/corsa/notizie.md` (dal 16 dicembre 2026 non sono più in CLAUDE.md).
 3. Leggi i testi con python, **mai con `cat`** (le immagini sono base64): solo i campi qui sopra.
    `python3 pipeline/revisione.py formule <giorno>` ti dice dove sono rimaste le formule
    vietate: è un punto di partenza, non l'elenco completo.

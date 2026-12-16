@@ -57,3 +57,12 @@ Le fonti con `QUIET` in `fetch.py` (le due ufficiali Apple) tacciono per settima
 che sia un problema: il campanello suona solo dopo tre.
 
 ---
+
+<!-- Spostato da CLAUDE.md il 16 dicembre 2026 per risparmiare token: ogni passo di ogni agente rilegge CLAUDE.md. Il testo è identico all'originale. -->
+
+Lo stesso giorno, due correzioni alle fonti: il feed ufficiale dei rilasci Apple («Apple
+Developer Releases», girone primaria: ogni iOS/macOS, beta o finale, entra nel grezzo) e la
+pagina 2–3 dei feed troncati per profondità (iSpazio ne dava 10, cioè poche ore nelle serate
+piene). `fetch.py` segnala «feed troncato» per quelli che non si possono sfogliare: MacRumors
+e The Verge, per ora.
+

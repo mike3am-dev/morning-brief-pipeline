@@ -16,7 +16,7 @@ stampa le indicazioni che Mike ti ha dato parlando con te nella redazione (il re
 dentro le regole di questo file: non cambiano mai un fatto. Se non stampa niente, non ce ne sono.
 
 **Le regole complete di approfondimento, «L'ultima parola», «Il punto» e «il prossimo» stanno in
-`docs/corsa/prosa.md`** (fino al 12 dicembre 2026 stavano in CLAUDE.md, che ora rimanda lì per risparmiare token): leggilo per intero prima di scrivere.
+`docs/corsa/prosa.md`** (fino al 12 dicembre 2026 stavano in CLAUDE.md, che ora rimanda lì per risparmiare token): leggilo per intero prima di scrivere. **Dal 16 dicembre 2026 anche le regole delle notizie** — schema, campi (`origine`, `reparto`, `tag`, `reliability`, `thread`, `claim`, `resolves`, `novita`, `facts`), più racconti per notizia, `verifica` — **stanno in `docs/corsa/notizie.md`**: leggi anche quello, per intero.
 
 **Lo standard è `docs/stile/linee-editoriali.md`: leggilo prima di scrivere**, esempi compresi.
 In una riga: un testo che sembri scritto da un giornalista bravo, non un testo che sembri
