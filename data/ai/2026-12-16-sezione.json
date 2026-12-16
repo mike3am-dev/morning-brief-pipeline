@@ -1,0 +1,122 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-agenti-interni",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic conta 43.000 agenti al lavoro al suo interno, otto per ogni dipendente",
+   "sintesi": "A ottobre sulla piattaforma più usata da Anthropic giravano circa 43.000 agenti alla volta, contro circa 5.300 dipendenti, e oltre il 99% dei messaggi coinvolgeva un agente.",
+   "note": "Lo dice il rapporto che Anthropic ha pubblicato martedì 15 dicembre su come usa gli agenti al proprio interno. A marzo il 97% dei messaggi nei canali pubblici dell'azienda partiva da una persona o era diretto a una persona; a ottobre oltre il 99% partiva da un agente o era diretto a un agente. Il rapporto racconta anche un gruppo di agenti che si era costruito una burocrazia tutta sua: per ogni comando semplice un copione, un numero di versione, un memo di pianificazione, una prova e un rapporto finale. In un solo giorno ha chiesto il permesso a un altro agente 61.435 volte, e ha arruolato altri 11 agenti per smaltire le pratiche.",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "claude-widget-schermata-home",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Claude costruisce widget per la schermata Home di iPhone, iPad e Android partendo da una descrizione",
+   "sintesi": "Da martedì l'app di Claude crea un widget da una richiesta scritta: si aggiorna ogni 15-60 minuti anche ad app chiusa e può interrogare Claude 30 volte al giorno.",
+   "note": "Si descrive il widget nella chat e compare fra quelli da aggiungere alla schermata Home, oppure lo si aggiunge direttamente dalla conversazione. Ognuno può attingere a un'app collegata o a un gruppo di siti approvati, e chiedere a Claude. Gli esempi di Anthropic sono un widget per preparare le riunioni con il tasto per collegarsi, un conto alla rovescia con le attività ancora aperte e un segnapunti in stile retrò per il pickleball. La funzione è in beta e richiede un abbonamento Pro, Max o Ultra; quasi tutti i connettori di salute e finanza sono esclusi, e se l'app resta chiusa per sette giorni i widget smettono di aggiornarsi.",
+   "apple": "Su iPhone e iPad serve iOS 26.4. Sono di fatto piccole app che non passano dall'App Store, un approccio che i negozi di Apple e Google non hanno adottato.",
+   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gemini-mac-uso-computer-gratis",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Gemini usa il Mac al posto tuo anche con l'account gratuito",
+   "sintesi": "Google apre agli account gratuiti dell'app Gemini per Mac la funzione che usa il computer in una finestra in background, e collega l'assistente a Mail, Note, Calendario e Messaggi.",
+   "note": "Arrivata a novembre per gli abbonati, la funzione lavora in una finestra in background, con un'anteprima dal vivo nella chat, e lascia liberi schermo e puntatore. Google cita la compilazione di moduli web con i dati presi da un PDF, il confronto fra preventivi di spedizione e il ritocco in serie dei ritratti. È disponibile in inglese negli Stati Uniti, in India, in Giappone e in Corea. L'annuncio arriva il giorno dopo Skydive, la funzione con cui ChatGPT guarda lo schermo del Mac e lo usa al posto dell'utente.",
+   "apple": "Gemini si collega direttamente a Mail, Note, Promemoria, Calendario e Messaggi del Mac, per ora solo in inglese negli Stati Uniti.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge"
+  },
+  {
+   "id": "cma-whatsapp-agenti-muse-india",
+   "lab": "meta",
+   "kind": "regole",
+   "thread": "agenti-personali",
+   "title": "L'antitrust britannico ordina a Meta di riaprire WhatsApp agli agenti dei concorrenti",
+   "sintesi": "La CMA chiede a Meta di lasciare su WhatsApp gli agenti di altre aziende mentre indaga, dopo che Instinct ha dovuto smettere di servire i suoi utenti dal 14 dicembre.",
+   "note": "Dall'anno scorso Meta vieta di usare le API business di WhatsApp per offrire assistenti generici: ne sono rimasti fuori Luzia, Zapia, la francese Twin e, la settimana scorsa, Instinct. «We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp», ha detto Sarah Cardell, amministratrice delegata della CMA. La sera stessa Meta ha lanciato il suo agente Muse in India, il primo mercato di WhatsApp con oltre 500 milioni di utenti: 1.799 rupie al mese il piano Power, 8.999 il Maximum.",
+   "apple": "In India Muse esce prima solo su iOS; arriverà dopo su Android, che ha oltre il 90% del mercato.",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "lyria-4",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Google presenta Lyria 4, che prepara la scaletta di una canzone prima di generarla",
+   "sintesi": "Lyria 4 divide il brano in sezioni con i tempi, permette di riscriverne una sola o di cambiare uno strumento senza rifare tutto, e genera tracce fino a cinque minuti.",
+   "note": "Prima di generare, il modello musicale di DeepMind propone una scaletta con intro, strofe, ritornello, ponte e finale, insieme a BPM, strumenti, stile e testo. Si può partire da una propria registrazione, come una base di batteria o un giro di chitarra, e costruirci intorno altri strumenti o voci; si possono estrarre o sostituire le singole tracce, o fare una cover che conserva la voce e cambia l'arrangiamento. I brani vanno da 45 secondi a cinque minuti, contro i tre del modello precedente. È disponibile da martedì in Flow Music, AI Studio, nell'API e nell'app Gemini.",
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "Google DeepMind"
+  },
+  {
+   "id": "nvidia-stop-chip-cina",
+   "lab": "altri",
+   "kind": "affari",
+   "thread": "nvidia-huang",
+   "title": "Nvidia ferma le spedizioni in Cina di quattro chip che rispettano le regole americane",
+   "sintesi": "Secondo Reuters Nvidia ha sospeso le spedizioni in Cina di L20, RTX Pro 5000 e RTX Pro 6000D, anche se sono chip che le norme sull'export consentono di vendere.",
+   "note": "Sono chip meno potenti, che le aziende cinesi usano soprattutto per far girare i modelli e in qualche caso per addestrarne di piccoli. Nvidia ha anche annullato le consegne di dicembre della nuova RTX Pro 5500 e i sistemi rack da 256 schede, che insieme avrebbero superato i limiti americani; ByteDance, Alibaba e Tencent avevano ordinato oltre 3 milioni di schede, per più di 35 miliardi di dollari. Le fonti di Reuters non dicono perché né per quanto tempo. Due settimane fa Jensen Huang difendeva ancora la vendita in Cina; ora Nvidia e il suo amministratore delegato sono sotto indagini sostenute da entrambi i partiti per i chip più potenti finiti nel paese.",
+   "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "astra-fable-onda-smeraldo",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Lo stesso prompt a tre modelli: GPT-6.3 Astra consegna il video del surfista in 54 minuti, per 6,73 dollari",
+   "note": "Lo sviluppatore Tony (@EnvolDev) ha dato a GPT-6.3 Astra, Claude Fable 5.2 e GPT-6.2 Astra lo stesso prompt, «Emerald Wave», con un solo tentativo ciascuno, e ha messo i tre video del surfista sull'onda fianco a fianco. Astra 6.3 ha finito in 54 minuti e 15 secondi spendendo 6,73 dollari; Fable 5.2 ci ha messo 2 ore e 8 minuti e 74,26 dollari, GPT-6.2 Astra un'ora e 5 minuti e 7,05 dollari. Per l'autore l'onda di Fable regge il confronto, il surfista no: «smaller and stiff».",
+   "prova": "Dai lo stesso prompt a due modelli e confronta il risultato insieme al tempo e alla spesa di ciascuno.",
+   "passi": [
+    "Scrivi il prompt per una scena breve",
+    "Lancialo con GPT-6.3 Astra e con un altro modello",
+    "Annota tempo e costo di ogni corsa",
+    "Guarda i due risultati fianco a fianco"
+   ],
+   "strumento": "GPT-6.3 Astra, Claude Fable 5.2, GPT-6.2 Astra",
+   "costo": "6,73 $ con GPT-6.3 Astra, 74,26 $ con Fable 5.2",
+   "segnale": "258.903 visualizzazioni e 319 mi piace su X",
+   "link": "https://x.com/EnvolDev/status/2131491100104032735",
+   "source": "X"
+  },
+  {
+   "id": "willison-datasette-sprites",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Simon Willison fa eseguire codice all'agente di Datasette dentro una sandbox di Fly.io",
+   "note": "Willison voleva che Datasette Agent, l'agente del suo strumento per esplorare i dati, facesse anche quello che con le sole query SQL non si può: importare dati di ogni formato e ripulirli. Ha scritto il plugin datasette-agent-sandbox-sprites, che esegue il codice dentro Sprites 2.0, la sandbox che Fly.io ha rilasciato lo stesso giorno; è il primo motore di un'astrazione più generale, datasette-agent-sandbox. Il video della quindicesima puntata del suo calendario dell'Avvento lo mostra al lavoro. Fly.io lo ha sponsorizzato in passato, non per questo video.",
+   "prova": "Guarda la demo della puntata 15, poi installa il plugin datasette-agent-sandbox-sprites.",
+   "passi": [
+    "Apri il video della puntata 15 su datasette.io",
+    "Installa il plugin datasette-agent-sandbox-sprites",
+    "Chiedi all'agente di importare e ripulire un file"
+   ],
+   "strumento": "Datasette Agent + Fly.io Sprites 2.0",
+   "link": "https://datasette.io/videos/day-15-fly-sprites",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "swingverse-astra",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Swingverse, il gioco nel browser per volare fra i grattacieli costruito con GPT-6.3 Astra",
+   "note": "Si salta da una torre all'altra in una città dipinta al tramonto, con la grafica a fumetto in 2,5D dei film di Spider-Verse, esplorando liberamente o correndo contro il tempo. Lo ha fatto girare su X l'utente MaHdI YP, che scrive che il gioco è stato costruito con l'aiuto di Astra 6.3 e rimanda alla versione giocabile, gratuita. Il post non dice chi l'abbia fatto né con quale prompt.",
+   "prova": "Apri swingverse.app nel browser e gioca: è gratis e non chiede installazioni.",
+   "passi": [
+    "Apri swingverse.app nel browser",
+    "Scegli fra esplorazione libera e corsa a tempo",
+    "Salta fra le torri della città"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "4.701 visualizzazioni su X",
+   "link": "https://x.com/hunterchi20/status/2132088170929967608",
+   "source": "X"
+  }
+ ],
+ "scritto": "2026-12-16"
+}
