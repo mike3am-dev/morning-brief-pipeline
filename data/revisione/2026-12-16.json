@@ -1,0 +1,275 @@
+{
+ "giorno": "2026-12-16",
+ "prima": {
+  "intro": "Apple apre il ciclo di iOS 27.4 a un giorno dall'uscita di iOS 27.3, che nel frattempo ha riportato alla luce un difetto di Relay privato corretto ad agosto. Dal Texas partono i primi Mac mini assemblati negli Stati Uniti, destinati soprattutto al mercato americano, mentre a Washington un senatore torna a chiedere conto della donazione di Apple per la Casa Bianca. Fuori da Apple, Google porta Gemini dentro le app del Mac.",
+  "top3": [
+   "Prima beta di iOS 27.4: Safari cerca partendo da una foto",
+   "I primi Mac mini assemblati a Houston sono in consegna",
+   "iOS 27.3 riapre la falla di Relay privato corretta ad agosto"
+  ],
+  "editoriale": {
+   "titolo": "Quanto sappiamo di quello che installiamo?",
+   "testo": [
+    "In questi giorni un ricercatore ha mostrato che iOS 27.3, l'aggiornamento che porta 137 correzioni di sicurezza, ha riaperto una falla di Relay privato chiusa ad agosto: l'indirizzo IP reale dell'iPhone torna visibile proprio a chi paga iCloud+ anche per nasconderlo. Nelle stesse ore Apple distribuiva un nuovo firmware per Magic Keyboard, Mouse e Trackpad senza una riga di spiegazione. Che riguardi la sicurezza delle tastiere con Touch ID lo ha ricostruito Aaron Perris, non Apple.",
+    "Sono due episodi diversi, ma portano alla stessa domanda: quanto può sapere chi aggiorna di ciò che sta installando? Le note di rilascio servono a questo. Quando mancano, il racconto lo fanno ricercatori e appassionati che smontano il codice; funziona, ma arriva dopo, e solo a chi li segue. Chi ha una tastiera senza Touch ID non ha nemmeno un modo chiaro per capire se l'aggiornamento è arrivato: la versione resta quella di gennaio 2024.",
+    "Gli aggiornamenti restano la difesa più importante, e rimandarli ha un costo: chi oggi rinuncia a iOS 27.3 per tenere Relay privato rinuncia anche a quelle 137 correzioni. È una scelta che si fa bene solo sapendo cosa c'è in gioco. Anche la prima beta di iOS 27.4 contiene una modifica senza pulsante, sui certificati dei server, che qualcuno noterà solo quando una connessione non partirà. Viene da chiedersi se qualche riga in più, scritta per chi usa i prodotti, non risparmierebbe molte di queste sorprese."
+   ],
+   "notizie": [
+    "relay-privato-ios-27-3",
+    "firmware-magic-touch-id",
+    "ios-27-4-beta-1"
+   ]
+  },
+  "news": {
+   "ios-27-4-beta-1": {
+    "title": "Prima beta di iOS 27.4. Safari cerca partendo da una foto",
+    "sintesi": "Prima beta di iOS 27.4 e degli altri sistemi un giorno dopo iOS 27.3: Safari cerca per immagini e Siri AI aggiunge tre accenti inglesi alle Voci espressive.",
+    "descrizione": "Apple ha pubblicato per gli sviluppatori la prima beta di iOS 27.4, insieme a quelle di iPadOS, macOS, watchOS, tvOS e visionOS 27.4. È arrivata il 15 dicembre, un giorno dopo l'uscita di iOS 27.3 per tutti.\n\nLa novità più visibile è in Safari: dalla barra di ricerca si può cercare partendo da una foto, scattata al momento o presa dalla libreria. Siri AI aggiunge alle Voci espressive tre accenti inglesi: l'australiano, che ieri era solo nel codice, l'irlandese e il sudafricano. MacRumors ha trovato anche i riferimenti a una ricerca a conversazione per Apple Music e App Store, non ancora attiva. Su Apple TV e Vision Pro, per ora, non si vedono novità.\n\nLa beta pubblica è attesa nei prossimi giorni; la versione finale, secondo Absolute Geeks, non prima di fine gennaio o inizio febbraio.",
+    "approfondimento": {
+     "titolo": "Il cambiamento che si nota solo quando una connessione non parte",
+     "punto": "Fra le novità di iOS e macOS 27.4 ce n'è una senza pulsante: i dispositivi Apple smettono di rimediare da soli a un errore di configurazione di alcuni server. Riguarda soprattutto le reti aziendali, che hanno qualche settimana per controllare.",
+     "sotto": [
+      "Quando un dispositivo si collega a un sito protetto, in genere il server presenta il proprio certificato insieme ai certificati intermedi che lo legano a un'autorità riconosciuta. Se un intermedio manca, finora iPhone e Mac andavano a cercarlo da soli e la connessione partiva lo stesso. Con la versione 27.4, scrive Absolute Geeks, non succede più: la connessione può fallire finché chi gestisce il server non lo configura correttamente. La modifica vale per iOS, iPadOS, macOS, tvOS e visionOS.",
+      "Il resto della beta è leggero, come capita spesso alle versioni che partono a ridosso delle feste: lo notano sia MacRumors sia Absolute Geeks. Per Apple TV e Vision Pro non sono emerse funzioni nuove. Su Apple Watch, Siri Recap e Live Rewind, le due funzioni di ascolto rinviate con watchOS 27.3, restano in prova senza una data.",
+      "Le novità di Siri AI riguardano solo l'inglese. Le Voci espressive, con i cursori per velocità ed espressività, passano da due a cinque varianti. Per chi parla italiano il limite resta a monte: Siri AI non è disponibile su iPhone nell'Unione europea, e l'italiano non è fra le lingue supportate. Il calendario è quello abituale: beta pubblica nei prossimi giorni, versione finale non prima di fine gennaio."
+     ]
+    }
+   },
+   "mac-mini-houston": {
+    "title": "I primi Mac mini assemblati a Houston sono in consegna",
+    "sintesi": "Apple ha avviato l'assemblaggio finale del Mac mini a Houston: è il suo computer fatto negli Stati Uniti, mentre la produzione in Cina e Vietnam continua.",
+    "descrizione": "I primi Mac mini assemblati negli Stati Uniti stanno arrivando a chi li ha ordinati. Apple ha avviato l'assemblaggio finale nello stabilimento di Houston, che finora produceva i server per l'intelligenza artificiale dei suoi data center e che ora raddoppia la superficie. Si tratta dei modelli con chip M6 e M5 Pro. «Mac mini is one of the most capable and versatile computers we make, and we're proud that final assembly is now taking place in Houston», ha detto il CEO John Ternus.\n\nLa produzione in Cina e Vietnam va avanti, e Apple non dice quanti Mac mini usciranno dal Texas. Il direttore operativo Sabih Khan aveva anticipato che la maggior parte delle unità di Houston resterà sul mercato americano, mentre le fabbriche asiatiche continueranno a rifornire gli altri paesi.",
+    "approfondimento": {
+     "titolo": "Il Mac mini americano è pensato per restare in America",
+     "punto": "Houston non sostituisce le fabbriche asiatiche: ne affianca una parte, per un mercato preciso. Per capire perché proprio il Mac mini, e perché non l'iPhone, bisogna guardare ai numeri dell'investimento e alla minaccia da cui è partito.",
+     "sotto": [
+      "L'impegno di Apple negli Stati Uniti è salito da 500 a 600 miliardi di dollari dopo che Donald Trump aveva minacciato un dazio del 25% sui prodotti Apple fabbricati all'estero, ricorda The Verge. Dentro quella cifra, secondo MacRumors, ci sono oltre 60 miliardi destinati al Texas fra il 2025 e il 2028. Il Mac mini di Houston, venduto in gran parte ai clienti americani, è il pezzo più visibile di quel programma.",
+      "Non è la prima volta che Apple assembla un computer negli Stati Uniti: lo faceva con il Mac Pro, finché la linea non è stata chiusa. Il Mac mini ne prende il posto come computer fatto in America. L'iPhone, il prodotto più popolare, resta invece senza alcun piano di produzione nel paese, nota The Verge. Quale quota dei Mac mini arriverà da Houston, per ora, non è noto.",
+      "Accanto alla fabbrica c'è l'Advanced Manufacturing Center, aperto in agosto, che forma studenti e piccole imprese. Apple non ha detto se, al momento dell'ordine, si potrà sapere da quale stabilimento arriva il proprio Mac mini: è la richiesta di un lettore di MacRumors, e per ora resta senza risposta."
+     ]
+    }
+   },
+   "relay-privato-ios-27-3": {
+    "title": "Con iOS 27.3 Relay privato torna a mostrare l'indirizzo IP reale",
+    "sintesi": "Il ricercatore Tommy Mysk ha scoperto che con iOS 27.3 Relay privato lascia di nuovo passare l'IP reale dell'iPhone, stavolta attraverso WebTransport in Safari.",
+    "descrizione": "Con iOS 27.3 Relay privato, la funzione di iCloud+ che nasconde l'indirizzo IP durante la navigazione in Safari, ha ricominciato a lasciarlo passare. Lo ha scoperto Tommy Mysk, il ricercatore che ad agosto aveva trovato il primo problema. Stavolta la fuga passa da WebTransport, in Safari. Apple aveva corretto il difetto di agosto con iOS 26.6.1, e la correzione aveva retto fino a iOS 27.2.1.\n\nSecondo 9to5Mac la soluzione potrebbe arrivare con iOS 27.3.1. Nel frattempo TechRadar suggerisce a chi conta su Relay privato di rimandare l'aggiornamento, e 9to5Mac indica come alternativa una VPN che non conserva registri e che è stata verificata da revisori indipendenti. Negli Stati Uniti, ricorda iSpazio, contro Apple è in corso una class action per pubblicità ingannevole.",
+    "approfondimento": {
+     "titolo": "Come una falla già chiusa può tornare con l'aggiornamento successivo",
+     "punto": "La spiegazione più probabile, secondo 9to5Mac, non è un errore nuovo ma due lavori paralleli che non si sono incontrati. È un'ipotesi, e aiuta a capire perché un aggiornamento può togliere una protezione che c'era.",
+     "sotto": [
+      "9to5Mac ricostruisce così: dentro Apple c'erano due rami di sviluppo di iOS, uno con la correzione per Relay privato e uno che cambiava il comportamento di WebTransport con i proxy. Quando i due lavori sono confluiti in iOS 27.3, la correzione non sarebbe stata integrata nel modo giusto. Una spiegazione di Apple, per ora, non c'è: questa resta la lettura della testata.",
+      "Regressione è la parola che usa Mysk, e indica proprio questo: un difetto già risolto che ricompare dopo una modifica fatta altrove. Ad agosto la fuga passava dalle passkey, oggi da WebTransport. Le strade sono diverse, il risultato è lo stesso: l'indirizzo reale dell'iPhone di nuovo esposto mentre si naviga.",
+      "Per chi usa Relay privato la scelta pratica dipende da quanto conta questa protezione. TechRadar consiglia a chi ci fa affidamento di rimandare l'aggiornamento, ma rimandare significa rinunciare alle 137 correzioni di sicurezza di iOS 27.3, secondo il conteggio di iSpazio. Chi ha già aggiornato può aspettare iOS 27.3.1 o usare una VPN. Quando arriverà la correzione non è noto."
+     ]
+    }
+   },
+   "selfie-sing-apple-music": {
+    "title": "Apple presenta Selfie Sing: il karaoke di Apple Music si registra in video",
+    "sintesi": "Con iOS 27.3 Apple Music registra video karaoke, anche in duetto o sulla TV: servono un iPhone 16 Pro o successivo, un iPhone Air o un iPhone Duo.",
+    "descrizione": "Apple ha presentato Selfie Sing, la funzione di Apple Music arrivata con iOS 27.3 e già nell'elenco delle novità di ieri. Mentre si canta, l'iPhone registra un video con il testo animato a tempo, il volume della voce originale regolabile e le seconde voci separate. Con la vista Duetto due persone cantano ai lati opposti dello schermo. In gruppo il microfono passa da un iPhone all'altro, con le reazioni in emoji, e basta che una sola persona abbia l'abbonamento.\n\nFunziona anche sul televisore con Apple TV: l'iPhone o l'iPad, appoggiato in orizzontale davanti allo schermo, fa da telecamera grazie a Camera di Continuità. Servono iOS 27.3 e un iPhone 16 Pro o successivo, un iPhone Air o un iPhone Duo.",
+    "approfondimento": {
+     "titolo": "Il karaoke di Apple Music ora chiede un iPhone recente",
+     "punto": "Apple Music Sing, nel 2022, abbassava la voce dei brani. Selfie Sing aggiunge la fotocamera, e con lei un requisito che lascia fuori chi ha un iPhone più vecchio del 16 Pro.",
+     "sotto": [
+      "Apple Music Sing è arrivato a dicembre 2022 con un'idea semplice: abbassare la voce del cantante per lasciare spazio a chi canta, con il testo che scorre a tempo. Selfie Sing parte da lì e aggiunge la registrazione. Il risultato è un video, con il testo animato sopra l'immagine e le seconde voci tenute separate da quella principale. Per Apple è l'evoluzione della stessa funzione, dentro l'app Musica.",
+      "La lista dei modelli compatibili parte dall'iPhone 16 Pro: restano esclusi l'iPhone 16 e i modelli precedenti. Apple non spiega il motivo, e per ora non è noto quale componente faccia la differenza.",
+      "La parte più nuova riguarda il televisore. Con Camera di Continuità, la stessa funzione che su Apple TV serve per le videochiamate, l'iPhone appoggiato davanti allo schermo diventa la telecamera della serata. Resta da capire quanto sia ampio il catalogo: The Verge avverte che non tutti i brani sono abilitati, e Apple non dice quanti lo siano."
+     ]
+    }
+   },
+   "iphone-20-pro-ceramica-interna": {
+    "title": "La ceramica dell'iPhone 20 Pro starebbe dentro il telefono, non sul retro",
+    "sintesi": "Fixed Focus Digital sostiene che Apple ha assemblato iPhone 20 Pro di prova con parti in ceramica all'interno, e che punta a un retro in vetro con il blocco fotocamere in titanio.",
+    "descrizione": "Il leaker Fixed Focus Digital torna sull'iPhone del ventesimo anniversario e corregge quanto si era detto a novembre: la ceramica che Apple sta provando starebbe all'interno del telefono, non sul retro. Su Weibo scrive che esistono già unità di prova assemblate così, e che per l'iPhone 20 Pro Apple punta a un retro in vetro con il rialzo delle fotocamere in titanio.\n\nMacRumors precisa che non è chiaro quali componenti siano in ceramica, né se quelle unità abbiano superato la prima fase di validazione ingegneristica. Apple usa già la ceramica per l'Apple Watch, dalla Series 12.",
+    "approfondimento": {
+     "titolo": "Quattro modelli Pro e un nome solo: le voci sull'iPhone 2027 non combaciano",
+     "punto": "Ogni nuovo dettaglio sull'iPhone del 2027 arriva da una fonte diversa e corregge il precedente. Messi in fila, i racconti disegnano una gamma più larga del solito, ma non ancora un quadro coerente.",
+     "sotto": [
+      "Mark Gurman, su Bloomberg, aveva descritto un iPhone in cui domina il vetro, curvo davanti e dietro. Il retro in vetro di cui parla ora Fixed Focus Digital va nella stessa direzione. Cambia la posizione della ceramica: a novembre lo stesso leaker la legava a un'edizione limitata dell'iPhone 20 Pro, adesso finirebbe dentro il telefono, in parti che non precisa.",
+      "Il punto più confuso è quanti modelli usciranno. MacRumors parla di quattro iPhone Pro per l'autunno 2027, due con lo schermo piatto e due con il vetro curvo su tutti e quattro i lati, e solo questi ultimi si chiamerebbero iPhone 20 Pro. Notebookcheck nota che le fonti non concordano sul numero delle versioni, e nessuna di queste ipotesi ha per ora conferme indipendenti.",
+      "Sul titanio il leaker aveva già parlato di un processo di stampa 3D che renderebbe alcuni componenti più rigidi di oltre il 30% e più resistenti agli urti dell'80%, senza dire rispetto a cosa. La ceramica, invece, Apple la conosce già: la usa sull'Apple Watch dalla Series 12, nei modelli da 899 dollari."
+     ]
+    }
+   },
+   "app-store-abbonamenti-gruppo-attivi": {
+    "title": "Gli sviluppatori possono vendere abbonamenti per gruppi fino a 100 persone",
+    "sintesi": "Apple ha attivato gli acquisti di gruppo: un abbonamento si compra per più posti, fino a 100 persone, con prezzi a fasce decisi dallo sviluppatore.",
+    "descrizione": "Annunciati al WWDC di giugno e attesi con iOS 27.3, gli abbonamenti di gruppo sono ora disponibili per gli sviluppatori. Una persona compra con un solo acquisto più posti, fino a 100, li assegna e può riassegnare quelli liberi; tutti si rinnovano lo stesso giorno. Si paga ogni posto, anche se vuoto: se ne possono aggiungere a metà periodo, mentre una riduzione vale dal rinnovo successivo. Lo sviluppatore sceglie un prezzo fisso a posto o fino a cinque fasce, con lo sconto per i gruppi più grandi.\n\nTechCrunch la legge come una via per portare l'App Store verso le aziende, in un anno in cui la crescita dei Servizi ha rallentato. Insieme arriva App Replacement: uno sviluppatore può spostare gli utenti da un'app vecchia a una nuova che fa la stessa cosa, conservando icona, posizione nella schermata Home e dati."
+   },
+   "gemini-mac-app-apple": {
+    "title": "Gemini per Mac lavora con Mail, Messaggi e Note. E il controllo del computer diventa gratuito",
+    "sintesi": "Google collega Gemini per Mac alle app di Apple e rende gratuito il controllo del computer in quattro paesi, Stati Uniti compresi, un mese dopo il lancio a pagamento.",
+    "descrizione": "Gemini per Mac ora lavora dentro le app di Apple: Mail, Messaggi, Note, Calendario e Promemoria. Si può chiedere di trovare gli impegni presi in una chat o in un'email e trasformarli in promemoria, oppure di leggere un itinerario salvato in Note e creare gli eventi in Calendario. Prima di inviare o salvare qualcosa, Gemini chiede conferma. Per ora la funzione è in inglese, solo negli Stati Uniti e per gli account Google personali di chi ha almeno 18 anni.\n\nIl controllo del computer, con cui Gemini usa il Mac al posto dell'utente, diventa gratuito negli Stati Uniti, in India, in Giappone e in Corea del Sud, un mese dopo il debutto a pagamento. In tutto il mondo arriva invece la possibilità di trasformare note, PDF e CSV in documenti, presentazioni e fogli di calcolo. L'aggiornamento esce il giorno dopo Skydive, con cui OpenAI fa usare il Mac a ChatGPT."
+   },
+   "icloud-plus-asia-tv-arcade": {
+    "title": "In sette paesi asiatici iCloud+ include Apple TV e Arcade senza sovrapprezzo",
+    "sintesi": "Da Hong Kong al Vietnam, iCloud+ comprende ora Apple TV, Apple Arcade e Apple Music Select dal piano da 50 GB; in Malesia costa 3,90 ringgit al mese.",
+    "descrizione": "Apple allarga iCloud+ a Hong Kong, Indonesia, Malesia, Filippine, Taiwan, Thailandia e Vietnam: dal piano da 50 GB l'abbonamento include Apple TV, Apple Arcade e Apple Music Select senza costi in più, da condividere in famiglia fino a cinque persone. In Malesia il piano costa 3,90 ringgit al mese, e chi aveva Apple TV o Arcade da soli passa automaticamente a iCloud+, con la vecchia sottoscrizione cancellata e i progressi di gioco salvati. A Hong Kong Arcade arriva per la prima volta.\n\nMacRumors segnala che la stessa offerta è stata estesa a tredici paesi dell'America Latina, dalla Bolivia al Venezuela. Stati Uniti e Regno Unito restano fuori, e lì il pacchetto conveniente rimane Apple One. In Malesia, invece, Apple One non accetta più nuovi iscritti."
+   },
+   "firmware-magic-touch-id": {
+    "title": "Apple aggiorna il firmware di Magic Keyboard, Mouse e Trackpad. Senza dire cosa cambia",
+    "sintesi": "Nuovo firmware 3.1.9 per gli accessori Magic con USB-C, senza note di rilascio: secondo Aaron Perris le modifiche principali riguardano la sicurezza delle tastiere con Touch ID.",
+    "descrizione": "Apple ha distribuito un nuovo firmware per Magic Keyboard, Magic Mouse e Magic Trackpad, che si installa da solo in background. Sui modelli con USB-C porta la versione 3.1.9. Apple non ha pubblicato note di rilascio; Aaron Perris, che ha esaminato l'aggiornamento per primo, scrive che le modifiche più grandi toccano le tastiere con Touch ID: elaborazione delle impronte, validazione crittografica, sicurezza della memoria e attestazione dell'hardware.\n\nLa versione si controlla in Impostazioni di Sistema, nella sezione Bluetooth, dal pulsante delle informazioni accanto all'accessorio. Le tastiere più vecchie senza Touch ID restano alla 2.0.6, la stessa distribuita a gennaio 2024: non c'è quindi un modo chiaro per sapere se abbiano ricevuto l'aggiornamento. Nel 2024 un firmware aveva chiuso una falla che, con accesso fisico alla tastiera, permetteva di intercettarne la chiave di abbinamento Bluetooth."
+   },
+   "ask-music-app-store-codice": {
+    "title": "Nel codice di iOS 27.4 c'è una ricerca a conversazione per Apple Music e App Store",
+    "sintesi": "MacRumors ha trovato in iOS 27.4 i riferimenti a Ask Music e Ask the App Store, due ricerche basate sull'intelligenza artificiale non ancora attive nelle app.",
+    "descrizione": "Nel codice della prima beta di iOS 27.4 MacRumors ha trovato i riferimenti a due ricerche a conversazione basate sull'intelligenza artificiale. Con Ask Music si potrebbe scoprire nuova musica, creare playlist e stazioni e trovare concerti; Ask the App Store servirebbe a scoprire, esplorare e confrontare app e giochi.\n\nNelle app non compare ancora l'interruttore Conversations che dovrebbe attivarle, ed è probabile che arrivino con una beta successiva. Apple non le ha annunciate."
+   },
+   "home-collection-lg-prova": {
+    "title": "Prima prova dei prodotti LG per Apple Home: si configurano dall'app Casa, ma i tasti scricchiolano",
+    "sintesi": "9to5Mac ha provato il termostato e la telecamera LG della Apple Home Collection, in vendita da oggi anche negli Apple Store: niente app LG, qualche intoppo nella configurazione.",
+    "descrizione": "Chance Miller di 9to5Mac ha provato i primi due prodotti della Apple Home Collection realizzati da LG, il termostato LG Smart Thermostat e la telecamera LG Indoor Cam Plug-in, in vendita da oggi anche negli Apple Store. Si configurano dall'app Casa senza scaricare l'app di LG né creare un account, anche se per i collegamenti del termostato sembra entrare in gioco un App Clip di LG. Il termostato supporta la Temperatura adattiva di Apple; i pulsanti fisici, però, scricchiolano a ogni pressione.\n\nLa configurazione non è filata liscia: un errore che annullava la configurazione si è risolto riprovando, e la telecamera risultava già associata a un'altra casa finché non è stata ripristinata tenendo premuto il pulsante in cima. Quando qualcuno è in casa la telecamera si inclina verso il basso e smette di registrare; quando esce si rialza."
+   },
+   "ballroom-senato-apple": {
+    "title": "Il Senato torna a chiedere ad Apple conto dei 25 milioni donati per la Casa Bianca",
+    "sintesi": "Apple è fra le 26 aziende a cui il senatore Blumenthal chiede i documenti interni sulla donazione per la sala da ballo della Casa Bianca, in una possibile indagine per corruzione.",
+    "descrizione": "Apple è una delle 26 aziende che hanno ricevuto una lettera del senatore Richard Blumenthal, a capo della minoranza in una sottocommissione della Commissione del Senato per la sicurezza interna e gli affari governativi. Chiede di spiegare la donazione per la nuova sala da ballo della Casa Bianca, nell'ambito di una possibile indagine per corruzione. Apple aveva già risposto a due richieste, ma secondo Blumenthal in modo incompleto. «The American people are entitled to know whether the Ballroom contribution was made in exchange for favorable treatment from the Administration», si legge nella lettera, che chiede tutti i documenti interni e le comunicazioni sulla decisione.\n\nA ottobre era emerso che Apple aveva donato 25 milioni di dollari, uno dei contributi più alti. Google ne ha dati 22, Microsoft 10, Amazon e Meta 5 ciascuna."
+   },
+   "bola-idris-elba": {
+    "title": "Bola, il thriller di Idris Elba per Apple, arriva su Apple TV il 26 febbraio",
+    "sintesi": "Apple ha mostrato le prime immagini di Bola, thriller psicologico diretto e interpretato da Idris Elba: nei cinema americani dal 19 febbraio 2027, su Apple TV dal 26.",
+    "descrizione": "Apple Original Films ha diffuso le prime immagini di Bola, thriller psicologico diretto da Idris Elba, che recita accanto a Wunmi Mosaku e Charlie Cox. Esce nei cinema degli Stati Uniti il 19 febbraio 2027; dal 26 febbraio arriva su Apple TV e nelle sale del Regno Unito.\n\nBola, interpretata da Mosaku, ha lasciato una vita agiata per un'esistenza tranquilla con il marito Cody, interpretato da Cox; il ritorno di un vecchio amico, Femi, che ha il volto di Elba, rimette tutto in discussione. La sceneggiatura di Nathaniel Price adatta This Is How It Goes, testo teatrale di Neil LaBute del 2005. È la seconda collaborazione fra Apple ed Elba dopo la serie Hijack."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Apple apre il ciclo di iOS 27.4 a un giorno dall'uscita di iOS 27.3, che nel frattempo ha riportato alla luce un difetto di Relay privato corretto ad agosto. Dal Texas partono i primi Mac mini assemblati negli Stati Uniti, destinati soprattutto al mercato americano, mentre a Washington un senatore torna a chiedere conto della donazione di Apple per la Casa Bianca. Fuori da Apple, Google porta Gemini dentro le app del Mac.",
+  "top3": [
+   "Prima beta di iOS 27.4: Safari cerca partendo da una foto",
+   "I primi Mac mini assemblati a Houston sono in consegna",
+   "iOS 27.3 riapre la falla di Relay privato corretta ad agosto"
+  ],
+  "editoriale": {
+   "titolo": "Quanto sappiamo di quello che installiamo?",
+   "testo": [
+    "In questi giorni un ricercatore ha mostrato che iOS 27.3, l'aggiornamento che porta 137 correzioni di sicurezza, ha riaperto una falla di Relay privato chiusa ad agosto: l'indirizzo IP reale dell'iPhone torna visibile proprio a chi paga iCloud+ anche per nasconderlo. Nelle stesse ore Apple distribuiva un nuovo firmware per Magic Keyboard, Mouse e Trackpad senza una riga di spiegazione. Che riguardi la sicurezza delle tastiere con Touch ID lo ha ricostruito Aaron Perris, non Apple.",
+    "Sono due episodi diversi, ma portano alla stessa domanda: quanto può sapere chi aggiorna di ciò che sta installando? Le note di rilascio servono a questo. Quando mancano, il racconto lo fanno ricercatori e appassionati che smontano il codice; funziona, ma arriva dopo, e solo a chi li segue. Chi ha una tastiera senza Touch ID non ha nemmeno un modo chiaro per capire se l'aggiornamento è arrivato: la versione resta quella di gennaio 2024.",
+    "Gli aggiornamenti restano la difesa più importante, e rimandarli ha un costo: chi oggi rinuncia a iOS 27.3 per tenere Relay privato rinuncia anche a quelle 137 correzioni. È una scelta che si fa bene solo sapendo cosa c'è in gioco. Anche la prima beta di iOS 27.4 contiene una modifica senza pulsante, sui certificati dei server, che qualcuno noterà solo quando una connessione non partirà. Viene da chiedersi se qualche riga in più, scritta per chi usa i prodotti, non risparmierebbe molte di queste sorprese."
+   ],
+   "notizie": [
+    "relay-privato-ios-27-3",
+    "firmware-magic-touch-id",
+    "ios-27-4-beta-1"
+   ]
+  },
+  "news": {
+   "ios-27-4-beta-1": {
+    "title": "Prima beta di iOS 27.4. Safari cerca partendo da una foto",
+    "sintesi": "Apple pubblica la prima beta di iOS 27.4 e degli altri sistemi a un giorno da iOS 27.3: Safari cerca per immagini, Siri AI aggiunge tre accenti inglesi alle Voci espressive.",
+    "descrizione": "Apple ha pubblicato per gli sviluppatori la prima beta di iOS 27.4, insieme a quelle di iPadOS, macOS, watchOS, tvOS e visionOS 27.4. È arrivata il 15 dicembre, un giorno dopo l'uscita di iOS 27.3 per tutti.\n\nLa novità più visibile è in Safari: dalla barra di ricerca si può cercare partendo da una foto, scattata al momento o presa dalla libreria. Siri AI aggiunge alle Voci espressive tre accenti inglesi: l'australiano, che ieri era solo nel codice, l'irlandese e il sudafricano. MacRumors ha trovato anche i riferimenti a una ricerca a conversazione per Apple Music e App Store, non ancora attiva. Su Apple TV e Vision Pro, per ora, non si vedono novità.\n\nLa beta pubblica è attesa nei prossimi giorni; la versione finale, secondo Absolute Geeks, non prima di fine gennaio o inizio febbraio.",
+    "approfondimento": {
+     "titolo": "Il cambiamento che si nota solo quando una connessione non parte",
+     "punto": "Fra le novità di iOS e macOS 27.4 ce n'è una senza pulsante: i dispositivi Apple smettono di rimediare da soli a un errore di configurazione di alcuni server. Riguarda soprattutto le reti aziendali, che hanno qualche settimana per controllare.",
+     "sotto": [
+      "Quando un dispositivo si collega a un sito protetto, in genere il server presenta il proprio certificato insieme ai certificati intermedi che lo legano a un'autorità riconosciuta. Se un intermedio manca, finora iPhone e Mac andavano a cercarlo da soli e la connessione partiva lo stesso. Con la versione 27.4, scrive Absolute Geeks, non succede più: la connessione può fallire finché chi gestisce il server non lo configura correttamente. La modifica vale per iOS, iPadOS, macOS, tvOS e visionOS.",
+      "Il resto della beta è leggero, come capita spesso alle versioni che partono a ridosso delle feste. Per Apple TV e Vision Pro non sono emerse funzioni nuove. Su Apple Watch, Siri Recap e Live Rewind, le due funzioni di ascolto rinviate con watchOS 27.3, restano in prova senza una data.",
+      "Le novità di Siri AI riguardano solo l'inglese. Le Voci espressive, con i cursori per velocità ed espressività, passano da due a cinque varianti. Per chi parla italiano il limite resta a monte: Siri AI non è disponibile su iPhone nell'Unione europea, e l'italiano non è fra le lingue supportate."
+     ]
+    }
+   },
+   "mac-mini-houston": {
+    "title": "I primi Mac mini assemblati a Houston sono in consegna",
+    "sintesi": "Apple ha avviato a Houston l'assemblaggio finale del Mac mini, destinato soprattutto al mercato americano. La produzione in Cina e Vietnam continua.",
+    "descrizione": "I primi Mac mini assemblati negli Stati Uniti stanno arrivando a chi li ha ordinati. Apple ha avviato l'assemblaggio finale nello stabilimento di Houston, che finora produceva i server per l'intelligenza artificiale dei suoi data center e che ora raddoppia la superficie. Si tratta dei modelli con chip M6 e M5 Pro. «Il Mac mini è uno dei computer più capaci e versatili che produciamo, e siamo orgogliosi che l'assemblaggio finale ora avvenga a Houston», ha detto il CEO John Ternus.\n\nLa produzione in Cina e Vietnam va avanti, e Apple non dice quanti Mac mini usciranno dal Texas. Il direttore operativo Sabih Khan aveva anticipato che la maggior parte delle unità di Houston resterà sul mercato americano, mentre le fabbriche asiatiche continueranno a rifornire gli altri paesi.",
+    "approfondimento": {
+     "titolo": "Il Mac mini americano è pensato per restare in America",
+     "punto": "Houston non sostituisce le fabbriche asiatiche: ne affianca una parte, per il mercato americano. Il Mac mini è il pezzo più visibile dell'investimento promesso da Apple dopo la minaccia dei dazi, mentre per l'iPhone non c'è un piano.",
+     "sotto": [
+      "L'impegno di Apple negli Stati Uniti è salito da 500 a 600 miliardi di dollari dopo che Donald Trump aveva minacciato un dazio del 25% sui prodotti Apple fabbricati all'estero, ricorda The Verge. Dentro quella cifra, secondo MacRumors, ci sono oltre 60 miliardi destinati al Texas fra il 2025 e il 2028. Il Mac mini di Houston, venduto in gran parte ai clienti americani, è il pezzo più visibile di quel programma.",
+      "Non è la prima volta che Apple assembla un computer negli Stati Uniti: lo faceva con il Mac Pro, finché la linea non è stata chiusa. Il Mac mini ne prende il posto come computer fatto in America. L'iPhone, il prodotto più popolare, resta invece senza alcun piano di produzione nel paese, nota The Verge. Quale quota dei Mac mini arriverà da Houston, per ora, non è noto.",
+      "Accanto alla fabbrica c'è l'Advanced Manufacturing Center, aperto in agosto, che forma studenti e piccole imprese. Apple non ha detto se, al momento dell'ordine, si potrà sapere da quale stabilimento arriva il proprio Mac mini: è la richiesta di un lettore di MacRumors, e per ora resta senza risposta."
+     ]
+    }
+   },
+   "relay-privato-ios-27-3": {
+    "title": "Con iOS 27.3 Relay privato torna a mostrare l'indirizzo IP reale",
+    "sintesi": "Il ricercatore Tommy Mysk ha scoperto che con iOS 27.3 Relay privato lascia di nuovo passare l'IP reale dell'iPhone, stavolta attraverso WebTransport in Safari.",
+    "descrizione": "Con iOS 27.3 Relay privato, la funzione di iCloud+ che nasconde l'indirizzo IP durante la navigazione in Safari, ha ricominciato a lasciarlo passare. Lo ha scoperto Tommy Mysk, il ricercatore che ad agosto aveva trovato il primo problema. Stavolta la fuga passa da WebTransport, in Safari. Apple aveva corretto il difetto di agosto con iOS 26.6.1, e la correzione aveva retto fino a iOS 27.2.1.\n\nSecondo 9to5Mac la soluzione potrebbe arrivare con iOS 27.3.1. Nel frattempo TechRadar suggerisce a chi conta su Relay privato di rimandare l'aggiornamento, e 9to5Mac indica come alternativa una VPN che non conserva registri e che è stata verificata da revisori indipendenti. Negli Stati Uniti, ricorda iSpazio, contro Apple è in corso una class action per pubblicità ingannevole.",
+    "approfondimento": {
+     "titolo": "Come una falla già chiusa può tornare con l'aggiornamento successivo",
+     "punto": "La spiegazione più probabile, secondo 9to5Mac, non è un errore nuovo ma due lavori paralleli che non si sono incontrati. È un'ipotesi, e aiuta a capire perché un aggiornamento può togliere una protezione che c'era.",
+     "sotto": [
+      "9to5Mac ricostruisce così: dentro Apple c'erano due rami di sviluppo di iOS, uno con la correzione per Relay privato e uno che cambiava il comportamento di WebTransport con i proxy. Quando i due lavori sono confluiti in iOS 27.3, la correzione non sarebbe stata integrata nel modo giusto. Una spiegazione di Apple, per ora, non c'è: questa resta la lettura della testata.",
+      "Mysk parla di regressione: un difetto già risolto che ricompare dopo una modifica fatta altrove. Ad agosto la fuga passava dalle passkey, oggi passa da WebTransport, ma l'effetto è lo stesso: l'indirizzo reale dell'iPhone torna esposto mentre si naviga.",
+      "Per chi usa Relay privato la scelta pratica dipende da quanto conta questa protezione. TechRadar consiglia a chi ci fa affidamento di rimandare l'aggiornamento, ma rimandare significa rinunciare alle 137 correzioni di sicurezza di iOS 27.3, secondo il conteggio di iSpazio. Chi ha già aggiornato può aspettare iOS 27.3.1 o usare una VPN. Quando arriverà la correzione non è noto."
+     ]
+    }
+   },
+   "selfie-sing-apple-music": {
+    "title": "Con Selfie Sing il karaoke di Apple Music diventa un video",
+    "sintesi": "Con iOS 27.3 Apple Music registra video karaoke, anche in duetto o sulla TV: servono un iPhone 16 Pro o successivo, un iPhone Air o un iPhone Duo.",
+    "descrizione": "Apple ha presentato Selfie Sing, la funzione di Apple Music arrivata con iOS 27.3 e già nell'elenco delle novità di ieri. Mentre si canta, l'iPhone registra un video con il testo animato a tempo, il volume della voce originale regolabile e le seconde voci separate. Con la vista Duetto due persone cantano ai lati opposti dello schermo. In gruppo il microfono passa da un iPhone all'altro, con le reazioni in emoji, e basta che una sola persona abbia l'abbonamento.\n\nFunziona anche sul televisore con Apple TV: l'iPhone o l'iPad, appoggiato in orizzontale davanti allo schermo, fa da telecamera grazie a Camera di Continuità. Servono iOS 27.3 e un iPhone 16 Pro o successivo, un iPhone Air o un iPhone Duo.",
+    "approfondimento": {
+     "titolo": "Il karaoke di Apple Music ora chiede un iPhone recente",
+     "punto": "Apple Music Sing, nel 2022, abbassava la voce dei brani. Selfie Sing aggiunge la fotocamera, e con lei un requisito che lascia fuori chi ha un iPhone più vecchio del 16 Pro.",
+     "sotto": [
+      "Apple Music Sing è arrivato a dicembre 2022 con un'idea semplice: abbassare la voce del cantante per lasciare spazio a chi canta, con il testo che scorre a tempo. Selfie Sing parte da lì e aggiunge la registrazione. Il risultato è un video, con il testo animato sopra l'immagine e le seconde voci tenute separate da quella principale.",
+      "La lista dei modelli compatibili parte dall'iPhone 16 Pro: restano esclusi l'iPhone 16 e i modelli precedenti. Apple non spiega il motivo, e per ora non è noto quale componente faccia la differenza.",
+      "La parte più nuova riguarda il televisore. Con Camera di Continuità, la stessa funzione che su Apple TV serve per le videochiamate, l'iPhone appoggiato davanti allo schermo diventa la telecamera della serata. Resta da capire quanto sia ampio il catalogo: The Verge avverte che non tutti i brani sono abilitati, e Apple non dice quanti lo siano."
+     ]
+    }
+   },
+   "iphone-20-pro-ceramica-interna": {
+    "title": "La ceramica dell'iPhone 20 Pro starebbe dentro il telefono, non sul retro",
+    "sintesi": "Fixed Focus Digital sostiene che Apple abbia assemblato iPhone 20 Pro di prova con parti in ceramica all'interno, e che punta a un retro in vetro con il blocco fotocamere in titanio.",
+    "descrizione": "Il leaker Fixed Focus Digital torna sull'iPhone del ventesimo anniversario e corregge quanto si era detto a novembre: la ceramica che Apple sta provando starebbe all'interno del telefono, non sul retro. Su Weibo scrive che esistono già unità di prova assemblate così, e che per l'iPhone 20 Pro Apple punta a un retro in vetro con il rialzo delle fotocamere in titanio.\n\nMacRumors precisa che non è chiaro quali componenti siano in ceramica, né se quelle unità abbiano superato la prima fase di validazione ingegneristica. Apple usa già la ceramica per l'Apple Watch, dalla Series 12.",
+    "approfondimento": {
+     "titolo": "Quattro modelli Pro e un nome solo: le voci sull'iPhone 2027 non combaciano",
+     "punto": "Ogni nuovo dettaglio sull'iPhone del 2027 arriva da una fonte diversa e corregge il precedente. Messi in fila, i racconti disegnano una gamma più larga del solito, ma non ancora un quadro coerente.",
+     "sotto": [
+      "Mark Gurman, su Bloomberg, aveva descritto un iPhone in cui domina il vetro, curvo davanti e dietro. Il retro in vetro di cui parla ora Fixed Focus Digital va nella stessa direzione. Cambia la posizione della ceramica: a novembre lo stesso leaker la legava a un'edizione limitata dell'iPhone 20 Pro, adesso finirebbe dentro il telefono, in parti che non precisa.",
+      "Il punto più confuso è quanti modelli usciranno. MacRumors parla di quattro iPhone Pro per l'autunno 2027, due con lo schermo piatto e due con il vetro curvo su tutti e quattro i lati, e solo questi ultimi si chiamerebbero iPhone 20 Pro. Notebookcheck nota che le fonti non concordano sul numero delle versioni, e nessuna di queste ipotesi ha per ora conferme indipendenti.",
+      "Sul titanio il leaker aveva già parlato di un processo di stampa 3D che renderebbe alcuni componenti più rigidi di oltre il 30% e più resistenti agli urti dell'80%, senza dire rispetto a cosa. La ceramica, invece, Apple la conosce già: la usa sull'Apple Watch dalla Series 12, nei modelli da 899 dollari."
+     ]
+    }
+   },
+   "app-store-abbonamenti-gruppo-attivi": {
+    "title": "Gli sviluppatori possono vendere abbonamenti per gruppi fino a 100 persone",
+    "sintesi": "Apple ha attivato gli acquisti di gruppo: un abbonamento si compra per più posti, fino a 100 persone, con prezzi a fasce decisi dallo sviluppatore.",
+    "descrizione": "Annunciati al WWDC di giugno e attesi con iOS 27.3, gli abbonamenti di gruppo sono ora disponibili per gli sviluppatori. Una persona compra con un solo acquisto più posti, fino a 100, li assegna e può riassegnare quelli liberi; tutti si rinnovano lo stesso giorno. Si paga ogni posto, anche se vuoto: se ne possono aggiungere a metà periodo, mentre una riduzione vale dal rinnovo successivo. Lo sviluppatore sceglie un prezzo fisso a posto o fino a cinque fasce, con lo sconto per i gruppi più grandi.\n\nTechCrunch la legge come una via per portare l'App Store verso le aziende, in un anno in cui la crescita dei Servizi ha rallentato. Insieme arriva App Replacement: uno sviluppatore può spostare gli utenti da un'app vecchia a una nuova che fa la stessa cosa, conservando icona, posizione nella schermata Home e dati."
+   },
+   "gemini-mac-app-apple": {
+    "title": "Gemini per Mac lavora con Mail, Messaggi e Note. E il controllo del computer diventa gratuito",
+    "sintesi": "Google collega Gemini per Mac alle app di Apple e rende gratuito il controllo del computer in quattro paesi, Stati Uniti compresi, un mese dopo il lancio a pagamento.",
+    "descrizione": "Gemini per Mac ora lavora dentro le app di Apple: Mail, Messaggi, Note, Calendario e Promemoria. Si può chiedere di trovare gli impegni presi in una chat o in un'email e trasformarli in promemoria, oppure di leggere un itinerario salvato in Note e creare gli eventi in Calendario. Prima di inviare o salvare qualcosa, Gemini chiede conferma. Per ora la funzione è in inglese, solo negli Stati Uniti e per gli account Google personali di chi ha almeno 18 anni.\n\nIl controllo del computer, con cui Gemini usa il Mac al posto dell'utente, diventa gratuito negli Stati Uniti, in India, in Giappone e in Corea del Sud, un mese dopo il debutto a pagamento. In tutto il mondo arriva invece la possibilità di trasformare note, PDF e CSV in documenti, presentazioni e fogli di calcolo. L'aggiornamento esce il giorno dopo Skydive, con cui OpenAI fa usare il Mac a ChatGPT."
+   },
+   "icloud-plus-asia-tv-arcade": {
+    "title": "In sette paesi asiatici iCloud+ include Apple TV e Arcade senza sovrapprezzo",
+    "sintesi": "Da Hong Kong al Vietnam, iCloud+ comprende ora Apple TV, Apple Arcade e Apple Music Select dal piano da 50 GB; in Malesia costa 3,90 ringgit al mese.",
+    "descrizione": "Apple allarga iCloud+ a Hong Kong, Indonesia, Malesia, Filippine, Taiwan, Thailandia e Vietnam: dal piano da 50 GB l'abbonamento include Apple TV, Apple Arcade e Apple Music Select senza costi in più, da condividere in famiglia fino a cinque persone. In Malesia il piano costa 3,90 ringgit al mese, e chi aveva Apple TV o Arcade da soli passa automaticamente a iCloud+, con la vecchia sottoscrizione cancellata e i progressi di gioco salvati. A Hong Kong Arcade arriva per la prima volta.\n\nMacRumors segnala che la stessa offerta è stata estesa a tredici paesi dell'America Latina, dalla Bolivia al Venezuela. Stati Uniti e Regno Unito restano fuori, e lì per avere tutto insieme resta Apple One. In Malesia, invece, Apple One non accetta più nuovi iscritti."
+   },
+   "firmware-magic-touch-id": {
+    "title": "Apple aggiorna il firmware di Magic Keyboard, Mouse e Trackpad. Senza dire cosa cambia",
+    "sintesi": "Nuovo firmware 3.1.9 per gli accessori Magic con USB-C, senza note di rilascio: secondo Aaron Perris le modifiche principali riguardano la sicurezza delle tastiere con Touch ID.",
+    "descrizione": "Apple ha distribuito un nuovo firmware per Magic Keyboard, Magic Mouse e Magic Trackpad, che si installa da solo in background. Sui modelli con USB-C porta la versione 3.1.9. Apple non ha pubblicato note di rilascio; Aaron Perris, che ha esaminato l'aggiornamento per primo, scrive che le modifiche più grandi toccano le tastiere con Touch ID: elaborazione delle impronte, validazione crittografica, sicurezza della memoria e attestazione dell'hardware.\n\nLa versione si controlla in Impostazioni di Sistema, nella sezione Bluetooth, dal pulsante delle informazioni accanto all'accessorio. Le tastiere più vecchie senza Touch ID restano alla 2.0.6, la stessa distribuita a gennaio 2024: non c'è quindi un modo chiaro per sapere se abbiano ricevuto l'aggiornamento. Nel 2024 un firmware aveva chiuso una falla che, con accesso fisico alla tastiera, permetteva di intercettarne la chiave di abbinamento Bluetooth."
+   },
+   "ask-music-app-store-codice": {
+    "title": "Nel codice di iOS 27.4 c'è una ricerca a conversazione per Apple Music e App Store",
+    "sintesi": "MacRumors ha trovato in iOS 27.4 i riferimenti a Ask Music e Ask the App Store, due ricerche basate sull'intelligenza artificiale non ancora attive nelle app.",
+    "descrizione": "Nel codice della prima beta di iOS 27.4 MacRumors ha trovato i riferimenti a due ricerche a conversazione basate sull'intelligenza artificiale. Con Ask Music si potrebbe scoprire nuova musica, creare playlist e stazioni e trovare concerti; Ask the App Store servirebbe a scoprire, esplorare e confrontare app e giochi.\n\nNelle app non compare ancora l'interruttore Conversations che dovrebbe attivarle, ed è probabile che arrivino con una beta successiva. Apple non le ha annunciate."
+   },
+   "home-collection-lg-prova": {
+    "title": "Termostato e telecamera LG per Apple Home alla prima prova",
+    "sintesi": "9to5Mac ha provato il termostato e la telecamera LG della Apple Home Collection, in vendita da oggi anche negli Apple Store: niente app LG, qualche intoppo nella configurazione.",
+    "descrizione": "Chance Miller di 9to5Mac ha provato i primi due prodotti della Apple Home Collection realizzati da LG, il termostato LG Smart Thermostat e la telecamera LG Indoor Cam Plug-in, in vendita da oggi anche negli Apple Store. Si configurano dall'app Casa senza scaricare l'app di LG né creare un account, anche se per i collegamenti del termostato sembra servire un App Clip di LG. Il termostato supporta la Temperatura adattiva di Apple; i pulsanti fisici, però, scricchiolano a ogni pressione.\n\nLa configurazione non è filata liscia: un errore che annullava la configurazione si è risolto riprovando, e la telecamera risultava già associata a un'altra casa finché non è stata ripristinata tenendo premuto il pulsante in cima. Quando qualcuno è in casa la telecamera si inclina verso il basso e smette di registrare; quando esce si rialza."
+   },
+   "ballroom-senato-apple": {
+    "title": "Il Senato torna a chiedere ad Apple conto dei 25 milioni donati per la Casa Bianca",
+    "sintesi": "Apple è fra le 26 aziende a cui il senatore Blumenthal chiede i documenti interni sulla donazione per la sala da ballo della Casa Bianca, in una possibile indagine per corruzione.",
+    "descrizione": "Apple è una delle 26 aziende che hanno ricevuto una lettera del senatore Richard Blumenthal, a capo della minoranza in una sottocommissione della Commissione del Senato per la sicurezza interna e gli affari governativi. Chiede di spiegare la donazione per la nuova sala da ballo della Casa Bianca, nell'ambito di una possibile indagine per corruzione. Apple aveva già risposto a due richieste, ma secondo Blumenthal in modo incompleto. «Gli americani hanno il diritto di sapere se il contributo per la sala da ballo è stato dato in cambio di un trattamento di favore da parte dell'amministrazione», si legge nella lettera, che chiede tutti i documenti interni e le comunicazioni sulla decisione.\n\nA ottobre era emerso che Apple aveva donato 25 milioni di dollari, uno dei contributi più alti. Google ne ha dati 22, Microsoft 10, Amazon e Meta 5 ciascuna."
+   },
+   "bola-idris-elba": {
+    "title": "Bola, il thriller di Idris Elba per Apple, arriva su Apple TV il 26 febbraio",
+    "sintesi": "Apple ha mostrato le prime immagini di Bola, thriller psicologico diretto e interpretato da Idris Elba: nei cinema americani dal 19 febbraio 2027, su Apple TV dal 26.",
+    "descrizione": "Apple Original Films ha diffuso le prime immagini di Bola, thriller psicologico diretto da Idris Elba, che recita accanto a Wunmi Mosaku e Charlie Cox. Esce nei cinema degli Stati Uniti il 19 febbraio 2027; dal 26 febbraio arriva su Apple TV e nelle sale del Regno Unito.\n\nBola, interpretata da Mosaku, ha lasciato una vita agiata per un'esistenza tranquilla con il marito Cody, interpretato da Cox; il ritorno di un vecchio amico, Femi, che ha il volto di Elba, rimette tutto in discussione. La sceneggiatura di Nathaniel Price adatta This Is How It Goes, testo teatrale di Neil LaBute del 2005. È la seconda collaborazione fra Apple ed Elba dopo la serie Hijack."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 13,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

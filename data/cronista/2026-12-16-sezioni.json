@@ -1,0 +1,122 @@
+{
+ "radar": [
+  {
+   "id": "proton-laliga-blocco-domini",
+   "topic": "sovranita-media",
+   "title": "La Spagna costringe Proton a bloccare 217.000 siti chiesti da LaLiga, anche quelli sbagliati",
+   "orig": "Proton VPN must block over 200,000 domains at the request of LaLiga",
+   "note": "Un tribunale spagnolo ha confermato l'ordine di bloccare 217.080 domini segnalati da LaLiga contro la pirateria delle partite, pur ammettendo che la lista può contenere errori: tocca a Proton dimostrare quali siti sono finiti dentro per sbaglio. In passato le liste della lega avevano bloccato per errore gli ospedali HM e un servizio per il dosaggio dei farmaci. Proton ha fatto ricorso.",
+   "link": "https://www.techradar.com/vpn/vpn-services/spanish-courts-order-proton-to-block-over-200-000-domains-from-laliga-but-bonafide-links-to-banks-and-medical-services-could-be-in-the-firing-line",
+   "source": "TechRadar"
+  },
+  {
+   "id": "galleri-fda-approvazione",
+   "topic": "biotech",
+   "title": "La FDA approva il primo test del sangue multi-tumore, ma lascia perplessi gli esperti",
+   "orig": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "note": "La FDA ha approvato Galleri, della Grail, il primo test del genere per gli over 50: in uno studio su 21.418 persone fra Stati Uniti e Canada, dei 303 poi risultati malati di cancro il test ne aveva individuati solo 106, il 35%. Uno studio britannico su oltre 142.000 persone non ha mostrato una riduzione dei tumori in stadio avanzato. Grail abbasserà comunque il prezzo da 950 a 800 dollari.",
+   "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "akira-operation-dystopia",
+   "topic": "sicurezza-cripto",
+   "title": "Un'operazione internazionale colpisce la banda ransomware Akira: un arresto e oltre 750 server sequestrati",
+   "orig": "International law enforcement agencies disrupt the Akira ransomware operation in 'Operation Dystopia'",
+   "note": "Europol, con polizie di 14 paesi fra cui FBI e DOJ americani, ha colpito l'infrastruttura di Akira, gruppo legato a oltre 380 milioni di dollari di riscatti da più di 12.000 vittime, comprese LG Energy Solution, Hitachi Vantara e la Stanford University. Arrestata in Romania una persona che ne avrebbe costruito l'infrastruttura; sequestrati oltre 750 server in 25 paesi e 3,2 milioni di dollari fra criptovalute e denaro. Gli investigatori avvertono che il nucleo del gruppo, verosimilmente in Russia, potrebbe riorganizzarsi.",
+   "link": "https://www.techradar.com/pro/security/global-police-forces-launch-operation-dystopia-to-shut-down-massive-akira-ransomware-campaign-seizing-millions-of-dollars-in-cryptocurrency-and-over-300-servers-and-domains",
+   "source": "TechRadar"
+  },
+  {
+   "id": "vramshare-nvidia-amd",
+   "topic": "strumenti-sviluppo",
+   "title": "Un progetto open source fa condividere la memoria video a GPU Nvidia e AMD sullo stesso PC",
+   "orig": "Nvidia and AMD GPUs can now share memory inside one PC thanks to an open source hack, but the real gains are narrower than they look",
+   "note": "VRAMShare, progetto open source con licenza MIT dello sviluppatore Kamil Skowron, fa scrivere una GPU Nvidia direttamente nella memoria video di una AMD, e viceversa, su Linux. Sul suo banco di prova, una RTX 3080 con una Radeon RX 6800 XT, l'addestramento con PyTorch risulta il 20% più veloce e l'elaborazione dei prompt con llama.cpp il 21% più veloce rispetto a far passare i dati dalla RAM di sistema. Funziona solo su Linux ed è stato testato finora su una sola configurazione.",
+   "link": "https://www.techradar.com/pro/nvidia-and-amd-gpus-can-now-share-memory-inside-one-pc-thanks-to-an-open-source-hack-but-the-real-gains-are-narrower-than-they-look",
+   "source": "TechRadar"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-apple-account-locked-no-explanation",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute di un Apple Account bloccato per sempre senza spiegazioni",
+   "note": "Un utente racconta che l'Apple Account della moglie è stato bloccato in modo permanente senza che Apple abbia indicato un motivo. Il post, rilanciato da Reddit r/DataHoarder, è arrivato su Hacker News con i commenti che si interrogano sulle reali possibilità di riottenere l'accesso.",
+   "signal": "63 punti e 33 commenti su Hacker News",
+   "link": "https://www.reddit.com/r/DataHoarder/comments/1ylezej/apple_permanently_locked_my_wifes_account_without/",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "honor-magic9-promax-prezzo-preordine",
+   "kind": "curiosità",
+   "topic": "prezzi smartphone",
+   "title": "Honor Magic9 Pro Max: il prezzo del preordine cambia a seconda di come lo guardi",
+   "note": "Honor ha aperto i preordini del Magic9 Pro Max, il nuovo top di gamma con fotocamera sviluppata con ARRI. Il prezzo in evidenza è 1.799,90 euro, ma nel carrello il prezzo pieno è 2.299,90 euro: per arrivare a quello più basso servono un coupon da 300 euro, che si attiva da solo con un clic, e un bonus permuta che il regolamento concede solo \"se la permuta è idonea\". Senza un vecchio telefono da consegnare ci si ferma a 1.999,90 euro.",
+   "perche": "\"Il prezzo pieno del Magic9 Pro Max è 2.299,90 euro. La cifra più bassa che vedi in homepage, 1.799,90 euro, comprende un coupon da 300 euro, che si attiva da solo, e il bonus per la permuta del vecchio telefono. Se non consegni un usato, ti fermi a 1.999,90 euro: conviene controllare bene il carrello prima di decidere.\"",
+   "link": "https://www.dday.it/redazione/59876/honor-magic9-pro-max-costa-2299-euro-anzi-1999-forse-1299-per-comprare-un-telefono-serve-una-laurea-in-economia",
+   "source": "DDay.it"
+  },
+  {
+   "id": "samsung-galaxy-ai-premium-in-pausa",
+   "kind": "curiosità",
+   "topic": "intelligenza artificiale su Android",
+   "title": "Il piano Galaxy AI a pagamento di Samsung potrebbe essere stato messo in pausa",
+   "orig": "Samsung's $4.99 Galaxy AI Premium plan may be on hold, leak suggests",
+   "note": "Secondo il canale Telegram Cipher Project, Samsung ha rimosso il limite mensile di tre video della funzione Gen Video di Galaxy AI (ne ha generati cinque di fila oltre la soglia senza che il contatore si muovesse) e i riferimenti al piano premium nelle schede di Now Brief; sarebbe sparito anche il link diretto all'app \"AI Plan\" dal browser Samsung. Samsung non ha annunciato nulla di ufficiale: il piano da 4,99 dollari al mese trapelato il mese scorso potrebbe tornare con il Galaxy S27.",
+   "perche": "\"Il piano Galaxy AI Premium da 4,99 dollari al mese di cui si parlava non è mai partito, e alcuni segnali recenti - i limiti mensili che sembrano saltati, i riferimenti spariti dall'app - fanno pensare che Samsung lo abbia messo in pausa. Non è una conferma ufficiale: potrebbe tornare con il prossimo Galaxy S27.\"",
+   "link": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "samsung-fold9-flip9-imei",
+   "kind": "curiosità",
+   "topic": "pieghevoli",
+   "title": "I prossimi pieghevoli Samsung, Galaxy Z Fold 9 e Flip 9, spuntano in un database IMEI",
+   "orig": "Samsung Galaxy Z Fold 9, Fold 9 Ultra, and Flip 9 surface in IMEI database",
+   "note": "Il Galaxy Z Flip 9 (SM-F786U/B/N), il Fold 9 (SM-F981U) e il Fold 9 Ultra (SM-F986U) compaiono con le loro varianti regionali in un database IMEI. La comparsa conferma che il Flip 9, dato da alcuni rumor per cancellato, è ancora in sviluppo: Samsung potrebbe lanciare fino a quattro pieghevoli più un dispositivo arrotolabile nel 2027, separati dal consueto lancio estivo.",
+   "perche": "\"Sì, il Flip 9 è ancora vivo: era circolata voce che Samsung lo avesse cancellato, ma è appena comparso in un database insieme al Fold 9 e al Fold 9 Ultra. Per i dettagli veri c'è da aspettare ancora qualche mese: il lancio dei pieghevoli Samsung arriva di solito in estate.\"",
+   "link": "https://www.androidauthority.com/galaxy-z-flip-9-fold-9-imei-database-3746834/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "claude-widget-iphone-android",
+   "kind": "curiosità",
+   "topic": "assistenti AI",
+   "title": "Claude crea widget su misura per iPhone e Android partendo da una chat",
+   "note": "Anthropic ha aggiunto a Claude, per ora in beta e riservata agli abbonati Pro, Max e Ultra, la possibilità di creare widget per la schermata Home descrivendoli in chat; servono iOS/iPadOS 26.4 o successivi, oppure Android 12 o successivi. Ogni widget resta legato a una sola app collegata o a un sito approvato e consuma la quota di utilizzo del piano anche ad app chiusa, con aggiornamenti ogni 15-60 minuti. Su Android i widget si possono scorrere e accettano testo scritto, su iPhone solo pulsanti e interruttori, per come Apple li ha progettati.",
+   "perche": "\"Sì, anche su iPhone: con l'ultimo aggiornamento puoi chiedere a Claude, in chat, di crearti un widget - ad esempio con i prossimi appuntamenti o un conto alla rovescia - e aggiungerlo alla schermata Home. Attenzione però: ogni aggiornamento del widget consuma la quota del tuo abbonamento anche se non apri l'app, e se non la apri per circa una settimana il widget smette di aggiornarsi.\"",
+   "link": "https://www.dday.it/redazione/59862/claude-reinventa-i-widget-di-iphone-e-android-come-funzionano-e-quali-sono-i-rischi",
+   "source": "DDay.it"
+  }
+ ],
+ "recap": [
+  {
+   "id": "app-store-awards-2026-vincitori",
+   "when": "2026-12-03",
+   "title": "Apple annuncia i vincitori degli App Store Awards 2026",
+   "note": "Apple ha premiato 17 app e giochi fra i 45 finalisti annunciati a novembre (finalisti che avevamo raccontato): Things 3 vince come Mac App of the Year, (Not Boring) Camera per iPhone, Mockup per iPad, Letterboxd su Apple TV, Bevel su Apple Watch e Museas su Apple Vision Pro; fra i giochi, BALL x PIT su iPhone e PowerWash Simulator su Apple Arcade. Per la prima volta Apple ha assegnato anche sei premi Cultural Impact, fra cui Hearing Buddy, che genera sottotitoli in tempo reale per chi è sordo o ipoudente.",
+   "signal": "9 testate in 9 giorni",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+   "source": "Apple Newsroom"
+  },
+  {
+   "id": "persa-instinct-oltre-imessage",
+   "when": "2026-12-12",
+   "ref": {
+    "date": "2026-12-12",
+    "id": "instinct-oltre-imessage"
+   },
+   "title": "Instinct, l'assistente nato dentro iMessage, avrà un'app sua e arriverà su Telegram e Signal",
+   "note": "Bloomberg raccontava che Instinct, la startup da 10 miliardi di dollari che finora parlava agli utenti solo dentro iMessage, preparava un'app propria e l'arrivo su Telegram e Signal. Nei giorni successivi la corsa degli assistenti personali è proseguita: Google ha reso gratuito l'agente di Gemini su Mac e OpenAI ha lanciato Skydive, che controlla il Mac in tempo reale.",
+   "signal": "11 testate, 3 seguiti nei giorni dopo",
+   "link": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/",
+   "source": "MacRumors"
+  }
+ ],
+ "nota": "Radar a 4 voci sulle 5 caselle proposte da taste.py: niente materiale vero per governance-open-source nel grezzo di oggi. Social a 1 voce: l'altro candidato HN (lo zero-day iOS hotd0g) è già raccontato con dettagli tecnici veri da MacRumors nel grezzo, quindi lasciato alla notizia invece che al social; il post X di @nuvolore resta senza l'indirizzo esatto del post (confermato anche in manual.md), quindi non si scrive. Banco a 4 voci, tutte lette per intero; Motorola Razr Flex e due articoli HDblog erano bloccati da anti-bot (GSMArena 429, HDblog Cloudflare) e scartati invece di scrivere sul solo abstract. Recap con una non data vera (i vincitori degli App Store Awards 2026, mai raccontati dopo i finalisti di novembre) e la persa da te con più seguiti nei giorni dopo.",
+ "fine": true
+}
