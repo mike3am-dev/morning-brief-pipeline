@@ -1230,5 +1230,37 @@
   "interazione": "toccare un tipo di richiesta e vedere a chi viene instradata, Cina contro resto del mondo",
   "dati": "categorie qualitative da MacRumors (Pulizia Foto e riepiloghi di base; domande ampie a Qwen; Siri AI assente), nessun dato numerico",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-16",
+  "notizia": "mac-mini-houston",
+  "idea": "Mappa USA/Asia: Houston assembla il Mac mini (succede al Mac Pro come 'fatto in America'), Cina e Vietnam restano le fabbriche principali, con la fetta di investimento texano",
+  "interazione": "tocca Houston o l'Asia per vedere chi assembla cosa e quanto del piano arriva lì",
+  "dati": "impegno Apple salito da 500 a 600 miliardi di dollari; oltre 60 miliardi per il Texas 2025-2028 (MacRumors/The Verge); il Mac Pro era assemblato negli USA fino alla chiusura della linea; l'iPhone resta senza alcun piano produttivo USA",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-16",
+  "notizia": "relay-privato-ios-27-3",
+  "idea": "Due fughe dello stesso tipo nel tempo, agosto (passkey) e dicembre (WebTransport): stesso effetto, l'IP reale esposto, vettore diverso ogni volta - senza inventare un meccanismo tecnico che l'articolo non descrive",
+  "interazione": "scorri fra le due date per vedere cosa cambia (il vettore) e cosa resta uguale (l'effetto)",
+  "dati": "ad agosto la fuga passava dalle passkey; con iOS 27.3 passa da WebTransport in Safari; in entrambi i casi torna visibile l'IP reale; 9to5Mac ipotizza due rami di sviluppo che non si sono incontrati, ipotesi non confermata da Apple",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-16",
+  "notizia": "selfie-sing-apple-music",
+  "idea": "Il salto da Apple Music Sing (2022, solo voce abbassata) a Selfie Sing (2026, +video, +duetto, +TV), con il muro dei modelli: da iPhone 16 Pro in su sì, prima no",
+  "interazione": "un prima/dopo che mostra cosa cambia dal 2022 a oggi, più un filtro per modello che accende o spegne la funzione",
+  "dati": "Apple Music Sing, dic 2022, abbassa solo la voce; Selfie Sing registra un video con testo animato; richiede iPhone 16 Pro o successivo, iPhone Air o iPhone Duo; con Camera di Continuità l'iPhone diventa telecamera per Apple TV",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-16",
+  "notizia": "iphone-20-pro-ceramica-interna",
+  "idea": "La stessa voce (Fixed Focus Digital) che cambia: novembre, ceramica in un'edizione limitata del retro; dicembre, ceramica dentro il telefono - più il disaccordo con MacRumors sul numero di modelli Pro e con Gurman sul vetro curvo",
+  "interazione": "scorri i mesi per vedere come cambia la stessa voce, poi confronta le fonti sul numero di modelli",
+  "dati": "Gurman: vetro curvo davanti e dietro; Fixed Focus Digital nov: ceramica in edizione limitata del retro; stesso leaker dic: ceramica interna non specificata; MacRumors: quattro iPhone Pro, due piatti e due curvi; nessuna conferma indipendente",
+  "stato": "aperta"
  }
 ]
