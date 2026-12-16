@@ -11039,9 +11039,33 @@
    "vote": 0.25,
    "seen": true,
    "how": "lettura"
+  },
+  {
+   "story": "2026-12-15/ios-27-3-rilascio",
+   "vote": 0.25,
+   "seen": true,
+   "how": "lettura"
+  },
+  {
+   "story": "2026-12-15/openai-skydive-mac",
+   "vote": 1,
+   "seen": true,
+   "how": "lettura"
+  },
+  {
+   "story": "2026-12-15/ternus-ai-non-passivi",
+   "vote": 1,
+   "seen": true,
+   "how": "lettura"
+  },
+  {
+   "story": "2026-12-15/watch-siri-recap-rinvio",
+   "vote": -0.5,
+   "seen": true,
+   "how": "lettura"
   }
  ],
- "pulled": "2026-12-15T04:35:43",
+ "pulled": "2026-12-16T04:35:16",
  "last_report": "2026-09-14",
  "rules": [
   {
@@ -11108,6 +11132,15 @@
    "nota": "fonte «Scientific American»: aperta 0 volte su 10, sotto la media"
   },
   {
+   "asse": "categoria",
+   "valore": "airpods",
+   "verso": "declassa",
+   "su": 1,
+   "giu": 14,
+   "scarto": -0.19,
+   "nota": "categoria «airpods»: aperta 1 volta su 15, sotto la media"
+  },
+  {
    "asse": "fonte",
    "valore": "Hackaday",
    "verso": "declassa",
@@ -11124,15 +11157,6 @@
    "giu": 42,
    "scarto": -0.19,
    "nota": "fonte «The Decoder»: aperta 5 volte su 47, sotto la media"
-  },
-  {
-   "asse": "categoria",
-   "valore": "airpods",
-   "verso": "declassa",
-   "su": 1,
-   "giu": 14,
-   "scarto": -0.18,
-   "nota": "categoria «airpods»: aperta 1 volta su 15, sotto la media"
   },
   {
    "asse": "fonte",
@@ -11163,21 +11187,21 @@
   },
   {
    "asse": "categoria",
+   "valore": "audio",
+   "verso": "declassa",
+   "su": 1,
+   "giu": 11,
+   "scarto": -0.17,
+   "nota": "categoria «audio»: aperta 1 volta su 12, sotto la media"
+  },
+  {
+   "asse": "categoria",
    "valore": "offerte",
    "verso": "declassa",
    "su": 2,
    "giu": 16,
    "scarto": -0.17,
    "nota": "categoria «offerte»: aperta 2 volte su 18, sotto la media"
-  },
-  {
-   "asse": "categoria",
-   "valore": "audio",
-   "verso": "declassa",
-   "su": 1,
-   "giu": 11,
-   "scarto": -0.16,
-   "nota": "categoria «audio»: aperta 1 volta su 12, sotto la media"
   },
   {
    "asse": "categoria",
@@ -11239,8 +11263,17 @@
    "verso": "declassa",
    "su": 2,
    "giu": 13,
-   "scarto": -0.13,
+   "scarto": -0.14,
    "nota": "categoria «carplay»: aperta 2 volte su 15, sotto la media"
+  },
+  {
+   "asse": "tag",
+   "valore": "SERVIZIO",
+   "verso": "declassa",
+   "su": 21,
+   "giu": 107,
+   "scarto": -0.14,
+   "nota": "tag «SERVIZIO»: aperta 21 volte su 128, sotto la media"
   },
   {
    "asse": "categoria",
@@ -11262,12 +11295,12 @@
   },
   {
    "asse": "tag",
-   "valore": "SERVIZIO",
+   "valore": "CONTESTO",
    "verso": "declassa",
-   "su": 21,
-   "giu": 107,
+   "su": 11,
+   "giu": 49,
    "scarto": -0.13,
-   "nota": "tag «SERVIZIO»: aperta 21 volte su 128, sotto la media"
+   "nota": "tag «CONTESTO»: aperta 11 volte su 60, sotto la media"
   },
   {
    "asse": "fonte",
@@ -11325,6 +11358,15 @@
   },
   {
    "asse": "fonte",
+   "valore": "TechCrunch AI",
+   "verso": "declassa",
+   "su": 1,
+   "giu": 7,
+   "scarto": -0.13,
+   "nota": "fonte «TechCrunch AI»: aperta 1 volta su 8, sotto la media"
+  },
+  {
+   "asse": "fonte",
    "valore": "Universe Today",
    "verso": "declassa",
    "su": 0,
@@ -11342,13 +11384,13 @@
    "nota": "fonte «X»: aperta 0 volte su 4, sotto la media"
   },
   {
-   "asse": "tag",
-   "valore": "CONTESTO",
+   "asse": "fonte",
+   "valore": "GSMArena",
    "verso": "declassa",
    "su": 11,
-   "giu": 49,
+   "giu": 62,
    "scarto": -0.12,
-   "nota": "tag «CONTESTO»: aperta 11 volte su 60, sotto la media"
+   "nota": "fonte «GSMArena»: aperta 11 volte su 73, sotto la media"
   },
   {
    "asse": "fonte",
@@ -11360,13 +11402,22 @@
    "nota": "fonte «Nintendo Life»: aperta 1 volta su 12, sotto la media"
   },
   {
-   "asse": "fonte",
-   "valore": "TechCrunch AI",
+   "asse": "categoria",
+   "valore": "ios",
    "verso": "declassa",
-   "su": 1,
-   "giu": 7,
-   "scarto": -0.12,
-   "nota": "fonte «TechCrunch AI»: aperta 1 volta su 8, sotto la media"
+   "su": 6,
+   "giu": 24,
+   "scarto": -0.11,
+   "nota": "categoria «ios»: aperta 6 volte su 30, sotto la media"
+  },
+  {
+   "asse": "categoria",
+   "valore": "legale",
+   "verso": "declassa",
+   "su": 6,
+   "giu": 24,
+   "scarto": -0.11,
+   "nota": "categoria «legale»: aperta 6 volte su 30, sotto la media"
   },
   {
    "asse": "categoria",
@@ -11387,6 +11438,15 @@
    "nota": "categoria «vendite»: aperta 0 volte su 3, sotto la media"
   },
   {
+   "asse": "tag",
+   "valore": "CONTORNO",
+   "verso": "declassa",
+   "su": 6,
+   "giu": 24,
+   "scarto": -0.11,
+   "nota": "tag «CONTORNO»: aperta 6 volte su 30, sotto la media"
+  },
+  {
    "asse": "fonte",
    "valore": "Ars Technica Scienza",
    "verso": "declassa",
@@ -11397,12 +11457,12 @@
   },
   {
    "asse": "fonte",
-   "valore": "GSMArena",
+   "valore": "Digital Trends",
    "verso": "declassa",
-   "su": 11,
-   "giu": 62,
+   "su": 0,
+   "giu": 3,
    "scarto": -0.11,
-   "nota": "fonte «GSMArena»: aperta 11 volte su 73, sotto la media"
+   "nota": "fonte «Digital Trends»: aperta 0 volte su 3, sotto la media"
   },
   {
    "asse": "fonte",
@@ -11421,6 +11481,15 @@
    "giu": 3,
    "scarto": -0.11,
    "nota": "fonte «Google DeepMind»: aperta 0 volte su 3, sotto la media"
+  },
+  {
+   "asse": "fonte",
+   "valore": "HDblog",
+   "verso": "declassa",
+   "su": 4,
+   "giu": 22,
+   "scarto": -0.11,
+   "nota": "fonte «HDblog»: aperta 4 volte su 26, sotto la media"
   },
   {
    "asse": "fonte",
@@ -11513,42 +11582,6 @@
    "nota": "fonte «X (via awesome-gpt-6-astra)»: aperta 0 volte su 3, sotto la media"
   },
   {
-   "asse": "categoria",
-   "valore": "ios",
-   "verso": "declassa",
-   "su": 6,
-   "giu": 24,
-   "scarto": -0.1,
-   "nota": "categoria «ios»: aperta 6 volte su 30, sotto la media"
-  },
-  {
-   "asse": "categoria",
-   "valore": "legale",
-   "verso": "declassa",
-   "su": 6,
-   "giu": 24,
-   "scarto": -0.1,
-   "nota": "categoria «legale»: aperta 6 volte su 30, sotto la media"
-  },
-  {
-   "asse": "tag",
-   "valore": "CONTORNO",
-   "verso": "declassa",
-   "su": 6,
-   "giu": 24,
-   "scarto": -0.1,
-   "nota": "tag «CONTORNO»: aperta 6 volte su 30, sotto la media"
-  },
-  {
-   "asse": "fonte",
-   "valore": "HDblog",
-   "verso": "declassa",
-   "su": 4,
-   "giu": 22,
-   "scarto": -0.1,
-   "nota": "fonte «HDblog»: aperta 4 volte su 26, sotto la media"
-  },
-  {
    "asse": "banco",
    "valore": "confronto",
    "verso": "promuovi",
@@ -11567,6 +11600,15 @@
    "nota": "categoria «leadership»: aperta 5 volte su 11, sopra la media"
   },
   {
+   "asse": "fonte",
+   "valore": "The Verge",
+   "verso": "promuovi",
+   "su": 26,
+   "giu": 42,
+   "scarto": 0.11,
+   "nota": "fonte «The Verge»: aperta 26 volte su 68, sopra la media"
+  },
+  {
    "asse": "banco",
    "valore": "video",
    "verso": "promuovi",
@@ -11576,22 +11618,22 @@
    "nota": "banco «video»: aperta 2 volte su 9, sopra la media"
   },
   {
-   "asse": "fonte",
-   "valore": "The Verge",
-   "verso": "promuovi",
-   "su": 26,
-   "giu": 41,
-   "scarto": 0.12,
-   "nota": "fonte «The Verge»: aperta 26 volte su 67, sopra la media"
-  },
-  {
    "asse": "categoria",
    "valore": "siri",
    "verso": "promuovi",
    "su": 4,
    "giu": 4,
-   "scarto": 0.13,
+   "scarto": 0.12,
    "nota": "categoria «siri»: aperta 4 volte su 8, sopra la media"
+  },
+  {
+   "asse": "categoria",
+   "valore": "watch",
+   "verso": "promuovi",
+   "su": 3,
+   "giu": 4,
+   "scarto": 0.14,
+   "nota": "categoria «watch»: aperta 3 volte su 7, sopra la media"
   },
   {
    "asse": "categoria",
@@ -11601,24 +11643,6 @@
    "giu": 10,
    "scarto": 0.15,
    "nota": "categoria «apple»: aperta 10 volte su 20, sopra la media"
-  },
-  {
-   "asse": "fonte",
-   "valore": "AppleInsider",
-   "verso": "promuovi",
-   "su": 3,
-   "giu": 3,
-   "scarto": 0.16,
-   "nota": "fonte «AppleInsider»: aperta 3 volte su 6, sopra la media"
-  },
-  {
-   "asse": "fonte",
-   "valore": "iClarified",
-   "verso": "promuovi",
-   "su": 15,
-   "giu": 20,
-   "scarto": 0.16,
-   "nota": "fonte «iClarified»: aperta 15 volte su 35, sopra la media"
   },
   {
    "asse": "categoria",
@@ -11642,19 +11666,19 @@
    "asse": "fonte",
    "valore": "Apple Newsroom",
    "verso": "promuovi",
-   "su": 14,
+   "su": 15,
    "giu": 12,
-   "scarto": 0.17,
-   "nota": "fonte «Apple Newsroom»: aperta 14 volte su 26, sopra la media"
+   "scarto": 0.18,
+   "nota": "fonte «Apple Newsroom»: aperta 15 volte su 27, sopra la media"
   },
   {
-   "asse": "categoria",
-   "valore": "watch",
+   "asse": "fonte",
+   "valore": "AppleInsider",
    "verso": "promuovi",
-   "su": 3,
+   "su": 4,
    "giu": 3,
    "scarto": 0.18,
-   "nota": "categoria «watch»: aperta 3 volte su 6, sopra la media"
+   "nota": "fonte «AppleInsider»: aperta 4 volte su 7, sopra la media"
   },
   {
    "asse": "categoria",
@@ -11682,6 +11706,15 @@
    "giu": 1,
    "scarto": 0.2,
    "nota": "fonte «Tbreak»: aperta 2 volte su 3, sopra la media"
+  },
+  {
+   "asse": "fonte",
+   "valore": "iClarified",
+   "verso": "promuovi",
+   "su": 18,
+   "giu": 21,
+   "scarto": 0.2,
+   "nota": "fonte «iClarified»: aperta 18 volte su 39, sopra la media"
   },
   {
    "asse": "categoria",
