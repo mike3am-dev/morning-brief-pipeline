@@ -1,0 +1,315 @@
+{
+ "giorno": "2026-12-17",
+ "prima": {
+  "intro": "Una giornata che parla di priorità. Vision Pro è quasi sparito dagli Apple Store americani e, secondo Bloomberg, Apple ne ha ridimensionato le vendite, mentre negli stessi negozi arrivano gli accessori della Home Collection. L'accordo con Micron porta negli Stati Uniti un componente che oggi scarseggia, anche se i suoi effetti si vedranno dal 2028. E fra il tribunale di Epic e la nuova tassa brasiliana, si continua a discutere di quanto debba costare passare dall'App Store.",
+  "top3": [
+   "Vision Pro è quasi introvabile negli Apple Store: secondo Bloomberg Apple ne ridimensiona le vendite",
+   "Apple e Micron: dal 2028 la memoria dei modem si produce in Virginia",
+   "Gli accessori LG della Apple Home Collection sono tutti in vendita"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa mette Apple sul tavolo quando la memoria scarseggia",
+   "testo": [
+    "In un Apple Store il tavolo delle prove di Vision Pro è passato a HomeView, racconta un dipendente a Bloomberg. Il visore si ritira ormai in tre negozi americani su 269, e un modello nuovo non è in vista. Nelle stesse ore Apple metteva in vendita tutti gli accessori LG della Home Collection e annunciava con Micron un accordo da 8,5 miliardi per produrre in Virginia la memoria dei suoi modem. Nel comunicato John Ternus ammetteva che la memoria per i prodotti di consumo resta scarsa.",
+    "Sono notizie diverse, ma viene da chiedersi se abbiano un filo comune. AppleInsider ne propone uno: da due anni, scrive, un prodotto esaurito non annuncia più un modello nuovo, perché RAM e memoria flash sono diventate care. È una lettura, non un fatto accertato, e Bloomberg parla soprattutto di domanda: pochi acquirenti, pochissime richieste di prova. La domanda però resta: quando un componente è conteso, su quali prodotti decide di puntare un'azienda? Su un visore da 3.699 dollari che compra chi ne è appassionato, o su oggetti per la casa più semplici, che funzionano solo dentro il suo ecosistema e possono arrivare a molte più persone?",
+    "Per chi un Vision Pro lo ha già, la risposta per ora è rassicurante a metà: visionOS continuerà ad aggiornarsi e i contenuti immersivi continuano ad arrivare. Per chi pensa alla casa connessa, la Home Collection promette meno app da installare e più privacy, ma in Italia non ha ancora una data. Qualcosa in più sulla memoria potrebbero dirlo già stasera i conti di Micron."
+   ],
+   "notizie": [
+    "vision-pro-vendite-ridotte",
+    "apple-micron-memoria-modem",
+    "home-collection-lg-in-vendita"
+   ]
+  },
+  "news": {
+   "vision-pro-vendite-ridotte": {
+    "title": "Vision Pro è quasi introvabile negli Apple Store. Bloomberg: Apple ne ridimensiona le vendite",
+    "sintesi": "Solo 3 dei 269 Apple Store americani consegnano Vision Pro, e non prima di febbraio; secondo Bloomberg Apple ha quasi fermato lo sviluppo di nuovo hardware per il visore.",
+    "descrizione": "Secondo le verifiche di Bloomberg, solo tre dei 269 Apple Store degli Stati Uniti, in California, Illinois e New Jersey, permettono di ordinare Vision Pro online e ritirarlo in negozio, e comunque non prima di febbraio. Chi lo ordina sul sito per la consegna a casa si vede proporre date fra fine gennaio e inizio febbraio. Non è il segnale di un modello nuovo: Bloomberg scrive che non ce n'è indicazione, e paragona la situazione a quella del Mac Pro, le cui scorte si erano assottigliate prima che Apple lo togliesse dal listino.\n\nI dipendenti dei negozi raccontano che le richieste di prova sono rarissime e che alcuni negozi passano mesi senza venderne uno. Apple avrebbe in gran parte fermato lo sviluppo di nuovo hardware per il visore, spostando gli ingegneri su Siri AI e sugli occhiali, e avrebbe cancellato un'app per generare oggetti 3D e un videogioco suo. visionOS continuerà ad aggiornarsi, soprattutto con correzioni.",
+    "approfondimento": {
+     "titolo": "Il tavolo delle prove di Vision Pro ora è di HomeView",
+     "punto": "In un negozio lo spazio dice che cosa conta. Un dipendente racconta a Bloomberg che il tavolo dove si provava Vision Pro è passato a HomeView: a meno di tre anni dall'arrivo nei negozi, il visore cede il posto a uno schermo per la casa.",
+     "sotto": [
+      "Vision Pro è stato presentato alla WWDC del giugno 2023, dopo circa otto anni di sviluppo, ed è arrivato nei negozi americani nel febbraio 2024. L'aggiornamento più consistente è stato il chip M5, nell'ottobre 2025, con pochi altri cambiamenti, e quest'anno il prezzo è salito di 200 dollari. Peso e prezzo sono i limiti che gli riconosce anche chi lo usa volentieri, e la batteria esterna da quasi mezzo chilo è stata fin dal debutto il simbolo di un oggetto difficile da portare fuori casa.",
+      "Il punto più delicato è il successore. Apple preparava una versione più leggera, attesa non prima del 2028, e secondo Bloomberg il rallentamento dello sviluppo mette in dubbio anche quella. La stessa inchiesta descrive John Ternus come meno legato al visore di Tim Cook e scettico sulla possibilità che diventi un prodotto di massa. Per chi ce l'ha già, il software resta: visionOS continuerà ad aggiornarsi, ma con correzioni e funzioni nate per gli altri sistemi più che con capacità pensate apposta. Anche i contenuti continuano ad arrivare: venerdì esce un documentario immersivo di 25 minuti di Bill Weir sull'Artico.",
+      "Nel frattempo il pubblico ha scelto un'altra forma. TechCrunch ricorda che Meta ha venduto l'anno scorso più di sette milioni di occhiali Ray-Ban e Oakley con l'intelligenza artificiale, mentre gli Specs di Snap, che costano 2.195 dollari e somigliano più a un visore, hanno avuto un'accoglienza difficile. Gli occhiali sono anche la direzione in cui, secondo Bloomberg, Apple ha spostato una parte degli ingegneri. Quando arriveranno, per ora, non è noto."
+     ]
+    }
+   },
+   "apple-micron-memoria-modem": {
+    "title": "Apple e Micron, accordo da 8,5 miliardi per produrre in Virginia la memoria dei modem",
+    "sintesi": "Dal 2028 Micron produrrà a Manassas, in Virginia, la memoria LPDDR5X per i modem 5G di Apple: è la prima di questo tipo fatta negli Stati Uniti, con impegni per circa 8,5 miliardi di dollari.",
+    "descrizione": "Apple e Micron hanno firmato una serie di accordi che valgono circa 8,5 miliardi di dollari di impegni diretti: Micron svilupperà e produrrà nello stabilimento di Manassas, in Virginia, la memoria destinata ai modem 5G progettati da Apple. L'accordo riguarda la memoria, non la fabbricazione dei modem. Sarà LPDDR5X, la RAM a basso consumo degli smartphone, e sarà la prima volta che viene prodotta negli Stati Uniti.\n\nI tempi sono lunghi: la produzione dovrebbe partire nel 2028 e proseguire oltre il 2030, quindi per gli iPhone in commercio non cambia nulla. Micron investirà più di un miliardo per ampliare l'impianto, portando a oltre 3,5 miliardi il totale in Virginia, con più di 3.100 posti di lavoro fra fabbrica e indotto. «Memory for consumer products remains constrained», ha detto nel comunicato John Ternus, amministratore delegato di Apple. Mercoledì il titolo Micron ha chiuso in rialzo di quasi l'8%.",
+    "approfondimento": {
+     "titolo": "Il pezzo che mancava alla filiera americana di Apple è la memoria",
+     "punto": "Apple costruisce negli Stati Uniti una filiera dei chip che va dal wafer grezzo al confezionamento. Mancava la memoria, e l'accordo con Micron la aggiunge proprio mentre è il componente più conteso dell'elettronica.",
+     "sotto": [
+      "Il modem è il componente con cui Apple si sta staccando da Qualcomm. Il primo, il C1, è arrivato lo scorso anno con l'iPhone 16e; quest'anno il C2 è entrato nell'iPhone 18 Pro e nell'iPhone Duo. 9to5Mac nota un'eccezione: l'iPhone 18 Pro Max usa il C2 ovunque tranne che negli Stati Uniti, dove monta ancora un modem Qualcomm. Quale modem userà per primo la memoria della Virginia, le due aziende non lo dicono.",
+      "Il rapporto fra le due aziende non è sempre stato tranquillo. A luglio, ricorda iClarified, Micron avrebbe chiesto alle autorità americane di impedire ad Apple di comprare memoria dai cinesi CXMT e YMTC, e Apple aveva risposto che Micron non aumentava la produzione abbastanza in fretta. Nessuna delle due ha detto se il nuovo accordo cambi i piani di Apple con gli altri fornitori. Micron sostiene che la domanda di memoria continua a superare l'offerta; Macitynet lo collega alla crescita degli investimenti nelle infrastrutture per l'intelligenza artificiale.",
+      "Per Micron, 8,5 miliardi distribuiti su più anni sono una cifra modesta: l'azienda prevede di fatturare 61,5 miliardi in un solo trimestre e presenta i conti oggi, dopo la chiusura di Wall Street. Per Apple l'accordo entra nell'American Manufacturing Program, dentro l'impegno da 600 miliardi negli Stati Uniti, accanto all'intesa da 30 miliardi con Broadcom e alla linea di Houston che da questa settimana consegna i primi Mac mini assemblati in America."
+     ]
+    }
+   },
+   "home-collection-lg-in-vendita": {
+    "title": "Tutti gli accessori LG della Apple Home Collection sono in vendita. Arriva anche la serratura",
+    "sintesi": "Gli accessori LG della Apple Home Collection si comprano ora negli Apple Store di Stati Uniti e Canada e online; l'ultima arrivata è la serratura, e tre prodotti sono in vendita nel Regno Unito.",
+    "descrizione": "Dopo un mese di uscite graduali, Apple ha messo in vendita tutti gli accessori per la casa progettati con LG: si trovano su apple.com, nell'app Apple Store e nei negozi di Stati Uniti e Canada. L'ultima ad arrivare è la serratura Smart Deadbolt Lock, in grafite e argento, che negli Stati Uniti costa 349,95 dollari. In tutto gli accessori sono sette, fra telecamere per interni ed esterni, videocitofono, termostato e sensore di temperatura.\n\nNel Regno Unito ne sono disponibili tre, e la Floodlight Cam arriverà all'inizio del 2027. Gli accessori di Schneider Electric, l'altro partner, non sono ancora ordinabili in nessun paese. Per l'abbinamento con un tocco tramite NFC serve iOS 27.3. Apple ripete che i dati dell'app Casa, video delle telecamere compresi, restano su iCloud con crittografia end-to-end e non sono accessibili né ad Apple né a LG o Schneider.",
+    "approfondimento": {
+     "titolo": "Una casa connessa senza app dei produttori, per ora oltreoceano",
+     "punto": "La promessa della Home Collection è togliere i passaggi che rendono faticosa la casa connessa: niente app del produttore, niente account in più. Per ora la si può mettere alla prova solo in Nord America e, in parte, nel Regno Unito.",
+     "sotto": [
+      "Chi ha messo in casa una telecamera o un termostato connesso conosce in genere la trafila: l'app del produttore, un account da creare, a volte un abbonamento. Gli accessori della Home Collection si configurano dentro l'app Casa, senza app né account di terze parti, come 9to5Mac aveva già visto nella prima prova. Sulla privacy Apple applica la stessa logica: i video restano cifrati su iCloud e nessuno dei tre marchi coinvolti può vederli. AppleInsider, che ha provato la LG Indoor Cam da 199 dollari, la descrive come una telecamera 2,5K che funziona esclusivamente con Apple Home.",
+      "Esclusiva significa anche che chi usa Google Home o Alexa resta fuori. Fra i commenti di MacRumors c'è chi da tempo rimanda il cambio del videocitofono Nest aspettando la versione di Apple, ma ora ha dubbi sulla prontezza di Siri e, leggendo la discussione, anche su LG. La prova di Siri AI sull'HomePod mini 2 pubblicata da The Verge negli stessi giorni va nella stessa direzione: sulla velocità delle risposte Apple ha ancora strada da fare.",
+      "Per l'Italia e il resto dell'Europa continentale Apple non ha indicato date, e per ora non è noto quando gli accessori arriveranno. Nel Regno Unito se ne trovano tre su sette, con la Floodlight Cam attesa all'inizio del 2027. Anche Schneider Electric, il secondo partner, deve ancora mettere in vendita il suo primo prodotto."
+     ]
+    }
+   },
+   "homeview-beta-codice-tvos": {
+    "title": "Nel codice di tvOS 27.4 c'è la beta di HomeView, l'unico prodotto Apple che non ne ha",
+    "sintesi": "L'esploratore di codice pdfu ha trovato in tvOS 27.4 beta 1 i segni di un programma beta per HomeView: chi prova le beta di iOS potrebbe presto aggiornare anche lo schermo.",
+    "descrizione": "HomeView è oggi l'unico prodotto importante di Apple senza un programma beta, ma il codice della prima beta di tvOS 27.4 fa pensare che stia per cambiare. L'esploratore di codice pdfu vi ha trovato un indicatore chiamato HomeViewBeta, non ancora usato, e una nuova piattaforma per gli accessori della casa nel sistema che gestisce l'iscrizione alle beta. Per ora non ci si può iscrivere, e Apple indica ancora HomeView Software 27.3 come ultima versione.\n\nLa questione riguarda chi installa le beta di iOS. A novembre Siri su HomeView non rispondeva alle richieste su messaggi e calendario se l'iPhone abbinato aveva la beta di iOS 27.3, e l'aggiornamento 27.2.1 ha risolto il problema solo in parte. Secondo 9to5Mac la prima beta potrebbe arrivare già questa settimana, ma con le vacanze di Apple è più probabile che esca a gennaio, insieme alla seconda beta di 27.4.",
+    "approfondimento": {
+     "titolo": "Perché uno schermo per la casa ha bisogno di una beta",
+     "punto": "Su HomeView una beta serve prima di tutto a chi prova iOS in anteprima. Lo schermo dipende dall'iPhone abbinato, e quando i due sistemi non vanno d'accordo è Siri a smettere di rispondere.",
+     "sotto": [
+      "Da quando è arrivato nei negozi, il 13 novembre, HomeView ha ricevuto tre aggiornamenti: la 27.2.1 il 18 novembre, la 27.2.2 il 2 dicembre e la 27.3 il 10 dicembre, tutti senza una versione di prova pubblica. Le richieste personali, come messaggi e calendario, passano dall'iPhone, che deve essere stato sbloccato da poco e trovarsi sulla stessa rete Wi-Fi. Se l'iPhone usa una beta e lo schermo no, quella catena si spezza.",
+      "Il precedente più vicino è HomePod. Per anni le sue beta sono state riservate agli iscritti ad AppleSeed, su invito; solo dal 2022 Apple le offre al pubblico, prima per l'HomePod mini, poi per il secondo HomePod e da quest'autunno per l'HomePod mini 2. iDrop News si aspetta un percorso simile per HomeView, con beta pubbliche più che per sviluppatori.",
+      "L'indizio è comparso in tvOS perché HomeView è costruito su quel sistema, come aveva scoperto a ottobre lo sviluppatore Steve Troughton-Smith analizzando il firmware, che mescola anche parti di watchOS e iOS. Troughton-Smith aveva trovato pure che Xcode compila ed esegue già app per HomeView: un dettaglio che rende meno netta l'idea che agli sviluppatori la beta non serva. Quando arriverà, e se sarà aperta a tutti, per ora non è noto."
+     ]
+    }
+   },
+   "epic-documenti-commissioni": {
+    "title": "Epic accusa Apple di aver trattenuto i documenti sulle commissioni, conti dell'App Store compresi",
+    "sintesi": "Dal campione ordinato dal giudice, Epic dice di aver trovato almeno 390 documenti rilevanti che Apple aveva trattenuto, fra cui conti economici dell'App Store.",
+    "descrizione": "Epic Games ha depositato in tribunale l'esame del campione di documenti che il giudice Thomas Hixson aveva ordinato ad Apple di consegnare, e sostiene che confermi i suoi sospetti: Apple avrebbe trattenuto di proposito carte utili a stabilire quale commissione potrà chiedere sugli acquisti fatti tramite link esterni negli Stati Uniti. La ricerca concordata fra le parti aveva restituito 122.884 documenti, e Apple ne aveva giudicati pertinenti meno dell'1%.\n\nIl giudice aveva chiesto un campione di 3.200 documenti; Apple ne ha consegnati quasi 26.000, troppi da esaminare nei tempi, così Epic si è concentrata sui 3.808 che corrispondevano ai termini di ricerca. Ne ha trovati almeno 390 rilevanti, più 74 nel registro dei documenti riservati, e ha indicato 50 casi precisi, fra cui conti economici dell'App Store. Apple sostiene che almeno il 95% dei risultati contenesse solo termini generici, senza riferimenti ai link esterni.",
+    "approfondimento": {
+     "titolo": "La commissione sui link esterni si decide anche in queste carte",
+     "punto": "Il tribunale deve stabilire quale commissione Apple possa chiedere sugli acquisti tramite link esterni, ammesso che possa chiederne una. Apple ha proposto fra il 5 e il 15%, ed Epic vuole vedere i conti da cui sono nate quelle cifre.",
+     "sotto": [
+      "La disputa sui documenti nasce dalla proposta di Apple di chiedere fra il 5 e il 15% sugli acquisti fatti con sistemi di pagamento esterni. Epic ha chiesto le carte che spiegano come Apple sia arrivata a quelle percentuali, e la ricerca concordata ha scavato negli archivi di sette dirigenti, fra cui Cook, Cue e Schiller. Il 23 novembre Epic aveva parlato di un «massive failure» e chiesto di ricevere tutto entro il 2 dicembre, a prescindere dalla pertinenza. Il giudice ha scelto una via di mezzo: un campione casuale, da far esaminare a Epic stessa.",
+      "Ora Epic contesta anche il metodo. Secondo l'atto, Apple non ha seguito le istruzioni sul campionamento e ha consegnato più di otto volte i documenti richiesti, rendendo impossibile un esame completo nel tempo concesso. Apple ritiene invece che quell'1% non provi nulla di scorretto, perché la gran parte dei documenti trovati conteneva solo parole generiche. Toccherà al giudice decidere se il campione basta per ordinare una nuova consegna.",
+      "Per chi usa iPhone la posta è concreta, anche se non immediata. È facile aspettarsi che dalla commissione dipenda quanto conviene agli sviluppatori mandare gli utenti a pagare fuori dall'App Store, e quindi quanto spesso quel pulsante comparirà nelle app."
+     ]
+    }
+   },
+   "brasile-cide-digital-app-store": {
+    "title": "Il Brasile tassa fino al 5% le commissioni dell'App Store, da aprile 2027",
+    "sintesi": "Dal 1° aprile 2027 i grandi gruppi tecnologici pagheranno in Brasile fino al 5% dei ricavi da app store e pubblicità digitale; per Apple la base è solo la commissione.",
+    "descrizione": "Il presidente ad interim del Brasile, Geraldo Alckmin, ha firmato senza veti la legge che istituisce la CIDE-Digital, una tassa fino al 5% sui ricavi dei grandi gruppi tecnologici da servizi come app store, marketplace, social network e pubblicità digitale. La legge è uscita ieri sulla Gazzetta ufficiale ed entra in vigore il 1° aprile 2027. Riguarda chi ha fatturato almeno 750 milioni di euro nel mondo e 100 milioni di real in Brasile con questi servizi; l'elenco delle aziende lo pubblicherà l'agenzia delle entrate brasiliana.\n\nPer i servizi di intermediazione conta solo il compenso: nel caso di Apple, la tassa colpirebbe le commissioni dell'App Store sulle transazioni in cui lo sviluppatore o il cliente è in Brasile, non l'intero prezzo pagato. Chi impiega molti lavoratori regolari nel paese potrà avere uno sconto fino al 75%, con criteri ancora da definire. 9to5Mac ha chiesto un commento ad Apple."
+   },
+   "macos-tahoe-sequoia-200-falle": {
+    "title": "Oltre 200 falle corrette sui Mac rimasti a Tahoe e Sequoia",
+    "sintesi": "macOS Tahoe 26.7.4 e Sequoia 15.8.4 correggono 205 e 211 vulnerabilità: aggiornamenti importanti soprattutto per i Mac Intel, esclusi da macOS Golden Gate.",
+    "descrizione": "Insieme a macOS Golden Gate 27.3, lunedì Apple ha pubblicato macOS Tahoe 26.7.4 e macOS Sequoia 15.8.4 per chi usa le versioni precedenti. Secondo i documenti di sicurezza di Apple, il primo corregge 205 vulnerabilità e il secondo 211, 190 delle quali in comune. Fra queste c'è un difetto di AirPlay che poteva dare a un'app il controllo completo del sistema e uno del Wi-Fi che poteva rivelare la posizione a un'app non autorizzata; Apple non segnala falle già sfruttate.\n\nGli aggiornamenti contano soprattutto per i Mac con processore Intel, che da settembre non ricevono più il sistema nuovo. Lo stesso giorno sono usciti Safari 27.3 per i due sistemi e iOS e iPadOS 26.7.4, che correggono altre 97 vulnerabilità."
+   },
+   "hotd0g-falla-ios-pubblicata": {
+    "title": "Un ricercatore pubblica una falla di iOS che Apple non ha ancora corretto",
+    "sintesi": "Si chiama hotd0g e permette a un'app di leggere e modificare i dati delle altre, da iOS 15 a iOS 27.3; non si sfrutta a distanza e non tocca le password salvate.",
+    "descrizione": "Un ricercatore che si firma lostfnm ha pubblicato su GitHub hotd0g, una vulnerabilità di iOS ancora senza correzione, dopo aver aspettato cinque mesi una risposta di Apple alla sua segnalazione. Riguarda tutte le versioni da iOS 15 a iOS 27.3 e permette a un'app di uscire dal recinto in cui il sistema la isola, sfruttando un controllo mancante nel servizio che lavora dietro l'app Comandi. Il risultato è l'accesso in lettura e scrittura ai dati delle altre app, foto comprese.\n\nI limiti sono precisi: l'attacco non raggiunge il Portachiavi, quindi le password restano al sicuro, non tocca i dati attivi di Salute e non cambia i permessi della privacy. Soprattutto non funziona a distanza: serve installare e aprire un'app che contenga l'exploit. Non si conoscono attacchi reali. Finché Apple non interviene, iSpazio consiglia di scaricare app solo da fonti affidabili."
+   },
+   "codice-iphone-webcam-astra": {
+    "title": "Un video mostra GPT-6.3 Astra ricavare il codice dell'iPhone dai movimenti del pollice",
+    "sintesi": "In quattro video su cinque, ripresi con la webcam di un MacBook e lo schermo nascosto, GPT-6.3 Astra ha trovato il codice entro dieci tentativi; ma i codici erano a quattro cifre.",
+    "descrizione": "Un video diffuso da Intelligence, il servizio di confronto fra modelli noto come DesignArena, sostiene che GPT-6.3 Astra di OpenAI riesca a ricavare il codice di sblocco di un iPhone dai soli movimenti del pollice, ripresi con la webcam di un MacBook e con lo schermo completamente nascosto. In quattro video su cinque il modello ha trovato il codice entro dieci tentativi. Gli altri modelli provati sono andati peggio: Gemini 4 Neon ci è riuscito in un solo video, e Claude Opus 5.5 ha rifiutato il compito.\n\nHeise ridimensiona la prova: i video sono cinque, il metodo non è stato descritto e nessuno l'ha confermata. I codici erano di quattro cifre, mentre l'iPhone ne propone sei, e dopo il quarto errore iOS impone attese che arrivano a otto ore. L'idea non è nuova: nel 2019 alla Syracuse University si erano ricavate password da video delle mani. Per usare il codice, ricorda 9to5Mac, servirebbe comunque avere in mano il telefono."
+   },
+   "support-community-ultimi-forum": {
+    "title": "Il 18 dicembre chiudono anche i forum di supporto Apple in francese e tedesco",
+    "sintesi": "Le ultime Support Community rimaste, in francese e in tedesco, spariscono il 18 dicembre; l'indirizzo dei forum porta già alla pagina principale del supporto Apple.",
+    "descrizione": "Apple ha annunciato che le versioni francese e tedesca delle Support Community, i forum in cui gli utenti si aiutano a vicenda con i problemi tecnici, verranno rimosse il 18 dicembre. Gli ultimi messaggi risalgono al 10 dicembre. Erano le sole rimaste: i forum in inglese e nelle altre lingue erano stati tolti il mese scorso, e chi visita discussions.apple.com viene indirizzato alla pagina principale del supporto Apple. Si chiude così lo smantellamento cominciato a novembre, quando i forum erano diventati di sola lettura."
+   },
+   "homepod-mini-2-siri-ai-prova": {
+    "title": "Siri AI sull'HomePod mini 2 alla prova: più capace, ma a volte lenta",
+    "sintesi": "Dopo una settimana di prova The Verge trova Siri AI sull'HomePod mini 2 molto più utile di prima, ma ancora più lenta e meno rifinita di Alexa Plus e Gemini for Home.",
+    "descrizione": "Con l'aggiornamento 27.3 Siri AI è arrivata sull'HomePod mini 2, un mese e mezzo dopo l'uscita dell'altoparlante e tre mesi dopo l'iPhone. The Verge l'ha provata per circa una settimana: capisce il linguaggio naturale, risponde con le informazioni personali prese dall'iPhone abbinato e comanda la casa più in fretta, anche grazie al chip nuovo. Rispetto alla Siri di prima, scrive la testata, è «like upgrading from a broom to a robot vacuum».\n\nI limiti restano. Alcune richieste sono molto lente, e l'esperienza è meno rifinita di quella di Alexa Plus e di Gemini for Home, che in un anno hanno risolto problemi simili. Il primo HomePod mini e gli HomePod grandi restano con la Siri di prima, e in una casa con più altoparlanti questo crea confusione. Siri AI sull'altoparlante parla inglese, francese, giapponese, coreano, portoghese e spagnolo, e per ora non arriva nell'Unione Europea."
+   },
+   "iphone-20-pro-solo-esim": {
+    "title": "Fixed Focus Digital: tutti gli iPhone 20 Pro sarebbero solo eSIM, in ogni paese",
+    "sintesi": "Secondo il leaker Fixed Focus Digital le quattro versioni di iPhone 20 Pro e Pro Max non avranno il cassetto della SIM in nessun mercato, Italia compresa.",
+    "descrizione": "Il leaker Fixed Focus Digital sostiene che tutti e quattro i modelli previsti per il ventesimo anniversario dell'iPhone, due iPhone 20 Pro e due Pro Max, saranno venduti solo con eSIM, in qualunque paese. Oggi gli unici iPhone senza SIM fisica in tutto il mondo sono iPhone Air e iPhone Duo. Secondo la stessa fonte, le versioni con lo schermo curvo sui quattro lati avrebbero la cornice in titanio, quelle con lo schermo piatto lo stesso design degli iPhone 18 Pro, con colori nuovi. Ieri Fixed Focus Digital aveva parlato della ceramica all'interno dei prototipi."
+   },
+   "apple-savings-375": {
+    "title": "Apple Savings sale al 3,75%, solo negli Stati Uniti",
+    "sintesi": "Il conto di risparmio collegato ad Apple Card passa dal 3,5 al 3,75% annuo, pochi giorni dopo il rialzo dei tassi della Federal Reserve.",
+    "descrizione": "Apple ha alzato il rendimento di Apple Savings, il conto di risparmio legato ad Apple Card e gestito da Goldman Sachs, dal 3,5 al 3,75% annuo. È il primo aumento da settembre, quando il tasso era passato dal 3,4 al 3,5%, e arriva cinque giorni dopo che la Federal Reserve ha portato i tassi di riferimento fra il 4 e il 4,25%. Il conto, aperto nell'aprile 2023 al 4,15%, esiste solo negli Stati Uniti. Resta aperto il suo futuro: a gennaio Apple ha annunciato il passaggio di Apple Card a JPMorgan Chase nell'arco di 24 mesi, senza dire che cosa succederà ad Apple Savings."
+   },
+   "data-center-waukee-secondo": {
+    "title": "Apple vuole un secondo centro dati a Waukee, in Iowa",
+    "sintesi": "A due anni dall'apertura del primo, Apple ha presentato al comune di Waukee i documenti per un secondo centro dati, con circa due terzi di capacità in più.",
+    "descrizione": "Il centro dati di Apple a Waukee, nella contea di Dallas in Iowa, è aperto da due anni, e per realizzarlo ce ne sono voluti sette. Apple ora vuole costruirne un secondo nello stesso terreno: i documenti presentati alla commissione urbanistica del comune sono stati esaminati il 15 dicembre. Secondo il Des Moines Register, il nuovo edificio porterebbe circa due terzi di capacità in più al complesso. Per ora non è noto a quali servizi sarà dedicato."
+   },
+   "apple-tv-4k-difetto-earc": {
+    "title": "AppleInsider: alcuni Apple TV 4K nuovi hanno un difetto hardware che blocca l'eARC",
+    "sintesi": "Dopo settimane di prove e aggiornamenti senza effetto, AppleInsider conclude che un piccolo numero di nuovi Apple TV 4K ha un problema hardware con l'audio eARC verso gli HomePod.",
+    "descrizione": "AppleInsider segue da settimane un problema che ha vissuto in prima persona: alcuni dei nuovi Apple TV 4K non funzionano come dovrebbero quando mandano agli HomePod l'audio del televisore tramite eARC, il collegamento HDMI che porta il suono dalla TV agli altoparlanti. Dopo prove, tentativi di soluzione e aggiornamenti software che non l'hanno risolto, la testata conclude che si tratta di un difetto hardware, limitato a un piccolo numero di esemplari e così specifico che molti non lo incontreranno mai. Il caso pesa soprattutto per chi aspettava il nuovo audio surround con quattro HomePod annunciato da Apple."
+   },
+   "oscar-2027-shortlist-apple": {
+    "title": "Oscar 2027: Being Heumann e Tenzing di Apple entrano nelle shortlist",
+    "sintesi": "L'Academy ha pubblicato le shortlist di dodici categorie: Being Heumann è in corsa per il casting, Tenzing per la colonna sonora originale.",
+    "descrizione": "L'Academy of Motion Picture Arts and Sciences ha pubblicato le shortlist di dodici categorie della 99ª edizione degli Oscar, e due film Apple Original restano in corsa. Being Heumann è fra i selezionati per il miglior casting, Tenzing per la miglior colonna sonora originale. Le shortlist sono il passaggio che precede le candidature vere e proprie."
+   },
+   "watch-sfida-capodanno-2027": {
+    "title": "La sfida di Capodanno di Apple Watch comincia il 1° gennaio",
+    "sintesi": "Per avere il premio della sfida Ring in the New Year bisogna chiudere i tre anelli Attività per sette giorni di fila nel corso di gennaio.",
+    "descrizione": "Apple ha presentato la sfida Attività di inizio anno per Apple Watch, Ring in the New Year. Parte venerdì 1° gennaio e assegna un premio a chi chiude tutti e tre gli anelli Attività per sette giorni consecutivi nel corso del mese: non serve che siano i primi sette giorni dell'anno, basta una settimana di fila entro la fine di gennaio."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Vision Pro è quasi sparito dagli Apple Store americani e, secondo Bloomberg, Apple ne ha ridimensionato le vendite, mentre negli stessi negozi arrivano gli accessori della Home Collection. L'accordo con Micron porta negli Stati Uniti un componente che oggi scarseggia, anche se i suoi effetti si vedranno dal 2028. E fra il tribunale di Epic e la nuova tassa brasiliana, si continua a discutere di quanto debba costare passare dall'App Store.",
+  "top3": [
+   "Vision Pro è quasi introvabile negli Apple Store: secondo Bloomberg Apple ne ridimensiona le vendite",
+   "Apple e Micron: dal 2028 la memoria dei modem si produce in Virginia",
+   "Gli accessori LG della Apple Home Collection sono tutti in vendita"
+  ],
+  "editoriale": {
+   "titolo": "Che cosa mette Apple sul tavolo quando la memoria scarseggia",
+   "testo": [
+    "In un Apple Store il tavolo delle prove di Vision Pro è passato a HomeView, racconta un dipendente a Bloomberg. Il visore si ritira ormai in tre negozi americani su 269, e un modello nuovo non è in vista. Nelle stesse ore Apple metteva in vendita tutti gli accessori LG della Home Collection e annunciava con Micron un accordo da 8,5 miliardi per produrre in Virginia la memoria dei suoi modem. Nel comunicato John Ternus ammetteva che la memoria per i prodotti di consumo resta scarsa.",
+    "Sono notizie diverse, ma viene da chiedersi se abbiano un filo comune. AppleInsider ne propone uno: da due anni, scrive, un prodotto esaurito non annuncia più un modello nuovo, perché RAM e memoria flash sono diventate care. È una lettura, non un fatto accertato, e Bloomberg parla soprattutto di domanda: pochi acquirenti, pochissime richieste di prova. La domanda però resta: quando un componente è conteso, su quali prodotti decide di puntare un'azienda? Su un visore da 3.699 dollari che compra chi ne è appassionato, o su oggetti per la casa più semplici, che funzionano solo dentro il suo ecosistema e possono arrivare a molte più persone?",
+    "Per chi un Vision Pro lo ha già, la risposta per ora è rassicurante a metà: visionOS continuerà ad aggiornarsi e i contenuti immersivi continuano ad arrivare. Per chi pensa alla casa connessa, la Home Collection promette meno app da installare e più privacy, ma in Italia non ha ancora una data. Qualcosa in più sulla memoria potrebbero dirlo già stasera i conti di Micron."
+   ],
+   "notizie": [
+    "vision-pro-vendite-ridotte",
+    "apple-micron-memoria-modem",
+    "home-collection-lg-in-vendita"
+   ]
+  },
+  "news": {
+   "vision-pro-vendite-ridotte": {
+    "title": "Vision Pro è quasi introvabile negli Apple Store. Bloomberg: Apple ne ridimensiona le vendite",
+    "sintesi": "Solo 3 dei 269 Apple Store americani consegnano Vision Pro, e non prima di febbraio; secondo Bloomberg Apple ha quasi fermato lo sviluppo di nuovo hardware per il visore.",
+    "descrizione": "Secondo le verifiche di Bloomberg, solo tre dei 269 Apple Store degli Stati Uniti, in California, Illinois e New Jersey, permettono di ordinare Vision Pro online e ritirarlo in negozio, e comunque non prima di febbraio. Chi lo ordina sul sito per la consegna a casa si vede proporre date fra fine gennaio e inizio febbraio. Non è il segnale di un modello nuovo: Bloomberg scrive che non ce n'è indicazione, e paragona la situazione a quella del Mac Pro, le cui scorte si erano assottigliate prima che Apple lo togliesse dal listino.\n\nI dipendenti dei negozi raccontano che le richieste di prova sono rarissime e che alcuni negozi passano mesi senza venderne uno. Apple avrebbe in gran parte fermato lo sviluppo di nuovo hardware per il visore, spostando gli ingegneri su Siri AI e sugli occhiali, e avrebbe cancellato un'app per generare oggetti 3D e un videogioco suo. visionOS continuerà ad aggiornarsi, soprattutto con correzioni.",
+    "approfondimento": {
+     "titolo": "Il tavolo delle prove di Vision Pro ora è di HomeView",
+     "punto": "Un dipendente racconta a Bloomberg che, in un Apple Store, il tavolo dove si provava Vision Pro è passato a HomeView: a meno di tre anni dall'arrivo nei negozi, il visore lascia il posto a uno schermo per la casa.",
+     "sotto": [
+      "Vision Pro è stato presentato alla WWDC del giugno 2023, dopo circa otto anni di sviluppo, ed è arrivato nei negozi americani nel febbraio 2024. L'aggiornamento più consistente è stato il chip M5, nell'ottobre 2025, con pochi altri cambiamenti, e quest'anno il prezzo è salito di 200 dollari. Peso e prezzo sono i limiti che gli riconosce anche chi lo usa volentieri, e la batteria esterna da quasi mezzo chilo è stata fin dal debutto il simbolo di un oggetto difficile da portare fuori casa.",
+      "Il punto più delicato è il successore. Apple preparava una versione più leggera, attesa non prima del 2028, e secondo Bloomberg il rallentamento dello sviluppo mette in dubbio anche quella. La stessa inchiesta descrive John Ternus come meno legato al visore di Tim Cook e scettico sulla possibilità che diventi un prodotto di massa. Per chi ce l'ha già, il software resta: visionOS continuerà ad aggiornarsi, ma con correzioni e funzioni nate per gli altri sistemi più che con capacità pensate apposta. Anche i contenuti continuano ad arrivare: venerdì esce un documentario immersivo di 25 minuti di Bill Weir sull'Artico.",
+      "Altri, intanto, hanno puntato sugli occhiali. TechCrunch ricorda che Meta ha venduto l'anno scorso più di sette milioni di occhiali Ray-Ban e Oakley con l'intelligenza artificiale, mentre gli Specs di Snap, che costano 2.195 dollari e somigliano più a un visore, hanno avuto un'accoglienza difficile. Gli occhiali sono anche la direzione in cui, secondo Bloomberg, Apple ha spostato una parte degli ingegneri. Quando arriveranno, per ora, non è noto."
+     ]
+    }
+   },
+   "apple-micron-memoria-modem": {
+    "title": "Apple e Micron, accordo da 8,5 miliardi per produrre in Virginia la memoria dei modem",
+    "sintesi": "Dal 2028 Micron produrrà a Manassas, in Virginia, la memoria LPDDR5X per i modem 5G di Apple: è la prima di questo tipo fatta negli Stati Uniti, con impegni per circa 8,5 miliardi di dollari.",
+    "descrizione": "Apple e Micron hanno firmato una serie di accordi che valgono circa 8,5 miliardi di dollari di impegni diretti: Micron svilupperà e produrrà nello stabilimento di Manassas, in Virginia, la memoria destinata ai modem 5G progettati da Apple. L'accordo riguarda la memoria, non la fabbricazione dei modem. Sarà LPDDR5X, la RAM a basso consumo degli smartphone, e sarà la prima volta che viene prodotta negli Stati Uniti.\n\nI tempi sono lunghi: la produzione dovrebbe partire nel 2028 e proseguire oltre il 2030, quindi per gli iPhone in commercio non cambia nulla. Micron investirà più di un miliardo per ampliare l'impianto, portando a oltre 3,5 miliardi il totale in Virginia, con più di 3.100 posti di lavoro fra fabbrica e indotto. Nel comunicato John Ternus, amministratore delegato di Apple, ha riconosciuto che la memoria per i prodotti di consumo resta scarsa. Mercoledì il titolo Micron ha chiuso in rialzo di quasi l'8%.",
+    "approfondimento": {
+     "titolo": "Il pezzo che mancava alla filiera americana di Apple è la memoria",
+     "punto": "Apple costruisce negli Stati Uniti una filiera dei chip che va dal wafer grezzo al confezionamento. Mancava la memoria, e l'accordo con Micron la aggiunge proprio mentre è il componente più conteso dell'elettronica.",
+     "sotto": [
+      "Il modem è il componente con cui Apple si sta staccando da Qualcomm. Il primo, il C1, è arrivato lo scorso anno con l'iPhone 16e; quest'anno il C2 è entrato nell'iPhone 18 Pro e nell'iPhone Duo. 9to5Mac nota un'eccezione: l'iPhone 18 Pro Max usa il C2 ovunque tranne che negli Stati Uniti, dove monta ancora un modem Qualcomm. Quale modem userà per primo la memoria della Virginia, le due aziende non lo dicono.",
+      "Il rapporto fra le due aziende non è sempre stato tranquillo. A luglio, ricorda iClarified, Micron avrebbe chiesto alle autorità americane di impedire ad Apple di comprare memoria dai cinesi CXMT e YMTC, e Apple aveva risposto che Micron non aumentava la produzione abbastanza in fretta. Nessuna delle due ha detto se il nuovo accordo cambi i piani di Apple con gli altri fornitori. Micron sostiene che la domanda di memoria continua a superare l'offerta; Macitynet lo collega alla crescita degli investimenti nelle infrastrutture per l'intelligenza artificiale.",
+      "Per Micron, 8,5 miliardi distribuiti su più anni sono una cifra modesta: l'azienda prevede di fatturare 61,5 miliardi in un solo trimestre e presenta i conti oggi, dopo la chiusura di Wall Street. Per Apple l'accordo entra nell'American Manufacturing Program, dentro l'impegno da 600 miliardi negli Stati Uniti, accanto all'intesa da 30 miliardi con Broadcom e alla linea di Houston che da questa settimana consegna i primi Mac mini assemblati in America."
+     ]
+    }
+   },
+   "home-collection-lg-in-vendita": {
+    "title": "Tutti gli accessori LG della Apple Home Collection sono in vendita. Arriva anche la serratura",
+    "sintesi": "Gli accessori LG della Apple Home Collection si comprano ora negli Apple Store di Stati Uniti e Canada e online; l'ultima arrivata è la serratura, e tre prodotti sono in vendita nel Regno Unito.",
+    "descrizione": "Dopo un mese di uscite graduali, Apple ha messo in vendita tutti gli accessori per la casa progettati con LG: si trovano su apple.com, nell'app Apple Store e nei negozi di Stati Uniti e Canada. L'ultima ad arrivare è la serratura Smart Deadbolt Lock, in grafite e argento, che negli Stati Uniti costa 349,95 dollari. In tutto gli accessori sono sette, fra telecamere per interni ed esterni, videocitofono, termostato e sensore di temperatura.\n\nNel Regno Unito ne sono disponibili tre, e la Floodlight Cam arriverà all'inizio del 2027. Gli accessori di Schneider Electric, l'altro partner, non sono ancora ordinabili in nessun paese. Per l'abbinamento con un tocco tramite NFC serve iOS 27.3. Apple ripete che i dati dell'app Casa, video delle telecamere compresi, restano su iCloud con crittografia end-to-end e non sono accessibili né ad Apple né a LG o Schneider.",
+    "approfondimento": {
+     "titolo": "Una casa connessa senza app dei produttori, per ora oltreoceano",
+     "punto": "La promessa della Home Collection è togliere i passaggi che rendono faticosa la casa connessa: niente app del produttore, niente account in più. Per ora la si può mettere alla prova solo in Nord America e, in parte, nel Regno Unito.",
+     "sotto": [
+      "Chi ha messo in casa una telecamera o un termostato connesso conosce in genere la trafila: l'app del produttore, un account da creare, a volte un abbonamento. Gli accessori della Home Collection si configurano dentro l'app Casa, senza app né account di terze parti, come 9to5Mac aveva già visto nella prima prova. Sulla privacy Apple applica la stessa logica: i video restano cifrati su iCloud e nessuno dei tre marchi coinvolti può vederli. AppleInsider, che ha provato la LG Indoor Cam da 199 dollari, la descrive come una telecamera 2,5K che funziona esclusivamente con Apple Home.",
+      "Esclusiva significa anche che chi usa Google Home o Alexa resta fuori. Fra i commenti di MacRumors c'è chi da tempo rimanda il cambio del videocitofono Nest aspettando la versione di Apple, ma ora ha dubbi sulla prontezza di Siri e, leggendo la discussione, anche su LG. La prova di Siri AI sull'HomePod mini 2 pubblicata da The Verge negli stessi giorni va nella stessa direzione: sulla velocità delle risposte Apple ha ancora strada da fare.",
+      "Per l'Italia e il resto dell'Europa continentale Apple non ha indicato date, e per ora non è noto quando gli accessori arriveranno. Nel Regno Unito se ne trovano tre su sette, con la Floodlight Cam attesa all'inizio del 2027. Anche Schneider Electric, il secondo partner, deve ancora mettere in vendita il suo primo prodotto."
+     ]
+    }
+   },
+   "homeview-beta-codice-tvos": {
+    "title": "Nel codice di tvOS 27.4 le tracce di un programma beta per HomeView",
+    "sintesi": "L'esploratore di codice pdfu ha trovato in tvOS 27.4 beta 1 i segni di un programma beta per HomeView: chi prova le beta di iOS potrebbe presto aggiornare anche lo schermo.",
+    "descrizione": "HomeView è oggi l'unico prodotto importante di Apple senza un programma beta, ma il codice della prima beta di tvOS 27.4 fa pensare che stia per cambiare. L'esploratore di codice pdfu vi ha trovato un indicatore chiamato HomeViewBeta, non ancora usato, e una nuova piattaforma per gli accessori della casa nel sistema che gestisce l'iscrizione alle beta. Per ora non ci si può iscrivere, e Apple indica ancora HomeView Software 27.3 come ultima versione.\n\nLa questione riguarda chi installa le beta di iOS. A novembre Siri su HomeView non rispondeva alle richieste su messaggi e calendario se l'iPhone abbinato aveva la beta di iOS 27.3, e l'aggiornamento 27.2.1 ha risolto il problema solo in parte. Secondo 9to5Mac la prima beta potrebbe arrivare già questa settimana, ma con le vacanze di Apple è più probabile che esca a gennaio, insieme alla seconda beta di 27.4.",
+    "approfondimento": {
+     "titolo": "Perché uno schermo per la casa ha bisogno di una beta",
+     "punto": "Su HomeView una beta serve prima di tutto a chi prova iOS in anteprima. Lo schermo dipende dall'iPhone abbinato, e quando i due sistemi non vanno d'accordo è Siri a smettere di rispondere.",
+     "sotto": [
+      "Da quando è arrivato nei negozi, il 13 novembre, HomeView ha ricevuto tre aggiornamenti: la 27.2.1 il 18 novembre, la 27.2.2 il 2 dicembre e la 27.3 il 10 dicembre, tutti senza una versione di prova pubblica. Le richieste personali, come messaggi e calendario, passano dall'iPhone, che deve essere stato sbloccato da poco e trovarsi sulla stessa rete Wi-Fi. Se l'iPhone usa una beta e lo schermo no, quella catena si spezza.",
+      "Il precedente più vicino è HomePod. Per anni le sue beta sono state riservate agli iscritti ad AppleSeed, su invito; solo dal 2022 Apple le offre al pubblico, prima per l'HomePod mini, poi per il secondo HomePod e da quest'autunno per l'HomePod mini 2. iDrop News si aspetta un percorso simile per HomeView, con beta pubbliche più che per sviluppatori.",
+      "L'indizio è comparso in tvOS perché HomeView è costruito su quel sistema, come aveva scoperto a ottobre lo sviluppatore Steve Troughton-Smith analizzando il firmware, che mescola anche parti di watchOS e iOS. Troughton-Smith aveva trovato pure che Xcode compila ed esegue già app per HomeView: un dettaglio che rende meno netta l'idea che agli sviluppatori la beta non serva. Quando arriverà, e se sarà aperta a tutti, per ora non è noto."
+     ]
+    }
+   },
+   "epic-documenti-commissioni": {
+    "title": "Epic accusa Apple di aver trattenuto documenti sulle commissioni dell'App Store",
+    "sintesi": "Dal campione ordinato dal giudice, Epic dice di aver trovato almeno 390 documenti rilevanti che Apple aveva trattenuto, fra cui conti economici dell'App Store.",
+    "descrizione": "Epic Games ha depositato in tribunale l'esame del campione di documenti che il giudice Thomas Hixson aveva ordinato ad Apple di consegnare, e sostiene che confermi i suoi sospetti: Apple avrebbe trattenuto di proposito carte utili a stabilire quale commissione potrà chiedere sugli acquisti fatti tramite link esterni negli Stati Uniti. La ricerca concordata fra le parti aveva restituito 122.884 documenti, e Apple ne aveva giudicati pertinenti meno dell'1%.\n\nIl giudice aveva chiesto un campione di 3.200 documenti; Apple ne ha consegnati quasi 26.000, troppi da esaminare nei tempi, così Epic si è concentrata sui 3.808 che corrispondevano ai termini di ricerca. Ne ha trovati almeno 390 rilevanti, più 74 nel registro dei documenti riservati, e ha indicato 50 casi precisi, fra cui conti economici dell'App Store. Apple sostiene che almeno il 95% dei risultati contenesse solo termini generici, senza riferimenti ai link esterni.",
+    "approfondimento": {
+     "titolo": "La commissione sui link esterni si decide anche in queste carte",
+     "punto": "Il tribunale deve stabilire quale commissione Apple possa chiedere sugli acquisti tramite link esterni, ammesso che possa chiederne una. Apple ha proposto fra il 5 e il 15%, ed Epic vuole vedere i conti da cui sono nate quelle cifre.",
+     "sotto": [
+      "La disputa sui documenti nasce dalla proposta di Apple di chiedere fra il 5 e il 15% sugli acquisti fatti con sistemi di pagamento esterni. Epic ha chiesto le carte che spiegano come Apple sia arrivata a quelle percentuali, e la ricerca concordata ha scavato negli archivi di sette dirigenti, fra cui Cook, Cue e Schiller. Il 23 novembre Epic aveva parlato di un «massive failure» e chiesto di ricevere tutto entro il 2 dicembre, a prescindere dalla pertinenza. Il giudice ha scelto una via di mezzo: un campione casuale, da far esaminare a Epic stessa.",
+      "Ora Epic contesta anche il metodo. Secondo l'atto, Apple non ha seguito le istruzioni sul campionamento e ha consegnato più di otto volte i documenti richiesti, rendendo impossibile un esame completo nel tempo concesso. Apple ritiene invece che quell'1% non provi nulla di scorretto, perché la gran parte dei documenti trovati conteneva solo parole generiche. Toccherà al giudice decidere se il campione basta per ordinare una nuova consegna.",
+      "Per chi usa iPhone la posta è concreta, anche se non immediata. È facile aspettarsi che dalla commissione dipenda quanto conviene agli sviluppatori mandare gli utenti a pagare fuori dall'App Store, e quindi quanto spesso quel pulsante comparirà nelle app."
+     ]
+    }
+   },
+   "brasile-cide-digital-app-store": {
+    "title": "Il Brasile tassa fino al 5% le commissioni dell'App Store, da aprile 2027",
+    "sintesi": "Dal 1° aprile 2027 i grandi gruppi tecnologici pagheranno in Brasile fino al 5% dei ricavi da app store e pubblicità digitale; per Apple la base è solo la commissione.",
+    "descrizione": "Il presidente ad interim del Brasile, Geraldo Alckmin, ha firmato senza veti la legge che istituisce la CIDE-Digital, una tassa fino al 5% sui ricavi dei grandi gruppi tecnologici da servizi come app store, marketplace, social network e pubblicità digitale. La legge è uscita ieri sulla Gazzetta ufficiale ed entra in vigore il 1° aprile 2027. Riguarda chi ha fatturato almeno 750 milioni di euro nel mondo e 100 milioni di real in Brasile con questi servizi; l'elenco delle aziende lo pubblicherà l'agenzia delle entrate brasiliana.\n\nPer i servizi di intermediazione conta solo il compenso: nel caso di Apple, la tassa colpirebbe le commissioni dell'App Store sulle transazioni in cui lo sviluppatore o chi compra si trova in Brasile, non l'intero prezzo pagato. Chi impiega molti lavoratori regolari nel paese potrà avere uno sconto fino al 75%, con criteri ancora da definire. 9to5Mac ha chiesto un commento ad Apple."
+   },
+   "macos-tahoe-sequoia-200-falle": {
+    "title": "Oltre 200 falle corrette sui Mac rimasti a Tahoe e Sequoia",
+    "sintesi": "macOS Tahoe 26.7.4 e Sequoia 15.8.4 correggono 205 e 211 vulnerabilità: aggiornamenti importanti soprattutto per i Mac Intel, esclusi da macOS Golden Gate.",
+    "descrizione": "Insieme a macOS Golden Gate 27.3, lunedì Apple ha pubblicato macOS Tahoe 26.7.4 e macOS Sequoia 15.8.4 per chi usa le versioni precedenti. Secondo i documenti di sicurezza di Apple, il primo corregge 205 vulnerabilità e il secondo 211, 190 delle quali in comune. Fra queste c'è un difetto di AirPlay che poteva dare a un'app il controllo completo del sistema e uno del Wi-Fi che poteva rivelare la posizione a un'app non autorizzata; Apple non segnala falle già sfruttate.\n\nGli aggiornamenti contano soprattutto per i Mac con processore Intel, che da settembre non ricevono più il sistema nuovo. Lo stesso giorno sono usciti Safari 27.3 per i due sistemi e iOS e iPadOS 26.7.4, che correggono altre 97 vulnerabilità."
+   },
+   "hotd0g-falla-ios-pubblicata": {
+    "title": "Un ricercatore pubblica una falla di iOS che Apple non ha ancora corretto",
+    "sintesi": "Si chiama hotd0g e permette a un'app di leggere e modificare i dati delle altre, da iOS 15 a iOS 27.3; non si sfrutta a distanza e non tocca le password salvate.",
+    "descrizione": "Un ricercatore che si firma lostfnm ha pubblicato su GitHub hotd0g, una vulnerabilità di iOS ancora senza correzione, dopo aver aspettato cinque mesi una risposta di Apple alla sua segnalazione. Riguarda tutte le versioni da iOS 15 a iOS 27.3 e permette a un'app di uscire dal recinto in cui il sistema la isola, sfruttando un controllo mancante nel servizio che lavora dietro l'app Comandi. Il risultato è l'accesso in lettura e scrittura ai dati delle altre app, foto comprese.\n\nI limiti sono precisi: l'attacco non raggiunge il Portachiavi, quindi le password restano al sicuro, non tocca i dati attivi di Salute e non cambia i permessi della privacy. Soprattutto non funziona a distanza: serve installare e aprire un'app che contenga l'exploit. Non si conoscono attacchi reali. Finché Apple non interviene, iSpazio consiglia di scaricare app solo da fonti affidabili."
+   },
+   "codice-iphone-webcam-astra": {
+    "title": "Un video mostra GPT-6.3 Astra ricavare il codice dell'iPhone dai movimenti del pollice",
+    "sintesi": "In quattro video su cinque, ripresi con la webcam di un MacBook e lo schermo nascosto, GPT-6.3 Astra ha trovato il codice entro dieci tentativi; ma i codici erano a quattro cifre.",
+    "descrizione": "Un video diffuso da Intelligence, il servizio di confronto fra modelli noto come DesignArena, sostiene che GPT-6.3 Astra di OpenAI riesca a ricavare il codice di sblocco di un iPhone dai soli movimenti del pollice, ripresi con la webcam di un MacBook e con lo schermo completamente nascosto. In quattro video su cinque il modello ha trovato il codice entro dieci tentativi. Gli altri modelli provati sono andati peggio: Gemini 4 Neon ci è riuscito in un solo video, e Claude Opus 5.5 ha rifiutato il compito.\n\nHeise ridimensiona la prova: i video sono cinque, il metodo non è stato descritto e nessuno l'ha confermata. I codici erano di quattro cifre, mentre l'iPhone ne propone sei, e dopo il quarto errore iOS impone attese che arrivano a otto ore. L'idea non è nuova: nel 2019 alla Syracuse University si erano ricavate password da video delle mani. Per usare il codice, ricorda 9to5Mac, servirebbe comunque avere in mano il telefono."
+   },
+   "support-community-ultimi-forum": {
+    "title": "Il 18 dicembre chiudono anche i forum di supporto Apple in francese e tedesco",
+    "sintesi": "Le ultime Support Community rimaste, in francese e in tedesco, spariscono il 18 dicembre; l'indirizzo dei forum porta già alla pagina principale del supporto Apple.",
+    "descrizione": "Apple ha annunciato che le versioni francese e tedesca delle Support Community, i forum in cui gli utenti si aiutano a vicenda con i problemi tecnici, verranno rimosse il 18 dicembre. Gli ultimi messaggi risalgono al 10 dicembre. Erano le sole rimaste: i forum in inglese e nelle altre lingue erano stati tolti il mese scorso, e chi visita discussions.apple.com viene indirizzato alla pagina principale del supporto Apple. Si chiude così lo smantellamento cominciato a novembre, quando i forum erano diventati di sola lettura."
+   },
+   "homepod-mini-2-siri-ai-prova": {
+    "title": "Siri AI sull'HomePod mini 2 alla prova: più capace, ma a volte lenta",
+    "sintesi": "Dopo una settimana di prova The Verge trova Siri AI sull'HomePod mini 2 molto più utile di prima, ma ancora più lenta e meno rifinita di Alexa Plus e Gemini for Home.",
+    "descrizione": "Con l'aggiornamento 27.3 Siri AI è arrivata sull'HomePod mini 2, un mese e mezzo dopo l'uscita dell'altoparlante e tre mesi dopo l'iPhone. The Verge l'ha provata per circa una settimana: capisce il linguaggio naturale, risponde con le informazioni personali prese dall'iPhone abbinato e comanda la casa più in fretta, anche grazie al chip nuovo. Rispetto alla Siri di prima, scrive la testata, è «like upgrading from a broom to a robot vacuum».\n\nI limiti restano. Alcune richieste sono molto lente, e l'esperienza è meno rifinita di quella di Alexa Plus e di Gemini for Home, che in un anno hanno risolto problemi simili. Il primo HomePod mini e gli HomePod grandi restano con la Siri di prima, e in una casa con più altoparlanti questo crea confusione. Siri AI sull'altoparlante parla inglese, francese, giapponese, coreano, portoghese e spagnolo, e per ora non arriva nell'Unione Europea."
+   },
+   "iphone-20-pro-solo-esim": {
+    "title": "Fixed Focus Digital: tutti gli iPhone 20 Pro sarebbero solo eSIM, in ogni paese",
+    "sintesi": "Secondo il leaker Fixed Focus Digital le quattro versioni di iPhone 20 Pro e Pro Max non avranno il cassetto della SIM in nessun mercato, Italia compresa.",
+    "descrizione": "Il leaker Fixed Focus Digital sostiene che tutti e quattro i modelli previsti per il ventesimo anniversario dell'iPhone, due iPhone 20 Pro e due Pro Max, saranno venduti solo con eSIM, in qualunque paese. Oggi gli unici iPhone senza SIM fisica in tutto il mondo sono iPhone Air e iPhone Duo. Secondo la stessa fonte, le versioni con lo schermo curvo sui quattro lati avrebbero la cornice in titanio, quelle con lo schermo piatto lo stesso design degli iPhone 18 Pro, con colori nuovi. Ieri Fixed Focus Digital aveva parlato della ceramica all'interno dei prototipi."
+   },
+   "apple-savings-375": {
+    "title": "Apple Savings sale al 3,75%, solo negli Stati Uniti",
+    "sintesi": "Il conto di risparmio collegato ad Apple Card passa dal 3,5 al 3,75% annuo, pochi giorni dopo il rialzo dei tassi della Federal Reserve.",
+    "descrizione": "Apple ha alzato il rendimento di Apple Savings, il conto di risparmio legato ad Apple Card e gestito da Goldman Sachs, dal 3,5 al 3,75% annuo. È il primo aumento da settembre, quando il tasso era passato dal 3,4 al 3,5%, e arriva cinque giorni dopo che la Federal Reserve ha portato i tassi di riferimento fra il 4 e il 4,25%. Il conto, aperto nell'aprile 2023 al 4,15%, esiste solo negli Stati Uniti. Resta aperto il suo futuro: a gennaio Apple ha annunciato il passaggio di Apple Card a JPMorgan Chase nell'arco di 24 mesi, senza dire che cosa succederà ad Apple Savings."
+   },
+   "data-center-waukee-secondo": {
+    "title": "Apple vuole un secondo centro dati a Waukee, in Iowa",
+    "sintesi": "A due anni dall'apertura del primo, Apple ha presentato al comune di Waukee i documenti per un secondo centro dati, con circa due terzi di capacità in più.",
+    "descrizione": "Il centro dati di Apple a Waukee, nella contea di Dallas in Iowa, è aperto da due anni, e per realizzarlo ce ne sono voluti sette. Apple ora vuole costruirne un secondo nello stesso terreno: i documenti presentati alla commissione urbanistica del comune sono stati esaminati il 15 dicembre. Secondo il Des Moines Register, il nuovo edificio porterebbe circa due terzi di capacità in più al complesso. Per ora non è noto a quali servizi sarà dedicato."
+   },
+   "apple-tv-4k-difetto-earc": {
+    "title": "AppleInsider: alcuni Apple TV 4K nuovi hanno un difetto hardware che blocca l'eARC",
+    "sintesi": "Dopo settimane di prove e aggiornamenti senza effetto, AppleInsider conclude che un piccolo numero di nuovi Apple TV 4K ha un problema hardware con l'audio eARC verso gli HomePod.",
+    "descrizione": "AppleInsider segue da settimane un problema che ha vissuto in prima persona: alcuni dei nuovi Apple TV 4K non funzionano come dovrebbero quando mandano agli HomePod l'audio del televisore tramite eARC, il collegamento HDMI che porta il suono dalla TV agli altoparlanti. Dopo prove, tentativi di soluzione e aggiornamenti software che non l'hanno risolto, la testata conclude che si tratta di un difetto hardware, limitato a un piccolo numero di esemplari e così specifico che molti non lo incontreranno mai. Il caso pesa soprattutto per chi aspettava il nuovo audio surround con quattro HomePod annunciato da Apple."
+   },
+   "oscar-2027-shortlist-apple": {
+    "title": "Oscar 2027: Being Heumann e Tenzing di Apple entrano nelle shortlist",
+    "sintesi": "L'Academy ha pubblicato le shortlist di dodici categorie: Being Heumann è in corsa per il casting, Tenzing per la colonna sonora originale.",
+    "descrizione": "L'Academy of Motion Picture Arts and Sciences ha pubblicato le shortlist di dodici categorie della 99ª edizione degli Oscar, e due film Apple Original restano in corsa. Being Heumann è fra i selezionati per il miglior casting, Tenzing per la miglior colonna sonora originale. Le shortlist sono il passaggio che precede le candidature vere e proprie."
+   },
+   "watch-sfida-capodanno-2027": {
+    "title": "La sfida di Capodanno di Apple Watch comincia il 1° gennaio",
+    "sintesi": "Per avere il premio della sfida Ring in the New Year bisogna chiudere i tre anelli Attività per sette giorni di fila nel corso di gennaio.",
+    "descrizione": "Apple ha presentato la sfida Attività di inizio anno per Apple Watch, Ring in the New Year. Parte venerdì 1° gennaio e assegna un premio a chi chiude tutti e tre gli anelli Attività per sette giorni consecutivi nel corso del mese: non serve che siano i primi sette giorni dell'anno, basta una settimana di fila entro la fine di gennaio."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 7,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

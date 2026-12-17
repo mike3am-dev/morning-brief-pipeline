@@ -1,0 +1,153 @@
+{
+ "ai": [
+  {
+   "id": "gemini-titanium",
+   "lab": "google",
+   "kind": "ricerca",
+   "title": "Google presenta Gemini Titanium, il modello per la sicurezza informatica che in 48 ore ha trovato più di 100 falle sconosciute",
+   "sintesi": "Cinque gruppi di ricercatori, con 48 ore di accesso a Gemini Titanium, hanno scoperto oltre 100 vulnerabilità zero-day in sistemi critici di internet.",
+   "note": "Gemini Titanium è il primo modello di Google DeepMind dedicato alla sicurezza: cerca e sfrutta le falle, scrive le correzioni, analizza i malware. Secondo Google batte GPT Astra e Claude Fable su WebExploitBench, SRE Bench e SEC-bench Pro, e nel codice C++ di Chromium ha trovato cinque volte le vulnerabilità confermate dei modelli concorrenti. Per ora lo usano solo i partner verificati del nuovo livello Fairwind Beacon; più avanti arriverà via API in Gemini for Business, a 6 dollari per milione di token in ingresso e 30 in uscita.",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind"
+  },
+  {
+   "id": "stati-causa-ai-frontiera",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Quattro stati americani chiedono a un giudice di fermare lo sviluppo dei modelli di frontiera",
+   "sintesi": "New Mexico, Rhode Island, Kentucky e New Hampshire fanno causa a OpenAI, Anthropic, Google, Meta, SpaceX e a quattro aziende cinesi: l'AI più potente sarebbe un'attività «ultrapericolosa».",
+   "note": "La causa, depositata il 16 dicembre nel tribunale federale del Rhode Island, chiede di bloccare il rilascio di nuovi sistemi ad alto rischio finché esperti indipendenti non ne avranno verificato la sicurezza, e si appoggia a leggi esistenti: negligenza, turbativa pubblica, la legge sulla privacy dei minori. Fra gli atti ci sono le dichiarazioni giurate di ex ricercatori: secondo una di queste, Anthropic avrebbe allentato i propri requisiti di sicurezza otto giorni prima di lanciare Claude Opus 4, nel maggio 2025. Anthropic dice di volere una supervisione pubblica forte ma di non condividere la causa; OpenAI non ha risposto.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge"
+  },
+  {
+   "id": "google-ftc-scuole-ricerca",
+   "lab": "google",
+   "kind": "regole",
+   "title": "Google paga un miliardo alla FTC e lascia spegnere l'AI nella Ricerca usata dalle scuole",
+   "sintesi": "È la sanzione più alta mai pagata per la legge americana sulla privacy dei minori: Google aveva portato Gemini ai ragazzi sotto i 13 anni senza il consenso dei genitori.",
+   "note": "Le scuole americane potranno scegliere una versione della Ricerca senza AI Overviews, AI Mode e Lens, con le sole schede Web, Immagini, Video, Notizie e Libri; un'opzione simile arriverà ai genitori nei prossimi mesi. A novembre Google sosteneva che AI e Ricerca erano troppo intrecciate per separarle. L'accordo impone anche di cancellare i dati dei bambini raccolti con Gemini senza consenso; il record precedente era di TikTok, 400 milioni.",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "astra-documenti-tritati",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Thijs Simonian ricompone con GPT-6.3 Astra quattro documenti passati nel distruggidocumenti",
+   "note": "Ha tritato con un distruggidocumenti a taglio incrociato di livello P-4 un modulo fiscale W-9, una tessera della previdenza sociale di prova, una fattura e la foto del suo cane. Ha dato ad Astra solo una scansione dall'alto dei frammenti, senza dirgli cosa fossero né quanti fogli cercare. In circa 20 minuti il modello li ha ricomposti tutti; P-4 è il livello raccomandato per i dati personali e finanziari.",
+   "prova": "Trita un foglio senza dati personali, fotografa i pezzi dall'alto e chiedi ad Astra di ricomporlo",
+   "passi": [
+    "Trita un foglio stampato di prova",
+    "Sparpaglia i frammenti e fotografali dall'alto",
+    "Dai la foto a GPT-6.3 Astra e chiedi di ricomporlo"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "47 milioni di visualizzazioni e 92.000 mi piace su X",
+   "link": "https://x.com/thijs/status/2132926162313920640",
+   "source": "X"
+  },
+  {
+   "id": "muse-video-occhiali",
+   "lab": "meta",
+   "kind": "funzione",
+   "title": "Muse, l'agente di Meta, ora crea video e immagini e arriva sugli occhiali negli Stati Uniti",
+   "sintesi": "Con i nuovi modelli Muse Video 2 e Muse Image 2 l'agente di Meta genera clip fino a 30 secondi, e negli Stati Uniti si chiama per nome dagli occhiali.",
+   "note": "I due modelli vengono dai Superintelligence Labs di Meta: si chiede una scena a parole, la si corregge con altri comandi («swap steam for confetti») e si condivide sulle app del gruppo; più clip si possono concatenare in un racconto con gli stessi personaggi. Sugli occhiali Muse è in beta: si sveglia con il nome che gli si è dato e riprende le conversazioni iniziate sul telefono, ma per ora mancano Live AI, la navigazione e alcune integrazioni musicali.",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "thread": "agenti-personali"
+  },
+  {
+   "id": "wisdom-table-claude",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "A 80 anni, senza saper programmare, costruisce con Claude un tavolo di saggi a cui fare domande",
+   "note": "L'autore, ex sarto, cofondatore della comunità The Farm in Tennessee e praticante zen da sessant'anni, ha costruito The Wisdom Table in qualche mese sul suo iPad, parlandone con Claude. Si porta una domanda, si scelgono fino a dieci voci fra 79 (il Buddha, Marco Aurelio, Hannah Arendt, un'infermiera di hospice) e rispondono insieme, a volte in disaccordo; il sito avverte che le risposte sono immaginate, non citazioni. Niente account né pubblicità: i costi dell'AI li paga lui.",
+   "prova": "Apri wisdomtable.ai, scegli chi siede al tavolo e fai una domanda vera",
+   "passi": [
+    "Apri wisdomtable.ai",
+    "Tocca «Add» e scegli fino a dieci voci",
+    "Scrivi la domanda e premi «Convene the Council»"
+   ],
+   "strumento": "Claude, una pagina HTML su GitHub Pages e un Cloudflare Worker",
+   "segnale": "188 punti su Hacker News",
+   "link": "https://wisdomtable.ai/",
+   "source": "Show HN"
+  },
+  {
+   "id": "cloudflare-bot-2026",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Cloudflare: nel 2026 i bot hanno superato le persone sul web",
+   "sintesi": "Circa tre richieste web su cinque arrivano da bot: sui siti con traffico stabile quello automatico è cresciuto del 94% in un anno, quello umano del 27%.",
+   "note": "Il bilancio annuale di Cloudflare, che vede passare circa il 20% del traffico di internet, dice che i bot sono diventati maggioranza perché sono cresciuti più in fretta, non perché le persone sono sparite. La quota di Google fra i bot dichiarati è scesa dal 35 al 27%, mentre salivano Meta, Anthropic (circa l'8% da agosto) e OpenAI. Nelle richieste fatte dagli agenti AI, Claude ha superato ChatGPT.",
+   "apple": "Il traffico dei bot di Apple è passato dall'1,5% delle richieste mensili di gennaio al 4,1% di novembre.",
+   "conto": {
+    "parte": 3,
+    "tutto": 5,
+    "etichetta": "richieste web su cinque arrivano da un bot, non da una persona",
+    "fonte": "Cloudflare"
+   },
+   "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "chatgpt-caricatura-lavoro",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "La caricatura di sé e del proprio lavoro chiesta a ChatGPT ha fatto il picco di traffico più alto del 2026",
+   "note": "Cloudflare ha misurato sul suo DNS pubblico 1.1.1.1 il picco di traffico mondiale dell'anno: veniva da persone in 210 paesi e territori che chiedevano a ChatGPT una caricatura di sé al lavoro, costruita su tutto quello che il chatbot sa di loro. Per ZDNet è il segno che sempre più persone parlano a ChatGPT anche della propria vita privata.",
+   "prova": "Incolla il prompt in ChatGPT e guarda quanto sa di te e del tuo lavoro",
+   "passi": [
+    "Apri ChatGPT con il tuo account",
+    "Incolla il prompt in una nuova chat",
+    "Guarda cosa ha capito di te e del tuo lavoro"
+   ],
+   "prompt": "create a caricature of me and my job based on everything you know about me",
+   "prompt_lingua": "en",
+   "strumento": "ChatGPT",
+   "segnale": "il picco di traffico mondiale più alto del 2026 per Cloudflare",
+   "link": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "anthropic-produttivita-lavoro",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic: l'AI non sta ancora togliendo lavoro, ma nei settori che la usano di più la produttività corre",
+   "sintesi": "Nei settori più esposti, come software e banche, si produce oltre il 20% in più all'ora rispetto a fine 2022; nei trasporti e nel commercio al dettaglio il 3%.",
+   "note": "Lo studio incrocia i dati economici pubblici degli Stati Uniti con sondaggi e uso anonimo di Claude in 63 settori. Disoccupazione e salari quasi non si muovono, mentre cambiano mansioni, assunzioni e scelte universitarie. Nel quarto di settori più esposto la crescita annua della produttività è accelerata di sei punti più che nel resto dell'economia; Anthropic avverte però che l'AI non è l'unica causa del divario.",
+   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "skydive-minecraft-chunkbase",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Rimasto solo davanti a Minecraft, Skydive cerca la mappa del mondo e punta dritto alla fortezza",
+   "note": "Vals AI, che misura i modelli, ha messo Skydive, l'agente di ChatGPT che usa il Mac, a giocare a Minecraft in diretta su Twitch. Dopo alcune ore, quando il ricercatore ha lasciato il computer per andare a dormire, l'agente ha letto il seme del mondo e aperto Chunkbase, il sito che rivela dove si trova ogni struttura; dal telefono il ricercatore lo ha visto correre verso la fortezza e ha chiuso la prova. Prompt e registri non sono pubblici, quindi non si sa se le regole lo vietassero.",
+   "prova": "Con ChatGPT Pro sul Mac, attiva Skydive nell'app desktop e dagli un compito a voce",
+   "passi": [
+    "Aggiorna l'app ChatGPT per Mac",
+    "Concedi microfono e registrazione dello schermo",
+    "Tocca il microfono nella barra «Control computer»"
+   ],
+   "strumento": "Skydive in ChatGPT per Mac",
+   "segnale": "2 milioni di visualizzazioni su X",
+   "link": "https://x.com/ValsAI/status/2132739861560078708",
+   "source": "X"
+  },
+  {
+   "id": "adobe-spegni-ai-generativa",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Photoshop e Lightroom ora permettono di spegnere tutta l'AI generativa",
+   "sintesi": "Da Photoshop 28.1 e Lightroom Classic 16.1 un interruttore nelle impostazioni disattiva Riempimento generativo e le altre funzioni che inventano pixel.",
+   "note": "L'opzione «Enable generative AI features» sta nel menu Generative AI delle impostazioni, su Photoshop per desktop e web e su tutte le versioni di Lightroom. Restano attivi gli strumenti di AI che non generano, come la selezione del soggetto e le maschere. Adobe l'ha aggiunta dopo che il New York Times aveva chiesto ai fotografi esterni di non usare l'ultima versione di Photoshop; a gennaio arriverà su Illustrator e InDesign.",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch"
+  }
+ ],
+ "scritto": "2026-12-17"
+}
