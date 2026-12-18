@@ -1,0 +1,126 @@
+{
+ "ai": [
+  {
+   "id": "claude-quick-write",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Claude scrive sotto dettatura in quasi tutte le app di Mac, Windows e Linux",
+   "sintesi": "Con Quick Write, in prova nell'app desktop di Claude, si tiene premuto un tasto e si detta in qualsiasi campo di testo; la dettatura passa da 23 a 60 lingue.",
+   "note": "Quick Write funziona nella casella di una mail, in Slack o in un sito: Claude ripulisce quello che si dice, e con una seconda scorciatoia scrive una bozza di risposta o corregge il testo selezionato. Non funziona nei terminali né nei campi password, è nei piani Free, Pro, Max e Ultra ma non in Team ed Enterprise. Anthropic dice che ascolta solo finché si tiene premuto il tasto, non fa schermate e non conserva l'audio. Con l'aggiornamento di giovedì 17 dicembre la modalità vocale passa da 15 a 50 lingue e può preparare presentazioni e fogli di calcolo mentre si continua a parlare; su iPhone e Android arriva in prova la traduzione a voce di una conversazione fra due persone.",
+   "apple": "Sul Mac fa lo stesso lavoro della dettatura di sistema, ripulendo il parlato; Claude si usa a voce anche da Apple Watch e CarPlay.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "source": "The Verge"
+  },
+  {
+   "id": "claude-conjectures",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic pubblica centinaia di ipotesi di biologia trovate da Claude, e finanzia chi le verifica",
+   "sintesi": "Con Claude Conjectures Anthropic mette fino a 100 milioni di dollari a disposizione dei ricercatori che mettono alla prova le ipotesi generate dai suoi agenti.",
+   "note": "Gli agenti hanno letto articoli scientifici e dati genomici pubblici, analizzando tratti di DNA lunghi fino a 64.000 lettere: ne sono usciti circa 2,3 milioni di spunti, scremati da altri agenti e poi da 17 scienziati fino a 270. Le ipotesi vanno da caratteristiche insolite dei coralli a un possibile nuovo amminoacido. Ogni progetto approvato riceve 120.000 dollari più 100.000 in crediti Claude, con domande valutate da gennaio 2027 e risultati entro sei mesi, anche se inconcludenti; università ed enti non profit tengono risultati e brevetti. Su Wired alcuni scienziati si dicono a disagio all'idea che siano i laboratori di AI a dettare le priorità della ricerca.",
+   "conto": {
+    "parte": 270,
+    "tutto": 2300000,
+    "etichetta": "ipotesi arrivate in fondo alla selezione, su circa 2,3 milioni di spunti generati da Claude",
+    "fonte": "Anthropic, via Latent Space"
+   },
+   "link": "https://www.anthropic.com/conjectures",
+   "source": "Anthropic"
+  },
+  {
+   "id": "mistral-flash-5",
+   "lab": "aperti",
+   "kind": "modello",
+   "title": "Mistral pubblica Flash 5 e Nano, modelli aperti piccoli per sfidare quelli cinesi sul costo",
+   "sintesi": "Mistral Flash 5 ha 422 miliardi di parametri, sette volte meno di Kimi K3.1 di Moonshot, e secondo Mistral vale il DeepSeek V4.1 Flash uscito questa settimana.",
+   "note": "Il laboratorio francese ha pubblicato giovedì due modelli a pesi aperti, addestrati da zero insieme a Nvidia: Nano per le richieste semplici e numerose, Flash 5 per i lavori lunghi come la programmazione. Secondo Pierre Stock, vicepresidente di Mistral, Nano vale Claude Haiku 5.5; per Artificial Analysis Flash 5 supera Ergo di Amazon, ma resta sotto Kimi K3.1. Mistral punta sul costo per convincere le aziende a lasciare i modelli cinesi, e attribuisce i progressi a modelli che preparano i problemi per addestrare i successivi.",
+   "modello": {
+    "nome": "Mistral Flash 5",
+    "famiglia": "aperto"
+   },
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "inkling-interaction",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Thinking Machines apre in prova Inkling Interaction, il modello che ascolta e parla insieme",
+   "sintesi": "Il laboratorio di Mira Murati rende provabile gratis sul web, negli Stati Uniti, il modello in tempo reale mostrato in primavera, sette mesi dopo.",
+   "note": "Inkling Interaction lavora con voce, video e schermo condiviso: resta sempre acceso, decide dal contesto se intervenire o tacere e passa i compiti più pesanti ad agenti in background mentre la conversazione continua. Nei video di Thinking Machines un tutor costruito da Brilliant interrompe uno studente per riportarlo sulla strada giusta, e un'idea detta a voce diventa insieme un grafico, un modello 3D e una pagina web. Mira Murati è stata per pochi giorni amministratrice delegata ad interim di OpenAI, alla fine del 2023.",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "lovable-app-native",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Lovable fa costruire app native per iPhone e Android descrivendole, fino all'invio all'App Store",
+   "sintesi": "Lovable, il servizio che crea app partendo da una descrizione, ora produce app native per iOS e Android e ne gestisce test e invio agli store, in tutti i piani.",
+   "note": "Finora Lovable faceva solo applicazioni web: da giovedì 17 dicembre può trasformarle in app native o crearne di nuove, con backend, account, prove e passaggi per la pubblicazione nello stesso strumento. Si mette in concorrenza diretta con Replit, che fa app native da gennaio, e con Rork. Anything, un concorrente, ha chiuso il suo servizio all'inizio di dicembre dopo uno scontro con l'App Store; TechCrunch nota che un'ondata di app nuove potrebbe allungare i tempi di revisione.",
+   "apple": "Ogni app costruita così passa dalla revisione dell'App Store, la stessa con cui si è scontrato Anything.",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "astra-sorveglianza",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "The Verge mette alla prova i video virali di GPT-6.3 Astra che legge le labbra e indovina i PIN",
+   "sintesi": "Dopo l'uscita di GPT-6.3 Astra sono circolati video in cui ricostruisce documenti tritati e legge le labbra; The Verge ha provato a rifarli, con risultati alterni ma preoccupanti.",
+   "note": "Molti filmati hanno origini incerte e vengono ripostati senza contesto, spesso senza prove che il lavoro l'abbia fatto davvero Astra: c'è chi dice di aver decifrato litigi di coppia ripresi sugli spalti, password da riprese sfocate, quello che qualcuno scrive dal solo movimento della penna. Nei test di The Verge alcune di queste capacità hanno retto, in particolare la lettura delle labbra in video senza audio. È il rovescio dei casi d'uso usciti in questi giorni, come i documenti ricomposti dopo il distruggidocumenti.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge"
+  },
+  {
+   "id": "breen-shakespeare-1593",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Uno storico trova con Claude un atto del 1593 che nomina Shakespeare e Burbage",
+   "note": "Benjamin Breen, storico che scrive la newsletter Res Obscura, ha fatto cercare a Claude Fable 5.2 e a GPT-Astra nei registri giudiziari inglesi di Glyph Machina, dove la grafia antica rende il testo illeggibile per una ricerca normale. I modelli hanno scritto il codice per provare centinaia di varianti del nome e in circa un'ora sono scesi da 54.132 righe a 39. È saltata fuori una causa per debiti del 1593 contro un gruppo fra cui «William Shakespere» e «Richard Burbadge», 40 sterline a testa: anticipa di un anno e mezzo il primo legame noto fra i due, e l'hanno confermata studiosi di Berkeley, della Folger Shakespeare Library e dei National Archives.",
+   "prova": "Apri glyphmachina.com e fai cercare a Claude Code un cognome in tutte le sue grafie antiche",
+   "strumento": "Claude Code e Codex, con file di istruzioni in markdown",
+   "passi": [
+    "Apri glyphmachina.com",
+    "Cerca un cognome e le sue varianti di grafia",
+    "Fai scrivere a Claude Code il codice per filtrare",
+    "Fatti tradurre il latino degli atti trovati"
+   ],
+   "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+   "source": "Res Obscura"
+  },
+  {
+   "id": "willison-grand-canyon",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Simon Willison chiede a GPT-6.3 Astra se le montagne del Galles entrano nel Grand Canyon",
+   "note": "Simon Willison, sviluppatore e autore di uno dei blog più letti sull'AI, guardando il Grand Canyon si era chiesto se ci sarebbero stati dentro i Brecon Beacons, la catena gallese vicina a dove è cresciuto. Con GPT-6.3 Astra e, scrive, «a whole lot of prompting» ha costruito uno strumento che risponde con un video MP4 da scaricare. La risposta: ci stanno, ma capovolti. Tutta la conversazione con il modello è in un gist pubblico.",
+   "prova": "Apri tools.simonwillison.net/fits-in-grand-canyon e guarda il video del confronto",
+   "strumento": "GPT-6.3 Astra",
+   "passi": [
+    "Apri tools.simonwillison.net/fits-in-grand-canyon",
+    "Guarda il video e scarica l'MP4",
+    "Leggi nel gist come l'ha chiesto ad Astra"
+   ],
+   "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "microduck-coro",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Un liceale fa cantare «Silent Night» a quattro robot simulati, con Claude Code",
+   "note": "Connor Secrist, studente delle superiori, ha chiesto a Claude Code con Opus 5.5 un sintetizzatore nel browser per i Microduck, i piccoli robot di Pollen Robotics, poi un'estensione per Isaac Sim di Nvidia e uno studio per accordare canto e movimenti di testa e becco. Quando i becchi andavano fuori tempo, perché il rendering era più lento della canzone, ha registrato audio e comandi in un'unica ripresa. Due giorni per la prima versione e tre per quella in Isaac Sim, su una RTX 3090; il codice è aperto su GitHub.",
+   "prova": "Apri il progetto microduck-choir su GitHub e guarda il video del coro",
+   "strumento": "Claude Code con Claude Opus 5.5, Nvidia Isaac Sim",
+   "passi": [
+    "Apri github.com/Pizzaman213/microduck-choir",
+    "Guarda il video del coro sulla neve",
+    "Leggi nel blog Nvidia come ha risolto la sincronia"
+   ],
+   "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "source": "NVIDIA Blog"
+  }
+ ],
+ "scritto": "2026-12-18"
+}
