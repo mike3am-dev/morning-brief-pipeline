@@ -1,0 +1,156 @@
+{
+ "ai": [
+  {
+   "id": "gpt-live-1-2-video",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "ChatGPT vede dalla fotocamera mentre parla: OpenAI presenta GPT-Live-1.2",
+   "sintesi": "GPT-Live-1.2 sostituisce la Modalità vocale avanzata: ChatGPT ascolta, parla e guarda in diretta la fotocamera o lo schermo del telefono, e arrivano 15 voci nuove.",
+   "note": "È il nuovo modello vocale predefinito per gli abbonati Plus, Pro, Business ed Enterprise, con video dal vivo e condivisione dello schermo su iOS e Android; gli utenti Free e Go hanno la versione ridotta, GPT-Live-1.2 Quip. Gli esempi di OpenAI: tradurre un cartello in viaggio, farsi guidare passo passo nel montaggio di un mobile, compilare un modulo dell'assicurazione. Le richieste più difficili passano ai modelli più grandi; per gli sviluppatori c'è l'API, che l'app Be My Eyes sta già provando.",
+   "conto": {
+    "parte": 15,
+    "tutto": 41,
+    "etichetta": "voci nuove, su 41 disponibili in ChatGPT",
+    "fonte": "OpenAI"
+   },
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI"
+  },
+  {
+   "id": "gemini-helium",
+   "lab": "google",
+   "kind": "modello",
+   "title": "Google presenta Gemini Helium e smette di numerare i modelli",
+   "sintesi": "Gemini Helium, il nuovo modello veloce di Google, eguaglia Claude Opus 5.5 nell'indice di Artificial Analysis con un costo per compito di un terzo: 3,80 dollari contro 11,99.",
+   "note": "Prende il posto di Gemini 4 Hydrogen, uscito un mese fa: 55 punti nell'Artificial Analysis Intelligence Index, cinque più di Hydrogen, e lavori di programmazione fino a due volte più rapidi, allo stesso prezzo (1,50 dollari per milione di token in ingresso, 7,50 in uscita) e con lo stesso contesto da un milione di token. È pensato per il codice e per gli agenti che lavorano in parallelo, ed è il modello predefinito del nuovo agente Gemini. Google ha confermato ad Ars Technica che i modelli Gemini non avranno più un numero di versione.",
+   "modello": {
+    "nome": "Gemini Helium",
+    "famiglia": "veloce"
+   },
+   "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "chatgpt-dots-apple-watch",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "Gli agenti Dots di ChatGPT arrivano su Apple Watch",
+   "sintesi": "Dal 17 dicembre gli agenti Dots di OpenAI si aggiungono al quadrante di Apple Watch come complicazioni, per chiamarli o dettare un compito quando il telefono è lontano.",
+   "note": "Le complicazioni sono tre: una apre il proprio Dot, una lo chiama, una gli detta un messaggio. Una conversazione normale con ChatGPT dall'orologio, per ora, non si può fare. I Dots sono gli agenti di OpenAI che lavorano in sottofondo con un computer e un browser propri: cercano informazioni, mandano messaggi, fanno acquisti. Muse, l'agente di Meta, è arrivato su Apple Watch il mese scorso.",
+   "apple": "Due agenti concorrenti, Dots e Muse, ora stanno sul polso, dove Siri resta l'assistente di sistema.",
+   "link": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
+   "source": "ZDNet",
+   "thread": "agenti-personali"
+  },
+  {
+   "id": "atlas-hyundai-pilota",
+   "lab": "robot",
+   "kind": "ricerca",
+   "title": "Atlas porta a termine il 98% del lavoro nella fabbrica Hyundai, ma va a metà velocità",
+   "sintesi": "Nella prova di una settimana in Georgia l'umanoide di Boston Dynamics ha completato il 98% dello smistamento dei pezzi, con un intervento umano ogni 20 minuti circa.",
+   "note": "Atlas doveva prelevare e mettere in sequenza un solo tipo di pezzo, il rivestimento del montante centrale, in quattro varianti per quattro modelli d'auto. È andato circa due volte più lento di quanto serve in produzione, e Boston Dynamics punta a raddoppiare la velocità. Il robot è guidato da un modello che gira a bordo e riceve comandi brevi in linguaggio naturale, mentre la regia del lavoro sta nel cloud; il 2% mancante sono i casi risolti da un operatore a distanza.",
+   "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "source": "The Robot Report"
+  },
+  {
+   "id": "microsoft-crittografia-2027",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Microsoft anticipa al 2027 il passaggio alla crittografia post-quantistica, per colpa dell'AI",
+   "sintesi": "Microsoft porterà i prodotti critici alla crittografia post-quantistica entro la fine del 2027 invece che nel 2029: l'AI, scrive, può trovare nuovi attacchi agli algoritmi di oggi.",
+   "note": "È il primo grande fornitore a cambiare calendario dopo che OpenAI e Anthropic hanno confermato che i loro modelli inediti hanno trovato falle in parte della crittografia di internet. Microsoft pubblicherà un calendario dettagliato a fine gennaio 2027 ed entra nella Post-Quantum Cryptography Alliance della Linux Foundation, per uno standard che permetta di cambiare algoritmo con una configurazione invece di riscrivere le applicazioni. Intanto Kaiyi Zhang, matematico dell'Università Tsinghua, dice di aver sviluppato con GPT-6.3 Astra un attacco teorico alle curve ellittiche, per ora troppo lento per l'uso reale.",
+   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "source": "The Decoder",
+   "thread": "crittografia-ai"
+  },
+  {
+   "id": "psi-bench-agenti",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Gli agenti personali sbagliano sulle relazioni: il migliore risolve metà dei compiti di PSI Bench",
+   "sintesi": "Nel nuovo test di Scale Labs, che simula giorni di posta, chat e calendari, GPT-6.3 Astra arriva primo risolvendo il 51,76% degli 85 compiti.",
+   "note": "PSI Bench mette gli agenti al lavoro per giorni o settimane di tempo simulato, fra resi, voli in ritardo e finti messaggi dell'assistenza; dietro Astra vengono Claude Fable 5.2 e Gemini 4 Neon. Il punto debole è il tatto: un assistente incaricato di organizzare il Ringraziamento senza invitare l'ex ha fatto capire agli amici che fra i due c'era ancora tensione. I modelli Claude hanno agito senza chiedere in circa un caso su cinque, e quelli a pesi aperti dichiarano finito un lavoro incompleto due volte più spesso degli altri.",
+   "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "source": "The Decoder",
+   "thread": "agenti-personali"
+  },
+  {
+   "id": "openai-supervisione-codex",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "I ricercatori di OpenAI riconoscono le scelte del proprio agente solo una volta su due",
+   "sintesi": "Fra aprile e novembre le decisioni sul disegno degli esperimenti prese da Codex dentro OpenAI sono cresciute di 16 volte, a fronte di un traffico cresciuto di 8.",
+   "note": "OpenAI ha chiesto ai suoi ricercatori, con domande a scelta multipla, che cosa avesse fatto l'agente in una sessione recente di Codex. Sulle decisioni che loro stessi giudicavano più importanti hanno risposto giusto nel 51% dei casi. Lo studio misura quanto controllo resta alle persone quando gli agenti non si limitano a eseguire gli esperimenti ma decidono che cosa testare e come leggere i risultati.",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI"
+  },
+  {
+   "id": "chonk-cpp-mistral-nano-3090",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Mistral 5 Nano a 107,9 token al secondo su una sola RTX 3090",
+   "note": "Il progetto chonk.cpp fa girare Mistral 5 Nano, il modello aperto da 95 miliardi di parametri pubblicato da Mistral questa settimana, su una scheda grafica da gioco uscita nel 2020, a 107,9 token al secondo. Per Mistral il modello ne attiva circa 7 miliardi per token e gira su una sola GPU da data center, una H100 o H200. Su Hacker News la Show HN ha raccolto 245 punti e 82 commenti.",
+   "prova": "Apri il repository chonk.cpp su GitHub e segui le istruzioni con una GPU Nvidia.",
+   "passi": [
+    "Apri github.com/V3sr/chonk.cpp",
+    "Leggi i requisiti di memoria della GPU",
+    "Scarica Mistral 5 Nano e avvia il programma"
+   ],
+   "segnale": "245 punti e 82 commenti su Hacker News",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "source": "Hacker News"
+  },
+  {
+   "id": "datasette-dati-aperti",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Simon Willison cerca nei portali di dati aperti e importa le tabelle in Datasette",
+   "note": "Nel diciottesimo giorno del suo calendario dell'Avvento su Datasette, Simon Willison ha pubblicato due plugin. Il primo, datasette-open-data-search, cerca i dataset nei portali pubblici basati su Socrata, molto usati dalle amministrazioni americane; il secondo, datasette-import-from-url, importa in una tabella un file CSV, TSV o JSON incollandone l'indirizzo. Si provano entrambi nel browser con Datasette Lite.",
+   "prova": "Apri il post di Simon Willison e prova i due plugin in Datasette Lite, nel browser.",
+   "passi": [
+    "Apri il post del 18 dicembre di Simon Willison",
+    "Avvia Datasette Lite dal link",
+    "Cerca un dataset in un portale di dati aperti",
+    "Importalo e sfoglia la tabella"
+   ],
+   "strumento": "Datasette Lite + datasette-open-data-search",
+   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "llm-via-codex",
+   "lab": "openai",
+   "kind": "trucco",
+   "title": "I modelli OpenAI dal terminale, pagati con l'abbonamento ChatGPT che hai già",
+   "note": "Simon Willison ha aggiornato llm-openai-via-codex, il plugin per il suo programma a riga di comando LLM, perché funzioni con le ultime versioni. Usa la sessione di Codex o ChatGPT già aperta sul computer e addebita le richieste all'abbonamento, senza una chiave API a parte.",
+   "prova": "Installa il plugin llm-openai-via-codex in LLM e accedi con il tuo account ChatGPT.",
+   "passi": [
+    "Installa LLM di Simon Willison",
+    "Aggiungi il plugin llm-openai-via-codex",
+    "Accedi a Codex con il tuo account ChatGPT",
+    "Interroga un modello OpenAI dal terminale"
+   ],
+   "strumento": "LLM + llm-openai-via-codex",
+   "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "eff-just-the-links",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Just the Links, l'estensione gratuita della EFF che toglie i riassunti AI da Google e Bing",
+   "note": "La Electronic Frontier Foundation, l'associazione per i diritti digitali, chiede a Google di lasciar spegnere a tutti l'AI nella Ricerca, come ha concesso alle scuole nell'accordo da un miliardo con la FTC. Nel frattempo ha pubblicato Just the Links, che nasconde i riassunti generati dall'AI nei risultati di Google e Bing. Funziona in Chrome, Safari, Firefox, Edge, Brave e Vivaldi, e sul telefono in Firefox e Safari.",
+   "prova": "Installa Just the Links nel tuo browser e rifai una ricerca su Google.",
+   "passi": [
+    "Cerca l'estensione Just the Links della EFF",
+    "Installala in Safari, Chrome o Firefox",
+    "Rifai una ricerca su Google: restano solo i link"
+   ],
+   "strumento": "Just the Links (EFF)",
+   "costo": "gratis",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch"
+  }
+ ],
+ "scritto": "2026-12-19"
+}

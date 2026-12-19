@@ -1,0 +1,281 @@
+{
+ "giorno": "2026-12-19",
+ "prima": {
+  "intro": "Gli assistenti dei concorrenti continuano a prendere posto sui prodotti Apple: dopo Muse e Claude, oggi tocca a ChatGPT sull'Apple Watch e a Grok Bot su CarPlay. Apple intanto si difende da OpenAI in tribunale, e il codice di iOS 27.4 e la nuova app Salute mostrano fin dove arriva, per ora, la sua intelligenza artificiale. Per chi negli Stati Uniti ha un iPhone 15 Pro o un iPhone 16, lunedì scade la richiesta di rimborso per le promesse su Siri.",
+  "top3": [
+   "Una giudice riduce a 2 dollari i 110,7 milioni che Apple doveva a TOT",
+   "ChatGPT arriva su Apple Watch, ma solo per i Dot",
+   "Grok Bot sbarca su CarPlay e sugli HomeView"
+  ],
+  "editoriale": {
+   "titolo": "Chi risponde quando si alza il polso?",
+   "testo": [
+    "In un mese sull'Apple Watch e su CarPlay sono arrivati gli agenti di Meta, di Anthropic e di xAI, e da ieri quello di OpenAI. Sono assistenti che lavorano da soli, spostano appuntamenti, scrivono ai ristoranti, e si raggiungono dal polso o dallo schermo dell'auto con una chiamata. Per usare il Dot di ChatGPT bisogna pagare almeno 20 dollari al mese; Grok Bot è arrivato in auto con un aggiornamento le cui note dicono soltanto «bug fixes and improvements».",
+    "Nelle stesse ore Apple fa i conti con il proprio assistente. Lunedì scade la richiesta di rimborso della class action sulle funzioni di Siri annunciate nel 2024 e arrivate solo quest'anno. La nuova app Salute mostra le sue sezioni migliori solo sugli iPhone con Apple Intelligence, e Siri AI, nel codice di iOS 27.4, si avvicina all'HomePod di seconda generazione senza esserci ancora. In tribunale, intanto, Apple accusa OpenAI di averle sottratto segreti industriali, mentre l'agente di OpenAI trova posto sul suo orologio.",
+    "Per chi usa questi prodotti la domanda è semplice: quando si chiede qualcosa al Watch o all'auto, chi risponde? Per molti resterà Siri, che è già lì e non costa nulla in più. Chi paga un abbonamento a un altro assistente, però, potrebbe abituarsi a chiamare quello, e l'iPhone diventerebbe il posto da cui parte una conversazione che Apple non conduce. È presto per dirlo: per ora i Dot sul Watch fanno poche cose, e su CarPlay queste app si limitano alla voce. Le prossime versioni di Siri diranno quanto Apple tiene a restare la prima voce che si sente."
+   ],
+   "notizie": [
+    "chatgpt-dot-apple-watch",
+    "grok-bot-carplay",
+    "class-action-siri-scadenza",
+    "apple-openai-controcausa",
+    "ios-27-4-codice-homepod-duo",
+    "salute-richiede-apple-intelligence"
+   ]
+  },
+  "news": {
+   "tot-brevetto-due-dollari": {
+    "title": "Apple doveva 110,7 milioni di dollari per un brevetto. Una giudice li riduce a 2",
+    "sintesi": "La giudice Maryellen Noreika conferma che Apple ha violato un brevetto 3G di TOT Power Control, ma taglia i danni da 110,7 milioni a 2 dollari: mancava la prova del valore.",
+    "descrizione": "Apple pagherà 2 dollari, non 110,7 milioni, a TOT Power Control. Lo ha deciso il 17 dicembre Maryellen Noreika, giudice federale del Delaware, come ha riportato per prima Reuters. La violazione del brevetto resta: la giuria aveva dato ragione a TOT nel giugno 2025, e la giudice non lo mette in discussione. Cade invece il conto. Secondo Noreika, TOT non ha dimostrato quale parte della royalty chiesta spettasse al solo brevetto violato, e la cifra della giuria si reggeva su una «speculation» sul valore della tecnologia.\n\nAl posto dei 110,7 milioni ci sono ora 1 dollaro di danni nominali e 1 per le vendite fuori dal periodo esaminato al processo. Respinte anche la royalty continuativa e gli interessi chiesti da TOT, e nessun nuovo processo per nessuna delle due parti. TOT può ricorrere alla Corte d'appello del Circuito federale entro 30 giorni dalla sentenza definitiva.",
+    "approfondimento": {
+     "titolo": "Perché un brevetto violato può valere due dollari",
+     "punto": "La giuria aveva stabilito che Apple aveva violato il brevetto, e la giudice non lo nega. Ha smontato invece il calcolo del danno: a TOT non bastava indicare quanto vale la tecnologia, doveva dimostrare quanto ne vale il suo brevetto.",
+     "sotto": [
+      "Il brevetto riguarda un dettaglio preciso: le modifiche che Apple e Qualcomm avevano fatto al software dei chip cellulari per gestire le chiamate perse, spostando il segnale da un'antenna all'altra. Il caso nasce dall'iPhone 4S, ma secondo MacRumors la sentenza del 2025 riguardava i chip wireless di iPhone, iPad e Apple Watch. TOT ha fatto causa nel 2021, e la giuria le ha dato ragione quattro anni dopo.",
+      "Il verdetto si basava su una royalty di 25 centesimi per circa 443 milioni di dispositivi. Per Noreika il punto debole era il passaggio dalla tecnologia al singolo brevetto: quella cifra andava attribuita a ciò che il brevetto aggiunge, non al funzionamento del modem nel suo insieme, e TOT non ha fatto questa separazione. Da qui i danni nominali. In genere servono proprio a questo: riconoscono che un diritto è stato violato senza attribuire alla violazione un valore economico dimostrato.",
+      "La partita non è necessariamente chiusa. TOT ha 30 giorni dalla sentenza definitiva per rivolgersi alla Corte d'appello del Circuito federale, il tribunale che negli Stati Uniti esamina i ricorsi in materia di brevetti. Per ora non è noto se lo farà. La giudice ha anche respinto la richiesta di una royalty sulle vendite future: se la decisione regge, il brevetto non costerà ad Apple altro che quei due dollari."
+     ]
+    }
+   },
+   "chatgpt-dot-apple-watch": {
+    "title": "ChatGPT arriva su Apple Watch, ma solo per parlare con il proprio Dot",
+    "sintesi": "La prima app ufficiale di ChatGPT per Apple Watch serve solo a scrivere e telefonare al Dot, l'agente personale di OpenAI: servono un abbonamento Plus e watchOS 26.",
+    "descrizione": "OpenAI ha pubblicato la sua prima app ufficiale di ChatGPT per Apple Watch, ma chi si aspetta di chattare dal polso resterà deluso. L'app serve solo per i Dot, gli agenti personali che OpenAI ha portato in ChatGPT Plus all'inizio di dicembre e che continuano a lavorare anche fra una conversazione e l'altra. La pagina di supporto lo dice chiaramente: «Regular ChatGPT conversations aren't available on Apple Watch». Dal Watch si leggono i messaggi del Dot, si risponde dettando o scrivendo e si avvia una chiamata vocale, anche dalle complicazioni di alcuni quadranti.\n\nServono un abbonamento Plus, Pro o Business, watchOS 26 o successivo e un Dot già configurato sull'iPhone. Dopo l'accesso, secondo iMore, il Watch funziona anche lontano dall'iPhone, purché sia collegato al Wi-Fi o alla rete cellulare. Lo stesso aggiornamento porta il Dot nella barra dei menu del Mac e lo collega a quattro app dell'iPhone: Promemoria, Casa, Contatti e Orologio.",
+    "approfondimento": {
+     "titolo": "Perché OpenAI porta sul polso l'agente e non la chat",
+     "punto": "OpenAI poteva portare sull'Apple Watch la chat che tutti conoscono. Ha scelto il Dot, che lavora da solo e si fa sentire quando ha qualcosa da dire: un'app sensata solo per chi paga, e che sul polso sembra pensata più per ricevere aggiornamenti che per fare domande.",
+     "sotto": [
+      "Un Dot, nella definizione di OpenAI, è un assistente che continua a lavorare fra una conversazione e l'altra, con un proprio computer nel cloud e le app che gli si collegano, dentro i limiti decisi dall'utente. 9to5Mac fa l'esempio di un Dot che scrive a qualche ristorante per trovare un tavolo da otto per venerdì. Per un lavoro così l'orologio è un terminale adatto: si legge la risposta, si conferma con poche parole, si chiama se serve. Una lunga conversazione con un chatbot, sullo schermo di un Watch, lo sarebbe molto meno.",
+      "Il prezzo d'ingresso, però, è alto. Il Plus costa almeno 20 dollari al mese, e chi non lo ha, scrive PCMag, non troverà alcun uso per l'app. Restano fuori anche gli account aziendali gestiti: per ora l'app non supporta Enterprise, Edu, Healthcare né gli spazi di lavoro con accesso unico, e la protezione avanzata dell'account blocca l'accesso dal Watch. Chi voleva ChatGPT sull'orologio, finora, si affidava ad app di terze parti come Petey.",
+      "OpenAI arriva su un polso già affollato. Prima di lei sono arrivati Muse di Meta, Claude di Anthropic e Grok Bot, che una settimana dopo il Watch è passato anche su CarPlay. Per gli orologi Android con Wear OS, invece, OpenAI non ha annunciato nulla."
+     ]
+    }
+   },
+   "grok-bot-carplay": {
+    "title": "Grok Bot arriva su CarPlay, una settimana dopo l'Apple Watch",
+    "sintesi": "Con la versione 1.32.0 dell'app per iPhone Grok Bot si usa a voce da CarPlay e dagli HomeView: in auto la conversazione compare sullo schermo e si chiude dal display.",
+    "descrizione": "Grok Bot, l'app di xAI separata dal Grok principale, funziona ora con CarPlay. L'annuncio è arrivato su X dall'account ufficiale dell'app, una settimana dopo il debutto su Apple Watch. Per usarlo serve la versione 1.32.0 per iPhone, un download da 127,5 MB che nelle note di rilascio dell'App Store parla solo di «bug fixes and improvements».\n\nNel video dimostrativo un guidatore in ritardo chiede al suo bot, Juno, di spostare un appuntamento dalle 10 alle 10:30: Juno conferma a voce e la conversazione compare sullo schermo dell'auto, da cui si può silenziare il microfono o chiudere la chiamata. Lo stesso aggiornamento, ha spiegato lo sviluppatore Evan Bacon, porta Grok Bot anche sugli HomeView, che con HomeView Software 27.3 accettano le app vocali compatibili.",
+    "approfondimento": {
+     "titolo": "Gli agenti degli altri si fanno trovare sul cruscotto",
+     "punto": "In un mese CarPlay ha accolto Muse di Meta, Claude Duet di Anthropic e ora Grok Bot. Tutti arrivano dall'iPhone, come una chiamata: è lì che si sceglie l'assistente, e da lì l'assistente arriva in auto.",
+     "sotto": [
+      "Su CarPlay queste app si presentano come una telefonata: la conversazione scorre sullo schermo, e i comandi sono due, il microfono e il riaggancio. È un'interfaccia minima, ma basta per l'uso che le dimostrazioni mettono in primo piano, cioè affidare a voce una commissione mentre si guida, come lo spostamento di un appuntamento. Per ora non è noto quanto possano fare in auto oltre alla voce: la dimostrazione di xAI si ferma al calendario e alle conferme.",
+      "Grok Bot ha seguito un percorso preciso. A inizio dicembre si è collegato ad Apple Salute, una settimana fa è arrivato su Apple Watch, ora su CarPlay e HomeView; sul Mac, da novembre, legge Mail, Messaggi e Note. In poche settimane lo stesso assistente si è affacciato quasi ovunque ci sia un prodotto Apple, passando dalle porte che Apple apre agli sviluppatori, come le app vocali che HomeView accetta da HomeView Software 27.3.",
+      "Chi guida una Tesla segue un'altra strada: secondo iPhone in Canada, l'aggiornamento natalizio 2026 di Tesla dà accesso agli assistenti senza passare da CarPlay. Per chi ha un'auto con CarPlay la scelta resta sull'iPhone, dove si installa l'app e da dove il bot arriva sul display dell'auto."
+     ]
+    }
+   },
+   "apple-openai-controcausa": {
+    "title": "Apple usa contro OpenAI la difesa che OpenAI aveva usato contro xAI",
+    "sintesi": "Apple chiede di respingere le 12 controcause di OpenAI citando la causa x.AI contro OpenAI, archiviata quest'anno per accuse troppo vaghe. L'udienza è il 25 febbraio.",
+    "descrizione": "Apple ha chiesto al tribunale federale della California di respingere le 12 controcause con cui OpenAI l'accusa di furto di segreti commerciali e concorrenza sleale. Sono la risposta alla causa che Apple ha avviato a luglio contro OpenAI, due ex dipendenti e io Products, la società di Jony Ive acquistata da OpenAI nel 2025 per 6,4 miliardi di dollari.\n\nNel deposito Apple prende in prestito gli argomenti di OpenAI. Quest'anno, nella causa x.AI contro OpenAI, OpenAI aveva ottenuto l'archiviazione di accuse formulate «on information and belief», cioè senza fatti specifici; ora Apple scrive che OpenAI «knows well that such pleading is not worth much». Secondo thetechnews.com, Apple sostiene anche che le prove della sua causa vengono dal portatile aziendale di un altro dipendente, non dai dispositivi personali dell'ex ingegnere Chang Liu. L'udienza sulla mozione è fissata per il 25 febbraio 2027, il processo per il 19 luglio.",
+    "approfondimento": {
+     "titolo": "Quattrocento assunzioni usate come argomento",
+     "punto": "Fra le accuse di OpenAI c'è quella di regole di riservatezza che servirebbero ad Apple per trattenere i dipendenti. Apple risponde con un numero fornito dalla stessa OpenAI: i 400 ex dipendenti Apple che dice di aver assunto.",
+     "sotto": [
+      "Il cuore della mozione è una questione di forma. Le controcause di OpenAI, scrive Apple, si reggono su accuse fatte «on information and belief», la formula con cui chi fa causa afferma ciò che ritiene vero senza poterlo ancora dimostrare. È la debolezza che OpenAI aveva fatto valere contro xAI, la società di Elon Musk, ottenendo che le accuse fossero respinte perché troppo vaghe. Apple cita quel precedente e lo rivolge contro chi l'aveva ottenuto.",
+      "Il secondo argomento riguarda le clausole di riservatezza. OpenAI sostiene che le regole di Apple funzionino come patti di non concorrenza illegali. Apple risponde che, se OpenAI ha davvero assunto 400 suoi ex dipendenti, quelle regole non hanno trattenuto nessuno, e osserva che nelle controcause non compare il nome di un solo dipendente che sia stato dissuaso dal cambiare lavoro.",
+      "Resta aperta la questione delle prove, su cui OpenAI aveva costruito parte della sua difesa. Apple dice di averle trovate sul portatile aziendale di un altro dipendente, e cita un messaggio in cui Chang Liu chiedeva a un ex superiore di lasciare iCloud collegato per avere accesso ai file. Per ora non è noto come OpenAI risponderà alla mozione."
+     ]
+    }
+   },
+   "ios-27-4-codice-homepod-duo": {
+    "title": "Nel codice di iOS 27.4 c'è Siri AI per l'HomePod grande e un Touch ID più rapido su iPhone Duo",
+    "sintesi": "Il ricercatore pdfu ha trovato nella prima beta di iOS 27.4 quattro novità non ancora attive: Siri AI sull'HomePod di seconda generazione, Touch ID più rapido su iPhone Duo e otto lingue.",
+    "descrizione": "La prima beta di iOS 27.4, uscita questa settimana, contiene più di quanto mostri. Il ricercatore pdfu, che analizza il codice dei sistemi Apple, vi ha trovato quattro novità ancora disattivate. La più attesa riguarda l'HomePod di seconda generazione: con iOS 27.3 Siri AI era arrivata solo sull'HomePod mini 2, perché l'app Casa rifiutava di attivarla sugli altri modelli. In 27.4 quel blocco è caduto, anche se nel software dell'HomePod la compatibilità resta spenta.\n\nSu iPhone Duo il Touch ID inserirebbe nome utente e password appena il dito si appoggia sul tasto laterale, senza toccare prima il pulsante di compilazione, come già succede con Face ID sugli altri iPhone. Nel codice ci sono anche un sistema che sceglie sul dispositivo a quale modello di Private Cloud Compute mandare le richieste a Siri AI e i materiali per otto nuove lingue di Apple Intelligence. Come sempre, non è detto che tutto arrivi nella versione finale.",
+    "approfondimento": {
+     "titolo": "Quali HomePod potranno avere Siri AI, e quali no",
+     "punto": "Il codice di iOS 27.4 dice qualcosa anche sugli HomePod che restano fuori. Per il primo HomePod e il primo HomePod mini un'opzione esiste, ma secondo pdfu l'app Casa la rifiuterebbe comunque.",
+     "sotto": [
+      "Per capire cosa è cambiato bisogna guardare due livelli. L'attivazione di Siri AI passa dall'app Casa sull'iPhone, che fino a iOS 27.3 accettava solo l'HomePod mini 2. Poi c'è il software dell'HomePod stesso, che deve dichiararsi compatibile. In iOS 27.4 beta 1 il primo ostacolo per l'HomePod di seconda generazione non c'è più, il secondo sì: per questo oggi nessuno può attivarla, e per questo il condizionale resta d'obbligo.",
+      "Per i modelli più vecchi il quadro è diverso. Il primo HomePod e il primo HomePod mini compaiono nel codice con un'opzione, ma l'app Casa li respingerebbe in ogni caso; per l'HomePod mini il supporto era già stato escluso. Chi ha uno di questi altoparlanti, per ora, non ha segnali che la situazione cambi.",
+      "L'altra novità per Siri AI si vede meno ma riguarda tutti. Il sistema che decide sul dispositivo a quale modello di Private Cloud Compute inviare una richiesta, scrive 9to5Mac, in teoria potrebbe rendere le risposte più rapide e pesare meno sui limiti di uso giornalieri. Le otto lingue erano già in lavorazione in iOS 27.3, e in 27.4 arrivano nuovi file che le avvicinano al lancio: arabo, finlandese, ebraico, hindi, indonesiano, malese, polacco e thailandese."
+     ]
+    }
+   },
+   "class-action-siri-scadenza": {
+    "title": "Lunedì scade la richiesta di rimborso della class action su Siri, solo negli Stati Uniti",
+    "sintesi": "Chi ha comprato negli Stati Uniti un iPhone 15 Pro o un iPhone 16 fra giugno 2024 e marzo 2025 ha tempo fino a lunedì 21 dicembre per chiedere fino a 95 dollari a dispositivo.",
+    "descrizione": "Restano pochi giorni per chiedere il rimborso previsto dall'accordo da 250 milioni di dollari con cui Apple chiude la class action sulle funzioni di Siri promesse e arrivate in ritardo. La scadenza è lunedì 21 dicembre. L'accordo vale solo per i residenti negli Stati Uniti che hanno comprato come primi acquirenti un iPhone 15 Pro, un 15 Pro Max o un qualsiasi iPhone 16 fra il 10 giugno 2024 e il 29 marzo 2025.\n\nLa causa contestava la pubblicità di Apple Intelligence: Siri con il contesto personale e la consapevolezza dello schermo era stata annunciata alla WWDC 2024 ed è arrivata solo nel 2026. Il pagamento base è di 25 dollari a dispositivo; gli avvocati stimano una media di 61,06 dollari, fino a un massimo di 95, ma con molte richieste la cifra potrebbe scendere sotto i 25. L'udienza per l'approvazione finale è il 24 febbraio 2027, e i pagamenti arriveranno entro 60 giorni da quella data."
+   },
+   "salute-richiede-apple-intelligence": {
+    "title": "La nuova app Salute di iOS 27.3 richiede un iPhone con Apple Intelligence",
+    "sintesi": "Insights, Longevity e le valutazioni del movimento funzionano solo con Apple Intelligence attiva: sugli iPhone che non la supportano l'app Salute resta quasi com'era.",
+    "descrizione": "La nuova app Salute arrivata lunedì con iOS 27.3 non cambia su tutti gli iPhone. Lo ha notato 9to5Mac: le sezioni Insights e Longevity, i video informativi e le valutazioni del movimento da fare a casa richiedono Apple Intelligence. Su un iPhone che non la supporta, o se la funzione è disattivata, l'app resta sostanzialmente quella di prima.\n\nAll'inizio le nuove funzioni saranno disponibili solo in alcune lingue. Si aggiungono alle oltre venti funzioni di Apple Intelligence arrivate con iOS 27. La Salute ridisegnata, presentata a settembre con i nuovi Apple Watch e tolta dalle beta di iOS 27.2, era una delle novità principali dell'aggiornamento."
+   },
+   "ios-27-3-1-in-prova": {
+    "title": "Apple sta già provando iOS 27.3.1. Potrebbe correggere il difetto di Relay privato",
+    "sintesi": "Dal 17 dicembre iPhone con iOS 27.3.1 compaiono nei registri delle visite di MacRumors: nel 2026 sette aggiornamenti visti così sono usciti entro due settimane.",
+    "descrizione": "Dal 17 dicembre, tre giorni dopo l'uscita di iOS 27.3, nei registri delle visite al sito di MacRumors compaiono iPhone con iOS 27.3.1. Quando un iPhone apre una pagina web, il sito può leggerne la versione del sistema; una versione che il pubblico non può ancora installare vuol dire che qualcuno in Apple la sta già usando.\n\niSpazio ha contato sette aggiornamenti minori comparsi nei registri nel 2026 prima dell'uscita: l'attesa è andata da pochi giorni a due settimane, e sono arrivati tutti. Le feste non sono un ostacolo: nel 2023 iOS 17.2.1 era stato visto il 18 dicembre ed era uscito il giorno dopo. Con la terza cifra, 27.3.1 dovrebbe limitarsi a correzioni di errori e di sicurezza. La candidata più probabile è la falla di Relay privato emersa con iOS 27.3, che può rivelare a un sito l'indirizzo IP reale dell'iPhone."
+   },
+   "apple-tv-finali-23-dicembre": {
+    "title": "Apple TV anticipa a mercoledì 23 dicembre le uscite del venerdì di Natale",
+    "sintesi": "Il 23 dicembre arrivano su Apple TV i finali di Nocturne, 12 12 12 e TIMBERLAKE, con nuovi episodi di Bad Monkey e Stick: il venerdì successivo è Natale.",
+    "descrizione": "La prossima settimana il venerdì cade il giorno di Natale, e Apple TV anticipa a mercoledì 23 dicembre tutte le uscite previste per quel giorno. Il servizio pubblica di solito il mercoledì o il venerdì, a seconda della serie. Il 23 arrivano così tre finali di stagione: Nocturne, 12 12 12, con Anthony Mackie e Jamie Dornan, e TIMBERLAKE. Delle tre, solo Nocturne è già stata rinnovata. Lo stesso giorno escono anche nuovi episodi di Bad Monkey e Stick.\n\nCome di consueto, gli episodi saranno disponibili già la sera prima: martedì 22 alle 21 della costa est degli Stati Uniti, cioè alle 3 di notte di mercoledì in Italia."
+   },
+   "vision-pro-cnn-artico": {
+    "title": "Su Vision Pro il documentario della CNN che porta al bordo della banchisa artica",
+    "sintesi": "The Vanishing Edge, 27 minuti in Apple Immersive Video, segue Bill Weir della CNN dalle Svalbard al limite del ghiaccio artico. Apple ha fornito attrezzatura e formazione.",
+    "descrizione": "La CNN ha portato su Apple Vision Pro The Vanishing Edge, un documentario di 27 minuti girato in Apple Immersive Video. Segue Bill Weir, il corrispondente capo della rete per il clima, dalle Svalbard, in Norvegia, fino al bordo della banchisa artica. Chi lo guarda può voltarsi intorno mentre la troupe attraversa il ghiaccio, lavora dal ponte di una nave e incontra una colonia di trichechi e un orso polare. «I think the goal was to make people feel like they're there with the crew», ha detto Weir a Variety, che ne ha dato notizia per prima.\n\nLe riprese sono state fatte con l'attrezzatura e la formazione fornite da Apple; il lavoro giornalistico è della CNN. Il film si guarda nell'app Apple TV su Vision Pro."
+   },
+   "eve-thermostat-casa": {
+    "title": "Il nuovo termostato di Eve supporta le due funzioni per il clima dell'app Casa",
+    "sintesi": "Eve Thermostat, in spedizione dal 4 gennaio a 129,95 dollari, gestisce la temperatura adattiva e la guida all'energia pulita dell'app Casa, come il termostato Aqara venduto da Apple.",
+    "descrizione": "Eve ha presentato Eve Thermostat, un termostato Matter su Thread da 129,95 dollari che sarà spedito dal 4 gennaio, prima dal negozio di Eve e poi, nel primo trimestre, da Amazon e altri rivenditori. Come l'Aqara Thermostat Hub W200 che Apple vende a 169,95 dollari, supporta le due funzioni per il clima aggiunte all'app Casa con iOS 26.\n\nCon la temperatura adattiva si fissano gli intervalli preferiti per quando si è in casa, di notte, fuori o via per più giorni; se si attiva la previsione dell'arrivo, l'iPhone usa abitudini, Mappe e Calendario per capire quando si sta rientrando e scaldare in anticipo. Apple precisa che né lei né il termostato ricevono la posizione. La guida all'energia pulita, solo negli Stati Uniti continentali, regola leggermente la temperatura quando l'energia pulita scarseggia o costa di più. Serve un hub Apple che faccia da router di confine Thread, come HomeView o HomePod mini."
+   },
+   "greyhound-2-data": {
+    "title": "Greyhound 2 ha una data: arriva su Apple TV il 28 maggio 2027",
+    "sintesi": "Tom Hanks torna a essere il comandante Krause nel seguito di Greyhound, uno dei film di maggior successo di Apple TV: esce il 28 maggio 2027, solo sul servizio.",
+    "descrizione": "Apple ha fissato al 28 maggio 2027 l'uscita di Greyhound 2, il seguito del film di guerra con Tom Hanks uscito durante la pandemia. Tornano Hanks, nel ruolo del comandante della marina Krause, il regista Aaron Schneider e Stephen Graham. Questa volta l'equipaggio di un cacciatorpediniere va dalle spiagge della Normandia al Pacifico, negli ultimi anni della Seconda guerra mondiale.\n\nIl primo Greyhound era stato prodotto da Sony per le sale; con i cinema chiusi dai lockdown, Sony ne aveva venduto i diritti ad Apple e il film aveva stabilito record di visione per il servizio. Sei anni dopo è ancora fra i dieci film più visti dell'app. Il seguito uscirà solo su Apple TV."
+   },
+   "news-plus-giochi-paesi": {
+    "title": "I giochi di Apple News+ arrivano in Australia, nel Regno Unito e nel Canada francofono",
+    "sintesi": "Con iOS 27.3 cruciverba, Sudoku e gli altri giochi di Apple News+ arrivano in tutti e quattro i paesi in cui il servizio esiste. Finora c'erano solo negli Stati Uniti e nel Canada anglofono.",
+    "descrizione": "Fra le novità di iOS 27.3 passate quasi inosservate c'è l'allargamento dei giochi di Apple News+. Cruciverba, Quartiles, Sudoku ed Emoji Game erano disponibili solo negli Stati Uniti e nel Canada anglofono; ora ci sono anche in Australia, nel Regno Unito e nel Canada francofono, cioè in tutti i paesi in cui si vende l'abbonamento. L'Italia non è fra questi.\n\nLa scelta dei giochi cambia da paese a paese: in Australia, per esempio, ci sono Quick Crossword, Crossword Mini, Sudoku, Quartiles ed Emoji Game. Si trovano nell'app News, nella scheda Following, alla voce Puzzles. Apple li aveva introdotti nel 2023 con iOS 17."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Gli assistenti dei concorrenti continuano a prendere posto sui prodotti Apple: dopo Muse e Claude, oggi tocca a ChatGPT sull'Apple Watch e a Grok Bot su CarPlay. Apple intanto si difende da OpenAI in tribunale, e il codice di iOS 27.4 e la nuova app Salute mostrano fin dove arriva, per ora, la sua intelligenza artificiale. Per chi negli Stati Uniti ha un iPhone 15 Pro o un iPhone 16, lunedì scade la richiesta di rimborso per le promesse su Siri.",
+  "top3": [
+   "Una giudice riduce a 2 dollari i 110,7 milioni che Apple doveva a TOT",
+   "ChatGPT arriva su Apple Watch, ma solo per i Dot",
+   "Grok Bot arriva su CarPlay e sugli HomeView"
+  ],
+  "editoriale": {
+   "titolo": "Chi risponde quando si alza il polso?",
+   "testo": [
+    "In un mese sull'Apple Watch e su CarPlay sono arrivati gli agenti di Meta, di Anthropic e di xAI, e da ieri quello di OpenAI. Sono assistenti che lavorano da soli, spostano appuntamenti, scrivono ai ristoranti, e si raggiungono dal polso o dallo schermo dell'auto con una chiamata. Per usare il Dot di ChatGPT bisogna pagare almeno 20 dollari al mese; Grok Bot è arrivato in auto con un aggiornamento le cui note dicono soltanto «bug fixes and improvements».",
+    "Nelle stesse ore Apple fa i conti con il proprio assistente. Lunedì scade la richiesta di rimborso della class action sulle funzioni di Siri annunciate nel 2024 e arrivate solo quest'anno. La nuova app Salute mostra le sue sezioni migliori solo sugli iPhone con Apple Intelligence, e Siri AI, nel codice di iOS 27.4, si avvicina all'HomePod di seconda generazione senza esserci ancora. In tribunale, intanto, Apple accusa OpenAI di averle sottratto segreti industriali, mentre l'agente di OpenAI trova posto sul suo orologio.",
+    "Per chi usa questi prodotti la domanda è semplice: quando si chiede qualcosa al Watch o all'auto, chi risponde? È probabile che per molti resti Siri, che è già lì e non costa nulla in più. Chi paga un abbonamento a un altro assistente, però, potrebbe abituarsi a chiamare quello, e l'iPhone diventerebbe il posto da cui parte una conversazione che Apple non conduce. È presto per dirlo: per ora i Dot sul Watch fanno poche cose, e su CarPlay queste app si limitano alla voce. Quanto Apple tenga a restare la prima voce che si sente, lo diranno le prossime versioni di Siri."
+   ],
+   "notizie": [
+    "chatgpt-dot-apple-watch",
+    "grok-bot-carplay",
+    "class-action-siri-scadenza",
+    "apple-openai-controcausa",
+    "ios-27-4-codice-homepod-duo",
+    "salute-richiede-apple-intelligence"
+   ]
+  },
+  "news": {
+   "tot-brevetto-due-dollari": {
+    "title": "Apple doveva 110,7 milioni di dollari per un brevetto. Una giudice li riduce a 2",
+    "sintesi": "La giudice Maryellen Noreika conferma che Apple ha violato un brevetto 3G di TOT Power Control, ma taglia i danni da 110,7 milioni a 2 dollari: mancava la prova del valore.",
+    "descrizione": "Apple pagherà 2 dollari, non 110,7 milioni, a TOT Power Control. Lo ha deciso il 17 dicembre Maryellen Noreika, giudice federale del Delaware, come ha riportato per prima Reuters. La violazione del brevetto resta: la giuria aveva dato ragione a TOT nel giugno 2025, e la giudice non lo mette in discussione. Non regge invece il calcolo del danno. Secondo Noreika, TOT non ha dimostrato quale parte della royalty chiesta spettasse al solo brevetto violato, e la cifra della giuria si reggeva su una «speculation» sul valore della tecnologia.\n\nAl posto dei 110,7 milioni ci sono ora 1 dollaro di danni nominali e 1 per le vendite fuori dal periodo esaminato al processo. Respinte anche la royalty continuativa e gli interessi chiesti da TOT, e nessun nuovo processo per nessuna delle due parti. TOT può ricorrere alla Corte d'appello del Circuito federale entro 30 giorni dalla sentenza definitiva.",
+    "approfondimento": {
+     "titolo": "Perché un brevetto violato può valere due dollari",
+     "punto": "La giuria aveva stabilito che Apple aveva violato il brevetto, e la giudice non lo nega. Ha smontato invece il calcolo del danno: a TOT non bastava indicare quanto vale la tecnologia, doveva dimostrare quanto ne vale il suo brevetto.",
+     "sotto": [
+      "Il brevetto riguarda un dettaglio preciso: le modifiche che Apple e Qualcomm avevano fatto al software dei chip cellulari per gestire le chiamate perse, spostando il segnale da un'antenna all'altra. Il caso nasce dall'iPhone 4S, ma secondo MacRumors la sentenza del 2025 riguardava i chip wireless di iPhone, iPad e Apple Watch. TOT ha fatto causa nel 2021, e la giuria le ha dato ragione quattro anni dopo.",
+      "Il verdetto si basava su una royalty di 25 centesimi per circa 443 milioni di dispositivi. Per Noreika il punto debole era il passaggio dalla tecnologia al singolo brevetto: quella cifra andava attribuita a ciò che il brevetto aggiunge, non al funzionamento del modem nel suo insieme, e TOT non ha fatto questa separazione. Da qui i danni nominali. In genere servono proprio a questo: riconoscono che un diritto è stato violato senza attribuire alla violazione un valore economico dimostrato.",
+      "La partita non è necessariamente chiusa. TOT ha 30 giorni dalla sentenza definitiva per rivolgersi alla Corte d'appello del Circuito federale, il tribunale che negli Stati Uniti esamina i ricorsi in materia di brevetti. Per ora non è noto se lo farà. La giudice ha anche respinto la richiesta di una royalty sulle vendite future: se la decisione regge, il brevetto non costerà ad Apple altro che quei due dollari."
+     ]
+    }
+   },
+   "chatgpt-dot-apple-watch": {
+    "title": "ChatGPT arriva su Apple Watch. Ma serve solo a parlare con il Dot",
+    "sintesi": "La prima app ufficiale di ChatGPT per Apple Watch serve solo a scrivere e telefonare al Dot, l'agente personale di OpenAI: servono un abbonamento Plus e watchOS 26.",
+    "descrizione": "OpenAI ha pubblicato la sua prima app ufficiale di ChatGPT per Apple Watch, ma dal polso non si chatta. L'app serve solo per i Dot, gli agenti personali che OpenAI ha portato in ChatGPT Plus all'inizio di dicembre e che continuano a lavorare anche fra una conversazione e l'altra. La pagina di supporto lo dice chiaramente: «Regular ChatGPT conversations aren't available on Apple Watch». Dal Watch si leggono i messaggi del Dot, si risponde dettando o scrivendo e si avvia una chiamata vocale, anche dalle complicazioni di alcuni quadranti.\n\nServono un abbonamento Plus, Pro o Business, watchOS 26 o successivo e un Dot già configurato sull'iPhone. Dopo l'accesso, secondo iMore, il Watch funziona anche lontano dall'iPhone, purché sia collegato al Wi-Fi o alla rete cellulare. Lo stesso aggiornamento porta il Dot nella barra dei menu del Mac e lo collega a quattro app dell'iPhone: Promemoria, Casa, Contatti e Orologio.",
+    "approfondimento": {
+     "titolo": "Perché OpenAI porta sul polso l'agente e non la chat",
+     "punto": "Sull'Apple Watch OpenAI ha portato il Dot, l'agente che lavora da solo e si fa sentire quando ha qualcosa da dire, e non la chat che tutti conoscono. È un'app che ha senso solo per chi paga, e che sul polso sembra pensata più per ricevere aggiornamenti che per fare domande.",
+     "sotto": [
+      "Un Dot, nella definizione di OpenAI, è un assistente che continua a lavorare fra una conversazione e l'altra, con un proprio computer nel cloud e le app che gli si collegano, dentro i limiti decisi dall'utente. 9to5Mac fa l'esempio di un Dot che scrive a qualche ristorante per trovare un tavolo da otto per venerdì. Per un lavoro così l'orologio è un terminale adatto: si legge la risposta, si conferma con poche parole, si chiama se serve. Una lunga conversazione con un chatbot, sullo schermo di un Watch, lo sarebbe molto meno.",
+      "Il prezzo d'ingresso, però, è alto. Il Plus costa almeno 20 dollari al mese, e chi non lo ha, scrive PCMag, non troverà alcun uso per l'app. Restano fuori anche gli account aziendali gestiti: per ora l'app non supporta Enterprise, Edu, Healthcare né gli spazi di lavoro con accesso unico, e la protezione avanzata dell'account blocca l'accesso dal Watch. Chi voleva ChatGPT sull'orologio, finora, si affidava ad app di terze parti come Petey.",
+      "OpenAI arriva su un polso già affollato. Prima di lei sono arrivati Muse di Meta, Claude di Anthropic e Grok Bot, che una settimana dopo il Watch è passato anche su CarPlay. Per gli orologi Android con Wear OS, invece, OpenAI non ha annunciato nulla."
+     ]
+    }
+   },
+   "grok-bot-carplay": {
+    "title": "Grok Bot arriva su CarPlay, una settimana dopo l'Apple Watch",
+    "sintesi": "Con la versione 1.32.0 dell'app per iPhone Grok Bot si usa a voce da CarPlay e dagli HomeView: in auto la conversazione compare sullo schermo e si chiude dal display.",
+    "descrizione": "Grok Bot, l'app di xAI separata dal Grok principale, funziona ora con CarPlay. L'annuncio è arrivato su X dall'account ufficiale dell'app, una settimana dopo il debutto su Apple Watch. Per usarlo serve la versione 1.32.0 per iPhone, un download da 127,5 MB che nelle note di rilascio dell'App Store parla solo di «bug fixes and improvements».\n\nNel video dimostrativo un guidatore in ritardo chiede al suo bot, Juno, di spostare un appuntamento dalle 10 alle 10:30: Juno conferma a voce e la conversazione compare sullo schermo dell'auto, da cui si può silenziare il microfono o chiudere la chiamata. Lo stesso aggiornamento, ha spiegato lo sviluppatore Evan Bacon, porta Grok Bot anche sugli HomeView, che con HomeView Software 27.3 accettano le app vocali compatibili.",
+    "approfondimento": {
+     "titolo": "Gli agenti degli altri si fanno trovare sul cruscotto",
+     "punto": "In un mese CarPlay ha accolto Muse di Meta, Claude Duet di Anthropic e ora Grok Bot. Tutti arrivano dall'iPhone, come una chiamata: è lì che si sceglie l'assistente, e da lì l'assistente arriva in auto.",
+     "sotto": [
+      "Su CarPlay queste app si presentano come una telefonata: la conversazione scorre sullo schermo, e i comandi sono due, il microfono e il riaggancio. È un'interfaccia minima, ma basta per l'uso che le dimostrazioni mettono in primo piano, cioè affidare a voce una commissione mentre si guida, come lo spostamento di un appuntamento. Per ora non è noto quanto possano fare in auto oltre alla voce: la dimostrazione di xAI si ferma al calendario e alle conferme.",
+      "Grok Bot ha seguito un percorso preciso. A inizio dicembre si è collegato ad Apple Salute, una settimana fa è arrivato su Apple Watch, ora su CarPlay e HomeView; sul Mac, da novembre, legge Mail, Messaggi e Note. In poche settimane lo stesso assistente si è affacciato quasi ovunque ci sia un prodotto Apple, passando dalle porte che Apple apre agli sviluppatori, come le app vocali che HomeView accetta da HomeView Software 27.3.",
+      "Chi guida una Tesla segue un'altra strada: secondo iPhone in Canada, l'aggiornamento natalizio 2026 di Tesla dà accesso agli assistenti senza passare da CarPlay. Per chi ha un'auto con CarPlay la scelta resta sull'iPhone, dove si installa l'app e da dove il bot arriva sul display dell'auto."
+     ]
+    }
+   },
+   "apple-openai-controcausa": {
+    "title": "Apple usa contro OpenAI la difesa che OpenAI aveva usato contro xAI",
+    "sintesi": "Apple chiede di respingere le 12 controcause di OpenAI citando la causa x.AI contro OpenAI, archiviata quest'anno per accuse troppo vaghe. L'udienza è il 25 febbraio.",
+    "descrizione": "Apple ha chiesto al tribunale federale della California di respingere le 12 controcause con cui OpenAI l'accusa di furto di segreti commerciali e concorrenza sleale. Sono la risposta alla causa che Apple ha avviato a luglio contro OpenAI, due ex dipendenti e io Products, la società di Jony Ive acquistata da OpenAI nel 2025 per 6,4 miliardi di dollari.\n\nNel deposito Apple prende in prestito gli argomenti di OpenAI. Quest'anno, nella causa x.AI contro OpenAI, OpenAI aveva ottenuto l'archiviazione di accuse formulate «on information and belief», cioè senza fatti specifici; ora Apple scrive che OpenAI «knows well that such pleading is not worth much». Secondo thetechnews.com, Apple sostiene anche che le prove della sua causa vengono dal portatile aziendale di un altro dipendente, non dai dispositivi personali dell'ex ingegnere Chang Liu. L'udienza sulla mozione è fissata per il 25 febbraio 2027, il processo per il 19 luglio.",
+    "approfondimento": {
+     "titolo": "Quattrocento assunzioni usate come argomento",
+     "punto": "Fra le accuse di OpenAI c'è quella di regole di riservatezza che servirebbero ad Apple per trattenere i dipendenti. Apple risponde con un numero fornito dalla stessa OpenAI: i 400 ex dipendenti Apple che dice di aver assunto.",
+     "sotto": [
+      "Il cuore della mozione è una questione di forma. Le controcause di OpenAI, scrive Apple, si reggono su accuse fatte «on information and belief», la formula con cui chi fa causa afferma ciò che ritiene vero senza poterlo ancora dimostrare. È la debolezza che OpenAI aveva fatto valere contro xAI, la società di Elon Musk, ottenendo che le accuse fossero respinte perché troppo vaghe. Apple cita quel precedente e lo rivolge contro chi l'aveva ottenuto.",
+      "Il secondo argomento riguarda le clausole di riservatezza. OpenAI sostiene che le regole di Apple funzionino come patti di non concorrenza illegali. Apple risponde che, se OpenAI ha davvero assunto 400 suoi ex dipendenti, quelle regole non hanno trattenuto nessuno, e osserva che nelle controcause non compare il nome di un solo dipendente che sia stato dissuaso dal cambiare lavoro.",
+      "Resta aperta la questione delle prove, su cui OpenAI aveva costruito parte della sua difesa. Apple dice di averle trovate sul portatile aziendale di un altro dipendente, e cita un messaggio in cui Chang Liu chiedeva a un ex superiore di lasciare iCloud collegato per avere accesso ai file. Per ora non è noto come OpenAI risponderà alla mozione."
+     ]
+    }
+   },
+   "ios-27-4-codice-homepod-duo": {
+    "title": "Nel codice di iOS 27.4 ci sono Siri AI per l'HomePod di seconda generazione e un Touch ID più rapido su iPhone Duo",
+    "sintesi": "Il ricercatore pdfu ha trovato nella prima beta di iOS 27.4 quattro novità non ancora attive: Siri AI sull'HomePod di seconda generazione, Touch ID più rapido su iPhone Duo e otto lingue.",
+    "descrizione": "La prima beta di iOS 27.4, uscita questa settimana, contiene più di quanto mostri. Il ricercatore pdfu, che analizza il codice dei sistemi Apple, vi ha trovato quattro novità ancora disattivate. La più attesa riguarda l'HomePod di seconda generazione: con iOS 27.3 Siri AI era arrivata solo sull'HomePod mini 2, perché l'app Casa rifiutava di attivarla sugli altri modelli. In 27.4 quel blocco è caduto, anche se nel software dell'HomePod la compatibilità resta spenta.\n\nSu iPhone Duo il Touch ID inserirebbe nome utente e password appena il dito si appoggia sul tasto laterale, senza toccare prima il pulsante di compilazione, come già succede con Face ID sugli altri iPhone. Nel codice ci sono anche un sistema che sceglie sul dispositivo a quale modello di Private Cloud Compute mandare le richieste a Siri AI e i materiali per otto nuove lingue di Apple Intelligence. Come sempre, non è detto che tutto arrivi nella versione finale.",
+    "approfondimento": {
+     "titolo": "Quali HomePod potranno avere Siri AI, e quali no",
+     "punto": "Il codice di iOS 27.4 dice qualcosa anche sugli HomePod che restano fuori. Per il primo HomePod e il primo HomePod mini un'opzione esiste, ma secondo pdfu l'app Casa la rifiuterebbe comunque.",
+     "sotto": [
+      "Per capire cosa è cambiato bisogna guardare due livelli. L'attivazione di Siri AI passa dall'app Casa sull'iPhone, che fino a iOS 27.3 accettava solo l'HomePod mini 2. Poi c'è il software dell'HomePod stesso, che deve dichiararsi compatibile. In iOS 27.4 beta 1 il primo ostacolo per l'HomePod di seconda generazione non c'è più, il secondo sì: per questo oggi nessuno può attivarla, e per questo il condizionale resta d'obbligo.",
+      "Per i modelli più vecchi il quadro è diverso. Il primo HomePod e il primo HomePod mini compaiono nel codice con un'opzione, ma l'app Casa li respingerebbe in ogni caso; per l'HomePod mini il supporto era già stato escluso. Chi ha uno di questi altoparlanti, per ora, non ha segnali che la situazione cambi.",
+      "L'altra novità per Siri AI si vede meno ma riguarda tutti. Il sistema che decide sul dispositivo a quale modello di Private Cloud Compute inviare una richiesta, scrive 9to5Mac, in teoria potrebbe rendere le risposte più rapide e pesare meno sui limiti di uso giornalieri. Le otto lingue erano già in lavorazione in iOS 27.3, e in 27.4 arrivano nuovi file che le avvicinano al lancio: arabo, finlandese, ebraico, hindi, indonesiano, malese, polacco e thailandese."
+     ]
+    }
+   },
+   "class-action-siri-scadenza": {
+    "title": "Negli Stati Uniti lunedì scade la richiesta di rimborso della class action su Siri",
+    "sintesi": "Chi ha comprato negli Stati Uniti un iPhone 15 Pro o un iPhone 16 fra giugno 2024 e marzo 2025 ha tempo fino a lunedì 21 dicembre per chiedere fino a 95 dollari a dispositivo.",
+    "descrizione": "Restano pochi giorni per chiedere il rimborso previsto dall'accordo da 250 milioni di dollari con cui Apple chiude la class action sulle funzioni di Siri promesse e arrivate in ritardo. La scadenza è lunedì 21 dicembre. L'accordo vale solo per i residenti negli Stati Uniti che hanno comprato come primi acquirenti un iPhone 15 Pro, un 15 Pro Max o un qualsiasi iPhone 16 fra il 10 giugno 2024 e il 29 marzo 2025.\n\nLa causa contestava la pubblicità di Apple Intelligence: Siri con il contesto personale e la consapevolezza dello schermo era stata annunciata alla WWDC 2024 ed è arrivata solo nel 2026. Il pagamento base è di 25 dollari a dispositivo; gli avvocati stimano una media di 61,06 dollari, fino a un massimo di 95, ma con molte richieste la cifra potrebbe scendere sotto i 25. L'udienza per l'approvazione finale è il 24 febbraio 2027, e i pagamenti arriveranno entro 60 giorni da quella data."
+   },
+   "salute-richiede-apple-intelligence": {
+    "title": "La nuova app Salute di iOS 27.3 richiede un iPhone con Apple Intelligence",
+    "sintesi": "Insights, Longevity e le valutazioni del movimento funzionano solo con Apple Intelligence attiva: sugli iPhone che non la supportano l'app Salute resta quasi com'era.",
+    "descrizione": "La nuova app Salute arrivata lunedì con iOS 27.3 non cambia su tutti gli iPhone. Lo ha notato 9to5Mac: le sezioni Insights e Longevity, i video informativi e le valutazioni del movimento da fare a casa richiedono Apple Intelligence. Su un iPhone che non la supporta, o se la funzione è disattivata, l'app resta sostanzialmente quella di prima.\n\nAll'inizio le nuove funzioni saranno disponibili solo in alcune lingue. Si aggiungono alle oltre venti funzioni di Apple Intelligence arrivate con iOS 27. La Salute ridisegnata, presentata a settembre con i nuovi Apple Watch e tolta dalle beta di iOS 27.2, era una delle novità principali dell'aggiornamento."
+   },
+   "ios-27-3-1-in-prova": {
+    "title": "Apple sta già provando iOS 27.3.1. Potrebbe correggere il difetto di Relay privato",
+    "sintesi": "Dal 17 dicembre iPhone con iOS 27.3.1 compaiono nei registri delle visite di MacRumors: nel 2026 sette aggiornamenti visti così sono usciti entro due settimane.",
+    "descrizione": "Dal 17 dicembre, tre giorni dopo l'uscita di iOS 27.3, nei registri delle visite al sito di MacRumors compaiono iPhone con iOS 27.3.1. Quando un iPhone apre una pagina web, il sito può leggerne la versione del sistema; una versione che il pubblico non può ancora installare vuol dire che qualcuno in Apple la sta già usando.\n\niSpazio ha contato sette aggiornamenti minori comparsi nei registri nel 2026 prima dell'uscita: l'attesa è andata da pochi giorni a due settimane, e sono arrivati tutti. Le feste non sono un ostacolo: nel 2023 iOS 17.2.1 era stato visto il 18 dicembre ed era uscito il giorno dopo. Con la terza cifra, 27.3.1 dovrebbe limitarsi a correzioni di errori e di sicurezza. La candidata più probabile è la falla di Relay privato emersa con iOS 27.3, che può rivelare a un sito l'indirizzo IP reale dell'iPhone."
+   },
+   "apple-tv-finali-23-dicembre": {
+    "title": "Apple TV anticipa a mercoledì 23 dicembre le uscite del venerdì di Natale",
+    "sintesi": "Il 23 dicembre arrivano su Apple TV i finali di Nocturne, 12 12 12 e TIMBERLAKE, con nuovi episodi di Bad Monkey e Stick: il venerdì successivo è Natale.",
+    "descrizione": "La prossima settimana Natale è di venerdì, e Apple TV anticipa a mercoledì 23 dicembre tutte le uscite previste per quel giorno. Il servizio pubblica di solito il mercoledì o il venerdì, a seconda della serie. Il 23 arrivano così tre finali di stagione: Nocturne, 12 12 12, con Anthony Mackie e Jamie Dornan, e TIMBERLAKE. Delle tre, solo Nocturne è già stata rinnovata. Lo stesso giorno escono anche nuovi episodi di Bad Monkey e Stick.\n\nCome di consueto, gli episodi saranno disponibili già la sera prima: martedì 22 alle 21 della costa est degli Stati Uniti, cioè alle 3 di notte di mercoledì in Italia."
+   },
+   "vision-pro-cnn-artico": {
+    "title": "Su Vision Pro il documentario della CNN che porta al bordo della banchisa artica",
+    "sintesi": "The Vanishing Edge, 27 minuti in Apple Immersive Video, segue Bill Weir della CNN dalle Svalbard al limite del ghiaccio artico. Apple ha fornito attrezzatura e formazione.",
+    "descrizione": "La CNN ha portato su Apple Vision Pro The Vanishing Edge, un documentario di 27 minuti girato in Apple Immersive Video. Segue Bill Weir, il corrispondente capo della rete per il clima, dalle Svalbard, in Norvegia, fino al bordo della banchisa artica. Chi lo guarda può voltarsi intorno mentre la troupe attraversa il ghiaccio, lavora dal ponte di una nave e incontra una colonia di trichechi e un orso polare. «I think the goal was to make people feel like they're there with the crew», ha detto Weir a Variety, che ne ha dato notizia per prima.\n\nLe riprese sono state fatte con l'attrezzatura e la formazione fornite da Apple; il lavoro giornalistico è della CNN. Il film si guarda nell'app Apple TV su Vision Pro."
+   },
+   "eve-thermostat-casa": {
+    "title": "Il nuovo termostato di Eve supporta le due funzioni per il clima dell'app Casa",
+    "sintesi": "Eve Thermostat, in spedizione dal 4 gennaio a 129,95 dollari, gestisce la temperatura adattiva e la guida all'energia pulita dell'app Casa, come il termostato Aqara venduto da Apple.",
+    "descrizione": "Eve ha presentato Eve Thermostat, un termostato Matter su Thread da 129,95 dollari che sarà spedito dal 4 gennaio, prima dal negozio di Eve e poi, nel primo trimestre, da Amazon e altri rivenditori. Come l'Aqara Thermostat Hub W200 che Apple vende a 169,95 dollari, supporta le due funzioni per il clima aggiunte all'app Casa con iOS 26.\n\nCon la temperatura adattiva si fissano gli intervalli preferiti per quando si è in casa, di notte, fuori o via per più giorni; se si attiva la previsione dell'arrivo, l'iPhone usa abitudini, Mappe e Calendario per capire quando si sta rientrando e scaldare in anticipo. Apple precisa che né lei né il termostato ricevono la posizione. La guida all'energia pulita, solo negli Stati Uniti continentali, regola leggermente la temperatura quando l'energia pulita scarseggia o costa di più. Serve un hub Apple che faccia da router di confine Thread, come HomeView o HomePod mini."
+   },
+   "greyhound-2-data": {
+    "title": "Greyhound 2 ha una data: arriva su Apple TV il 28 maggio 2027",
+    "sintesi": "Tom Hanks torna a essere il comandante Krause nel seguito di Greyhound, uno dei film di maggior successo di Apple TV: esce il 28 maggio 2027, solo sul servizio.",
+    "descrizione": "Apple ha fissato al 28 maggio 2027 l'uscita di Greyhound 2, il seguito del film di guerra con Tom Hanks uscito durante la pandemia. Tornano Hanks, nel ruolo del comandante della marina Krause, il regista Aaron Schneider e Stephen Graham. Questa volta l'equipaggio di un cacciatorpediniere va dalle spiagge della Normandia al Pacifico, negli ultimi anni della Seconda guerra mondiale.\n\nIl primo Greyhound era stato prodotto da Sony per le sale; con i cinema chiusi dai lockdown, Sony ne aveva venduto i diritti ad Apple e il film aveva stabilito record di visione per il servizio. Sei anni dopo è ancora fra i dieci film più visti dell'app. Il seguito uscirà solo su Apple TV."
+   },
+   "news-plus-giochi-paesi": {
+    "title": "I giochi di Apple News+ arrivano in Australia, nel Regno Unito e nel Canada francofono",
+    "sintesi": "Con iOS 27.3 cruciverba, Sudoku e gli altri giochi di Apple News+ arrivano in tutti e quattro i paesi in cui il servizio esiste. Finora c'erano solo negli Stati Uniti e nel Canada anglofono.",
+    "descrizione": "Fra le novità di iOS 27.3 passate quasi inosservate c'è l'allargamento dei giochi di Apple News+. Cruciverba, Quartiles, Sudoku ed Emoji Game erano disponibili solo negli Stati Uniti e nel Canada anglofono; ora ci sono anche in Australia, nel Regno Unito e nel Canada francofono, cioè in tutti i paesi in cui si vende l'abbonamento. L'Italia non è fra questi.\n\nLa scelta dei giochi cambia da paese a paese: in Australia, per esempio, ci sono Quick Crossword, Crossword Mini, Sudoku, Quartiles ed Emoji Game. Si trovano nell'app News, nella scheda Following, alla voce Puzzles. Apple li aveva introdotti nel 2023 con iOS 17."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 9,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

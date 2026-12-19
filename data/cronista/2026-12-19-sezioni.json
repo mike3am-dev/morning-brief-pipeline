@@ -1,0 +1,129 @@
+{
+ "radar": [
+  {
+   "id": "github-sponsors-bug-donazioni",
+   "topic": "governance-open-source",
+   "title": "Un bug di GitHub Sponsors ha trasformato in commissioni le donazioni una tantum per due anni",
+   "orig": "We're deeply sorry: GitHub apologizes after 'hidden billing bug' turned top open source project donations into bills instead",
+   "note": "Un errore nel programma GitHub Sponsors scambiava alcune donazioni una tantum per commissioni dovute: il caso più noto è OpenFreeMap, il cui maintainer Zsolt Ero stima che GitHub abbia trattenuto circa 5.400 dollari di donazioni, compreso un regalo da 1.000 dollari arrivato come pagamento di soli 60. GitHub ha riconosciuto meno di venti sviluppatori colpiti, per un totale sotto i 20.000 dollari, e dopo che il caso è diventato virale su Hacker News ha corretto l'errore e rimborsato le cifre arretrate.",
+   "link": "https://www.techradar.com/pro/were-deeply-sorry-github-apologizes-after-hidden-billing-bug-turned-top-open-source-project-donations-into-bills-instead",
+   "source": "TechRadar"
+  },
+  {
+   "id": "russia-tetto-dati-estero-vpn",
+   "topic": "telecomunicazioni",
+   "title": "La Russia pensa a un tetto di 50 GB al mese sui dati verso l'estero, per rendere le VPN troppo care",
+   "orig": "Russia plans 50GB foreign data cap to price citizens out of VPNs",
+   "note": "Secondo l'articolo il ministero russo dello Sviluppo digitale vorrebbe il potere di limitare a 50 GB al mese il traffico dati mobile verso i siti stranieri, così da rendere più costoso usare una VPN e spingere gli utenti verso i servizi nazionali.",
+   "link": "https://www.techradar.com/vpn/vpn-privacy-security/russia-plans-50gb-foreign-data-cap-to-price-citizens-out-of-vpns",
+   "source": "TechRadar"
+  },
+  {
+   "id": "proton-vpn-canada-bill-c22",
+   "topic": "sorveglianza-digitale",
+   "title": "Proton VPN ferma gli investimenti in Canada e minaccia di ritirare i server per la legge di sorveglianza Bill C-22",
+   "orig": "Proton VPN halts Canadian infrastructure investment and warns of server exit over Bill C-22",
+   "note": "Proton VPN dice che non si adeguerà mai alla nuova legge di sorveglianza canadese Bill C-22, e per questo ha sospeso gli investimenti nelle infrastrutture in Canada: se le battaglie legali in corso non bastassero a fermarla, l'azienda avverte che potrebbe ritirare i server dal Paese.",
+   "link": "https://www.techradar.com/vpn/vpn-privacy-security/proton-vpn-halts-canadian-infrastructure-investment-and-warns-of-server-exit-over-bill-c-22",
+   "source": "TechRadar"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-wolfram-apple-foundation-models",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute di come usare i modelli di base di Apple dentro una sessione di Wolfram Language",
+   "note": "Il ricercatore Anton Antonov ha pubblicato sulla Wolfram Community un esempio di integrazione fra Wolfram Language e i modelli di base di Apple, ripreso poi su Hacker News.",
+   "signal": "85 punti e 24 commenti su Hacker News",
+   "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "source": "Hacker News"
+  },
+  {
+   "id": "hn-apple-patent-verdict-2-dollari",
+   "tipo": "discussione",
+   "origine": "eco",
+   "title": "Su Hacker News si discute della causa per brevetti in cui un giudice ha ridotto il risarcimento di Apple da 110,7 milioni di dollari a 2 dollari",
+   "note": "La causa, ripresa da Reuters, riguarda un risarcimento per violazione di brevetto che un giudice federale ha ridotto da 110,7 milioni di dollari a appena 2 dollari dopo le argomentazioni di Apple. Il titolo è stato fra i più discussi della giornata su Hacker News.",
+   "signal": "43 punti e 7 commenti su Hacker News",
+   "link": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "redmi-note18-batteria-record",
+   "kind": "curiosità",
+   "topic": "batteria",
+   "title": "Il Redmi Note 18 Pro Max avrà la batteria più grande mai vista su un Redmi: 10.080 mAh",
+   "orig": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
+   "note": "Redmi ha confermato che il Note 18 Pro Max avrà una batteria da 10.080 mAh, la più grande mai montata su un device del marchio, con ricarica rapida a 67W e ricarica inversa via cavo a 22,5W. L'azienda garantisce almeno 1.600 cicli di carica prima che la capacità scenda sotto l'80%. Il debutto in Cina, con altri due modelli della serie, è fissato per il 22 dicembre.",
+   "perche": "«Sì, in Cina arriva un Redmi con batteria da record: il Note 18 Pro Max avrà 10.080 mAh, la più grande mai vista su uno smartphone Redmi, con ricarica rapida a 67W. Debutta il 22 dicembre, insieme ad altri due modelli della stessa serie.»",
+   "link": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "motorola-razr-flex27-prezzo-usa",
+   "kind": "confronto",
+   "topic": "pieghevoli",
+   "title": "Il pieghevole largo di Motorola, il Razr Flex 27, potrebbe costare 100 dollari in meno del Galaxy Z Fold 8",
+   "orig": "Motorola Razr Flex 27 US pricing leaks, and it's $100 cheaper than Z Fold 8",
+   "note": "Secondo l'insider francese Dealabs, negli Stati Uniti il Razr Flex 27 di Motorola partirebbe da 1.799,99 dollari per il modello da 256GB e 1.999,99 per quello da 512GB, circa 100 dollari in meno del Galaxy Z Fold 8 di Samsung nelle stesse configurazioni. Avrebbe anche certificazione IP68 e un chip Snapdragon 8 Gen 5 Advanced Edition. Motorola ha già annunciato la presentazione per il 6 gennaio.",
+   "perche": "«Secondo le indiscrezioni sì, costerebbe meno: il Razr Flex 27 di Motorola partirebbe da 1.799,99 dollari per il modello da 256GB, circa 100 dollari in meno del Galaxy Z Fold 8 di Samsung nella stessa configurazione. Avrebbe anche certificazione IP68 e un nuovo chip Snapdragon 8 Gen 5 Advanced Edition. Ma Motorola non l'ha ancora presentato ufficialmente: lo farà il 6 gennaio.»",
+   "link": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "galaxy-s27-pro-display-ultra",
+   "kind": "curiosità",
+   "topic": "display-android",
+   "title": "Il Galaxy S27 Pro avrebbe lo stesso schermo top di gamma del S27 Ultra",
+   "orig": "Samsung Galaxy S27 Pro reportedly gets the same M16 OLED panel and thin bezels as the S27 Ultra",
+   "note": "Secondo il leaker coreano Lanzuk, il Galaxy S27 Pro monterebbe lo stesso pannello OLED M16 e la stessa cornice sottile del Galaxy S27 Ultra, mentre S27 e S27 Plus resterebbero sul pannello M14 già visto sul Galaxy S26 Ultra. Il Pro e l'Ultra non sarebbero comunque identici: il display con funzione privacy del Pro userebbe un metodo diverso da quello, migliorato via hardware, dell'Ultra. Samsung non ha confermato nulla sulla serie S27.",
+   "perche": "«Secondo un'indiscrezione coreana quasi lo stesso: il Galaxy S27 Pro monterebbe il pannello OLED M16 e la cornice sottile del S27 Ultra, lo schermo di punta della gamma. Solo la funzione privacy dello schermo resterebbe diversa fra i due modelli. Samsung, però, non ha ancora confermato nulla.»",
+   "link": "https://www.androidauthority.com/samsung-galaxy-s27-pro-display-m16-oled-bezels-ultra-leak-3748044/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "samsung-occhiali-smart-obiettivo-vendite",
+   "kind": "curiosità",
+   "topic": "occhiali-smart",
+   "title": "Samsung vuole sfidare Meta negli occhiali smart, ma per ora punta a numeri modesti",
+   "orig": "Samsung vuole sfidare Meta negli occhiali smart, ma per ora punta a numeri modesti",
+   "note": "Gli Intelligent Eyewear di Samsung, con assistente Gemini e fotocamera da 12 megapixel, sono il primo tentativo dell'azienda nel settore. Secondo il sito coreano The Bell, l'obiettivo di vendita per il primo modello sarebbe di circa 350.000 unità.",
+   "perche": "«Samsung ci sta provando: i suoi primi occhiali smart, gli Intelligent Eyewear, hanno l'assistente Gemini e una fotocamera da 12 megapixel. Ma secondo una fonte coreana l'azienda punterebbe a circa 350.000 unità vendute per il primo modello, numeri ancora modesti.»",
+   "link": "https://www.hdblog.it/indossabili/articoli/n680666/samsung-occhiali-smart-obiettivo-vendite/",
+   "source": "HDblog"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-selfie-sing-apple-music",
+   "when": "2026-12-16",
+   "ref": {
+    "date": "2026-12-16",
+    "id": "selfie-sing-apple-music"
+   },
+   "title": "Con Selfie Sing il karaoke di Apple Music diventa un video",
+   "note": "iOS 27.3 ha portato Selfie Sing, la funzione di Apple Music che registra un video mentre si canta, con testo animato, duetti e karaoke di gruppo; funziona anche sulla TV con Apple TV e la Camera di Continuità. Serve un iPhone 16 Pro o successivo, un iPhone Air o un iPhone Duo.",
+   "signal": "44 testate, 1 seguito nei giorni dopo",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+   "source": "Apple Newsroom"
+  },
+  {
+   "id": "persa-apple-micron-memoria-modem",
+   "when": "2026-12-17",
+   "ref": {
+    "date": "2026-12-17",
+    "id": "apple-micron-memoria-modem"
+   },
+   "title": "Apple e Micron, accordo da 8,5 miliardi per produrre in Virginia la memoria dei modem",
+   "note": "Apple e Micron hanno firmato accordi per circa 8,5 miliardi di dollari: Micron produrrà a Manassas, in Virginia, la memoria LPDDR5X per i modem 5G di Apple dal 2028, la prima volta negli Stati Uniti. Nei giorni successivi la notizia è stata ripresa anche su Hacker News e da altre testate.",
+   "signal": "43 testate, 1 discussione",
+   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "source": "Apple Newsroom"
+  }
+ ],
+ "nota": "Radar su materiale non-Apple di TechRadar/HDblog bloccati da paywall/bot-check al fetch: usate le sintesi del grezzo (dati reali, non inventati). Social a 2 voci: l'unico post X candidato (@nuvolore) resta senza indirizzo del post anche oggi, come da nota in manual.md, quindi non scritto. Recap solo 'perse da te' (le due più rumorose): nessun candidato 'non dato' regge da solo, perché tutto quello con clamore fuori perimetro Apple rientra già nelle schede AI/Games/Scienza.",
+ "fine": true
+}
