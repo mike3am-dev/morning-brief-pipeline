@@ -1,0 +1,181 @@
+{
+ "fetched_at": "2026-12-19T04:34:39.099743+00:00",
+ "window_hours": 30.0,
+ "count": 15,
+ "items": [
+  {
+   "platform": "Show HN",
+   "rank": null,
+   "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "discussion": "https://news.ycombinator.com/item?id=50956530",
+   "when": "2026-12-18T19:57:18Z",
+   "points": 245,
+   "comments": 82,
+   "tipo": "lab",
+   "signal": "245 punti, 82 commenti su Hacker News",
+   "source": "github.com"
+  },
+  {
+   "platform": "Show HN",
+   "rank": null,
+   "title": "Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   "link": "https://github.com/FedNazar/KittenRed",
+   "discussion": "https://news.ycombinator.com/item?id=50944081",
+   "when": "2026-12-17T22:46:15Z",
+   "points": 77,
+   "comments": 32,
+   "tipo": "lab",
+   "signal": "77 punti, 32 commenti su Hacker News",
+   "source": "github.com"
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "when": "2026-12-18T21:31:00+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, "
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "datasette-import-from-url 0.1a1",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "when": "2026-12-18T19:58:31+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "datasette-open-data-search 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "when": "2026-12-18T19:54:46+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
+  },
+  {
+   "platform": "Matt Wolfe",
+   "rank": null,
+   "title": "AI News: We Got A Flood of New AI This Week!",
+   "link": "https://www.youtube.com/watch?v=shv234jzvXY",
+   "when": "2026-12-18T19:09:21+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Matt Wolfe",
+   "summary": "Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05"
+  },
+  {
+   "platform": "Latent Space",
+   "rank": null,
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "when": "2026-12-18T17:59:00+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Latent Space",
+   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "ijson-pyodide 3.6.0.post1",
+   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "when": "2026-12-18T17:30:39+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one "
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "when": "2026-12-18T15:33:37+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"ro"
+  },
+  {
+   "platform": "Latent Space",
+   "rank": null,
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "link": "https://latent.space/p/atlassian/",
+   "when": "2026-12-18T15:00:00+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Latent Space",
+   "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "Quoting Hang Xu",
+   "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "when": "2026-12-18T08:03:51+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]"
+  },
+  {
+   "platform": "Simon Willison",
+   "rank": null,
+   "title": "llm-openai-via-codex 0.1a1",
+   "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "when": "2026-12-18T07:10:13+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Simon Willison",
+   "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then bil"
+  },
+  {
+   "platform": "Latent Space",
+   "rank": null,
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "when": "2026-12-18T03:39:31+00:00",
+   "tipo": "lab",
+   "signal": "dal feed",
+   "source": "Latent Space",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7."
+  },
+  {
+   "platform": "X via awesome-gpt-6-astra",
+   "rank": null,
+   "title": "Ass Bench: Self-Improving 3D Cheeks",
+   "link": "https://x.com/developedbyed/status/2097431364270248104",
+   "when": "Tue Sep 08 21:06:20 +0000 2026",
+   "tipo": "lab",
+   "signal": "14.760 mi piace. 7.373.962 visualizzazioni su X",
+   "source": "X · @developedbyed",
+   "summary": "A week-long generation loop iterates on stylized 3D cheeks with occasional human steering. **Creator:** Dev Ed · **Tools / format:** 3D generation, Iterative workflow, AI benchmark Dev Ed says Astra ran in a loop for a w",
+   "author": "developedbyed",
+   "text": "Ass Bench Update 🚨\n\nAfter running GPT 6 Astra in a loop for the past week, with a couple of steers a day, we have officially reached high-fidelity cheeks.\n\nI’m going to let this thing run in a self-improving cycle for as long as I can and see where the ass technology ends up in a month.\n\nLots of different butt styles will be added, so no one is safe.\n\nNot even you, Granny.\n\nYou’ll also be able to support the project and help fund the benching of other models like Fable, Gemini, etc.\n\nAll it takes is a buck, and you can slap your sticker + website directly onto a cheek.\n\nThe future of AI benchm",
+   "likes": 14760,
+   "views": 7373962,
+   "thumb": "https://pbs.twimg.com/amplify_video_thumb/2097430424205295616/img/3DRzerCx-p39fz32.jpg"
+  },
+  {
+   "platform": "X",
+   "rank": null,
+   "title": "@nuvolore (Lorenzo Nuvoletta): \"voglio giocare a Pong su Apple TV con mio figlio, due controller, stile neon, Xcode è pronto, compila e installa\" — pochi minuti dopo giocavano. Prompt intero nel post",
+   "link": "https://x.com/nuvolore",
+   "author": null,
+   "when": null,
+   "signal": "segnalato a mano",
+   "tipo": "discussione",
+   "manual": true
+  }
+ ]
+}
