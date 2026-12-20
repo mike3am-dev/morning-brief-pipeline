@@ -1,0 +1,259 @@
+{
+ "giorno": "2026-12-20",
+ "prima": {
+  "intro": "Una domenica di notizie piccole, tenute insieme da un filo: gli agenti di intelligenza artificiale si stanno prendendo uno spazio sul Mac. Grok Build e Perplexity li fanno lavorare su computer remoti che restano accesi anche a portatile chiuso, mentre un'inserzione di Apple descrive agenti pensati per girare sul dispositivo. Sul fronte hardware arrivano le prime riproduzioni dell'iPhone Air 2.",
+  "top3": [
+   "Apple cerca ingegneri per gli agenti di Siri che lavorano sul dispositivo",
+   "Grok Build dà agli agenti un Mac virtuale con Xcode",
+   "iPhone Air 2, nelle riproduzioni due fotocamere e più spessore"
+  ],
+  "editoriale": {
+   "titolo": "Chi tiene d'occhio il Mac quando lavora da solo?",
+   "testo": [
+    "In pochi giorni il Mac è diventato un posto affollato. Perplexity ha presentato un agente che scrive codice con due modelli, uno che lavora e uno che controlla, e che va avanti anche dopo che si chiude il MacBook. Grok Build dà a ogni agente un Mac virtuale con Xcode, che si avvia dall'iPhone anche con il computer di casa spento. Nelle stesse ore un'inserzione di Apple parlava di agenti per Siri da far girare sul dispositivo, «at the largest customer scale in the world».",
+    "Sono strumenti diversi, ma pongono a chi li usa la stessa domanda: quanto si può delegare senza perdere di vista quello che succede? Una risposta, almeno parziale, Apple l'ha data con macOS 27.3: un simbolo nella barra dei menu che segnala ogni app con il permesso di comandarne altre, e permessi che si concedono cartella per cartella. Anche Perplexity ora permette di confinare il suo agente in alcune cartelle, ma la limitazione parte spenta. E fra i consigli di questi giorni c'è un'app, Disbar, che quel simbolo lo nasconde.",
+    "La reazione è comprensibile: un avviso sempre acceso finisce per sembrare rumore. È però l'unico segno visibile di un permesso molto ampio. Non esiste una regola giusta per tutti, ma è facile aspettarsi che, con agenti sempre più capaci, decidere cosa lasciar fare e cosa tenere sotto gli occhi diventi una scelta quotidiana per chi usa un Mac, più di quanto lo sia oggi."
+   ],
+   "notizie": [
+    "perplexity-engineering-mac",
+    "grok-build-mac-virtuali",
+    "siri-agenti-inserzione-lavoro",
+    "disbar-indicatore-macos-27-3",
+    "perplexity-mac-importa-cartelle"
+   ]
+  },
+  "news": {
+   "siri-agenti-inserzione-lavoro": {
+    "title": "Apple cerca ingegneri per gli agenti di Siri, pensati per lavorare sul dispositivo",
+    "sintesi": "Un'inserzione del gruppo Siri, pubblicata il 18 dicembre, cerca chi addestri modelli capaci di ragionare e completare compiti direttamente sul dispositivo, per «a billion users».",
+    "descrizione": "Il 18 dicembre Apple ha pubblicato un'offerta di lavoro per un Machine Learning Research Engineer nel gruppo Siri & Information Intelligence, dedicata a quello che chiama «Siri Agent Modeling». L'ha trovata e condivisa su X Aaron Perris. Chi verrà assunto dovrà addestrare e rifinire modelli linguistici capaci di ragionare e di portare a termine compiti, ottimizzati per funzionare sul dispositivo. L'annuncio si apre con una frase ambiziosa per un'inserzione: «We are building the next generation of agents and deploying them at the largest customer scale in the world».\n\nNon ci sono date né funzioni precise. A novembre un'altra inserzione descriveva un agente generico capace di muoversi fra le app e sul web e di scrivere codice, ma coinvolgeva più gruppi di Apple; questa riguarda solo Siri. Secondo Mark Gurman di Bloomberg, una Siri capace di prendere l'iniziativa potrebbe arrivare già nel 2027.",
+    "approfondimento": {
+     "titolo": "L'agente di Siri dovrebbe lavorare senza uscire dal telefono",
+     "punto": "Dell'inserzione colpisce meno la parola «agenti» del luogo in cui dovrebbero lavorare: il dispositivo. Proprio mentre gli strumenti di altre aziende portano gli agenti su computer remoti, che restano accesi anche a portatile chiuso.",
+     "sotto": [
+      "Il dettaglio più concreto dell'inserzione è anche quello con più conseguenze. In genere un modello che lavora sul dispositivo deve essere più piccolo e consumare meno di uno che gira su un server, ma in cambio non ha bisogno di mandare i dati fuori dal telefono. È la linea che Apple segue da tempo: con iOS 27.3 Siri AI agisce già dentro quattordici app, e le funzioni che passano dai server hanno limiti giornalieri.",
+      "Nelle stesse ore altri strumenti hanno preso la strada opposta. Grok Build dà a ogni agente un Mac virtuale in un centro dati, che si avvia dall'iPhone anche con il computer di casa spento; gli agenti di Perplexity for Engineering continuano a lavorare dopo che si chiude il MacBook, perché girano su un'altra macchina. Almeno a giudicare dall'inserzione, Apple pensa invece l'agente come una capacità del telefono, più che come un lavoratore a distanza.",
+      "Restano molte domande. In genere un'offerta di lavoro dice dove un'azienda investe, non cosa uscirà e quando. A novembre ne era uscita una per un agente generico, condivisa fra più gruppi; questa è la prima dedicata solo a Siri. Sui tempi l'unica indicazione è quella di Gurman, che parla del 2027. Su 9to5Mac c'è anche un riferimento ad Axios, che ha segnalato inserzioni per gli Apple Store collegate alla vendita di hardware attraverso le app di chat."
+     ]
+    }
+   },
+   "grok-build-mac-virtuali": {
+    "title": "Grok Build dà a ogni agente un Mac virtuale con Xcode per sviluppare app per iPhone",
+    "sintesi": "Ogni agente di Grok Build lavora su un Mac virtuale con macOS, Xcode e il simulatore di iOS: un'app per iPhone si costruisce e si prova partendo dal telefono, anche a Mac spento.",
+    "descrizione": "Grok Build, lo strumento di xAI per programmare con gli agenti, assegna ora a ogni agente un Mac virtuale su Apple Silicon, con macOS Tahoe 26, Xcode 27.2 e il simulatore di iOS già installati; per i progetti esistenti, precisa Digital Trends, si possono scegliere versioni precedenti di Xcode. Per provare un'app nel simulatore non servono un Apple Account né la firma del codice, e in qualsiasi momento si può prendere in mano il Mac virtuale per usarla di persona. Alle proposte di modifica del codice gli agenti allegano schermate e video.\n\nUn lavoro si può avviare dall'iPhone anche con il Mac di casa spento, e oltre alle app per iPhone si sviluppano quelle per Mac, iPad e Apple Watch. Nello stesso annuncio del 17 dicembre xAI ha aggiunto l'emulatore Android ai suoi agenti su Linux, così le due versioni di un'app si provano in parallelo. La funzione è in beta, senza costi aggiuntivi sui piani con Cloud Agents.",
+    "approfondimento": {
+     "titolo": "Per sviluppare un'app per iPhone serve ancora un Mac. Ma non sulla scrivania",
+     "punto": "Xcode, lo strumento di Apple per scrivere app, funziona solo sui Mac, e chi voleva sviluppare per iPhone ha sempre dovuto averne uno. Grok Build non cambia la regola: la sposta in un centro dati e affida il lavoro a un agente.",
+     "sotto": [
+      "Il Mac virtuale non è un modo per aggirare Apple. Gira su Apple Silicon, con il sistema e gli strumenti ufficiali, e come ricorda Digital Trends non tocca le regole di firma e distribuzione: per arrivare sull'App Store un'app deve passare da Apple come sempre. Cambia il punto di partenza. Siccome il simulatore si usa senza Apple Account e senza firma, un agente può scrivere, compilare e provare un'app prima che qualcuno decida di registrarla.",
+      "La parte più nuova è il ruolo dell'iPhone. Un lavoro si lancia dal telefono, l'agente lo porta avanti su una macchina remota e alla fine allega schermate e video del risultato, da guardare prima di accettare il codice. È lo stesso schema degli agenti di Perplexity, che continuano a lavorare a portatile chiuso: il computer personale sembra diventare il posto dove si controlla il lavoro, più che quello dove lo si fa.",
+      "Per xAI è il terzo passo verso le piattaforme Apple in due settimane: Grok Bot, l'app separata da Grok, è arrivata su Apple Watch e pochi giorni dopo su CarPlay. Restano aperte due domande. Non è noto quanto costerà il Mac virtuale finita la beta, e per ora non si sa quanti lo usino: su Hacker News non c'è una discussione dedicata alla funzione, e l'articolo di 9to5Mac non ha raccolto commenti."
+     ]
+    }
+   },
+   "perplexity-engineering-mac": {
+    "title": "Perplexity lancia un agente per programmare sul Mac: un modello scrive, un altro corregge",
+    "sintesi": "Perplexity for Engineering lavora nell'app per Mac e dal Terminale e fa collaborare più modelli sullo stesso codice; secondo l'azienda, a inizio dicembre ne è passato l'80% delle sue modifiche.",
+    "descrizione": "Perplexity ha presentato il 17 dicembre Perplexity for Engineering, un agente per programmare che funziona nell'app per Mac e dal Terminale. Il cuore è Code Mode: più modelli lavorano sugli stessi file, con gli stessi strumenti e nella stessa conversazione, e mentre uno scrive l'altro rivede. Nella configurazione mostrata all'annuncio scrive Gemini 4 Carbon e controlla Claude Opus 5.5, e a metà di un lavoro si può cambiare modello. Gli agenti continuano anche dopo che si chiude il MacBook, perché girano su un'altra macchina.\n\nPerplexity lo usa al suo interno da tempo, e a 9to5Mac ha detto che «In the first week of December, 80% of our pull requests came through this one [tool]». Nel confronto del giorno di lancio sull'Artificial Analysis Coding Agent Index ha ottenuto 60,2 punti, appena sopra i 60,1 di GitHub Copilot. È compreso negli abbonamenti Pro, Max ed Enterprise.",
+    "approfondimento": {
+     "titolo": "Un modello di Google scrive, uno di Anthropic corregge",
+     "punto": "Perplexity for Engineering scommette su un metodo più che su un modello: far rivedere il codice a un sistema diverso da quello che l'ha scritto, come si fa fra colleghi in un gruppo di sviluppo.",
+     "sotto": [
+      "In Code Mode i modelli condividono file, strumenti e conversazione, e la configurazione mostrata il 17 dicembre accoppia Gemini 4 Carbon, di Google, e Claude Opus 5.5, di Anthropic: due aziende concorrenti messe a lavorare sullo stesso progetto. L'idea, è facile immaginarlo, è che due sistemi addestrati in modo diverso sbaglino su cose diverse. Perplexity però non ha pubblicato dati che lo dimostrino, e l'unico numero esterno è il punteggio sull'indice di Artificial Analysis, dove il vantaggio su GitHub Copilot è di un decimo.",
+      "Anche il dato più forte viene da Perplexity. Che l'80% delle modifiche al codice di inizio dicembre sia passato da questo strumento dice quanto l'azienda ci conti, non quanto sia buono il codice che ne esce: è un numero interno. Lo stesso vale per CobbleDB, il database interno costruito in due mesi da due ingegneri con centinaia di agenti, un caso che Perplexity aveva già raccontato a settembre.",
+      "Per ora il lancio è passato quasi in silenzio: su Hacker News le due segnalazioni dell'annuncio hanno preso uno o due punti e nessun commento, e l'articolo di 9to5Mac non ne ha. È un segnale da prendere con cautela, in una settimana in cui gli strumenti di questo genere sul Mac si sono moltiplicati. Grok Build ha dato ai suoi agenti dei Mac virtuali, e Raycast Agents ha messo insieme Claude Code e Codex."
+     ]
+    }
+   },
+   "iphone-air-2-dummy-due-fotocamere": {
+    "title": "L'iPhone Air 2 nelle riproduzioni: due fotocamere e un pò di spessore in più",
+    "sintesi": "Le riproduzioni fisiche pubblicate da Vadim Yuryev mostrano un secondo obiettivo posteriore e un corpo più spesso dei 5,6 millimetri dell'Air attuale, l'iPhone più sottile mai prodotto.",
+    "descrizione": "Vadim Yuryev, del canale YouTube Max Tech, ha pubblicato su X le foto di alcune riproduzioni fisiche dell'iPhone Air 2, i modelli che in genere circolano fra i produttori di custodie. Sul retro compare una seconda fotocamera, probabilmente un ultra grandangolo, che la prima generazione non ha. I due obiettivi sono affiancati in orizzontale su una piattaforma rialzata più piccola di quella attuale, ma più sporgente.\n\nIl telefono sembra anche più spesso dell'Air in commercio, che con 5,6 millimetri è l'iPhone più sottile mai prodotto da Apple. Macitynet ricorda lo smontaggio di iFixit: nell'Air la scheda logica sta nella parte alta per lasciare spazio alla batteria, e aggiungere un obiettivo senza toccare la struttura sarebbe stato molto difficile. Lo spessore in più potrebbe servire anche a una batteria più capiente, come aveva anticipato Mark Gurman di Bloomberg, che aspetta l'Air 2 nella prima metà del 2027.",
+    "approfondimento": {
+     "titolo": "Se l'Air 2 ne ha due, l'unico iPhone con un obiettivo solo sarà il 18e",
+     "punto": "La seconda fotocamera toglie all'Air il suo compromesso più visibile e ridisegna i confini della gamma: se le riproduzioni sono giuste, nel 2027 un solo obiettivo diventerebbe il segno del modello più economico.",
+     "sotto": [
+      "L'Air è nato con una rinuncia dichiarata. Per arrivare a 5,6 millimetri Apple aveva concentrato la scheda logica nella parte alta del telefono, lasciando il resto alla batteria, come aveva mostrato lo smontaggio di iFixit. In quello spazio c'era posto per un obiettivo solo. Le riproduzioni di Yuryev fanno pensare che Apple abbia preferito cedere qualcosa sullo spessore per aggiungere il secondo, piuttosto che rifare l'interno da capo.",
+      "Nei giorni scorsi Yuryev ha pubblicato anche le riproduzioni dell'iPhone 18 e del 18e. Il 18 ha due fotocamere, il 18e una. Se le indiscrezioni sono giuste, il 18e diventerebbe l'unico iPhone della nuova gamma con un solo obiettivo, pur guadagnando lo schermo da 6,3 pollici, la Dynamic Island al posto della tacca e forse il Controllo fotocamera, finora escluso dalla serie «e».",
+      "Resta da capire che futuro avrà la linea. L'Air originale ha venduto meno del previsto, e il 12 dicembre Fixed Focus Digital ha scritto che fra i modelli previsti per il 2027 e il 2028 non c'è un Air 3. Il secondo obiettivo e lo spazio per una batteria più grande toccano i due compromessi della prima generazione; se basteranno lo diranno le vendite dell'Air 2, da cui secondo Digital Chat Station dipende il destino della linea."
+     ]
+    }
+   },
+   "disbar-indicatore-macos-27-3": {
+    "title": "Disbar nasconde il simbolo di macOS 27.3 sulle app che ne controllano altre. E ora chiede meno permessi",
+    "sintesi": "L'app gratuita Disbar toglie dalla barra dei menu il simbolo che macOS 27.3 mostra quando un'app ne comanda un'altra; dalla versione 1.5 non le serve più l'accesso completo al disco.",
+    "descrizione": "Con macOS 27.3 nella barra dei menu compare un simbolo bianco ogni volta che un'app ha il permesso di controllarne altre, quello che Apple chiama System & App Protection Override. Nelle beta l'avviso era un'attività in tempo reale blu; nella versione definitiva è diventato un simbolo che dalle Impostazioni non si può togliere. Per nasconderlo 9to5Mac indica Disbar, un'app gratuita dello sviluppatore Josh Stuible che lo fa in modo affidabile.\n\nLa versione 1.5 chiede meno permessi: invece dell'accesso completo al disco le basta poter modificare i due file di impostazioni su cui lavora. Chi l'aveva già concesso deve toglierlo a mano da Impostazioni di Sistema, in Privacy e sicurezza, e poi autorizzare solo quei due file. Già dalla 1.3.4 l'app controlla che macOS abbia davvero salvato le impostazioni.",
+    "approfondimento": {
+     "titolo": "Il simbolo che Apple non vuole far sparire",
+     "punto": "Il simbolo è arrivato insieme a permessi più stretti pensati, secondo 9to5Mac, per contenere gli agenti che usano il Mac al posto nostro. Per questo Apple lo ha reso sempre più difficile da togliere, e per questo nasconderlo è una scelta da fare con un pò di attenzione.",
+     "sotto": [
+      "Il simbolo fa parte di un pacchetto di modifiche ai permessi. Sempre in macOS 27.3 un'app può ottenere l'accesso a singole cartelle protette, come quelle di Mail e Messaggi, senza ricevere tutto il disco. Secondo 9to5Mac, che ne aveva scritto ai tempi della versione candidata, il cambiamento serve a contenere gli agenti di intelligenza artificiale che chiedono più dati di quanti gliene servano. L'indicatore completa il quadro: se un'app ne comanda un'altra, lo si vede.",
+      "Apple ha tenuto ferma la scelta per tutto il ciclo di beta. Durante la terza aveva reso inutile il comando da Terminale che nascondeva l'avviso, e nella versione candidata ha bloccato anche gli altri, lasciando un interruttore solo per l'attività in tempo reale. Disbar interviene sui file di impostazioni, ed è per questo che fino alla versione 1.5 chiedeva l'accesso completo al disco: un permesso molto ampio per togliere un'icona.",
+      "Per chi usa molti strumenti di automazione il simbolo sempre acceso può diventare un rumore di fondo, e la voglia di toglierlo è comprensibile. È però l'unico segnale visibile di un permesso potente, proprio mentre gli agenti di OpenAI, Google e Perplexity chiedono di usare il Mac al posto nostro. Disbar 1.5 almeno abbassa il prezzo in permessi: non deve più vedere tutto il disco per fare il suo lavoro."
+     ]
+    }
+   },
+   "perplexity-mac-importa-cartelle": {
+    "title": "Perplexity per Mac importa le impostazioni di Codex e Claude Code. E l'agente si può limitare ad alcune cartelle",
+    "sintesi": "L'app di Perplexity per Mac riconosce gli strumenti di programmazione già installati e ne importa le istruzioni; dalla versione 26.50.0 l'agente si può confinare in cartelle scelte.",
+    "descrizione": "Nelle impostazioni dell'app di Perplexity per Mac c'è ora una sezione Import: cerca le app già installate, come Codex e Claude Code, e propone cosa portare con sé. Le istruzioni dei progetti passano a Perplexity, le conversazioni restano nell'app d'origine. Secondo iClarified riconosce anche Grok Build e Antigravity, e i collegamenti ai servizi esterni vanno rifatti con un nuovo accesso.\n\nDalla versione 26.50.0 si può anche decidere in quali cartelle Computer, l'agente di Perplexity, può creare, modificare o cancellare file: l'opzione sta in Settings, Devices, This Mac, Allowed folders, e la limitazione parte disattivata. L'app ha inoltre un browser integrato, separato da Comet, con un pannello laterale per le fonti che si apre con Maiuscole-Comando-B."
+   },
+   "exhibitly-messaggi-pdf-tribunale": {
+    "title": "Exhibitly trasforma i messaggi di un iPhone in un PDF da presentare in tribunale",
+    "sintesi": "L'app per Mac legge il backup dell'iPhone e ne ricava un PDF numerato, un file Excel e gli allegati originali, senza che i messaggi escano dal computer.",
+    "descrizione": "Exhibitly, un'app per Mac, legge il backup completo di un iPhone fatto dal Finder, anche cifrato se se ne conosce la password, e ne ricava un PDF con le pagine numerate, un file Excel e una cartella con gli allegati originali. Tutto avviene sul Mac, senza caricare i dati altrove. Ne ha scritto Bradley Chambers nella rubrica Apple @ Work di 9to5Mac.\n\nServe soprattutto in sede legale: le schermate di iMessage tagliano il contesto, nascondono l'ora dei messaggi e mostrano i nomi in rubrica al posto dei numeri. Gli strumenti con cui le aziende gestiscono i dispositivi non possono leggere i Messaggi, per come Apple li ha progettati. Chambers approva, e scrive: «I think that's the right call. iMessage content is about as personal as data gets.»"
+   },
+   "apple-store-king-of-prussia-chiusura": {
+    "title": "Apple chiude per lavori lo store di King of Prussia, vicino a Philadelphia. Senza data di riapertura",
+    "sintesi": "Il negozio nel centro commerciale di King of Prussia, in Pennsylvania, chiude sabato 9 gennaio alle 21 per una ristrutturazione; Apple non ha detto quando riaprirà.",
+    "descrizione": "Apple ha annunciato sulla pagina del negozio che lo store del centro commerciale King of Prussia, nell'area di Philadelphia, chiuderà per ristrutturazione sabato 9 gennaio alle 21, ora locale. Non c'è una data di riapertura, né l'indicazione di un negozio temporaneo.\n\nMacRumors si dice sorpreso, perché il centro commerciale è molto grande e spesso affollato. Nella zona restano gli store di Suburban Square e di Willow Grove Park."
+   },
+   "health-stats-riepilogo-anno": {
+    "title": "Health Stats fa il riepilogo dell'anno con i dati di Salute. Quello del 2026 arriva il 1° gennaio",
+    "sintesi": "L'app indipendente confronta passi, distanza, piani saliti e calorie con l'anno prima, come i riepiloghi musicali di fine anno; il resoconto del 2026 si vedrà dal 1° gennaio.",
+    "descrizione": "Health Stats, un'app indipendente segnalata da 9to5Mac, costruisce con i dati di Salute un riepilogo di fine anno sul modello di Spotify Wrapped: passi, distanza, piani saliti, tempo in piedi e calorie, con il confronto sull'anno precedente. L'autore dell'articolo racconta di aver fatto 2,3 milioni di passi nell'ultimo anno, l'8% in meno di quello prima.\n\nIl riepilogo del 2026 si potrà vedere solo dal 1° gennaio; per ora l'app mostra quello del 2025 e i dati settimanali e mensili. Le funzioni di base sono gratuite. Per lo storico più lungo e i resoconti completi c'è Premium, che sull'App Store statunitense costa 19,99 dollari l'anno o 44,99 una volta per sempre."
+   },
+   "mac-monitor-esterno-risoluzioni": {
+    "title": "Un monitor esterno poco nitido sul Mac? Nelle Impostazioni ci sono risoluzioni nascoste",
+    "sintesi": "Nelle impostazioni dei monitor la vista a elenco e l'opzione per mostrare tutte le risoluzioni sbloccano quelle in più, comprese le HiDPI, utili quando il Mac sceglie male.",
+    "descrizione": "Il Mac sceglie da solo la risoluzione di ogni schermo collegato, e Apple consiglia di lasciare quella predefinita. Non sempre però indovina: BGR cita il caso di un monitor 4K economico che il Mac tratta come se fosse un 1080p, con un'immagine meno definita del dovuto.\n\nLa correzione sta in Impostazioni di Sistema, alla voce Monitor. Dopo aver selezionato lo schermo giusto, un clic sulla sua miniatura tenendo premuto Ctrl apre l'elenco delle risoluzioni; con il tasto Opzione si arriva subito alla lista. In quella vista un interruttore mostra tutte le risoluzioni disponibili, comprese le modalità HiDPI."
+   },
+   "simplshot-screenshot-mac": {
+    "title": "SimplShot, un'app gratuita per catturare lo schermo del Mac e annotare immagini e PDF",
+    "sintesi": "Cattura lo schermo, annota anche PDF di più pagine, riconosce il testo e sfoca i dati personali prima della condivisione, senza chiedere un account.",
+    "descrizione": "SimplShot è un'app gratuita per Mac che non richiede un account e mette insieme la cattura dello schermo, le annotazioni e il ritocco di immagini e PDF. Prima di condividere un'immagine si possono sfocare o pixelare indirizzi email e dati personali, e un PDF di più pagine si annota direttamente, senza convertirlo. C'è anche il riconoscimento del testo.\n\nLa funzione più particolare è la cattura multipla: la stessa app viene salvata insieme in più formati e dimensioni, comodo per chi prepara le immagini per il Mac App Store, un sito o i social. Ne ha scritto Macitynet, in un articolo che contiene link di affiliazione."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Una domenica di notizie piccole, quasi tutte legate agli agenti di intelligenza artificiale che si stanno prendendo uno spazio sul Mac. Grok Build e Perplexity li fanno lavorare su computer remoti che restano accesi anche a portatile chiuso, mentre un'inserzione di Apple descrive agenti pensati per girare sul dispositivo. Sul fronte hardware arrivano le prime riproduzioni dell'iPhone Air 2.",
+  "top3": [
+   "Apple cerca ingegneri per agenti di Siri che lavorino sul dispositivo",
+   "Grok Build dà agli agenti un Mac virtuale con Xcode",
+   "iPhone Air 2, nelle riproduzioni due fotocamere e più spessore"
+  ],
+  "editoriale": {
+   "titolo": "Chi tiene d'occhio il Mac quando lavora da solo?",
+   "testo": [
+    "In pochi giorni il Mac è diventato un posto affollato. Perplexity ha presentato un agente che scrive codice con due modelli, uno che lavora e uno che controlla, e che va avanti anche dopo che si chiude il MacBook. Grok Build dà a ogni agente un Mac virtuale con Xcode, che si avvia dall'iPhone anche con il computer di casa spento. Nelle stesse ore un'inserzione di Apple parlava di agenti per Siri da far girare sul dispositivo, «at the largest customer scale in the world».",
+    "Sono strumenti diversi, ma pongono a chi li usa la stessa domanda: quanto si può delegare senza perdere di vista quello che succede? Una risposta, almeno parziale, Apple l'ha data con macOS 27.3: un simbolo nella barra dei menu che segnala ogni app con il permesso di comandarne altre, e permessi che si concedono cartella per cartella. Anche Perplexity ora permette di confinare il suo agente in alcune cartelle, ma la limitazione parte spenta. E fra i consigli di questi giorni c'è un'app, Disbar, che quel simbolo lo nasconde.",
+    "La reazione è comprensibile: un avviso sempre acceso finisce per sembrare rumore. È però l'unico segno visibile di un permesso molto ampio. Non esiste una regola giusta per tutti, ma è facile aspettarsi che, con agenti sempre più capaci, decidere cosa lasciar fare e cosa tenere sotto gli occhi diventi una scelta quotidiana per chi usa un Mac, più di quanto lo sia oggi."
+   ],
+   "notizie": [
+    "perplexity-engineering-mac",
+    "grok-build-mac-virtuali",
+    "siri-agenti-inserzione-lavoro",
+    "disbar-indicatore-macos-27-3",
+    "perplexity-mac-importa-cartelle"
+   ]
+  },
+  "news": {
+   "siri-agenti-inserzione-lavoro": {
+    "title": "Apple cerca ingegneri per agenti di Siri che lavorino sul dispositivo",
+    "sintesi": "Un'inserzione del gruppo Siri, pubblicata il 18 dicembre, cerca chi addestri modelli capaci di ragionare e completare compiti direttamente sul dispositivo, per «a billion users».",
+    "descrizione": "Il 18 dicembre Apple ha pubblicato un'offerta di lavoro per un Machine Learning Research Engineer nel gruppo Siri & Information Intelligence, dedicata a quello che chiama «Siri Agent Modeling». L'ha trovata e condivisa su X Aaron Perris. Chi verrà assunto dovrà addestrare e rifinire modelli linguistici capaci di ragionare e di portare a termine compiti, ottimizzati per funzionare sul dispositivo. L'annuncio si apre con una frase ambiziosa per un'inserzione: «We are building the next generation of agents and deploying them at the largest customer scale in the world».\n\nNon ci sono date né funzioni precise. A novembre un'altra inserzione descriveva un agente generico capace di muoversi fra le app e sul web e di scrivere codice, ma coinvolgeva più gruppi di Apple; questa riguarda solo Siri. Secondo Mark Gurman di Bloomberg, una Siri capace di prendere l'iniziativa potrebbe arrivare già nel 2027.",
+    "approfondimento": {
+     "titolo": "L'agente di Siri dovrebbe lavorare senza uscire dal telefono",
+     "punto": "Il dettaglio che conta nell'inserzione è il luogo in cui gli agenti dovrebbero lavorare: il dispositivo. Gli strumenti di altre aziende, nelle stesse ore, li portano invece su computer remoti che restano accesi anche a portatile chiuso.",
+     "sotto": [
+      "In genere un modello che lavora sul dispositivo deve essere più piccolo e consumare meno di uno che gira su un server, ma in cambio non ha bisogno di mandare i dati fuori dal telefono. È la linea che Apple segue da tempo: con iOS 27.3 Siri AI agisce già dentro quattordici app, e le funzioni che passano dai server hanno limiti giornalieri.",
+      "Nelle stesse ore altri strumenti hanno preso la strada opposta. Grok Build dà a ogni agente un Mac virtuale in un centro dati, che si avvia dall'iPhone anche con il computer di casa spento; gli agenti di Perplexity for Engineering continuano a lavorare dopo che si chiude il MacBook, perché girano su un'altra macchina. Almeno a giudicare dall'inserzione, Apple pensa invece l'agente come una capacità del telefono, più che come un lavoratore a distanza.",
+      "Restano molte domande. In genere un'offerta di lavoro dice dove un'azienda investe, non cosa uscirà e quando. A novembre ne era uscita una per un agente generico, condivisa fra più gruppi; questa è la prima dedicata solo a Siri. Sui tempi l'unica indicazione è quella di Gurman, che parla del 2027. Su 9to5Mac c'è anche un riferimento ad Axios, che ha segnalato inserzioni per gli Apple Store collegate alla vendita di hardware attraverso le app di chat."
+     ]
+    }
+   },
+   "grok-build-mac-virtuali": {
+    "title": "Grok Build dà a ogni agente un Mac virtuale con Xcode",
+    "sintesi": "Ogni agente di Grok Build lavora su un Mac virtuale con macOS, Xcode e il simulatore di iOS: un'app per iPhone si costruisce e si prova partendo dal telefono, anche a Mac spento.",
+    "descrizione": "Grok Build, lo strumento di xAI per programmare con gli agenti, assegna ora a ogni agente un Mac virtuale su Apple Silicon, con macOS Tahoe 26, Xcode 27.2 e il simulatore di iOS già installati; per i progetti esistenti, precisa Digital Trends, si possono scegliere versioni precedenti di Xcode. Per provare un'app nel simulatore non servono un Apple Account né la firma del codice, e in qualsiasi momento si può prendere in mano il Mac virtuale per usarla di persona. Alle proposte di modifica del codice gli agenti allegano schermate e video.\n\nUn lavoro si può avviare dall'iPhone anche con il Mac di casa spento, e oltre alle app per iPhone si sviluppano quelle per Mac, iPad e Apple Watch. Nello stesso annuncio del 17 dicembre xAI ha aggiunto l'emulatore Android ai suoi agenti su Linux, così le due versioni di un'app si provano in parallelo. La funzione è in beta, senza costi aggiuntivi sui piani con Cloud Agents.",
+    "approfondimento": {
+     "titolo": "Per sviluppare un'app per iPhone serve ancora un Mac. Ma non sulla scrivania",
+     "punto": "Xcode, lo strumento di Apple per scrivere app, funziona solo sui Mac, e chi voleva sviluppare per iPhone ha sempre dovuto averne uno. Grok Build non cambia la regola: la sposta in un centro dati e affida il lavoro a un agente.",
+     "sotto": [
+      "Il Mac virtuale non è un modo per aggirare Apple. Gira su Apple Silicon, con il sistema e gli strumenti ufficiali, e come ricorda Digital Trends non tocca le regole di firma e distribuzione: per arrivare sull'App Store un'app deve passare da Apple come sempre. Cambia il punto di partenza. Siccome il simulatore si usa senza Apple Account e senza firma, un agente può scrivere, compilare e provare un'app prima che qualcuno decida di registrarla.",
+      "La parte più nuova è il ruolo dell'iPhone. Un lavoro si lancia dal telefono, l'agente lo porta avanti su una macchina remota e alla fine allega schermate e video del risultato, da guardare prima di accettare il codice. È lo stesso schema degli agenti di Perplexity, che continuano a lavorare a portatile chiuso: il computer personale sembra diventare il posto dove si controlla il lavoro, più che quello dove lo si fa.",
+      "Per xAI è il terzo passo verso le piattaforme Apple in due settimane: Grok Bot, l'app separata da Grok, è arrivata su Apple Watch e pochi giorni dopo su CarPlay. Restano aperte due domande. Non è noto quanto costerà il Mac virtuale finita la beta, e per ora non si sa quanti lo usino: su Hacker News non c'è una discussione dedicata alla funzione, e l'articolo di 9to5Mac non ha raccolto commenti."
+     ]
+    }
+   },
+   "perplexity-engineering-mac": {
+    "title": "Perplexity lancia un agente per programmare sul Mac in cui un modello scrive e un altro rivede",
+    "sintesi": "Perplexity for Engineering lavora nell'app per Mac e dal Terminale e fa collaborare più modelli sullo stesso codice; secondo l'azienda, a inizio dicembre ne è passato l'80% delle sue modifiche.",
+    "descrizione": "Perplexity ha presentato il 17 dicembre Perplexity for Engineering, un agente per programmare che funziona nell'app per Mac e dal Terminale. Il cuore è Code Mode: più modelli lavorano sugli stessi file, con gli stessi strumenti e nella stessa conversazione, e mentre uno scrive l'altro rivede. Nella configurazione mostrata all'annuncio scrive Gemini 4 Carbon e controlla Claude Opus 5.5, e a metà di un lavoro si può cambiare modello. Gli agenti continuano anche dopo che si chiude il MacBook, perché girano su un'altra macchina.\n\nPerplexity lo usa al suo interno da tempo, e a 9to5Mac ha detto che «In the first week of December, 80% of our pull requests came through this one [tool]». Nel confronto del giorno di lancio sull'Artificial Analysis Coding Agent Index ha ottenuto 60,2 punti, appena sopra i 60,1 di GitHub Copilot. È compreso negli abbonamenti Pro, Max ed Enterprise.",
+    "approfondimento": {
+     "titolo": "Un modello di Google scrive, uno di Anthropic corregge",
+     "punto": "Perplexity for Engineering scommette su un metodo più che su un modello: far rivedere il codice a un sistema diverso da quello che l'ha scritto, come si fa fra colleghi in un gruppo di sviluppo.",
+     "sotto": [
+      "In Code Mode i modelli condividono file, strumenti e conversazione, e la configurazione mostrata il 17 dicembre accoppia Gemini 4 Carbon, di Google, e Claude Opus 5.5, di Anthropic: due aziende concorrenti messe a lavorare sullo stesso progetto. L'idea, è facile immaginarlo, è che due sistemi addestrati in modo diverso sbaglino su cose diverse. Perplexity però non ha pubblicato dati che lo dimostrino, e l'unico numero esterno è il punteggio sull'indice di Artificial Analysis, dove il vantaggio su GitHub Copilot è di un decimo.",
+      "Anche il dato più forte viene da Perplexity. Che l'80% delle modifiche al codice di inizio dicembre sia passato da questo strumento dice quanto l'azienda ci conti, non quanto sia buono il codice che ne esce: è un numero interno. Lo stesso vale per CobbleDB, il database interno costruito in due mesi da due ingegneri con centinaia di agenti, un caso che Perplexity aveva già raccontato a settembre.",
+      "Per ora il lancio è passato quasi in silenzio: su Hacker News le due segnalazioni dell'annuncio hanno preso uno o due punti e nessun commento, e l'articolo di 9to5Mac non ne ha. È un segnale da prendere con cautela, in una settimana in cui gli strumenti di questo genere sul Mac si sono moltiplicati. Grok Build ha dato ai suoi agenti dei Mac virtuali, e Raycast Agents ha messo insieme Claude Code e Codex."
+     ]
+    }
+   },
+   "iphone-air-2-dummy-due-fotocamere": {
+    "title": "L'iPhone Air 2 nelle riproduzioni: due fotocamere e un pò più di spessore",
+    "sintesi": "Le riproduzioni fisiche pubblicate da Vadim Yuryev mostrano un secondo obiettivo posteriore e un corpo più spesso dei 5,6 millimetri dell'Air attuale, l'iPhone più sottile mai prodotto.",
+    "descrizione": "Vadim Yuryev, del canale YouTube Max Tech, ha pubblicato su X le foto di alcune riproduzioni fisiche dell'iPhone Air 2, i modelli che in genere circolano fra i produttori di custodie. Sul retro compare una seconda fotocamera, probabilmente un ultra grandangolo, che la prima generazione non ha. I due obiettivi sono affiancati in orizzontale su una piattaforma rialzata più piccola di quella attuale, ma più sporgente.\n\nIl telefono sembra anche più spesso dell'Air in commercio, che con 5,6 millimetri è l'iPhone più sottile mai prodotto da Apple. Macitynet ricorda lo smontaggio di iFixit: nell'Air la scheda logica sta nella parte alta per lasciare spazio alla batteria, e aggiungere un obiettivo senza toccare la struttura sarebbe stato molto difficile. Lo spessore in più potrebbe servire anche a una batteria più capiente, come aveva anticipato Mark Gurman di Bloomberg, che aspetta l'Air 2 nella prima metà del 2027.",
+    "approfondimento": {
+     "titolo": "Se l'Air 2 ne ha due, l'unico iPhone con un obiettivo solo sarà il 18e",
+     "punto": "La seconda fotocamera toglie all'Air il suo compromesso più visibile e ridisegna i confini della gamma: se le riproduzioni sono giuste, nel 2027 un solo obiettivo diventerebbe il segno del modello più economico.",
+     "sotto": [
+      "L'Air è nato con una rinuncia dichiarata. Per arrivare a 5,6 millimetri Apple aveva concentrato la scheda logica nella parte alta del telefono, lasciando il resto alla batteria, come aveva mostrato lo smontaggio di iFixit. In quello spazio c'era posto per un obiettivo solo. Le riproduzioni di Yuryev fanno pensare che Apple abbia preferito cedere qualcosa sullo spessore per aggiungere il secondo, piuttosto che rifare l'interno da capo.",
+      "Nei giorni scorsi Yuryev ha pubblicato anche le riproduzioni dell'iPhone 18 e del 18e. Il 18 ha due fotocamere, il 18e una. Se le indiscrezioni sono giuste, il 18e diventerebbe l'unico iPhone della nuova gamma con un solo obiettivo, pur guadagnando lo schermo da 6,3 pollici, la Dynamic Island al posto della tacca e forse il Controllo fotocamera, finora escluso dalla serie «e».",
+      "Resta da capire che futuro avrà la linea. L'Air originale ha venduto meno del previsto, e il 12 dicembre Fixed Focus Digital ha scritto che fra i modelli previsti per il 2027 e il 2028 non c'è un Air 3. Il secondo obiettivo e lo spazio per una batteria più grande toccano i due compromessi della prima generazione; se basteranno lo diranno le vendite dell'Air 2, da cui secondo Digital Chat Station dipende il destino della linea."
+     ]
+    }
+   },
+   "disbar-indicatore-macos-27-3": {
+    "title": "Disbar nasconde il nuovo simbolo di macOS 27.3. E ora chiede meno permessi",
+    "sintesi": "L'app gratuita Disbar toglie dalla barra dei menu il simbolo che macOS 27.3 mostra quando un'app ne comanda un'altra; dalla versione 1.5 non le serve più l'accesso completo al disco.",
+    "descrizione": "Con macOS 27.3 nella barra dei menu compare un simbolo bianco ogni volta che un'app ha il permesso di controllarne altre, quello che Apple chiama System & App Protection Override. Nelle beta l'avviso era un'attività in tempo reale blu; nella versione definitiva è diventato un simbolo che dalle Impostazioni non si può togliere. Per nasconderlo 9to5Mac indica Disbar, un'app gratuita dello sviluppatore Josh Stuible che lo fa in modo affidabile.\n\nLa versione 1.5 chiede meno permessi: invece dell'accesso completo al disco le basta poter modificare i due file di impostazioni su cui lavora. Chi l'aveva già concesso deve toglierlo a mano da Impostazioni di Sistema, in Privacy e sicurezza, e poi autorizzare solo quei due file. Già dalla 1.3.4 l'app controlla che macOS abbia davvero salvato le impostazioni.",
+    "approfondimento": {
+     "titolo": "Il simbolo che Apple non vuole far sparire",
+     "punto": "Il simbolo è arrivato insieme a permessi più stretti che, secondo 9to5Mac, servono a contenere gli agenti che usano il Mac al posto nostro. Apple lo ha reso sempre più difficile da togliere, e nasconderlo è una scelta da fare con un pò di attenzione.",
+     "sotto": [
+      "Il simbolo fa parte di un pacchetto di modifiche ai permessi. Sempre in macOS 27.3 un'app può ottenere l'accesso a singole cartelle protette, come quelle di Mail e Messaggi, senza ricevere tutto il disco. Secondo 9to5Mac, che ne aveva scritto ai tempi della versione candidata, il cambiamento serve a contenere gli agenti di intelligenza artificiale che chiedono più dati di quanti gliene servano. L'indicatore completa il quadro: se un'app ne comanda un'altra, lo si vede.",
+      "Apple ha tenuto ferma la scelta per tutto il ciclo di beta. Durante la terza aveva reso inutile il comando da Terminale che nascondeva l'avviso, e nella versione candidata ha bloccato anche gli altri, lasciando un interruttore solo per l'attività in tempo reale. Disbar interviene sui file di impostazioni, ed è per questo che fino alla versione 1.5 chiedeva l'accesso completo al disco: un permesso molto ampio per togliere un'icona.",
+      "Per chi usa molti strumenti di automazione il simbolo sempre acceso può diventare un rumore di fondo, e la voglia di toglierlo è comprensibile. È però l'unico segnale visibile di un permesso potente, proprio mentre gli agenti di OpenAI, Google e Perplexity chiedono di usare il Mac al posto nostro. Disbar 1.5 almeno abbassa il prezzo in permessi: non deve più vedere tutto il disco per fare il suo lavoro."
+     ]
+    }
+   },
+   "perplexity-mac-importa-cartelle": {
+    "title": "Perplexity per Mac importa le impostazioni di Codex e Claude Code. E l'agente si può limitare ad alcune cartelle",
+    "sintesi": "L'app di Perplexity per Mac riconosce gli strumenti di programmazione già installati e ne importa le istruzioni; dalla versione 26.50.0 l'agente si può confinare in cartelle scelte.",
+    "descrizione": "Nelle impostazioni dell'app di Perplexity per Mac c'è ora una sezione Import: cerca le app già installate, come Codex e Claude Code, e propone cosa portare con sé. Le istruzioni dei progetti passano a Perplexity, le conversazioni restano nell'app d'origine. Secondo iClarified riconosce anche Grok Build e Antigravity, e i collegamenti ai servizi esterni vanno rifatti con un nuovo accesso.\n\nDalla versione 26.50.0 si può anche decidere in quali cartelle Computer, l'agente di Perplexity, può creare, modificare o cancellare file: l'opzione sta in Settings, Devices, This Mac, Allowed folders, e la limitazione parte disattivata. L'app ha inoltre un browser integrato, separato da Comet, con un pannello laterale per le fonti che si apre con Maiuscole-Comando-B."
+   },
+   "exhibitly-messaggi-pdf-tribunale": {
+    "title": "Exhibitly trasforma i messaggi di un iPhone in un PDF da presentare in tribunale",
+    "sintesi": "L'app per Mac legge il backup dell'iPhone e ne ricava un PDF numerato, un file Excel e gli allegati originali, senza che i messaggi escano dal computer.",
+    "descrizione": "Exhibitly, un'app per Mac, legge il backup completo di un iPhone fatto dal Finder, anche cifrato se se ne conosce la password, e ne ricava un PDF con le pagine numerate, un file Excel e una cartella con gli allegati originali. Tutto avviene sul Mac, senza caricare i dati altrove. Ne ha scritto Bradley Chambers nella rubrica Apple @ Work di 9to5Mac.\n\nServe soprattutto in sede legale: le schermate di iMessage tagliano il contesto, nascondono l'ora dei messaggi e mostrano i nomi in rubrica al posto dei numeri. Gli strumenti con cui le aziende gestiscono i dispositivi non possono leggere i Messaggi, per come Apple li ha progettati. Chambers approva, e scrive: «I think that's the right call. iMessage content is about as personal as data gets.»"
+   },
+   "apple-store-king-of-prussia-chiusura": {
+    "title": "Apple chiude per lavori lo store di King of Prussia, vicino a Philadelphia. Senza data di riapertura",
+    "sintesi": "Il negozio nel centro commerciale di King of Prussia, in Pennsylvania, chiude sabato 9 gennaio alle 21 per una ristrutturazione; Apple non ha detto quando riaprirà.",
+    "descrizione": "Apple ha annunciato sulla pagina del negozio che lo store del centro commerciale King of Prussia, nell'area di Philadelphia, chiuderà per ristrutturazione sabato 9 gennaio alle 21, ora locale. Non c'è una data di riapertura, né l'indicazione di un negozio temporaneo.\n\nMacRumors si dice sorpreso, perché il centro commerciale è molto grande e spesso affollato. Nella zona restano gli store di Suburban Square e di Willow Grove Park."
+   },
+   "health-stats-riepilogo-anno": {
+    "title": "Health Stats fa il riepilogo dell'anno con i dati di Salute. Quello del 2026 arriva il 1° gennaio",
+    "sintesi": "L'app indipendente confronta passi, distanza, piani saliti e calorie con l'anno prima, come i riepiloghi musicali di fine anno; il resoconto del 2026 si vedrà dal 1° gennaio.",
+    "descrizione": "Health Stats, un'app indipendente segnalata da 9to5Mac, costruisce con i dati di Salute un riepilogo di fine anno sul modello di Spotify Wrapped: passi, distanza, piani saliti, tempo in piedi e calorie, con il confronto sull'anno precedente. L'autore dell'articolo racconta di aver fatto 2,3 milioni di passi nell'ultimo anno, l'8% in meno di quello prima.\n\nIl riepilogo del 2026 si potrà vedere solo dal 1° gennaio; per ora l'app mostra quello del 2025 e i dati settimanali e mensili. Le funzioni di base sono gratuite. Per lo storico più lungo e i resoconti completi c'è Premium, che sull'App Store statunitense costa 19,99 dollari l'anno o 44,99 una volta per sempre."
+   },
+   "mac-monitor-esterno-risoluzioni": {
+    "title": "Un monitor esterno poco nitido sul Mac? Nelle Impostazioni ci sono risoluzioni nascoste",
+    "sintesi": "Nelle impostazioni dei monitor la vista a elenco e l'opzione per mostrare tutte le risoluzioni sbloccano quelle in più, comprese le HiDPI, utili quando il Mac sceglie male.",
+    "descrizione": "Il Mac sceglie da solo la risoluzione di ogni schermo collegato, e Apple consiglia di lasciare quella predefinita. Non sempre però indovina: BGR cita il caso di un monitor 4K economico che il Mac tratta come se fosse un 1080p, con un'immagine meno definita del dovuto.\n\nLa correzione sta in Impostazioni di Sistema, alla voce Monitor. Dopo aver selezionato lo schermo giusto, un clic sulla sua miniatura tenendo premuto Ctrl apre l'elenco delle risoluzioni; con il tasto Opzione si arriva subito alla lista. In quella vista un interruttore mostra tutte le risoluzioni disponibili, comprese le modalità HiDPI."
+   },
+   "simplshot-screenshot-mac": {
+    "title": "SimplShot, un'app gratuita per catturare lo schermo del Mac e annotare immagini e PDF",
+    "sintesi": "Cattura lo schermo, annota anche PDF di più pagine, riconosce il testo e sfoca i dati personali prima della condivisione, senza chiedere un account.",
+    "descrizione": "SimplShot è un'app gratuita per Mac che non richiede un account e mette insieme la cattura dello schermo, le annotazioni e il ritocco di immagini e PDF. Prima di condividere un'immagine si possono sfocare o pixelare indirizzi email e dati personali, e un PDF di più pagine si annota direttamente, senza convertirlo. C'è anche il riconoscimento del testo.\n\nLa funzione più particolare è la cattura multipla: la schermata di un'app si ottiene in una volta sola in più formati e dimensioni, comodo per chi prepara le immagini per il Mac App Store, un sito o i social. Ne ha scritto Macitynet, in un articolo che contiene link di affiliazione."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 11,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

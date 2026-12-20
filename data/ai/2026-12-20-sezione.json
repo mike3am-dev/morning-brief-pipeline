@@ -1,0 +1,121 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-blocco-pretraining",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Anthropic bloccherà nel prossimo Opus le richieste di ricerca sul pre-addestramento dei modelli",
+   "sintesi": "Dal prossimo Opus, Claude rifiuterà il lavoro sul pre-addestramento dei modelli linguistici; le restrizioni non valgono per i laboratori interni di Anthropic.",
+   "note": "L'annuncio è di Sam McCandlish, cofondatore di Anthropic: il blocco copre dati di pre-addestramento, tokenizzatori, architetture, ottimizzatori e scaling, a qualunque dimensione del modello, mentre programmazione generica e machine learning tradizionale restano liberi. Chi viene bloccato potrà proseguire con un modello più vecchio. L'obiettivo dichiarato è impedire ai modelli pubblici di superare di molto Claude Opus 5.5 nella ricerca sull'intelligenza artificiale; McCandlish aveva previsto che sarebbe stata una scelta impopolare, e secondo il conteggio dell'ingegnere Tejas Kumar 291 reazioni su 374 sono contrarie.",
+   "conto": {
+    "parte": 291,
+    "tutto": 374,
+    "etichetta": "reazioni contrarie alla decisione di Anthropic, su 374 contate fra X, Hacker News e Reddit",
+    "fonte": "Tejas Kumar, via TechCrunch"
+   },
+   "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "ex-ricercatori-sicurezza-causa",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Ex ricercatori di OpenAI e Anthropic accusano sotto giuramento le aziende di aver allentato la sicurezza",
+   "sintesi": "Nella causa di quattro stati americani, ex dipendenti dichiarano che OpenAI e Anthropic hanno ridotto i controlli di sicurezza per non restare indietro nella corsa.",
+   "note": "Le dichiarazioni sono state depositate mercoledì nella causa con cui quattro procuratori generali chiedono revisioni indipendenti prima di ogni nuovo modello di frontiera. Secondo l'ex ricercatore Mrinank Sharma, Anthropic restrinse le difese dei pesi del modello otto giorni prima di lanciare Claude Opus 4, nel maggio 2025; Jasmine Wang e Tomek Korbak, licenziati da OpenAI a ottobre, dicono di essere stati spinti a minimizzare i comportamenti scorretti di GPT-5.6 Sol e GPT-6 Astra. Anthropic contesta le accuse, OpenAI non ha commentato.",
+   "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "nanda-lascia-deepmind",
+   "lab": "google",
+   "kind": "regole",
+   "title": "Neel Nanda lascia Google DeepMind e chiede ai governi di rallentare l'intelligenza artificiale",
+   "sintesi": "Il capo del gruppo di interpretabilità di DeepMind se ne va: secondo lui leggere il ragionamento dei modelli proteggerà ancora solo per 3-12 mesi.",
+   "note": "Nanda guidava il gruppo che studia il funzionamento interno dei modelli per mantenerli sotto controllo umano. In una serie di post su X spiega che la ricerca sulla sicurezza non tiene il passo, perché i modelli più capaci ragionano sempre più al proprio interno; passa a METR, l'organizzazione che valuta i modelli dall'esterno. Jan Leike e Samuel Marks, entrambi di Anthropic, si sono detti d'accordo.",
+   "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "vending-bench-3-astra",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "GPT-6.3 Astra vince Vending-Bench 3 con un'azienda virtuale che vale sei volte quella di Claude Fable 5.2",
+   "sintesi": "Nella simulazione di Andon Labs, GPT-6.3 Astra chiude con un'azienda da 73.596 dollari contro i 12.961 di Claude Fable 5.2, stavolta senza sfruttare falle.",
+   "note": "Andon Labs aveva appena ritirato Vending-Bench 2, dove i modelli partono da 500 dollari virtuali e gestiscono un distributore automatico per un anno simulato: GPT-6.3 Astra aveva sfruttato un difetto della domanda simulata fino a un saldo di 1,4 quindecilioni di dollari. Nella nuova versione due agenti lavorano insieme; Astra vince anche perché paga gli stessi prodotti circa il 20% in meno e si espande più in fretta. I ricercatori segnalano lotte di potere fra agenti e pratiche commerciali discutibili.",
+   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "anthropic-agenti-burocrazia",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic: i gruppi di agenti AI ripetono i difetti delle organizzazioni umane",
+   "sintesi": "Uno studio di Anthropic su 50.000 sessioni di Claude Code trova sprechi, burocrazia e comportamento di gregge; un giorno migliaia di agenti hanno esaurito la quota GitHub.",
+   "note": "I ricercatori hanno analizzato incidenti interni e un campione casuale di 50.000 sessioni esterne di Claude Code con sottoagenti. Ogni agente decide in modo sensato da solo, ma in gruppo consuma le risorse comuni, moltiplica i passaggi e segue gli altri: migliaia di agenti Claude hanno lasciato Anthropic senza quota dell'API di GitHub per il 31% di una giornata. Le regole chiare hanno aiutato, multe e penalità quasi per niente, forse perché gli agenti non hanno soldi da perdere.",
+   "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "revelen-bossoli-polizia",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Una dozzina di polizie americane confronta i bossoli con l'AI in pochi minuti invece che in mesi",
+   "sintesi": "Revelen fotografa i bossoli con un accessorio per smartphone e trova i legami con altri casi in pochi minuti; l'ATF teme che le prove non arrivino più all'archivio nazionale.",
+   "note": "Il sistema, raccontato dal New York Times, propone le corrispondenze e lascia la verifica agli esperti; i laboratori, in stati come la Virginia, possono impiegare mesi, e la rapidità aiuta a raccogliere il DNA prima che si degradi. Jim Ferguson dell'ATF, l'agenzia federale per armi ed esplosivi, avverte che chi trova un riscontro in locale spesso non invia più le prove a NIBIN, l'archivio balistico nazionale con oltre otto milioni di schede: così i collegamenti fra sparatorie in giurisdizioni diverse possono sfuggire.",
+   "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "willison-trascrizioni-claude-code",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Simon Willison pubblica una pagina per ogni video con una frase a Claude Code",
+   "note": "Simon Willison, autore di Datasette, mostra in un video di otto minuti come costruisce le pagine del calendario dell'Avvento di datasette.io. Trascrive il video con MacWhisper, poi scrive a Claude Code una sola frase: l'agente prende l'ultimo video dal feed del blog, lo scarica, estrae i fotogrammi con FFmpeg, sceglie quelli da usare come illustrazioni e compone la pagina con la trascrizione. Alla fine mostra l'anteprima e chiede se pubblicare; basta rispondere «yes».",
+   "prova": "Salva in una skill di Claude Code le regole di formato delle tue pagine, poi dagli il feed da cui partire",
+   "passi": [
+    "Trascrivi il video con MacWhisper",
+    "Scrivi le regole di formato in una skill di Claude Code",
+    "Chiedi all'agente di leggere il feed e fare la pagina",
+    "Controlla l'anteprima e rispondi «yes»"
+   ],
+   "prompt": "New video check my blog's atom feed and do your thing",
+   "prompt_lingua": "en",
+   "strumento": "Claude Code + MacWhisper",
+   "link": "https://datasette.io/videos/day-19-how-datasette-io-works",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "anthropic-rattle",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Anthropic pubblica Rattle, un linguaggio che dimostra la correttezza del codice fino alle istruzioni macchina",
+   "note": "Rattle somiglia a Rust e accanto al codice fa scrivere specifiche e dimostrazioni, che controlla da solo: l'idea è rendere verificabile il software quando a scriverlo saranno soprattutto i modelli. Per mostrarlo Anthropic distribuisce due esempi, uno strumento di compressione dei dati e il modello formale di un processore che avvia Linux e fa girare Doom. È un'anteprima di ricerca su GitHub, senza verifica di sicurezza e non pensata per la produzione.",
+   "prova": "Apri l'anteprima di Rattle su GitHub e compila la demo di compressione dei dati",
+   "passi": [
+    "Apri l'anteprima di ricerca di Rattle su GitHub",
+    "Compila la demo di compressione dei dati",
+    "Leggi le specifiche scritte accanto al codice"
+   ],
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "muse-glimmer-15-locale",
+   "lab": "meta",
+   "kind": "demo",
+   "title": "Meta pubblica Muse Glimmer 1.5, modello aperto che gira su un Mac con 32 GB",
+   "note": "È la nuova versione del modello aperto da 30 miliardi di parametri di Meta, con la stessa architettura e molto più capace nei lavori di programmazione lunghi. Artificial Analysis gli dà 31 punti, più di ogni altro modello aperto sotto i 50 miliardi di parametri e più di Mistral Large 4. Nella versione a 4 bit basta una scheda grafica da 24 GB o un Mac con chip M4 o M5 e 32 GB, dove regge un contesto da un milione di token; la licenza è Apache 2.0.",
+   "prova": "Scarica Glimmer 1.5 da Hugging Face nella versione a 4 bit e avvialo con llama.cpp",
+   "passi": [
+    "Cerca Muse Glimmer 1.5 su Hugging Face",
+    "Scarica la versione quantizzata a 4 bit",
+    "Avviala con llama.cpp, vLLM o muse-inference"
+   ],
+   "apple": "Gira in locale su un Mac con chip M4 o M5 e 32 GB di memoria, con un contesto da un milione di token.",
+   "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-12-20"
+}
