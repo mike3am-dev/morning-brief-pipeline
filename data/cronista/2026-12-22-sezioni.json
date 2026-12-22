@@ -1,0 +1,127 @@
+{
+ "radar": [
+  {
+   "id": "satellite-dead-zones-usa",
+   "topic": "connessione-offline",
+   "title": "AT&T, T-Mobile e Verizon scelgono il primo partner satellitare per eliminare le zone senza segnale",
+   "note": "La joint venture dei tre operatori userà i satelliti di AST SpaceMobile per collegare direttamente gli smartphone già in commercio, senza accessori, sullo spettro dei tre gestori. Il servizio commerciale è previsto nel 2027, ma gli accordi definitivi non sono ancora firmati e i tempi possono ancora spostarsi.",
+   "link": "https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "eff-just-the-links",
+   "topic": "browser-web",
+   "title": "L'EFF pubblica un'estensione che toglie i riassunti dell'AI dai risultati di ricerca",
+   "note": "Si chiama Just the Links, è gratuita e open source: con l'estensione attiva, Google e Bing tornano a mostrare prima i link alle pagine invece del riassunto generato dall'intelligenza artificiale. Non filtra i risultati creati dall'AI, ma restituisce l'accesso diretto agli altri siti.",
+   "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "chip-export-control-act",
+   "topic": "regolamentazione-tech",
+   "title": "La Camera Usa approva all'unanimità la legge sull'export dei chip AI avanzati verso la Cina",
+   "note": "L'Export Controls Modernization Act passa alla Camera 331 voti a 0, dopo il via libera del Senato, e ora attende la firma di Trump. Vieta l'export dei chip AI più avanzati verso Cina e altri paesi, e impone al Dipartimento del Commercio di avvisare il Congresso 15 giorni prima di autorizzare l'export di chip meno avanzati.",
+   "link": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
+   "source": "Gizmodo"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-apple-container-2025",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News torna in cima Apple Container, lo strumento open source per eseguire container Linux su Mac Apple Silicon",
+   "note": "È un progetto del 2025 che una nuova discussione ha riportato in classifica: scritto in Swift e pensato per i chip Apple Silicon, fa girare ogni container Linux dentro una piccola macchina virtuale dedicata, compatibile con le immagini OCI standard e quindi con i normali registri dei container. Richiede macOS 26 o successivo.",
+   "signal": "160 punti e 28 commenti su Hacker News",
+   "link": "https://github.com/apple/container",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "galaxy-watch-microled",
+   "kind": "curiosità",
+   "topic": "wearable",
+   "title": "Il prossimo Galaxy Watch potrebbe lasciare l'OLED per il microLED",
+   "orig": "The next Galaxy Watch could ditch OLED for something brighter",
+   "note": "Secondo un report coreano, la divisione Mobile Experience di Samsung sta testando pannelli microLED di Samsung Display per sostituire l'OLED sui Galaxy Watch. Samsung Display ha investito circa 231 milioni di dollari nella austriaca ams Osram per una quota del 9,1%, e ha già completato una linea pilota per pannelli microLED da smartwatch.",
+   "perche": "\"Sì, si parla di un Galaxy Watch con schermo microLED: più luminoso, più contrasto e niente burn-in rispetto all'OLED di oggi. Samsung ha appena investito in un fornitore di chip microLED e sta già facendo produzione di prova, ma la tecnologia è ancora in fase di collaudo.\"",
+   "link": "https://www.gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "ultrahuman-ring-pro-hands-on",
+   "kind": "video",
+   "topic": "anelli-smart",
+   "title": "Ultrahuman Ring Pro, il primo hands-on: la custodia di ricarica ha speaker e vibrazione",
+   "orig": "Ultrahuman Ring Pro unboxing and hands-on",
+   "note": "È il nuovo modello di punta della gamma Ultrahuman, erede del Ring Air del 2024. La custodia è in alluminio anodizzato con cerniera in acciaio inossidabile, ha un connettore magnetico a due pin che blocca l'anello, una striscia LED per lo stato di carica, uno speaker e un motore aptico che vibra quando l'anello viene inserito o tolto. Si ricarica via USB-C o su un caricatore Qi magnetico.",
+   "perche": "\"Sì, è uscito l'Ultrahuman Ring Pro, il modello più curato della linea: la novità rispetto al Ring Air del 2024 è soprattutto la custodia, che ora ha una spia di carica, un piccolo altoparlante e vibra quando si inserisce o si toglie l'anello.\"",
+   "link": "https://www.gsmarena.com/ultrahuman_ring_pro_unboxing_and_handson-news-76009.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "aura-anello-open-source",
+   "kind": "curiosità",
+   "topic": "anelli-smart",
+   "title": "Aura è un anello smart open source ispirato all'Oura Ring 4, con tanto di schede elettroniche da modificare",
+   "orig": "This open-source smart ring is inspired by the Oura Ring 4",
+   "note": "L'ha costruito da zero l'azienda HeyPCB, custodia di ricarica compresa, e ha pubblicato tutto in open source: i file PCB modificabili, i progetti CAD e l'assemblaggio. Dentro usa un chip Nordic nRF54L15 e sensori di battito, movimento e temperatura su una scheda flessibile; un assistente AI di HeyPCB aiuta a progettare varianti personali, come aggiungere un motore per vibrazione o una batteria più grande.",
+   "perche": "\"Sì, esiste un anello smart open source chiamato Aura, ispirato all'Oura Ring 4: i file per costruirlo e modificarlo sono pubblici, quindi chi vuole può personalizzarlo o farselo da sé. Non è un prodotto Oura, solo un progetto indipendente che si è ispirato a quel design.\"",
+   "link": "https://www.gsmarena.com/this_opensource_smart_ring_is_inspired_by_the_oura_ring_4-news-76011.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "galeazzi-pagelle-2026",
+   "kind": "video",
+   "topic": "smartphone",
+   "title": "Le pagelle di fine 2026 ai produttori di smartphone, da Apple a Xiaomi passando per Samsung",
+   "orig": "FLOP e TOP 2026. Le PAGELLE da APPLE a XIAOMI passando per SAMSUNG",
+   "note": "Andrea Galeazzi, girando dal Control Alt Museum di Pavia fra computer e schede storiche, ha fatto il punto di fine anno sui principali produttori di smartphone, Apple inclusa, assegnando promossi e bocciati del 2026.",
+   "perche": "\"Sì, è uscito un video di fine anno che fa le pagelle a tutti i grandi produttori di smartphone, Apple compresa, mettendo a confronto chi ha fatto bene e chi ha deluso nel 2026.\"",
+   "link": "https://www.youtube.com/watch?v=afUUSIsyWX8",
+   "source": "Andrea Galeazzi"
+  },
+  {
+   "id": "oppo-find-n7-finestra-lancio",
+   "kind": "curiosità",
+   "topic": "pieghevoli",
+   "title": "Oppo Find N7, la finestra di lancio si restringe: dopo il Capodanno cinese",
+   "orig": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+   "note": "Secondo il leaker Digital Chat Station, il pieghevole largo da 7,6 pollici dovrebbe arrivare dopo il Capodanno cinese del 6 febbraio 2027, quindi fra il 7 febbraio e il 31 marzo, come successe con il Find N6 lo scorso marzo. Nella stessa finestra sarebbe atteso anche un candybar largo da 6,35 pollici, parte della futura gamma Find X10.",
+   "perche": "\"Sì, il prossimo pieghevole largo di Oppo, il Find N7, dovrebbe arrivare fra febbraio e marzo 2027, dopo il Capodanno cinese: per ora è solo una indiscrezione di un leaker, non una data ufficiale.\"",
+   "link": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-corte-suprema-ossigeno-watch",
+   "when": "2026-12-15",
+   "ref": {
+    "date": "2026-12-15",
+    "id": "corte-suprema-ossigeno-watch"
+   },
+   "title": "La Corte Suprema non riesamina il caso dell'ossigeno nel sangue su Apple Watch. Il divieto resta",
+   "note": "La causa riguardava la funzione di misurazione dell'ossigeno nel sangue, sospesa negli Stati Uniti dopo la disputa sui brevetti con Masimo. Ne avevano scritto 24 testate, ma non è mai arrivata a schermo.",
+   "signal": "24 testate, mai arrivata a schermo",
+   "link": "https://www.iClarified.com/104388/supreme-court-declines-to-hear-apple-watch-blood-oxygen-appeal",
+   "source": "iClarified"
+  },
+  {
+   "id": "persa-relay-privato-ios-27-3",
+   "when": "2026-12-16",
+   "ref": {
+    "date": "2026-12-16",
+    "id": "relay-privato-ios-27-3"
+   },
+   "title": "Con iOS 27.3 Relay privato torna a mostrare l'indirizzo IP reale",
+   "note": "Un difetto di iOS 27.3 vanificava la protezione di Relay privato, la funzione che nasconde l'indirizzo IP durante la navigazione in Safari. Ne avevano scritto 23 testate e il filo ha avuto un seguito nei giorni dopo, ma non è mai arrivata a schermo.",
+   "signal": "23 testate, 1 seguito nei giorni dopo, mai arrivata a schermo",
+   "link": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/",
+   "source": "9to5Mac"
+  }
+ ],
+ "nota": "Radar: 3 voci su 5 possibili (connessione-offline, browser-web, regolamentazione-tech); niente per social-alternativo e trasporti-alternativi, materiale assente oggi. Social: 1 sola voce vera (Apple Container su HN); l'altro candidato del mucchio nuovo, il post X di @nuvolore su Apple TV, resta fuori perché non si trova l'indirizzo del post (manca dal 6 settembre). Banco: 5 voci su wearable e pieghevoli della concorrenza; due candidati (recensione video di 3 wearable Xiaomi e un video su un cane robot, entrambi su HDblog) erano dietro una verifica anti-bot e non si sono potuti aprire, quindi esclusi. Recap: le due notizie perse da te con punteggio più alto nel ripescaggio.",
+ "fine": true
+}

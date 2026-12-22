@@ -1,0 +1,305 @@
+{
+ "giorno": "2026-12-22",
+ "prima": {
+  "intro": "A pochi giorni da Natale Apple aggiorna tutti i suoi sistemi, e una delle falle corrette potrebbe essere già stata sfruttata. Nelle stesse note compaiono, fra chi ha trovato i difetti, ricercatori di OpenAI e Anthropic, mentre in tribunale Apple e OpenAI continuano a scontrarsi sulle prove. Il resto della giornata guarda avanti: un assistente che porta Amazon dentro iMessage, un iPhone 18 più semplice da costruire e un'app Foto che cambia di nuovo.",
+  "top3": [
+   "iOS 27.3.1 chiude una falla nei backup già usata in attacchi mirati",
+   "Amazon entra in iMessage attraverso l'assistente Instinct",
+   "L'iPhone 18 potrebbe perdere il retro in vetro scolpito"
+  ],
+  "editoriale": {
+   "titolo": "Gli altri, dentro l'iPhone",
+   "testo": [
+    "Lunedì Apple ha corretto una falla nei backup dell'iPhone che, secondo le sue note, era stata usata contro persone precise. Fra chi l'ha trovata c'è una ricercatrice di OpenAI; un'altra falla porta anche la firma di un gruppo di Anthropic. Nelle stesse ore si è saputo che Apple aveva chiesto a un tribunale di fermare le richieste di prove di OpenAI nella causa per segreti industriali. E Amazon annunciava che i suoi prodotti si possono cercare scrivendo a un assistente dentro iMessage.",
+    "Sono tre fatti diversi, ma pongono una domanda simile: quanto dell'iPhone, oggi, dipende da chi non è Apple? I laboratori di intelligenza artificiale sono avversari in tribunale e, nelle note di sicurezza, fra chi aiuta a proteggere gli utenti. Un assistente di terzi usa Messaggi come una vetrina, e nell'annuncio Apple non compare. Non c'è niente di anomalo in questo: la sicurezza si è sempre fatta anche con i ricercatori esterni, e un'app di messaggi serve proprio a parlare con chiunque.",
+    "Cambia forse la scala. Per chi usa un iPhone la conseguenza pratica, per ora, è semplice: aggiornare, e chiedersi chi sceglie i prodotti che un assistente propone in chat, visto che né Amazon né Instinct l'hanno spiegato. La domanda più grande resta aperta, ed è presto per darle una risposta: se gli agenti degli altri diventano il modo in cui si cerca, si compra e perfino si trovano le falle, quale parte dell'esperienza resterà davvero di Apple?"
+   ],
+   "notizie": [
+    "ios-27-3-1-sicurezza-fine-anno",
+    "amazon-instinct-imessage",
+    "apple-openai-sospensione-prove"
+   ]
+  },
+  "news": {
+   "ios-27-3-1-sicurezza-fine-anno": {
+    "title": "Apple aggiorna tutti i suoi sistemi prima di Natale. Con iOS 27.3.1 chiude una falla già usata in attacchi mirati",
+    "sintesi": "iOS 27.3.1 corregge tre falle, fra cui una nei backup che secondo Apple potrebbe essere stata sfruttata contro persone specifiche; aggiornati anche Mac, Watch, Apple TV, Vision Pro e HomeView.",
+    "descrizione": "Lunedì 21 dicembre, a una settimana da iOS 27.3, Apple ha pubblicato iOS e iPadOS 27.3.1 e le versioni 27.3.1 di macOS Golden Gate, watchOS, tvOS, visionOS e del software di HomePod e HomeView. Sono aggiornamenti di sicurezza, e il più urgente riguarda il backup dell'iPhone: un database creato ad arte poteva far eseguire codice arbitrario. Secondo le note di Apple la falla «may have been used in a sophisticated attack against specific targeted individuals» su versioni precedenti a iOS 27.3. L'hanno segnalata Maddie Stone di OpenAI e Bill Marczak del Citizen Lab dell'Università di Toronto.\n\nLe altre due correzioni riguardano Safari, che permetteva a un sito di risalire all'indirizzo IP anche con Relay privato attivo, e un componente di rete che esponeva il traffico a chi stava in una posizione privilegiata. Il difetto di Relay privato era già stato corretto in iOS 26.6.1 ed era tornato con iOS 27.3. Arrivano aggiornamenti anche per i Mac fermi a Tahoe, Sequoia e Sonoma e per iPhone e iPad più vecchi, con iOS 18.7.13 e iPadOS 17.7.12.",
+    "approfondimento": {
+     "titolo": "Chi trova le falle di iOS: ora anche i laboratori di intelligenza artificiale",
+     "punto": "Nelle note di sicurezza di iOS 27.3.1 compaiono, fra chi ha segnalato i difetti, un gruppo di OpenAI e uno di Anthropic. E una delle tre falle era già stata corretta in passato.",
+     "sotto": [
+      "Le note di sicurezza di Apple elencano sempre chi ha trovato ogni difetto, e questa volta l'elenco dice qualcosa di nuovo. La falla di rete l'ha segnalata per prima Substrate; dopo sono arrivati rapporti di «OpenAI Codex Security» e di un ricercatore di Anthropic Research. Quella nei backup, la più grave, porta la firma di Maddie Stone, oggi a OpenAI, insieme a Bill Marczak del Citizen Lab dell'Università di Toronto. Non è noto se i laboratori abbiano usato i loro modelli per trovarle: le note riportano i nomi, non il metodo.",
+      "Il ritorno del difetto di Relay privato è la cosa che colpisce di più. Era stato chiuso in iOS 26.6.1 ed è tornato con iOS 27.3, dentro WebKit, il motore di Safari: in pratica una correzione andata persa nel passaggio alla nuova versione. Fra i lettori di MacRumors c'è chi vede nelle correzioni perse un segno di disordine nello sviluppo e chi ricorda che tenere il passo con le falle è un lavoro senza fine.",
+      "Resta fuori una cosa. La vulnerabilità chiamata «hotd0g», emersa la settimana scorsa, non è fra quelle corrette da questo aggiornamento, e per ora non si sa quando lo sarà. Per chi usa iPhone e Mac il consiglio resta lo stesso: installare la 27.3.1, perché secondo Apple la falla nei backup potrebbe essere già stata usata, anche se contro persone scelte."
+     ]
+    }
+   },
+   "amazon-instinct-imessage": {
+    "title": "Amazon entra in iMessage attraverso Instinct, un assistente che consiglia cosa comprare",
+    "sintesi": "Negli Stati Uniti l'assistente Instinct, a cui si scrive in iMessage, ora cerca prodotti su Amazon senza collegare un account; il 20% dei suoi utenti già gli chiedeva consigli d'acquisto.",
+    "descrizione": "Instinct è un assistente basato sull'intelligenza artificiale che si usa come un contatto: gli si scrive in iMessage o via RCS, oppure dalle sue app per iPhone e Android, uscite la settimana scorsa. Da lunedì 21 dicembre, negli Stati Uniti, può interrogare Alexa for Shopping e proporre prodotti di Amazon senza che l'utente colleghi il proprio account. Secondo il fondatore Noah Shinn, circa il 20% degli utenti attivi chiedeva già a Instinct aiuto per gli acquisti.\n\nLe due aziende comunicano attraverso lo Shopping Model Context Protocol di Amazon: Instinct fa le domande, Alexa risponde con i prodotti. L'accordo è esclusivo, perché Amazon tiene il catalogo chiuso agli assistenti di Meta, OpenAI e Google. Nessuna delle due ha reso noti i termini commerciali, né se fra i consigli possano comparire prodotti sponsorizzati.",
+    "approfondimento": {
+     "titolo": "Amazon apre il catalogo a un assistente piccolo e lo chiude ai grandi",
+     "punto": "Meta, OpenAI e Google non possono cercare nei prodotti di Amazon; una startup che vive dentro iMessage sì. La scelta dice più sulla concorrenza fra assistenti che sui messaggi di Apple.",
+     "sotto": [
+      "Il collegamento passa per un protocollo che Amazon ha costruito apposta, lo Shopping Model Context Protocol: due assistenti che si parlano fra loro, uno che conosce l'utente e uno che conosce il catalogo. Per chi scrive a Instinct il risultato è una lista di prodotti dentro la conversazione, come nell'esempio raccontato da iClarified: chi si prepara a una corsa e chi ha perso le cuffie e cerca un paio di Bose QuietComfort.",
+      "Il limite pratico lo indica TechCrunch fin dal titolo: si sfoglia dentro Instinct, ma per pagare si passa da Alexa. L'acquisto, quindi, resta dentro Amazon. Android Authority legge l'accordo soprattutto come una mossa contro Meta, OpenAI e Google, i tre assistenti a cui il catalogo resta chiuso.",
+      "Apple nell'annuncio non compare. iMessage qui è un canale, come lo è RCS su Android, e per ora non è noto se Apple abbia qualcosa da dire sugli assistenti che vendono attraverso i suoi messaggi. MacDailyNews invita alla prudenza: senza sapere come vengono scelti i prodotti, i consigli di un assistente vanno presi come quelli di uno scaffale ordinato da un algoritmo."
+     ]
+    }
+   },
+   "iphone-18-retro-vetro-piatto": {
+    "title": "L'iPhone 18 potrebbe perdere il retro in vetro scolpito per costare meno",
+    "sintesi": "Secondo il leaker Fixed Focus Digital, Apple userebbe per iPhone 18 e 18e un foglio di vetro piatto al posto del retro ricavato da un unico blocco, in uso dall'iPhone 11.",
+    "descrizione": "Dall'iPhone 11 Apple ricava il retro dell'iPhone da un unico blocco di vetro, lavorato anche attorno alla zona delle fotocamere. Secondo Fixed Focus Digital, un account di Weibo, l'iPhone 18 userebbe invece un foglio sottile di vetro piatto: niente più lavorazione, e lo stesso pannello e lo stesso processo produttivo per iPhone 18 e iPhone 18e, che avrebbe una sola fotocamera.\n\nLe riproduzioni non aiutano a decidere. Quelle di Vadim Yuryev mostrano i due obiettivi sporgere direttamente dal retro piatto; quella di Sonny Dickson, di novembre, conserva il rialzo a pillola dell'iPhone 17. I due modelli sono attesi entro marzo 2027 con chip A20, 9 GB di RAM e una batteria da 4.430 mAh. Come ricorda iPhone in Canada, iPhone 18 Pro, Pro Max e Duo sono già usciti in autunno.",
+    "approfondimento": {
+     "titolo": "Un pannello per due iPhone: dove Apple cercherebbe il risparmio",
+     "punto": "Se la voce è giusta, il risparmio non starebbe tanto nel vetro quanto nella fabbrica: un solo pannello e una sola lavorazione per due modelli. Ma per ora le riproduzioni dicono cose diverse.",
+     "sotto": [
+      "Lavorare un retro da un blocco di vetro vuol dire asportare materiale attorno al rialzo delle fotocamere, pezzo per pezzo. Un foglio piatto si taglia e basta. La voce di Fixed Focus Digital mette l'accento proprio su questo: usare lo stesso processo per iPhone 18 e 18e, che condividerebbero anche il pannello. In genere, quando due modelli condividono un componente, il guadagno sta nei volumi e nella semplicità della linea di montaggio più che nel costo del materiale.",
+      "Il dubbio sta nelle riproduzioni. Vadim Yuryev di Max Tech ha mostrato modelli in cui i due obiettivi escono direttamente dal retro; Sonny Dickson, a novembre, ne aveva pubblicato uno con il rialzo a pillola. In genere sono costruiti su informazioni della filiera, e non possono essere entrambi giusti. Gadget Review riprende AppleInsider nel definire altalenante il passato di Fixed Focus Digital.",
+      "Il contesto spiega perché se ne parla adesso. Con iPhone 18 Pro, Pro Max e Duo usciti in autunno, il modello base e il 18e arrivano in primavera, separati dalla gamma alta. Un retro più semplice si adatterebbe a un telefono pensato per stare in una fascia di prezzo più bassa, ma è una lettura nostra: nessuno dei pezzi letti cita un prezzo."
+     ]
+    }
+   },
+   "foto-libreria-recenti-in-cima": {
+    "title": "Apple prova una Libreria di Foto con le immagini più recenti in cima",
+    "sintesi": "Nel codice di iOS 27.3 c'è un'impostazione, oggi spenta, che capovolge la Libreria di Foto e aggiunge una fila di filtri: sarebbe il terzo ripensamento dell'app dal 2024.",
+    "descrizione": "L'esploratore di codice pdfu ha trovato in iOS 27 i segni di un altro cambio per l'app Foto. La Libreria si aprirebbe con le foto più recenti in alto, invece che in fondo come oggi, e avrebbe una nuova fila di filtri. L'impostazione che la attiva si chiama enableReversedLibraryTab ed è disattivata in iOS 27.3, quindi chi aggiorna non la vede.\n\nFoto è già cambiata due volte in poco tempo. Con iOS 18 Apple l'aveva ridisegnata in una sola schermata, una scelta molto criticata; con iOS 26 erano tornate le schede separate per Libreria e Collezioni. pdfu, ricorda AppleInsider, a inizio dicembre aveva anticipato i limiti giornalieri di Siri AI e un Liquid Glass più morbido in prova.",
+    "approfondimento": {
+     "titolo": "Foto cambia ancora: il terzo ripensamento in tre anni",
+     "punto": "La Libreria capovolta è un dettaglio, ma arriva dopo due ridisegni in due anni. Apple sembra ancora cercare il modo giusto di mostrare migliaia di foto su uno schermo piccolo.",
+     "sotto": [
+      "Oggi la Libreria si apre in fondo, sull'ultima foto scattata, e per tornare indietro nel tempo si scorre verso l'alto. È l'ordine di un rullino che si allunga, e chi usa l'iPhone da anni ci è abituato. Mettere le foto recenti in cima avvicinerebbe Foto a quello che succede in genere nelle app social, dove la cosa più nuova sta in alto. La fila di filtri, nelle schermate di pdfu, servirebbe a restringere la vista senza passare dalle Collezioni.",
+      "Il precedente pesa. Il ridisegno di iOS 18 aveva unito tutto in un'unica schermata ed era stato molto criticato; con iOS 26 Apple ha rimesso le schede separate. Un nuovo cambio di ordine, dopo due assestamenti, andrebbe spiegato bene a chi ha appena ritrovato i propri riferimenti.",
+      "Per ora resta tutto nel codice. Un'impostazione disattivata può diventare una funzione, restare un esperimento interno o sparire; non è noto se Apple pensi a un'opzione o a un cambio per tutti. Il primo momento utile per vederla sarà una prossima beta, e in genere i cambi di questa portata Apple li presenta alla conferenza di giugno."
+     ]
+    }
+   },
+   "apple-openai-sospensione-prove": {
+    "title": "Apple chiede di fermare la raccolta di prove sulle accuse di OpenAI finché il giudice non decide se archiviarle",
+    "sintesi": "Dopo aver chiesto di respingere le 12 controaccuse di OpenAI, Apple vuole sospendere le oltre 70 richieste di prove collegate, fra cui le copie dei suoi dispositivi.",
+    "descrizione": "Il 19 dicembre avevamo raccontato la richiesta di Apple di respingere le 12 controaccuse con cui OpenAI risponde alla causa per furto di segreti industriali. Lo stesso giorno, il 18 dicembre, Apple ha depositato al tribunale di San Jose una seconda mozione: sospendere la raccolta di prove sulle controaccuse finché il giudice non avrà deciso sulla prima.\n\nOpenAI ha già presentato almeno 70 richieste. Vuole copie forensi dei dispositivi di Apple, le comunicazioni con fornitori esterni fino a dieci anni fa e le azioni legali avviate contro altri ex dipendenti. Negli atti Apple accusa OpenAI di aver chiesto un calendario rapido e poi di aver rallentato, consegnando «almost no technical documents» sui prodotti sviluppati con i segreti contesi. Il processo resta fissato al 19 luglio 2027.",
+    "approfondimento": {
+     "titolo": "Settanta richieste di prove e un processo che non si sposta",
+     "punto": "La mozione non entra nel merito: chiede di non dover mostrare documenti riservati a un concorrente prima che il giudice dica se le accuse di OpenAI stanno in piedi.",
+     "sotto": [
+      "Nelle cause americane la fase delle prove, il discovery, è quella in cui ciascuna parte può chiedere all'altra documenti, email e dati. In genere, per un'azienda, è anche la fase più delicata, perché costringe a consegnare materiale riservato. Apple chiede di non doverlo fare per le controaccuse finché non si sa se sopravvivranno: se il giudice le respingesse, le richieste collegate cadrebbero con loro.",
+      "Le date spiegano la fretta. I documenti vanno consegnati entro il 5 febbraio e la raccolta delle prove si chiude il 12 marzo, quattro mesi prima del processo. Negli atti Apple ricorda che il calendario stretto l'avevano chiesto proprio gli imputati, OpenAI e i due ex dipendenti, che si erano detti «committed to moving quickly on discovery», e sostiene che da allora abbiano rallentato.",
+      "La causa è aperta da luglio: Apple accusa OpenAI, due suoi ex dipendenti e io Products, la società di Jony Ive, di aver portato via segreti industriali. OpenAI risponde accusando Apple di furto di segreti, interferenze con i fornitori, violazioni della privacy e limiti illeciti alla libertà dei dipendenti di cambiare lavoro. Per ora il giudice non si è pronunciato su nessuna delle due mozioni."
+     ]
+    }
+   },
+   "apple-2027-ventidue-prodotti": {
+    "title": "Nel 2027 Apple potrebbe lanciare più di 22 prodotti. Sei sono iPhone",
+    "sintesi": "9to5Mac mette in fila le indiscrezioni sul 2027: la gamma di iPhone più ampia di sempre per i vent'anni, quasi tutti gli iPad nuovi, un Watch ridisegnato e gli occhiali Apple Vision.",
+    "descrizione": "9to5Mac ha raccolto le indiscrezioni uscite finora sui prodotti Apple del 2027 e ne conta più di 22. Il gruppo più numeroso è l'iPhone, che compie vent'anni: iPhone Air 2 con una fotocamera ultra grandangolare, iPhone 20 Pro e Pro Max con un nuovo design, iPhone 19 Pro e Pro Max nell'aspetto attuale e un iPhone Duo 2 senza cambi esterni.\n\nQuasi tutti gli iPad si rinnoverebbero a inizio anno, con l'iPad base che guadagna Apple Intelligence e l'Air che passa all'OLED; resta fuori l'iPad mini, appena aggiornato. Sul Mac sono attesi un MacBook Neo 2 con 12 GB di RAM e i nuovi MacBook Air e Pro. L'Apple Watch avrebbe un ridisegno completo su tutti i modelli, e fra i prodotti nuovi ci sono gli occhiali Apple Vision, gli AirPods Pro 4 e un HomeView Ultra da 9 pollici."
+   },
+   "x-liquid-glass-iphone": {
+    "title": "X adotta Liquid Glass su iPhone per tutti gli utenti",
+    "sintesi": "Dopo un lungo test l'app di X per iPhone passa al design di iOS 26: la barra delle schede galleggia sopra i post e, scorrendo, si riduce a due pulsanti.",
+    "descrizione": "L'app di X per iPhone ha adottato Liquid Glass, il design introdotto da Apple con iOS 26, per tutti gli utenti. L'ha annunciato il responsabile del design Benji Taylor: «Now available to everyone on iOS». La barra delle schede ora galleggia sopra i post e, mentre si scorre, si riduce a due pulsanti, la home e quello per scrivere. Il riquadro di risposta si allarga per allegare foto senza uscire dalla conversazione.\n\nIl test, aperto solo ad alcuni utenti, era durato a lungo. Come ricorda 9to5Mac, XChat, l'app di messaggi lanciata ad aprile e chiusa a settembre, aveva avuto la tastiera di iOS 26 prima dell'app principale."
+   },
+   "messaggi-ios27-tapback-risposte": {
+    "title": "In iOS 27 Messaggi raggruppa le notifiche delle reazioni e suggerisce risposte nel proprio stile",
+    "sintesi": "Le reazioni ai messaggi arrivano in una sola notifica invece che una per volta, e le risposte rapide si adattano al modo di scrivere di chi le usa.",
+    "descrizione": "Due cambi di iOS 27 rendono Messaggi meno invadente. Il primo riguarda le reazioni, i Tapback: invece di una notifica per ogni «mi piace» o cuore messo a un messaggio, iOS 27 le raggruppa in una sola quando può.\n\nIl secondo riguarda le risposte suggerite. Da iOS 18 il sistema proponeva risposte rapide guardando il contenuto del messaggio ricevuto; con iOS 27 tiene conto anche di come scrive l'utente, e i suggerimenti si avvicinano al suo stile. Ne ha scritto 9to5Mac."
+   },
+   "dove-condivisione-durata-personalizzata": {
+    "title": "Con iOS 27 Dov'è condivide la posizione per il tempo che si sceglie",
+    "sintesi": "Oltre a un'ora, fino a fine giornata o per sempre, ora si può fissare una durata in minuti, ore o giorni, oppure la data e l'ora in cui la condivisione si ferma.",
+    "descrizione": "Fino a iOS 26 l'app Dov'è offriva tre scelte per condividere la propria posizione con amici e familiari: per un'ora, fino alla fine della giornata o a tempo indeterminato. Con iOS 27 c'è una quarta opzione, una durata personalizzata, che permette di indicare un numero di minuti, ore o giorni, oppure la data e l'ora esatte in cui la condivisione finirà.\n\nApple la presenta pensando a un evento o a un fine settimana fuori. È il caso raccontato da 9to5Mac: chi viaggia o ha ospiti finiva per scegliere «a tempo indeterminato» e poi doveva ricordarsi di interrompere la condivisione a mano."
+   },
+   "apple-music-anteprime-storie": {
+    "title": "Apple Music prepara le anteprime di album e playlist in stile Storie",
+    "sintesi": "Tenendo premuta una copertina si ascolterebbe un assaggio dei primi brani, con una barra a segmenti come nelle Storie di Instagram; la funzione è nel codice ma non è attiva.",
+    "descrizione": "pdfu, che studia il codice dei sistemi Apple, ha mostrato in un video una funzione di Apple Music non ancora disponibile. Tenendo premuto un album o una playlist la copertina si ingrandisce e diventa una scheda, con il titolo del brano e una barra divisa in segmenti, uno per canzone: nel video ne compaiono 5. Un tocco sul lato destro passa al brano successivo, l'audio parte spento e si accende con un pulsante.\n\nLe playlist della stessa sezione restano ai lati e si possono scorrere in fila, senza tornare all'elenco. Sotto la scheda c'è il menu per avviare l'ascolto, anche in ordine casuale, o aggiungere la raccolta alla libreria. Lo racconta iSpazio."
+   },
+   "apple-tv-record-timberlake-snoopy": {
+    "title": "TIMBERLAKE e 12 Days of Snoopy sono i debutti più visti di sempre su Apple TV nei loro generi",
+    "sintesi": "La docuserie su Justin Timberlake è il debutto non di finzione più visto della piattaforma, lo speciale dei Peanuts il migliore per bambini e famiglie.",
+    "descrizione": "Apple TV ha confermato due record di visualizzazioni. TIMBERLAKE, la docuserie su Justin Timberlake, è il debutto più visto di sempre fra i programmi non di finzione: lo ha riportato per primo The Wrap, e la serie è rimasta in testa alle classifiche dell'app per buona parte della sua uscita. 12 Days of Snoopy è invece il miglior debutto fra i titoli per bambini e famiglie, davanti a tutti gli speciali dei Peanuts degli ultimi anni.\n\nTara Sorensen, che dirige i programmi per bambini di Apple TV, ha detto ad Animation Magazine che il risultato riflette «the momentum of our kids and family slate»."
+   },
+   "macrumors-prodotto-anno-2026": {
+    "title": "Per la redazione di MacRumors il prodotto Apple del 2026 è il MacBook Neo. Secondo l'iPhone Duo",
+    "sintesi": "Quattro redattori scelgono il MacBook Neo per il prezzo d'ingresso più basso di sempre con componenti di fascia alta; due preferiscono l'iPhone Duo.",
+    "descrizione": "MacRumors non ha un vincitore unico, ma il MacBook Neo raccoglie più voti di tutti: lo scelgono Eric Slivka, Juli Clover, Joe Rossignol e Hartley Charlton, che apprezzano un Mac dal prezzo d'ingresso più basso di sempre con componenti di fascia alta. Rossignol nota che resta conveniente anche dopo il rincaro: «Even at its current starting price of $699, up from $599 at launch, the MacBook Neo remains a terrific value».\n\nL'iPhone Duo è il preferito di Dan Barbera e Marianne Schultz e il secondo per diversi altri. Fra le menzioni ci sono l'iPad mini e il MacBook Pro con schermo OLED, HomeView, lo Studio Display XDR e gli iPhone 18 Pro."
+   },
+   "canzone-anti-bbc-apple-music": {
+    "title": "Apple rimuove e poi rimette su iTunes una canzone di Natale contro la BBC",
+    "sintesi": "«Touched by the BBC» è sparita senza preavviso dallo store britannico nella settimana delle classifiche natalizie; tornata in vendita, è rientrata al nono posto.",
+    "descrizione": "«Touched by the BBC», brano satirico dei Crewkerne Gazette, il progetto di Joshua Bonehill-Paine, è sparito senza preavviso dall'iTunes Store britannico nella settimana che decide la classifica di Natale nel Regno Unito. Restava su Amazon e Spotify. Poi Apple l'ha rimesso in vendita, a 59 penny, ed è rientrato al nono posto della classifica di iTunes.\n\nLa canzone prende di mira la proposta del governo guidato da Andy Burnham di sostituire il canone BBC da 180 sterline con una tassa di 150 sterline per tutte le famiglie, e la BBC si rifiuta di trasmetterla in radio. Apple non ha spiegato la rimozione. «We're glad it's back, but the fans who have been backing it deserve an answer», ha scritto Bonehill-Paine su X."
+   },
+   "next-trenta-anni-jobs": {
+    "title": "Trent'anni fa Apple comprava NeXT e riportava a casa Steve Jobs",
+    "sintesi": "Il 20 dicembre 1996 Apple annunciava l'acquisto di NeXT per 400 milioni di dollari: il suo sistema NeXTSTEP è diventato la base di Mac OS X e dei sistemi di oggi.",
+    "descrizione": "Il 20 dicembre 1996 Apple annunciava l'acquisto di NeXT, l'azienda fondata da Steve Jobs dopo l'uscita da Cupertino, per 400 milioni di dollari. Con la società tornava Jobs, che di lì a poco avrebbe ripreso la guida di Apple. Con NeXT arrivava NeXTSTEP, un sistema operativo basato su Unix, che è diventato la base di Mac OS X.\n\nLo ricordano MacRumors e Tom's Hardware. Sotto l'articolo di MacRumors un lettore corregge la ricostruzione più diffusa: Jobs ha avviato la rinascita di Apple, ma non ha fatto in tempo a vederla diventare l'azienda più preziosa al mondo."
+   },
+   "airpods-dieci-anni": {
+    "title": "Dieci anni fa arrivavano i primi AirPods, dopo un rinvio e sei settimane di attesa",
+    "sintesi": "Presentati a settembre 2016 con l'iPhone 7 senza jack, i primi AirPods arrivarono pochi giorni prima di Natale; l'attesa per le spedizioni restò di sei settimane fino ad agosto 2017.",
+    "descrizione": "Dieci anni fa, sei giorni prima di Natale del 2016, i primi AirPods arrivavano a chi li aveva ordinati. Apple li aveva presentati il 7 settembre, lo stesso giorno in cui confermava che l'iPhone 7 non avrebbe più avuto il jack per le cuffie. Il lancio era previsto per fine ottobre, poi rinviato senza data. Gli ordini aprirono il 13 dicembre a 159 dollari, e già il giorno dopo l'attesa negli Stati Uniti era di sei settimane: lo restò fino ad agosto 2017.\n\nIl gambo bianco all'epoca fu deriso, paragonato a zanne di elefante e a testine di spazzolino elettrico. Lisa Eadicicco, su Time, scriveva: «If AirPods take off and become more common, of course, this weirdness factor may wear off»."
+   },
+   "darkroom-7-8-confronto": {
+    "title": "Darkroom 7.8 mostra la foto prima e dopo le modifiche, divisa da una linea da trascinare",
+    "sintesi": "Con Split Compare l'originale e la versione modificata si vedono insieme sulla stessa foto; su iPhone il pulsante Esporta lascia il posto a Salva e Copia.",
+    "descrizione": "L'app di fotoritocco Darkroom, alla versione 7.8, introduce Split Compare: si trascina una linea sulla foto e da una parte si vede l'originale, dall'altra la modifica, in tempo reale. Prima bisognava tenere premuto e rilasciare. Su iPad e Mac c'è anche la vista 2 Up, con le due versioni affiancate per intero.\n\nSu iPhone il pulsante Esporta diventa Quick Save, con Salva e Copia a portata di tocco, e un preset si può passare a un amico con AirDrop senza pubblicarlo nella community. Fino al 4 gennaio il primo anno di Darkroom+ è scontato del 30%."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "A pochi giorni da Natale Apple aggiorna tutti i suoi sistemi, e una delle falle corrette potrebbe essere già stata sfruttata. Nelle stesse note compaiono, fra chi ha trovato i difetti, ricercatori di OpenAI e Anthropic, mentre in tribunale Apple e OpenAI continuano a scontrarsi sulle prove. Poi un assistente che porta Amazon dentro iMessage, un iPhone 18 che sarebbe più semplice da costruire e un'app Foto che potrebbe cambiare di nuovo.",
+  "top3": [
+   "iOS 27.3.1 chiude una falla nei backup già usata in attacchi mirati",
+   "Amazon entra in iMessage attraverso l'assistente Instinct",
+   "L'iPhone 18 potrebbe passare a un retro in vetro piatto"
+  ],
+  "editoriale": {
+   "titolo": "Gli altri, dentro l'iPhone",
+   "testo": [
+    "Lunedì Apple ha corretto una falla nei backup dell'iPhone che, secondo le sue note, era stata usata contro persone precise. Fra chi l'ha trovata c'è una ricercatrice di OpenAI; un'altra falla porta anche la firma di un gruppo di Anthropic. Nelle stesse ore si è saputo che Apple aveva chiesto a un tribunale di fermare le richieste di prove di OpenAI nella causa per segreti industriali. E Amazon annunciava che i suoi prodotti si possono cercare scrivendo a un assistente dentro iMessage.",
+    "Sono tre fatti diversi, ma pongono una domanda simile: quanto dell'iPhone, oggi, dipende da chi non è Apple? OpenAI è avversaria di Apple in tribunale e, nelle note di sicurezza, compare insieme ad Anthropic fra chi aiuta a proteggere gli utenti. Un assistente di terzi usa Messaggi come una vetrina, e nell'annuncio Apple non compare. Non c'è niente di anomalo in questo: la sicurezza si è sempre fatta anche con i ricercatori esterni, e un'app di messaggi serve proprio a parlare con chiunque.",
+    "Forse a cambiare è la scala. Per chi usa un iPhone la conseguenza pratica, per ora, è semplice: aggiornare, e chiedersi chi sceglie i prodotti che un assistente propone in chat, visto che né Amazon né Instinct l'hanno spiegato. La domanda più grande resta aperta, ed è presto per darle una risposta: se gli agenti degli altri diventano il modo in cui si cerca, si compra e perfino si trovano le falle, quale parte dell'esperienza resterà davvero di Apple?"
+   ],
+   "notizie": [
+    "ios-27-3-1-sicurezza-fine-anno",
+    "amazon-instinct-imessage",
+    "apple-openai-sospensione-prove"
+   ]
+  },
+  "news": {
+   "ios-27-3-1-sicurezza-fine-anno": {
+    "title": "Apple aggiorna tutti i suoi sistemi prima di Natale. Con iOS 27.3.1 chiude una falla già usata in attacchi mirati",
+    "sintesi": "iOS 27.3.1 corregge tre falle, fra cui una nei backup che secondo Apple potrebbe essere stata sfruttata contro persone specifiche; aggiornati anche Mac, Watch, Apple TV, Vision Pro e HomeView.",
+    "descrizione": "Lunedì 21 dicembre, a una settimana da iOS 27.3, Apple ha pubblicato iOS e iPadOS 27.3.1 e le versioni 27.3.1 di macOS Golden Gate, watchOS, tvOS, visionOS e del software di HomePod e HomeView. Sono aggiornamenti di sicurezza, e il più urgente riguarda il backup dell'iPhone: un database creato ad arte poteva far eseguire codice arbitrario. Secondo le note di Apple la falla «may have been used in a sophisticated attack against specific targeted individuals» su versioni precedenti a iOS 27.3. L'hanno segnalata Maddie Stone di OpenAI e Bill Marczak del Citizen Lab dell'Università di Toronto.\n\nLe altre due correzioni riguardano Safari, che permetteva a un sito di risalire all'indirizzo IP anche con Relay privato attivo, e un componente di rete che esponeva il traffico a chi stava in una posizione privilegiata. Il difetto di Relay privato era già stato corretto in iOS 26.6.1 ed era tornato con iOS 27.3. Arrivano aggiornamenti anche per i Mac fermi a Tahoe, Sequoia e Sonoma e per iPhone e iPad più vecchi, con iOS 18.7.13 e iPadOS 17.7.12.",
+    "approfondimento": {
+     "titolo": "Chi trova le falle di iOS: ora anche i laboratori di intelligenza artificiale",
+     "punto": "Nelle note di sicurezza di iOS 27.3.1 compaiono, fra chi ha segnalato i difetti, un gruppo di OpenAI e uno di Anthropic. E una delle tre falle era già stata corretta in passato.",
+     "sotto": [
+      "Le note di sicurezza di Apple elencano sempre chi ha trovato ogni difetto, e questa volta fra i nomi ci sono due laboratori di intelligenza artificiale. La falla di rete l'ha segnalata per prima Substrate; dopo sono arrivati rapporti di «OpenAI Codex Security» e di un ricercatore di Anthropic Research. Quella nei backup, la più grave, porta la firma di Maddie Stone, oggi a OpenAI, insieme a Bill Marczak del Citizen Lab dell'Università di Toronto. Non è noto se i laboratori abbiano usato i loro modelli per trovarle: le note riportano i nomi, non il metodo.",
+      "Poi c'è il difetto di Relay privato, che era stato chiuso in iOS 26.6.1 ed è tornato con iOS 27.3, dentro WebKit, il motore di Safari: in pratica una correzione andata persa nel passaggio alla nuova versione. Fra i lettori di MacRumors c'è chi vede nelle correzioni perse un segno di disordine nello sviluppo e chi ricorda che tenere il passo con le falle è un lavoro senza fine.",
+      "Resta fuori una cosa. La vulnerabilità chiamata «hotd0g», emersa la settimana scorsa, non è fra quelle corrette da questo aggiornamento, e per ora non si sa quando lo sarà. Per chi usa iPhone e Mac il consiglio resta lo stesso: installare la 27.3.1, perché secondo Apple la falla nei backup potrebbe essere già stata usata, anche se contro persone scelte."
+     ]
+    }
+   },
+   "amazon-instinct-imessage": {
+    "title": "Amazon entra in iMessage attraverso Instinct, un assistente che consiglia cosa comprare",
+    "sintesi": "Negli Stati Uniti l'assistente Instinct, a cui si scrive in iMessage, ora cerca prodotti su Amazon senza collegare un account; il 20% dei suoi utenti già gli chiedeva consigli d'acquisto.",
+    "descrizione": "Instinct è un assistente basato sull'intelligenza artificiale che si usa come un contatto: gli si scrive in iMessage o via RCS, oppure dalle sue app per iPhone e Android, uscite la settimana scorsa. Da lunedì 21 dicembre, negli Stati Uniti, può interrogare Alexa for Shopping e proporre prodotti di Amazon senza che l'utente colleghi il proprio account. Secondo il fondatore Noah Shinn, circa il 20% degli utenti attivi chiedeva già a Instinct aiuto per gli acquisti.\n\nLe due aziende comunicano attraverso lo Shopping Model Context Protocol di Amazon: Instinct fa le domande, Alexa risponde con i prodotti. L'accordo è esclusivo, perché Amazon tiene il catalogo chiuso agli assistenti di Meta, OpenAI e Google. Nessuna delle due ha reso noti i termini commerciali, né se fra i consigli possano comparire prodotti sponsorizzati.",
+    "approfondimento": {
+     "titolo": "Il catalogo di Amazon si apre a una startup, non ai grandi assistenti",
+     "punto": "Meta, OpenAI e Google non possono cercare nei prodotti di Amazon; una startup che vive dentro iMessage sì. È una mossa nella concorrenza fra assistenti, più che una notizia sui messaggi di Apple.",
+     "sotto": [
+      "Il collegamento passa per un protocollo che Amazon ha costruito apposta, lo Shopping Model Context Protocol: due assistenti che si parlano fra loro, uno che conosce l'utente e uno che conosce il catalogo. Per chi scrive a Instinct il risultato è una lista di prodotti dentro la conversazione, come nell'esempio raccontato da iClarified: chi si prepara a una corsa e chi ha perso le cuffie e cerca un paio di Bose QuietComfort.",
+      "C'è però un limite pratico, segnalato da TechCrunch: si sfoglia dentro Instinct, ma per pagare si passa da Alexa. L'acquisto, quindi, resta dentro Amazon. Android Authority legge l'accordo soprattutto come una mossa contro Meta, OpenAI e Google, i tre assistenti a cui il catalogo resta chiuso.",
+      "Apple nell'annuncio non compare. iMessage qui è un canale, come lo è RCS su Android, e per ora non è noto se Apple abbia qualcosa da dire sugli assistenti che vendono attraverso i suoi messaggi. MacDailyNews invita alla prudenza: senza sapere come vengono scelti i prodotti, i consigli di un assistente vanno presi come quelli di uno scaffale ordinato da un algoritmo."
+     ]
+    }
+   },
+   "iphone-18-retro-vetro-piatto": {
+    "title": "L'iPhone 18 potrebbe passare a un retro in vetro piatto, più semplice da produrre",
+    "sintesi": "Secondo il leaker Fixed Focus Digital, Apple userebbe per iPhone 18 e 18e un foglio di vetro piatto al posto del retro ricavato da un unico blocco, in uso dall'iPhone 11.",
+    "descrizione": "Dall'iPhone 11 Apple ricava il retro dell'iPhone da un unico blocco di vetro, lavorato anche attorno alla zona delle fotocamere. Secondo Fixed Focus Digital, un account di Weibo, l'iPhone 18 userebbe invece un foglio sottile di vetro piatto: niente più lavorazione, e lo stesso pannello e lo stesso processo produttivo per iPhone 18 e iPhone 18e, che avrebbe una sola fotocamera.\n\nLe riproduzioni non aiutano a decidere. Quelle di Vadim Yuryev mostrano i due obiettivi sporgere direttamente dal retro piatto; quella di Sonny Dickson, di novembre, conserva il rialzo a pillola dell'iPhone 17. I due modelli sono attesi entro marzo 2027 con chip A20, 9 GB di RAM e una batteria da 4.430 mAh. Come ricorda iPhone in Canada, iPhone 18 Pro, Pro Max e Duo sono già usciti in autunno.",
+    "approfondimento": {
+     "titolo": "Un pannello per due iPhone: dove Apple cercherebbe il risparmio",
+     "punto": "Se la voce è giusta, il risparmio non starebbe tanto nel vetro quanto nella fabbrica: un solo pannello e una sola lavorazione per due modelli. Ma per ora le riproduzioni dicono cose diverse.",
+     "sotto": [
+      "Lavorare un retro da un blocco di vetro vuol dire asportare materiale attorno al rialzo delle fotocamere, pezzo per pezzo. Un foglio piatto si taglia e basta. La voce di Fixed Focus Digital mette l'accento proprio su questo: usare lo stesso processo per iPhone 18 e 18e, che condividerebbero anche il pannello. Quando due modelli condividono un componente, è probabile che il guadagno stia nei volumi e nella semplicità della linea di montaggio più che nel costo del materiale.",
+      "Il dubbio sta nelle riproduzioni. Vadim Yuryev di Max Tech ha mostrato modelli in cui i due obiettivi escono direttamente dal retro; Sonny Dickson, a novembre, ne aveva pubblicato uno con il rialzo a pillola. In genere sono costruiti su informazioni della filiera, e non possono essere entrambi giusti. Gadget Review riprende AppleInsider nel definire altalenante il passato di Fixed Focus Digital.",
+      "Il contesto spiega perché se ne parla adesso. Con iPhone 18 Pro, Pro Max e Duo usciti in autunno, il modello base e il 18e arrivano in primavera, separati dalla gamma alta. Un retro più semplice si adatterebbe a un telefono pensato per stare in una fascia di prezzo più bassa, ma è una nostra ipotesi: nessuna fonte parla di prezzo."
+     ]
+    }
+   },
+   "foto-libreria-recenti-in-cima": {
+    "title": "Apple prova una Libreria di Foto con le immagini più recenti in cima",
+    "sintesi": "Nel codice di iOS 27.3 c'è un'impostazione, oggi spenta, che capovolge la Libreria di Foto e aggiunge una fila di filtri: sarebbe il terzo ripensamento dell'app dal 2024.",
+    "descrizione": "L'esploratore di codice pdfu ha trovato in iOS 27 i segni di un altro cambio per l'app Foto. La Libreria si aprirebbe con le foto più recenti in alto, invece che in fondo come oggi, e avrebbe una nuova fila di filtri. L'impostazione che la attiva si chiama enableReversedLibraryTab ed è disattivata in iOS 27.3, quindi chi aggiorna non la vede.\n\nFoto è già cambiata due volte in poco tempo. Con iOS 18 Apple l'aveva ridisegnata in una sola schermata, una scelta molto criticata; con iOS 26 erano tornate le schede separate per Libreria e Collezioni. Non è la prima scoperta di pdfu: a inizio dicembre, ricorda AppleInsider, aveva anticipato i limiti giornalieri di Siri AI e un Liquid Glass più morbido in prova.",
+    "approfondimento": {
+     "titolo": "Foto cambia ancora: il terzo ripensamento in tre anni",
+     "punto": "La Libreria capovolta è un dettaglio, ma arriva dopo due ridisegni in due anni. Apple sembra ancora cercare il modo giusto di mostrare migliaia di foto su uno schermo piccolo.",
+     "sotto": [
+      "Oggi la Libreria si apre in fondo, sull'ultima foto scattata, e per tornare indietro nel tempo si scorre verso l'alto. È l'ordine di un rullino che si allunga, e chi usa l'iPhone da anni ci è abituato. Mettere le foto recenti in cima avvicinerebbe Foto a quello che succede in genere nelle app social, dove la cosa più nuova sta in alto. La fila di filtri, nelle schermate di pdfu, servirebbe a restringere la vista senza passare dalle Collezioni.",
+      "Il precedente pesa. Il ridisegno di iOS 18 aveva unito tutto in un'unica schermata ed era stato molto criticato; con iOS 26 Apple ha rimesso le schede separate. Un nuovo cambio di ordine, dopo due assestamenti, andrebbe spiegato bene a chi ha appena ritrovato i propri riferimenti.",
+      "Per ora resta tutto nel codice. Un'impostazione disattivata può diventare una funzione, restare un esperimento interno o sparire; non è noto se Apple pensi a un'opzione o a un cambio per tutti. Il primo momento utile per vederla sarà una prossima beta, e in genere i cambi di questa portata Apple li presenta alla conferenza di giugno."
+     ]
+    }
+   },
+   "apple-openai-sospensione-prove": {
+    "title": "Apple chiede di fermare la raccolta di prove sulle accuse di OpenAI finché il giudice non decide se archiviarle",
+    "sintesi": "Dopo aver chiesto di respingere le 12 controaccuse di OpenAI, Apple vuole sospendere le oltre 70 richieste di prove collegate, fra cui le copie dei suoi dispositivi.",
+    "descrizione": "Il 19 dicembre avevamo raccontato la richiesta di Apple di respingere le 12 controaccuse con cui OpenAI risponde alla causa per furto di segreti industriali. Il 18 dicembre, insieme a quella richiesta, Apple ha depositato al tribunale di San Jose una seconda mozione: sospendere la raccolta di prove sulle controaccuse finché il giudice non avrà deciso sulla prima.\n\nOpenAI ha già presentato almeno 70 richieste. Vuole copie forensi dei dispositivi di Apple, le comunicazioni con fornitori esterni fino a dieci anni fa e le azioni legali avviate contro altri ex dipendenti. Negli atti Apple accusa OpenAI di aver chiesto un calendario rapido e poi di aver rallentato, consegnando «almost no technical documents» sui prodotti sviluppati con i segreti contesi. Il processo resta fissato al 19 luglio 2027.",
+    "approfondimento": {
+     "titolo": "Settanta richieste di prove e un processo che non si sposta",
+     "punto": "La mozione non entra nel merito: chiede di non dover mostrare documenti riservati a un concorrente prima che il giudice dica se le accuse di OpenAI stanno in piedi.",
+     "sotto": [
+      "Nelle cause americane la fase delle prove, il discovery, è quella in cui ciascuna parte può chiedere all'altra documenti, email e dati. In genere, per un'azienda, è anche la fase più delicata, perché costringe a consegnare materiale riservato. Apple chiede di non doverlo fare per le controaccuse finché non si sa se sopravvivranno: se il giudice le respingesse, le richieste collegate cadrebbero con loro.",
+      "Le date spiegano la fretta. I documenti vanno consegnati entro il 5 febbraio e la raccolta delle prove si chiude il 12 marzo, quattro mesi prima del processo. Negli atti Apple ricorda che il calendario stretto l'avevano chiesto proprio gli imputati, OpenAI e i due ex dipendenti, che si erano detti «committed to moving quickly on discovery», e sostiene che da allora abbiano rallentato.",
+      "La causa è aperta da luglio: Apple accusa OpenAI, due suoi ex dipendenti e io Products, la società di Jony Ive, di aver portato via segreti industriali. OpenAI risponde accusando Apple di furto di segreti, interferenze con i fornitori, violazioni della privacy e limiti illeciti alla libertà dei dipendenti di cambiare lavoro. Per ora il giudice non si è pronunciato su nessuna delle due mozioni."
+     ]
+    }
+   },
+   "apple-2027-ventidue-prodotti": {
+    "title": "Nel 2027 Apple potrebbe lanciare più di 22 prodotti. Sei sono iPhone",
+    "sintesi": "9to5Mac mette in fila le indiscrezioni sul 2027: la gamma di iPhone più ampia di sempre per i vent'anni, quasi tutti gli iPad nuovi, un Watch ridisegnato e gli occhiali Apple Vision.",
+    "descrizione": "9to5Mac ha raccolto le indiscrezioni uscite finora sui prodotti Apple del 2027 e ne conta più di 22. Il gruppo più numeroso è l'iPhone, che compie vent'anni: iPhone Air 2 con una fotocamera ultra grandangolare, iPhone 20 Pro e Pro Max con un nuovo design, iPhone 19 Pro e Pro Max nell'aspetto attuale e un iPhone Duo 2 senza cambi esterni.\n\nQuasi tutti gli iPad si rinnoverebbero a inizio anno, con l'iPad base che guadagna Apple Intelligence e l'Air che passa all'OLED; resta fuori l'iPad mini, appena aggiornato. Sul Mac sono attesi un MacBook Neo 2 con 12 GB di RAM e i nuovi MacBook Air e Pro. L'Apple Watch avrebbe un ridisegno completo su tutti i modelli, e fra i prodotti nuovi ci sono gli occhiali Apple Vision, gli AirPods Pro 4 e un HomeView Ultra da 9 pollici."
+   },
+   "x-liquid-glass-iphone": {
+    "title": "X adotta Liquid Glass su iPhone per tutti gli utenti",
+    "sintesi": "Dopo un lungo test l'app di X per iPhone passa al design di iOS 26: la barra delle schede galleggia sopra i post e, scorrendo, si riduce a due pulsanti.",
+    "descrizione": "L'app di X per iPhone ha adottato Liquid Glass, il design introdotto da Apple con iOS 26, per tutti gli utenti. L'ha annunciato il responsabile del design Benji Taylor: «Now available to everyone on iOS». La barra delle schede ora galleggia sopra i post e, mentre si scorre, si riduce a due pulsanti, la home e quello per scrivere. Il riquadro di risposta si allarga per allegare foto senza uscire dalla conversazione.\n\nIl test, aperto solo ad alcuni utenti, era durato a lungo. Come ricorda 9to5Mac, XChat, l'app di messaggi lanciata ad aprile e chiusa a settembre, aveva avuto la tastiera di iOS 26 prima dell'app principale."
+   },
+   "messaggi-ios27-tapback-risposte": {
+    "title": "In iOS 27 Messaggi raggruppa le notifiche delle reazioni e suggerisce risposte nel proprio stile",
+    "sintesi": "Le reazioni ai messaggi arrivano in una sola notifica invece che una per volta, e le risposte rapide si adattano al modo di scrivere di chi le usa.",
+    "descrizione": "iOS 27 porta due cambi in Messaggi. Il primo riguarda le reazioni, i Tapback: invece di una notifica per ogni «mi piace» o cuore messo a un messaggio, iOS 27 le raggruppa in una sola quando può.\n\nIl secondo riguarda le risposte suggerite. Da iOS 18 il sistema proponeva risposte rapide guardando il contenuto del messaggio ricevuto; con iOS 27 tiene conto anche di come scrive l'utente, e i suggerimenti si avvicinano al suo stile. Ne ha scritto 9to5Mac."
+   },
+   "dove-condivisione-durata-personalizzata": {
+    "title": "Con iOS 27 Dov'è condivide la posizione per il tempo che si sceglie",
+    "sintesi": "Oltre a un'ora, fino a fine giornata o per sempre, ora si può fissare una durata in minuti, ore o giorni, oppure la data e l'ora in cui la condivisione si ferma.",
+    "descrizione": "Fino a iOS 26 l'app Dov'è offriva tre scelte per condividere la propria posizione con amici e familiari: per un'ora, fino alla fine della giornata o a tempo indeterminato. Con iOS 27 c'è una quarta opzione, una durata personalizzata, che permette di indicare un numero di minuti, ore o giorni, oppure la data e l'ora esatte in cui la condivisione finirà.\n\nApple la presenta pensando a un evento o a un fine settimana fuori. È il caso raccontato da 9to5Mac: chi viaggia o ha ospiti finiva per scegliere «a tempo indeterminato» e poi doveva ricordarsi di interrompere la condivisione a mano."
+   },
+   "apple-music-anteprime-storie": {
+    "title": "Apple Music prepara le anteprime di album e playlist in stile Storie",
+    "sintesi": "Tenendo premuta una copertina si ascolterebbe un assaggio dei primi brani, con una barra a segmenti come nelle Storie di Instagram; la funzione è nel codice ma non è attiva.",
+    "descrizione": "pdfu, che studia il codice dei sistemi Apple, ha mostrato in un video una funzione di Apple Music non ancora disponibile. Tenendo premuto un album o una playlist la copertina si ingrandisce e diventa una scheda, con il titolo del brano e una barra divisa in segmenti, uno per canzone: nel video ne compaiono 5. Un tocco sul lato destro passa al brano successivo, l'audio parte spento e si accende con un pulsante.\n\nLe playlist della stessa sezione restano ai lati e si possono scorrere in fila, senza tornare all'elenco. Sotto la scheda c'è il menu per avviare l'ascolto, anche in ordine casuale, o aggiungere la raccolta alla libreria. Lo racconta iSpazio."
+   },
+   "apple-tv-record-timberlake-snoopy": {
+    "title": "TIMBERLAKE e 12 Days of Snoopy sono i debutti più visti di sempre su Apple TV nei loro generi",
+    "sintesi": "La docuserie su Justin Timberlake è il debutto non di finzione più visto della piattaforma, lo speciale dei Peanuts il migliore per bambini e famiglie.",
+    "descrizione": "Apple TV ha confermato due record di visualizzazioni. TIMBERLAKE, la docuserie su Justin Timberlake, è il debutto più visto di sempre fra i programmi non di finzione: lo ha riportato per primo The Wrap, e la serie è rimasta in testa alle classifiche dell'app per buona parte della sua uscita. 12 Days of Snoopy è invece il miglior debutto fra i titoli per bambini e famiglie, davanti a tutti gli speciali dei Peanuts degli ultimi anni.\n\nTara Sorensen, che dirige i programmi per bambini di Apple TV, ha detto ad Animation Magazine che il risultato riflette «the momentum of our kids and family slate»."
+   },
+   "macrumors-prodotto-anno-2026": {
+    "title": "Per la redazione di MacRumors il prodotto Apple del 2026 è il MacBook Neo. Secondo l'iPhone Duo",
+    "sintesi": "Quattro redattori scelgono il MacBook Neo per il prezzo d'ingresso più basso di sempre con componenti di fascia alta; due preferiscono l'iPhone Duo.",
+    "descrizione": "MacRumors non ha un vincitore unico, ma il MacBook Neo raccoglie più voti di tutti: lo scelgono Eric Slivka, Juli Clover, Joe Rossignol e Hartley Charlton, che apprezzano un Mac dal prezzo d'ingresso più basso di sempre con componenti di fascia alta. Rossignol nota che resta conveniente anche dopo il rincaro: «Even at its current starting price of $699, up from $599 at launch, the MacBook Neo remains a terrific value».\n\nL'iPhone Duo è il preferito di Dan Barbera e Marianne Schultz e il secondo per diversi altri. Fra le menzioni ci sono l'iPad mini e il MacBook Pro con schermo OLED, HomeView, lo Studio Display XDR e gli iPhone 18 Pro."
+   },
+   "canzone-anti-bbc-apple-music": {
+    "title": "Apple rimuove e poi rimette su iTunes una canzone di Natale contro la BBC",
+    "sintesi": "«Touched by the BBC» è sparita senza preavviso dallo store britannico nella settimana delle classifiche natalizie; tornata in vendita, è rientrata al nono posto.",
+    "descrizione": "«Touched by the BBC», brano satirico dei Crewkerne Gazette, il progetto di Joshua Bonehill-Paine, è sparito senza preavviso dall'iTunes Store britannico nella settimana che decide la classifica di Natale nel Regno Unito. Restava su Amazon e Spotify. Poi Apple l'ha rimesso in vendita, a 59 penny, ed è rientrato al nono posto della classifica di iTunes.\n\nLa canzone prende di mira la proposta del governo guidato da Andy Burnham di sostituire il canone BBC da 180 sterline con una tassa di 150 sterline per tutte le famiglie, e la BBC si rifiuta di trasmetterla in radio. Apple non ha spiegato la rimozione. «We're glad it's back, but the fans who have been backing it deserve an answer», ha scritto Bonehill-Paine su X."
+   },
+   "next-trenta-anni-jobs": {
+    "title": "Trent'anni fa Apple comprava NeXT e riportava a casa Steve Jobs",
+    "sintesi": "Il 20 dicembre 1996 Apple annunciava l'acquisto di NeXT per 400 milioni di dollari: il suo sistema NeXTSTEP è diventato la base di Mac OS X e dei sistemi di oggi.",
+    "descrizione": "Il 20 dicembre 1996 Apple annunciava l'acquisto di NeXT, l'azienda fondata da Steve Jobs dopo l'uscita da Cupertino, per 400 milioni di dollari. Con la società tornava Jobs, che di lì a poco avrebbe ripreso la guida di Apple. Con NeXT arrivava NeXTSTEP, un sistema operativo basato su Unix, che è diventato la base di Mac OS X.\n\nLo ricordano MacRumors e Tom's Hardware. Sotto l'articolo di MacRumors un lettore corregge la ricostruzione più diffusa: Jobs ha avviato la rinascita di Apple, ma non ha fatto in tempo a vederla diventare l'azienda più preziosa al mondo."
+   },
+   "airpods-dieci-anni": {
+    "title": "Dieci anni fa arrivavano i primi AirPods, dopo un rinvio e sei settimane di attesa",
+    "sintesi": "Presentati a settembre 2016 con l'iPhone 7 senza jack, i primi AirPods arrivarono pochi giorni prima di Natale; l'attesa per le spedizioni restò di sei settimane fino ad agosto 2017.",
+    "descrizione": "Dieci anni fa, sei giorni prima di Natale del 2016, i primi AirPods arrivavano a chi li aveva ordinati. Apple li aveva presentati il 7 settembre, lo stesso giorno in cui confermava che l'iPhone 7 non avrebbe più avuto il jack per le cuffie. Il lancio era previsto per fine ottobre, poi rinviato senza data. Gli ordini aprirono il 13 dicembre a 159 dollari, e già il giorno dopo l'attesa negli Stati Uniti era di sei settimane: lo restò fino ad agosto 2017.\n\nIl gambo bianco all'epoca fu deriso, paragonato a zanne di elefante e a testine di spazzolino elettrico. Lisa Eadicicco, su Time, scriveva: «If AirPods take off and become more common, of course, this weirdness factor may wear off»."
+   },
+   "darkroom-7-8-confronto": {
+    "title": "Darkroom 7.8 mostra la foto prima e dopo le modifiche, divisa da una linea da trascinare",
+    "sintesi": "Con Split Compare l'originale e la versione modificata si vedono insieme sulla stessa foto; su iPhone il pulsante Esporta lascia il posto a Salva e Copia.",
+    "descrizione": "L'app di fotoritocco Darkroom, alla versione 7.8, introduce Split Compare: si trascina una linea sulla foto e ai suoi due lati si vedono l'originale e la versione modificata, in tempo reale. Finora per confrontarle bisognava tenere premuto sulla foto e poi rilasciare. Su iPad e Mac c'è anche la vista 2 Up, con le due versioni affiancate per intero.\n\nSu iPhone il pulsante Esporta diventa Quick Save, con Salva e Copia a portata di tocco, e un preset si può passare a un amico con AirDrop senza pubblicarlo nella community. Fino al 4 gennaio il primo anno di Darkroom+ è scontato del 30%."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 13,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

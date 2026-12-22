@@ -1,0 +1,168 @@
+{
+ "ai": [
+  {
+   "id": "claude-opus-sonnet-5-6",
+   "lab": "anthropic",
+   "kind": "modello",
+   "title": "Anthropic presenta Claude Opus 5.6 e Sonnet 5.6, allo stesso prezzo dei precedenti",
+   "sintesi": "Opus 5.6 sale al primo posto dell'indice di Artificial Analysis con 65 punti, a meno della metà del costo per compito di Fable 5.2; Sonnet 5.6 diventa il modello del piano gratuito.",
+   "note": "Anthropic li presenta come più bravi nel codice, nell'analisi e nel design; Opus 5.6 migliora soprattutto nella visione e nel senso dello spazio, utili per simulazioni, modelli 3D e grafica fatta col codice. Su Terminal-Bench 4.1 segna 73,0% contro il 67,3% di GPT-6.3 Astra. Arrivano i «3D Builds», un nuovo tipo di artifact per creare e modificare modelli 3D, e fino al 3 gennaio i limiti d'uso raddoppiano sui piani a pagamento. Le richieste su biologia, sicurezza informatica, crittografia e pre-addestramento dei modelli vengono dirottate verso un modello precedente: Anthropic ammette che all'inizio bloccherà anche lavori innocui.",
+   "modello": {
+    "nome": "Claude Opus 5.6",
+    "famiglia": "punta"
+   },
+   "link": "https://www.anthropic.com/news/claude-opus-5-6",
+   "source": "Anthropic"
+  },
+  {
+   "id": "openai-voyager-gpt-ada",
+   "lab": "openai",
+   "kind": "affari",
+   "title": "OpenAI apre GPT-Ada, il suo modello non pubblicato, solo ai partner del programma Voyager",
+   "sintesi": "Con Voyager OpenAI fa pagare l'accesso anticipato a GPT-Ada: fra i primi partner ci sono AMD, Shopify ed Epic Games, e secondo Axios alcune trattative valgono centinaia di milioni.",
+   "note": "GPT-Ada è un modello sperimentale per il codice, la progettazione di chip e lo sviluppo di giochi: OpenAI racconta che un solo ingegnere ci ha scritto in due giorni un motore JavaScript, e che il modello ha costruito da solo in un fine settimana un programma di poker che Noam Brown considera il più forte della sua categoria. Le aziende pagano a token, con prezzi non comunicati. Axios riferisce che anche Anthropic sta discutendo accordi simili, e che alcuni clienti temono che i modelli migliori smettano di arrivare al pubblico; OpenAI risponde che Voyager anticipa modelli che altrimenti sarebbero rimasti interni.",
+   "link": "https://openai.com/index/voyager",
+   "source": "OpenAI"
+  },
+  {
+   "id": "anthropic-limite-velocita",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Anthropic ha tenuto per 14 giorni un suo nuovo modello lontano dalla ricerca su modelli più potenti",
+   "sintesi": "Nella prova di Anthropic solo lo 0,3% dell'uso del nuovo modello interno è andato alla ricerca che doveva restare ferma, contro circa il 12% del modello precedente nelle prime due settimane.",
+   "note": "È il «limite di velocità» annunciato il 30 novembre: per 14 giorni un nuovo modello di frontiera poteva servire per la sicurezza ma non per costruire modelli più capaci, per rallentare il ciclo in cui l'AI migliora sé stessa. Il modello, chiamato «Model 8», ha finito l'addestramento il 3 dicembre; nelle prime prove non era più capace del precedente in generale, ma era molto più bravo a scrivere kernel, il codice che fa girare i modelli sui chip. Anthropic pubblica il metodo perché altri laboratori e i legislatori possano adottarlo.",
+   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Anthropic"
+  },
+  {
+   "id": "gpt-6-2-cyber",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "OpenAI dà ai difensori verificati GPT-6.2 Cyber e allenta le restrizioni sulla sicurezza informatica",
+   "sintesi": "Secondo OpenAI, GPT-6.2 Cyber batte GPT-6.3 Astra, Gemini Titanium e Claude Mythos 5.2 su ExploitBench Plus, la prova che trasforma una falla nota di Chrome in un attacco funzionante.",
+   "note": "Il modello è riservato alle squadre di Daybreak Red, il programma di OpenAI per i difensori verificati, che si erano lamentate di limiti troppo stretti sui modelli normali. OpenAI dice che GPT-6.2 Cyber e GPT-6.3 Astra hanno trovato ciascuno falle nel kernel di Windows stimate oltre un milione di dollari di ricompense. Il prezzo non è stato comunicato. Esce lo stesso giorno in cui Anthropic, con Opus 5.6, fa l'opposto e all'inizio blocca quasi tutto il lavoro di sicurezza informatica.",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "congresso-export-chip",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Il Congresso approva all'unanimità tre leggi che stringono l'export dei chip per l'AI",
+   "sintesi": "La Camera ha votato 331 a 0 dopo il via libera del Senato: i chip avanzati dovranno poter verificare dove si trovano prima di essere esportati, e ora tocca a Trump firmare.",
+   "note": "Il pacchetto riunisce AI OVERWATCH Act, MATCH Act e Chip Security Act: più controllo del Congresso sulle esportazioni, più limiti alle macchine per produrre chip e meccanismi di localizzazione obbligatori. A spingere i parlamentari dei due partiti sono state le audizioni di Jensen Huang, il capo di Nvidia, e l'accusa al segretario al Commercio Howard Lutnick di essere stato troppo morbido con l'azienda. Non è ancora chiaro se Trump firmerà.",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge"
+  },
+  {
+   "id": "new-york-dati-addestramento",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "New York obbliga chi sviluppa modelli generativi a pubblicare con quali dati li ha addestrati",
+   "sintesi": "La governatrice Kathy Hochul ha firmato due leggi: una chiede un riassunto pubblico dei dati di addestramento, l'altra impone metadati che dichiarano i contenuti fatti o ritoccati con l'AI.",
+   "note": "Gli sviluppatori non devono consegnare i dati, solo una descrizione generale delle raccolte usate, che dovrebbe rivelare distorsioni e uso di dati privati. Il deputato Alex Bores dice che servirà anche ad artisti e autori, ma un riassunto difficilmente basta a dimostrare che un'opera precisa è stata usata. La seconda legge vieta alle grandi piattaforme di togliere i metadati e le obbliga a mostrarli quando li trovano.",
+   "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "instinct-amazon",
+   "lab": "altri",
+   "kind": "funzione",
+   "thread": "agenti-personali",
+   "title": "Instinct è il primo agente AI di terzi a cui Amazon apre il suo catalogo",
+   "sintesi": "L'agente di Instinct può consigliare prodotti di Amazon senza collegare l'account, ma per pagare rimanda ad Amazon: gli altri agenti, Muse di Meta compreso, erano stati bloccati.",
+   "note": "Amazon aveva fermato gli agenti che fanno acquisti sulla sua piattaforma citando privacy e sicurezza. Instinct, che ha lanciato la sua app all'inizio di dicembre, aggira il problema non automatizzando il pagamento: l'agente propone gli articoli e rimanda all'app o al sito di Amazon. Secondo TechCrunch, l'accordo tiene Alexa dentro il passaggio finale dell'acquisto.",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge"
+  },
+  {
+   "id": "mollick-macchina-ottone",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Ethan Mollick va a dormire e Claude Opus 5.6 gli costruisce un modello linguistico fatto di ingranaggi d'ottone",
+   "note": "Il professore della Wharton aveva chiesto «la macchina più complicata e incredibile» che facesse qualcosa di minimo. Al risveglio Opus 5.6 aveva modellato in 3D ogni ingranaggio e puleggia, addestrato un minuscolo modello da 24 parole e codificato i risultati nelle posizioni delle parti: la macchina dice se il tè è caldo. Ha anche scritto, animato e musicato un film di 12 minuti che la spiega, tutto in codice; con lo stesso metodo Mollick ha ottenuto un film di 49 minuti dal «Richiamo di Cthulhu», in 87.000 righe di codice.",
+   "prova": "Apri il post di Mollick e avvia la macchina dal link: le parti si muovono parola per parola",
+   "prompt": "build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a huge amount of work to answer a question?)",
+   "prompt_lingua": "en",
+   "strumento": "Claude Opus 5.6",
+   "passi": [
+    "Apri «Machines I Built in My Sleep» su oneusefulthing.org",
+    "Segui il link alla macchina dal vivo",
+    "Guarda le pulegge comporre la risposta"
+   ],
+   "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "source": "One Useful Thing"
+  },
+  {
+   "id": "albert-pellicano-opus",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Lo stesso pellicano in bicicletta, da Opus 4.5 a Opus 5.6: il confronto di Alex Albert",
+   "note": "Alex Albert di Anthropic ha dato lo stesso prompt a Opus 4.5, il miglior modello di inizio 2026, e a Opus 5.6, mettendo i due video fianco a fianco. Oltre al prompt, il modello sapeva solo quali strumenti aveva, fra cui Blender e altre librerie aperte: trama e musica le ha decise da solo. Simon Willison, che usa il pellicano come prova fissa, lo definisce «pretty special».",
+   "prova": "Incolla il prompt in Claude con Opus 5.6 e digli quali strumenti può usare",
+   "prompt": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+   "prompt_lingua": "en",
+   "strumento": "Claude Opus 5.6 + Blender",
+   "segnale": "21.876 mi piace e 1,4 milioni di visualizzazioni su X",
+   "passi": [
+    "Apri Claude e scegli Opus 5.6",
+    "Incolla il prompt del pellicano",
+    "Indica gli strumenti a disposizione, come Blender"
+   ],
+   "link": "https://x.com/alexalbert__/status/2135100921264971953",
+   "source": "X"
+  },
+  {
+   "id": "willison-sfo-robot",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Simon Willison trasforma l'aeroporto di San Francisco in un robot gigante con Opus 5.6, dall'iPhone",
+   "note": "In attesa del volo, Willison ha chiesto a Opus 5.6, dall'app Claude per iPhone, di studiare le mappe dei terminal di SFO e di animarli mentre si alzano e diventano un robot che cammina. Ne è uscita un'animazione in HTML e JavaScript; preso sul serio il «fisica credibile», il modello ha aggiunto una modalità che mostra il baricentro. In un'altra prova, al livello di sforzo massimo, ha lavorato 50 minuti per un video, e a un certo punto ha trasformato l'audio in immagine per controllarne i livelli con la vista.",
+   "prova": "Apri l'app Claude, scegli Opus 5.6 e incolla il prompt con il tuo aeroporto",
+   "prompt": "Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible",
+   "prompt_lingua": "en",
+   "strumento": "Claude Opus 5.6, sforzo medio, app per iPhone",
+   "passi": [
+    "Apri l'app Claude e scegli Opus 5.6",
+    "Incolla il prompt e cambia l'aeroporto",
+    "Apri l'animazione HTML che ti restituisce"
+   ],
+   "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "yearbib-strava",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Il riepilogo annuale di Strava è a pagamento: Om Lahore lo rifà gratis con Claude Code",
+   "note": "Strava riserva agli abbonati il suo «Year in Sport», e l'abbonamento negli Stati Uniti costa 80 dollari l'anno. Lahore, uno sviluppatore di Mumbai che Strava nemmeno la usa, ha scritto con Claude Code Yearbib: legge nel browser l'archivio .ZIP che ogni atleta può scaricare gratis e lo trasforma in schede da condividere, disegnate come un pettorale con le spille o una medaglia. «The code came together fast. Most of my time went on the cards themselves», ha detto ad Ars Technica. Il codice è su GitHub.",
+   "prova": "Scarica l'esportazione dei dati da Strava e caricala su yearbib.vercel.app",
+   "strumento": "Claude Code",
+   "passi": [
+    "Chiedi a Strava l'esportazione del tuo account",
+    "Apri yearbib.vercel.app",
+    "Carica il file .ZIP e condividi le schede"
+   ],
+   "link": "https://yearbib.vercel.app/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "critterz-gpt-ada",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "OpenAI costruisce con GPT-Ada due giochi in Unreal in due settimane, e uno si scarica già per Mac",
+   "note": "Per CRITTERZ, tratto da un cortometraggio animato, GPT-Ada ha ricostruito l'isola del film e reso giocabile la protagonista partendo da spezzoni e disegni. Per Bite Size Town, dove si comincia come una piccola spillatrice che morde una mela di legno, ha generato circa 600 oggetti distruttibili, ognuno con il suo modo di rompersi: quattro ore a oggetto, dove secondo OpenAI un artista impiega da qualche giorno a una settimana. CRITTERZ è scaricabile per Mac e Windows; Bite Size Town arriverà gratis.",
+   "prova": "Scarica CRITTERZ per Mac e gioca l'isola costruita dal modello",
+   "strumento": "GPT-Ada in Codex + Unreal Engine 5.9",
+   "passi": [
+    "Apri l'articolo di The Decoder su GPT-Ada",
+    "Segui il link per scaricare CRITTERZ",
+    "Installalo sul Mac e gioca"
+   ],
+   "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-12-22"
+}
