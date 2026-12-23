@@ -1,0 +1,297 @@
+{
+ "giorno": "2026-12-23",
+ "prima": {
+  "intro": "Una giornata di fine anno con la sicurezza in primo piano: la falla chiusa da iOS 27.3.1 ha ora un racconto più completo, e gli iPhone rimasti a iOS 26 sembrano esclusi dalle correzioni. Dalla Corea arriva una sanzione insolita, un avviso pubblico sul sito di Apple. Sul Mac, intanto, si allarga quello che si può fare fuori da macOS: Linux su ogni chip Apple Silicon e le vecchie app PowerPC che tornano ad aprirsi.",
+  "top3": [
+   "La falla chiusa da iOS 27.3.1 trovata anche con un modello di OpenAI",
+   "La Corea del Sud obbliga Apple ad ammettere le violazioni sul suo sito",
+   "Linux arriva su tutti i Mac con Apple Silicon, dall'M1 all'M6"
+  ],
+  "editoriale": {
+   "titolo": "Quanto dura un dispositivo, e chi lo decide",
+   "testo": [
+    "Fino a quando un dispositivo o un programma restano davvero utilizzabili, e chi lo stabilisce? Oggi la domanda torna in forme diverse. Apple sembra aver smesso di correggere le falle di iOS 26 sugli iPhone: l'ultimo aggiornamento di sicurezza è del 9 novembre, e per restare protetti l'unica strada è iOS 27, che tutti quegli iPhone possono installare. Nello stesso giorno The Browser Company spegne Arc su Mac e Windows, e chi lo usava ogni giorno deve cambiare browser entro una data che non ha scelto.",
+    "Intanto, fuori da Apple, c'è chi allunga la vita delle macchine per conto proprio. Aurora Silicon porta Linux su ogni Mac con Apple Silicon, dall'M1 all'M6, e chi lo prova lo descrive già adatto all'uso quotidiano. Behistun riapre su macOS Golden Gate programmi PowerPC di oltre vent'anni fa, come Photoshop CS2 e Office 2004. Sono progetti indipendenti, con limiti dichiarati e discussioni accese, ma rispondono a un bisogno concreto: continuare a usare quello che si possiede.",
+    "Le due cose non si contraddicono. Chiudere il supporto a un sistema che ha un successore gratuito è una scelta comprensibile, e per la sicurezza spesso è la più sensata. Chi rimanda un aggiornamento, però, di solito ha una ragione, un'app che non funziona più o semplicemente l'abitudine, e avrebbe bisogno di sapere con chiarezza che cosa rischia. Oggi deve ricavarlo dalle incongruenze di un documento di supporto, ed è forse questa la parte che manca."
+   ],
+   "notizie": [
+    "ios-26-fine-aggiornamenti",
+    "aurora-silicon-linux-beta",
+    "behistun-powerpc-apple-silicon",
+    "arc-chiude-mac-windows"
+   ]
+  },
+  "news": {
+   "ios-27-3-1-falla-gpt-cyber": {
+    "title": "La falla chiusa da iOS 27.3.1 è stata trovata anche grazie a un modello di OpenAI",
+    "sintesi": "Maddie Stone, che ha segnalato ad Apple la falla del backup usata contro persone mirate, dice che GPT-6.2 Cyber di OpenAI è stato decisivo per risolvere il caso.",
+    "descrizione": "Ieri raccontavamo iOS 27.3.1 e la falla nel backup dell'iPhone che Apple considera già sfruttata. Oggi parla chi l'ha trovata. Maddie Stone, ricercatrice di OpenAI, ha scritto su X di aver lavorato di nuovo con Bill Marczak del Citizen Lab per neutralizzare «an in-the-wild 0-day», una vulnerabilità usata prima che esistesse una correzione. E ha dato credito a GPT-6.2 Cyber, il modello di OpenAI per la sicurezza informatica, che «was a true beast in helping us solve this puzzle».\n\nNella nota completa, riportata da AppleInsider, Apple parla di un attacco «extremely sophisticated» contro «specific targeted individuals». Un database SQLite costruito ad arte, elaborato durante il backup, permetteva di eseguire codice sull'iPhone; ora Apple limita le cartelle in cui il backup elabora questi database. Reuters ha chiesto ad Apple chi ci fosse dietro l'attacco e chi fossero i bersagli, senza ricevere una risposta immediata.",
+    "approfondimento": {
+     "titolo": "La caccia agli spyware ha un nuovo strumento: un modello di OpenAI",
+     "punto": "Chi ha trovato la falla attribuisce una parte del merito a un modello di intelligenza artificiale. Che cosa abbia fatto esattamente nell'indagine, però, non è stato spiegato, e Apple tace su chi abbia condotto l'attacco.",
+     "sotto": [
+      "Bill Marczak lavora al Citizen Lab della Munk School, all'Università di Toronto, il laboratorio che studia lo spyware usato contro persone precise. È anche il contesto in cui la vicenda viene letta fuori dalle testate dedicate ad Apple: The News International la colloca nel dibattito sullo spyware mercenario, venduto per colpire individui ad alto rischio. La formula della nota di Apple, un attacco contro «specific targeted individuals», in genere indica proprio questo: non un'infezione di massa, ma pochi bersagli scelti.",
+      "La parte nuova è il ruolo del modello. Stone, che lavora per OpenAI, ha ringraziato GPT-6.2 Cyber per l'aiuto a «solve this puzzle», ma non ha detto in quale fase: nell'analisi del codice malevolo, nella ricostruzione dell'attacco o nella verifica della correzione. The News International sottolinea il doppio ruolo dell'intelligenza artificiale, che serve a trovare le vulnerabilità e a difendersi. Lo stesso modello compare oggi anche nella sezione AI, dove ha forzato il firmware di un router quasi senza aiuto umano.",
+      "Restano aperte due domande. Apple non ha detto chi abbia condotto l'attacco né contro chi, e a Reuters non ha risposto subito. Secondo la nota, l'attacco ha colpito versioni precedenti a iOS 27.3. Per gli iPhone rimasti a iOS 26, intanto, non è arrivato nessun aggiornamento, come raccontiamo più sotto."
+     ]
+    }
+   },
+   "app-store-corea-avviso": {
+    "title": "In Corea del Sud il sito di Apple avvisa gli utenti che l'App Store ha violato la legge",
+    "sintesi": "Su ordine dell'autorità coreana delle comunicazioni, Apple ha pubblicato sul suo sito un avviso che ammette le violazioni sui pagamenti dell'App Store, dopo una multa di 20,81 miliardi di won.",
+    "descrizione": "Dal 19 dicembre il sito coreano di Apple mostra un avviso che nessuna azienda pubblicherebbe di sua iniziativa. Apple scrive: «Apple Inc. and Apple Distribution International Limited have received a corrective order for violations of the Telecommunications Business Act». Lo impone la Korea Media and Communications Commission, che il 28 ottobre aveva multato Apple per 20,81 miliardi di won, circa 15,5 milioni di dollari, per aver ostacolato i sistemi di pagamento alternativi. Google ha ricevuto una multa di 42,9 miliardi di won.\n\nLe contestazioni sono due: la commissione del 26% sui pagamenti esterni, a cui si sommano i costi del servizio di pagamento, e un calcolo della commissione sull'IVA diverso fra sviluppatori coreani e stranieri, applicato da luglio 2015 a gennaio 2023. Apple aveva tempo fino a oggi per presentare il piano di correzione e lo ha già pubblicato. Ha fatto sapere di non essere d'accordo con la decisione e di valutare le vie legali.",
+    "approfondimento": {
+     "titolo": "Quando la pena è un avviso sul sito: la Corea segue l'Italia del 2019",
+     "punto": "La multa pesa poco sui conti di Apple. È più insolito l'obbligo di ammettere la violazione sul proprio sito, davanti a chi cerca un'app: un tipo di sanzione che Apple aveva già ricevuto in Italia.",
+     "sotto": [
+      "Il precedente lo ricorda MacRumors. Nel 2019 il garante italiano della concorrenza aveva imposto ad Apple un avviso sulla homepage del sito italiano, dopo la vicenda degli aggiornamenti che rallentavano gli iPhone più vecchi. In entrambi i casi la sanzione passa dal canale che Apple cura di più, il suo sito, e si rivolge direttamente a chi compra.",
+      "La cifra della multa non racconta tutto. Secondo il Korea Herald, citato da Yahoo Finance, il diverso calcolo dell'IVA avrebbe fruttato ad Apple 149,6 miliardi di won in più fra luglio 2015 e gennaio 2023, circa 105,7 milioni di dollari: quasi sette volte la sanzione. MacRumors fa notare anche un accostamento involontario: subito sotto l'avviso compare lo slogan coreano dell'App Store, «Le app che ami. Da un posto di cui ti puoi fidare».",
+      "Per chi usa l'App Store in Italia non cambia nulla di immediato. Il caso si aggiunge agli scontri su commissioni e distribuzione delle app che Apple affronta in più paesi, come nota iPhone in Canada. La scadenza di oggi chiude solo la parte formale: Apple contesta la decisione e potrebbe portarla in tribunale."
+     ]
+    }
+   },
+   "aurora-silicon-linux-beta": {
+    "title": "Aurora Silicon porta Linux su tutti i Mac con Apple Silicon, dall'M1 all'M6",
+    "sintesi": "La beta pubblica di Aurora Silicon, nata dal lavoro di Asahi Linux, installa Linux accanto a macOS su ogni Mac da M1 a M6 e sul MacBook Neo, senza macchina virtuale.",
+    "descrizione": "Aurora Silicon ha pubblicato la beta del suo progetto per installare Linux sui Mac con Apple Silicon, costruito sul lavoro di Asahi Linux. Copre tutte le generazioni di chip, dall'M1 all'M6, e il MacBook Neo. Linux si installa accanto a macOS, senza macchina virtuale, e all'avvio si sceglie il sistema tenendo premuto il tasto di accensione. Serve macOS 27.2 o successivo.\n\nIl supporto all'hardware è ampio: ray tracing, ProMotion e HDR sui MacBook Pro, audio, videocamera, Touch ID e Secure Enclave. Secondo heise, quindici profili di installazione condividono un solo kernel, con Vulkan 1.4, OpenGL 4.6, la decodifica AV1 e Thunderbolt 5 a 80 Gbps. Le distribuzioni disponibili sono sei, fra cui Fedora e Debian; sul MacBook Neo il Wi-Fi funziona con tutte tranne Omarchy. Chi usa già Asahi Linux può migrare con un comando, senza reinstallare.",
+    "approfondimento": {
+     "titolo": "Linux sul Mac si usa già ogni giorno, ma la comunità di Asahi si divide",
+     "punto": "Su Hacker News la beta ha raccolto la discussione più ampia della giornata. Chi la usa da mesi la descrive pronta per l'uso quotidiano; altri accusano il progetto di aver preso il lavoro di Asahi Linux e di averlo riscritto con l'intelligenza artificiale.",
+     "sotto": [
+      "Il thread «Linux on Apple Silicon M1-M6» ha raccolto 799 punti e 661 commenti. Fra chi ha provato le versioni alpha c'è chi le ha usate per mesi su un MacBook Air M1, un Air M4 e un MacBook Pro M5 Max e le considera già adatte all'uso quotidiano, con un limite: sui Mac con M3 i giochi non vanno ancora bene. Un altro utente, su un Mac mini M6 da una o due settimane, racconta un'esperienza non indolore, ma che migliora a grande velocità.",
+      "Il punto controverso è il rapporto con Asahi Linux, il progetto da cui Aurora parte. Su Hacker News qualcuno ha coniato l'espressione «Sloperating System», accusando gli sviluppatori di aver rielaborato con l'intelligenza artificiale il lavoro altrui. Un altro commentatore trova Aurora migliore di Asahi, ma lamenta la frattura nella comunità. Per ora non è noto se i due progetti lavoreranno insieme.",
+      "Fra i dati raccolti da heise c'è il consumo in sonno profondo: circa 0,05 watt per un MacBook Neo chiuso, un dettaglio che conta per chi vuole usare Linux su un portatile. Secondo un commentatore, gli stessi sviluppatori avrebbero avviato anche Glass, un progetto separato per far girare Windows 11 in modo nativo sui Mac."
+     ]
+    }
+   },
+   "ios-27-4-beta-1-rivista": {
+    "title": "Apple ripubblica la prima beta di iOS 27.4 e degli altri sistemi, senza novità visibili",
+    "sintesi": "La build «beta 1 v2» di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.4 sostituisce quella del 15 dicembre; per chi la prova non cambia nulla di visibile.",
+    "descrizione": "Lunedì Apple ha distribuito una nuova versione della prima beta di iOS 27.4 e degli altri sistemi: iPadOS, macOS Golden Gate, watchOS, tvOS, visionOS e il software di HomePod. Sul sito per sviluppatori non è indicata come beta 2 ma come «beta 1 v2»: per iOS la build passa da 24D5036h a 24D5036l, per macOS da 26D5036g a 26D5036l.\n\nLe testate non hanno trovato funzioni nuove rispetto al 15 dicembre: restano la ricerca per immagini in Safari, le Voci espressive di Siri AI in altri accenti inglesi, Siri Recap e Live Rewind su Apple Watch. Apple non ha spiegato la revisione. iSpazio ipotizza che serva a portare nella beta le correzioni di sicurezza di iOS 27.3.1. Insieme sono arrivate le release candidate di macOS Tahoe 26.7.6 e Sequoia 15.8.6. Macitynet si aspetta la versione finale di iOS 27.4 a inizio gennaio.",
+    "approfondimento": {
+     "titolo": "Perché Apple ripubblica una beta invece di passare alla successiva",
+     "punto": "Una «v2» della stessa beta è una mossa insolita, e Apple non l'ha spiegata. L'ipotesi più condivisa riguarda il calendario: portare nella beta la correzione della falla già sfruttata prima delle feste, senza aspettare la seconda beta.",
+     "sotto": [
+      "Chi prova le beta di iOS 27.4 aveva una build ferma al 15 dicembre, una settimana prima che iOS 27.3.1 chiudesse una falla già usata in attacchi mirati. È qui, secondo iSpazio, la ragione più probabile della revisione. Anche thetechnews parla di una mossa insolita a metà ciclo, che in genere serve a includere correzioni di sicurezza senza far avanzare la beta. Apple non l'ha confermato.",
+      "Il calendario fa il resto. Un lettore di MacRumors lo riassume così: le patch del giorno prima entrano nella beta «before everyone internally goes off for vacation». Senza la revisione, chi usa una beta sul telefono di tutti i giorni sarebbe rimasto probabilmente senza la correzione fino alla beta successiva, che con le feste è facile aspettarsi non prima di gennaio.",
+      "Per chi non prova le beta non cambia niente, e la versione finale, secondo Macitynet, è attesa a inizio gennaio. Nella stessa giornata sono arrivate le release candidate di macOS Tahoe 26.7.6 e Sequoia 15.8.6, un giorno dopo gli aggiornamenti di sicurezza per quelle versioni: i Mac rimasti indietro continuano a ricevere correzioni, a differenza degli iPhone rimasti a iOS 26."
+     ]
+    }
+   },
+   "apple-music-halftime-jay-z": {
+    "title": "Apple Music pubblica il teaser di Jay-Z per l'intervallo del Super Bowl",
+    "sintesi": "«The Distance», diretto da Melina Matsoukas e narrato dalla figlia Rumi Carter, racconta gli inizi di Jay-Z in vista del Super Bowl del 14 febbraio al SoFi Stadium.",
+    "descrizione": "Apple Music ha pubblicato «The Distance», il video che annuncia lo spettacolo di Jay-Z nell'intervallo del Super Bowl LXI, il 14 febbraio al SoFi Stadium. Girato in bianco e nero da Melina Matsoukas e narrato da Rumi Carter, figlia del rapper, ripercorre gli anni in cui Jay-Z, rifiutato dalle etichette, vendeva i suoi CD dal bagagliaio dell'auto nei Marcy Projects. In sottofondo c'è la base strumentale di «Dead Presidents», e il video si chiude su un bagagliaio pieno di copie di «Can't Knock the Hustle», singolo dell'album d'esordio «Reasonable Doubt».\n\nPrima della partita Mariah Carey canterà l'inno, Lainey Wilson «America the Beautiful» e John Legend «Lift Every Voice and Sing». Negli Stati Uniti la diretta è su ESPN, ABC, Disney+ e NFL+, in spagnolo su ESPN Deportes e Univision. Prima di Jay-Z, con il marchio Apple Music, si sono esibiti Rihanna, Usher, Kendrick Lamar e Bad Bunny.",
+    "approfondimento": {
+     "titolo": "Un teaser che non mostra lo spettacolo ma la strada per arrivarci",
+     "punto": "Il video non anticipa nulla dell'esibizione. Racconta quanto è lontano il palco più grande del mondo dal punto in cui Jay-Z ha cominciato, ed è così che Apple Music costruisce l'attesa per uno spettacolo che andrà in onda sulle reti televisive.",
+     "sotto": [
+      "La voce narrante è costruita su una sola idea. «A map will tell you it's about 2,800 miles», dice Rumi Carter, ma la distanza vera «isn't measured in miles»: si misura in notti, ore di studio, rime e porte chiuse in faccia. Il video lavora sulla biografia più che sull'evento, e il finale con le copie del primo singolo riporta tutto all'inizio della carriera.",
+      "AppleInsider lo considera il miglior teaser della serie, cominciata con Rihanna e proseguita con Usher, Kendrick Lamar e Bad Bunny. Per Apple Music l'intervallo è una vetrina: il marchio accompagna lo spettacolo, che però si vede sulle reti che trasmettono la partita, non nell'app.",
+      "Non tutti condividono l'attesa. Sotto l'articolo di AppleInsider un lettore scrive di non ricordare l'ultima volta in cui ha guardato un intervallo del Super Bowl, e di non avere intenzione di guardare nemmeno questo. Il teaser è uscito a quasi otto settimane dalla partita."
+     ]
+    }
+   },
+   "ios-26-fine-aggiornamenti": {
+    "title": "Apple sembra aver chiuso gli aggiornamenti di sicurezza di iOS 26 per iPhone",
+    "sintesi": "Per la seconda settimana di fila Apple corregge le falle su iOS 27 e iOS 18 ma non su iOS 26: l'ultimo aggiornamento per iPhone resta iOS 26.7.3 del 9 novembre.",
+    "descrizione": "Lunedì Apple ha corretto la falla che esponeva il traffico di rete con iOS 27.3.1, per iPhone 11 e successivi, e con iOS 18.7.13 per iPhone XS, XS Max e XR. Per chi è rimasto a iOS 26 non è arrivato niente, per la seconda settimana di fila: l'ultimo aggiornamento di sicurezza resta iOS 26.7.3 del 9 novembre, ricorda Macitynet.\n\nNei documenti c'è anche un'incongruenza. L'avviso del 14 dicembre indicava iOS 26.7.4 per iPhone 11 e successivi, ma l'aggiornamento non è mai comparso in Impostazioni; il 16 dicembre Apple ha tolto dal documento i riferimenti all'iPhone, mentre le note di rilascio parlano ancora di correzioni per iPhone. iPadOS 26.7.4 e 26.7.5 restano disponibili per cinque modelli di iPad che non possono passare a iPadOS 27. Apple non ha spiegato la scelta, ma ogni iPhone compatibile con iOS 26 può installare iOS 27. A dicembre 2025 era successo lo stesso con iOS 18."
+   },
+   "siri-ai-homepod-accessori": {
+    "title": "Apple avverte: con Siri AI alcuni accessori della casa smettono di rispondere alla voce",
+    "sintesi": "Alcuni accessori di terze parti, pensati per Siri Classic, non funzionano con Siri AI sull'HomePod mini 2: Apple indica come soluzione il ritorno a Siri Classic.",
+    "descrizione": "Con HomePod Software 27.3 l'HomePod mini 2 è passato a Siri AI, e per alcuni accessori della casa il passaggio ha un costo. In un documento di supporto pubblicato il 21 dicembre Apple scrive che «some third-party smart home accessories were developed to work with Siri Classic», e con Siri AI possono non rispondere ai comandi vocali. Non dice quali.\n\nLa soluzione indicata è riportare l'HomePod a Siri Classic dall'app Casa, in Impostazioni Casa. Si perde però quello che Siri AI ha aggiunto: comandare più accessori o scene con una sola frase, fare domande su informazioni presenti nell'iPhone, come un volo citato in un messaggio, e cercare musica descrivendola. HomePod di seconda generazione e HomePod mini originale usano solo Siri Classic e non sono interessati. Sull'HomePod Siri AI è ancora in beta, in sei lingue."
+   },
+   "arc-chiude-mac-windows": {
+    "title": "Arc chiude oggi su Mac e Windows. I dati saranno cancellati entro 30 giorni",
+    "sintesi": "The Browser Company, comprata da Atlassian nel 2025, disattiva oggi gli account di Arc su Mac e Windows; Arc Search per iPhone resta, ma con meno funzioni.",
+    "descrizione": "Da oggi Arc, il browser di The Browser Company, smette di funzionare su Mac e Windows. Gli account vengono disattivati e i dati personali saranno cancellati entro 30 giorni. La chiusura era stata annunciata a ottobre: l'azienda ha spiegato che mantenere sicuro un browser è sempre più oneroso con l'intelligenza artificiale.\n\nArc Search per iPhone continua a funzionare, ma da un mese senza sincronizzazione delle schede e senza funzioni di intelligenza artificiale; la versione Android viene tolta dal Play Store. Al suo massimo Arc aveva superato il milione di utenti attivi a settimana. Atlassian aveva comprato The Browser Company nel settembre 2025 per 610 milioni di dollari. Il successore ufficiale è Dia, che però non importa Boost, Easel e pagamenti salvati; heise indica Zen come l'alternativa open source più vicina."
+   },
+   "iphone-duo-guida-cura": {
+    "title": "Apple spiega come avere cura dello schermo interno e della cerniera di iPhone Duo",
+    "sintesi": "Una nuova guida di Apple chiede di controllare la cerniera prima di aprire iPhone Duo e di non applicare pellicole sullo schermo interno: lo spessore può danneggiarlo.",
+    "descrizione": "Apple ha pubblicato una guida alla cura di iPhone Duo. Il telefono è certificato IP68, ma sabbia e detriti possono comunque finire nella cerniera: prima di aprirlo conviene controllarla, e prima di chiuderlo togliere gli oggetti metallici attirati dai magneti. Per pulirlo servono panni morbidi che non lasciano pelucchi.\n\nSullo schermo interno, con il suo strato nano-texture, non vanno applicate pellicole: lo spessore aggiunto può danneggiarlo quando il telefono si chiude. L'elenco delle sostanze da evitare è lungo, da sapone e detergenti all'acqua salata e di piscina, fino a profumo, crema solare, repellenti per insetti, tinta per capelli e candeggina. iClarified ricorda che un'analisi di iFixit sui guasti dello schermo interno aveva indicato il supporto centrale come punto delicato, senza una causa confermata."
+   },
+   "behistun-powerpc-apple-silicon": {
+    "title": "Behistun fa girare le vecchie app PowerPC sui Mac con Apple Silicon, senza macchina virtuale",
+    "sintesi": "Il progetto dello sviluppatore Jsay traduce il codice PowerPC con un componente proprio e riapre su macOS Golden Gate programmi come Photoshop CS2 e Office 2004.",
+    "descrizione": "Lo sviluppatore indipendente Jsay ha presentato su X Behistun, «a compatibility layer that allows you to run PowerPC based Mac OS X programs directly on and integrated into the macOS Golden Gate environment without having to rely on VMs». I programmi scritti per i vecchi Mac con processore PowerPC tornano così ad aprirsi come normali app.\n\nLa traduzione del codice è affidata a ppcx, un componente nativo per arm64 indipendente da Rosetta 2. Fra le app provate ci sono Photoshop CS2, Office 2004, iWork '09, SimCity 4 e Halo, con l'accelerazione grafica di Metal. Secondo MacMagazine l'approccio ricorda Rosetta 1: usa le librerie PowerPC che Snow Leopard includeva, con un traduttore diverso. I limiti sono dichiarati: è stato provato solo su un M1 Max, servono i file di sistema PowerPC di Mac OS X 10.6, da procurarsi a parte, e circa 4 GB di spazio, più 12 liberi durante la configurazione."
+   },
+   "grok-bot-imessage": {
+    "title": "Grok Bot entra in iMessage, anche nelle chat di gruppo",
+    "sintesi": "Dopo Apple Watch e CarPlay, Grok Bot di xAI arriva in Messaggi: gli si scrive come a un contatto o lo si aggiunge a un gruppo, dove può proporre sondaggi.",
+    "descrizione": "Grok Bot, l'assistente di xAI, ora si usa anche dentro iMessage. L'annuncio è dell'account ufficiale su X: «Grok Bot is now in iMessage. Text your Bot directly or have it join group chats with your friends». Nella dimostrazione un gruppo di amici chiede un locale per otto persone il sabato, e il bot risponde con un sondaggio fra tre proposte.\n\nCi sono dei limiti, spiegati dallo stesso Grok Bot a iPhone in Canada: in privato può scrivergli solo chi ha l'abbonamento, e le conversazioni di gruppo non compaiono nell'app di Grok Bot. Serve iOS 18 o successivo. È la terza integrazione con un servizio Apple in poche settimane, dopo Apple Watch e CarPlay; la versione per Mac legge già Messaggi da novembre. A ottobre OpenAI aveva portato ChatGPT su iMessage e RCS con il Dot."
+   },
+   "claude-login-salvati": {
+    "title": "Claude può salvare le password dei siti su iPhone e Mac. Conviene usarlo con cautela",
+    "sintesi": "La funzione in beta di Anthropic fa entrare Claude nei siti con le credenziali salvate; una sessione approvata può però restare aperta fino a sette giorni.",
+    "descrizione": "Anthropic ha aperto in beta, agli abbonati statunitensi dei piani Pro, Max e Ultra, la possibilità di salvare in Claude le credenziali dei siti web, su iPhone, Mac e Claude Duet. Con l'impostazione predefinita, «Ask every time», ogni accesso va approvato con una passkey, per esempio dall'app Password di Apple o da 1Password; con «Always allow» Claude entra da solo, anche nelle attività programmate.\n\nAppleInsider invita alla prudenza per due motivi. Una sessione approvata non scade subito: il browser nel cloud può restare collegato fino a sette giorni, e togliere la password non chiude una sessione già aperta. Poi c'è il prompt injection, cioè istruzioni nascoste in una pagina o in una email che l'agente può scambiare per parte del compito. Le credenziali sono cifrate con AES-256-GCM; con «Always allow» le chiavi restano ad Anthropic. La settimana scorsa era arrivato anche «Sign in with Claude», che fa il percorso opposto."
+   },
+   "foto-album-temporanei": {
+    "title": "Con iOS 27 Foto crea album condivisi che durano 30 giorni e non occupano spazio su iCloud",
+    "sintesi": "Gli album condivisi temporanei di iOS 27 raccolgono fino a 5.000 foto e video per 30 giorni senza pesare sullo spazio iCloud, e si aprono anche da un browser.",
+    "descrizione": "Per le foto delle feste iOS 27 ha un'opzione poco nota: gli album condivisi temporanei. Raccolgono fino a 5.000 foto e video, restano disponibili per 30 giorni e non contano sullo spazio iCloud; per crearli non serve nemmeno avere Foto di iCloud attivo. Ci sono anche su iPadOS 27, macOS 27, visionOS 27 e su iCloud.com, e chi riceve l'invito può aprirli da un browser, senza un dispositivo Apple.\n\nPrima della scadenza Apple ricorda di salvare le foto che si vogliono tenere. Per conservare l'album oltre i 30 giorni basta disattivare «Rendi album temporaneo», ma da quel momento occupa spazio su iCloud."
+   },
+   "iphone-handoff-come-funziona": {
+    "title": "Con iPhone Handoff due iPhone condividono lo stesso numero. Basta sbloccare quello da usare",
+    "sintesi": "In iOS 27 iPhone Handoff fa usare due iPhone con un solo numero: uno è principale, l'altro secondario, e si passa dall'uno all'altro sbloccando quello che serve.",
+    "descrizione": "iOS 27 permette di usare due iPhone con lo stesso numero di telefono, grazie a una funzione chiamata iPhone Handoff. Uno dei due diventa il principale e l'altro il secondario; per passare dall'uno all'altro basta sbloccare quello che si vuole usare, e sullo schermo compare il messaggio «Switched to this iPhone».\n\nAlcuni servizi dell'operatore, come il trasferimento di chiamata, l'identificativo del chiamante e la gestione dell'account, si controllano solo dall'iPhone principale. Il supporto degli operatori è ancora limitato e Apple prevede di estenderlo: a metà dicembre, negli Stati Uniti, Verizon lo ha attivato a pagamento."
+   },
+   "lm-studio-bionic-iphone": {
+    "title": "LM Studio porta Bionic su iPhone e iPad per comandare gli agenti che girano sul computer",
+    "sintesi": "L'app Bionic di LM Studio arriva su iPhone e iPad: non esegue i modelli sul telefono, ma comanda gli agenti in funzione su Mac o PC attraverso una connessione cifrata.",
+    "descrizione": "LM Studio ha pubblicato per iPhone e iPad Bionic, la sua app per gli agenti di intelligenza artificiale. Sul telefono non gira nessun modello: l'app si collega agli agenti in esecuzione su un Mac o un PC con LM Link, una connessione cifrata basata su Tailscale che funziona anche con server Linux senza aprire porte nel firewall. Dal telefono si controllano le modifiche ai file, si vedono le anteprime di documenti e immagini, si approvano le azioni degli agenti e si seguono più sessioni su computer diversi, con le notifiche.\n\nI modelli supportati sono per ora Kimi K3, DeepSeek V4 Flash, GLM-5.3-Flash e Muse Glimmer 1.5 di Meta, con l'integrazione di Gmail, Google Calendar e Google Drive. La dettatura si può trascrivere sul dispositivo, anche con Apple Speech. L'app arriva il giorno dopo Antigravity, l'app di Google per Android e iOS."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Una giornata di fine anno con la sicurezza in primo piano: sulla falla chiusa da iOS 27.3.1 si sa di più, a cominciare da chi l'ha trovata, e gli iPhone rimasti a iOS 26 sembrano esclusi dalle correzioni. Dalla Corea arriva una sanzione insolita, un avviso pubblico sul sito di Apple. Sul Mac, intanto, arrivano due progetti indipendenti: Linux su ogni chip Apple Silicon e le vecchie app PowerPC che tornano ad aprirsi.",
+  "top3": [
+   "La falla chiusa da iOS 27.3.1 trovata anche con un modello di OpenAI",
+   "La Corea del Sud obbliga Apple ad ammettere le violazioni sul suo sito",
+   "Linux arriva su tutti i Mac con Apple Silicon, dall'M1 all'M6"
+  ],
+  "editoriale": {
+   "titolo": "Quanto dura un dispositivo, e chi lo decide",
+   "testo": [
+    "Fino a quando un dispositivo o un programma restano davvero utilizzabili, e chi lo stabilisce? Oggi la domanda torna in forme diverse. Apple sembra aver smesso di correggere le falle di iOS 26 sugli iPhone: l'ultimo aggiornamento di sicurezza è del 9 novembre, e per restare protetti l'unica strada è iOS 27, che tutti quegli iPhone possono installare. Oggi, poi, The Browser Company spegne Arc su Mac e Windows, e chi lo usava ogni giorno deve cambiare browser entro una data che non ha scelto.",
+    "Fuori da Apple, c'è anche chi prova ad allungare per conto proprio la vita delle macchine e dei programmi. Aurora Silicon porta Linux su ogni Mac con Apple Silicon, dall'M1 all'M6, e chi lo prova lo descrive già adatto all'uso quotidiano. Behistun riapre su macOS Golden Gate programmi PowerPC di oltre vent'anni fa, come Photoshop CS2 e Office 2004. Sono progetti indipendenti, con limiti dichiarati e discussioni accese, ma rispondono a un bisogno concreto: continuare a usare quello che si possiede.",
+    "Le due cose non si contraddicono. Chiudere il supporto a un sistema che ha un successore gratuito è una scelta comprensibile, e per la sicurezza spesso è la più sensata. Chi rimanda un aggiornamento, però, di solito ha una ragione, un'app che non funziona più o semplicemente l'abitudine, e avrebbe bisogno di sapere con chiarezza che cosa rischia. Oggi deve ricavarlo dalle incongruenze di un documento di supporto, ed è forse questa la parte che manca."
+   ],
+   "notizie": [
+    "ios-26-fine-aggiornamenti",
+    "aurora-silicon-linux-beta",
+    "behistun-powerpc-apple-silicon",
+    "arc-chiude-mac-windows"
+   ]
+  },
+  "news": {
+   "ios-27-3-1-falla-gpt-cyber": {
+    "title": "La falla chiusa da iOS 27.3.1 è stata trovata anche grazie a un modello di OpenAI",
+    "sintesi": "Maddie Stone, che ha segnalato ad Apple la falla del backup usata contro persone mirate, dice che GPT-6.2 Cyber di OpenAI è stato decisivo per risolvere il caso.",
+    "descrizione": "Ieri raccontavamo iOS 27.3.1 e la falla nel backup dell'iPhone che Apple considera già sfruttata. Oggi parla chi l'ha trovata. Maddie Stone, ricercatrice di OpenAI, ha scritto su X di aver lavorato di nuovo con Bill Marczak del Citizen Lab per neutralizzare «an in-the-wild 0-day», una vulnerabilità usata prima che esistesse una correzione. E ha dato credito a GPT-6.2 Cyber, il modello di OpenAI per la sicurezza informatica, che «was a true beast in helping us solve this puzzle».\n\nNella nota completa, riportata da AppleInsider, Apple parla di un attacco «extremely sophisticated» contro «specific targeted individuals». Un database SQLite costruito ad arte, elaborato durante il backup, permetteva di eseguire codice sull'iPhone; ora Apple limita le cartelle in cui il backup elabora questi database. Reuters ha chiesto ad Apple chi ci fosse dietro l'attacco e chi fossero i bersagli, senza ricevere una risposta immediata.",
+    "approfondimento": {
+     "titolo": "La caccia agli spyware ha un nuovo strumento: un modello di OpenAI",
+     "punto": "Chi ha trovato la falla attribuisce una parte del merito a un modello di intelligenza artificiale. Che cosa abbia fatto esattamente nell'indagine, però, non è stato spiegato, e Apple tace su chi abbia condotto l'attacco.",
+     "sotto": [
+      "Bill Marczak lavora al Citizen Lab della Munk School, all'Università di Toronto, il laboratorio che studia lo spyware usato contro persone precise. È anche il contesto in cui la vicenda viene letta fuori dalle testate dedicate ad Apple: The News International la colloca nel dibattito sullo spyware mercenario, venduto per colpire individui ad alto rischio. La formula della nota di Apple, un attacco contro «specific targeted individuals», in genere indica proprio questo: non un'infezione di massa, ma pochi bersagli scelti.",
+      "La parte nuova è il ruolo del modello. Stone, che lavora per OpenAI, ha ringraziato GPT-6.2 Cyber per l'aiuto a «solve this puzzle», ma non ha detto in quale fase: nell'analisi del codice malevolo, nella ricostruzione dell'attacco o nella verifica della correzione. The News International sottolinea il doppio ruolo dell'intelligenza artificiale, che serve a trovare le vulnerabilità e a difendersi. Lo stesso modello compare oggi anche nella sezione AI, dove ha forzato il firmware di un router quasi senza aiuto umano.",
+      "Resta aperta la domanda principale. Apple non ha detto chi abbia condotto l'attacco né contro chi, e a Reuters non ha risposto subito. Secondo la nota, l'attacco ha colpito versioni precedenti a iOS 27.3, mentre per gli iPhone rimasti a iOS 26 non è arrivato nessun aggiornamento, come raccontiamo più sotto."
+     ]
+    }
+   },
+   "app-store-corea-avviso": {
+    "title": "In Corea del Sud il sito di Apple avvisa gli utenti che l'App Store ha violato la legge",
+    "sintesi": "Su ordine dell'autorità coreana delle comunicazioni, Apple ha pubblicato sul suo sito un avviso che ammette le violazioni sui pagamenti dell'App Store, dopo una multa di 20,81 miliardi di won.",
+    "descrizione": "Dal 19 dicembre il sito coreano di Apple mostra un avviso in cui ammette di aver violato la legge. Apple scrive: «Apple Inc. and Apple Distribution International Limited have received a corrective order for violations of the Telecommunications Business Act». Lo impone la Korea Media and Communications Commission, che il 28 ottobre aveva multato Apple per 20,81 miliardi di won, circa 15,5 milioni di dollari, per aver ostacolato i sistemi di pagamento alternativi. Google ha ricevuto una multa di 42,9 miliardi di won.\n\nLe contestazioni sono due: la commissione del 26% sui pagamenti esterni, a cui si sommano i costi del servizio di pagamento, e un calcolo della commissione sull'IVA diverso fra sviluppatori coreani e stranieri, applicato da luglio 2015 a gennaio 2023. Apple aveva tempo fino a oggi per presentare il piano di correzione e lo ha già pubblicato. Ha fatto sapere di non essere d'accordo con la decisione e di valutare le vie legali.",
+    "approfondimento": {
+     "titolo": "La Corea impone ad Apple un avviso sul sito, come l'Italia nel 2019",
+     "punto": "La multa pesa poco sui conti di Apple. È più insolito l'obbligo di ammettere la violazione sul proprio sito, davanti a chi cerca un'app: un tipo di sanzione che Apple aveva già ricevuto in Italia.",
+     "sotto": [
+      "Il precedente lo ricorda MacRumors. Nel 2019 il garante italiano della concorrenza aveva imposto ad Apple un avviso sulla homepage del sito italiano, dopo la vicenda degli aggiornamenti che rallentavano gli iPhone più vecchi. In entrambi i casi la sanzione compare sul sito di Apple e si rivolge direttamente a chi compra.",
+      "La cifra della multa non racconta tutto. Secondo il Korea Herald, citato da Yahoo Finance, il diverso calcolo dell'IVA avrebbe fruttato ad Apple 149,6 miliardi di won in più fra luglio 2015 e gennaio 2023, circa 105,7 milioni di dollari: quasi sette volte la sanzione. MacRumors fa notare anche un accostamento involontario: subito sotto l'avviso compare lo slogan coreano dell'App Store, «Le app che ami. Da un posto di cui ti puoi fidare».",
+      "Per chi usa l'App Store in Italia non cambia nulla di immediato. Il caso si aggiunge agli scontri su commissioni e distribuzione delle app che Apple affronta in più paesi, come nota iPhone in Canada. La scadenza di oggi chiude solo la parte formale: Apple contesta la decisione e potrebbe portarla in tribunale."
+     ]
+    }
+   },
+   "aurora-silicon-linux-beta": {
+    "title": "Aurora Silicon porta Linux su tutti i Mac con Apple Silicon, dall'M1 all'M6",
+    "sintesi": "La beta pubblica di Aurora Silicon, nata dal lavoro di Asahi Linux, installa Linux accanto a macOS su ogni Mac da M1 a M6 e sul MacBook Neo, senza macchina virtuale.",
+    "descrizione": "Aurora Silicon ha pubblicato la beta del suo progetto per installare Linux sui Mac con Apple Silicon, costruito sul lavoro di Asahi Linux. Copre tutte le generazioni di chip, dall'M1 all'M6, e il MacBook Neo. Linux si installa accanto a macOS, senza macchina virtuale, e all'avvio si sceglie il sistema tenendo premuto il tasto di accensione. Serve macOS 27.2 o successivo.\n\nIl supporto all'hardware è ampio: ray tracing, ProMotion e HDR sui MacBook Pro, audio, videocamera, Touch ID e Secure Enclave. Secondo heise, quindici profili di installazione condividono un solo kernel, con Vulkan 1.4, OpenGL 4.6, la decodifica AV1 e Thunderbolt 5 a 80 Gbps. Le distribuzioni disponibili sono sei, fra cui Fedora e Debian; sul MacBook Neo il Wi-Fi funziona con tutte tranne Omarchy. Chi usa già Asahi Linux può migrare con un comando, senza reinstallare.",
+    "approfondimento": {
+     "titolo": "Linux sul Mac si usa già ogni giorno, ma la comunità di Asahi si divide",
+     "punto": "Su Hacker News la beta ha raccolto la discussione più ampia della giornata. Chi la usa da mesi la descrive pronta per l'uso quotidiano; altri accusano il progetto di aver preso il lavoro di Asahi Linux e di averlo riscritto con l'intelligenza artificiale.",
+     "sotto": [
+      "Il thread «Linux on Apple Silicon M1-M6» ha raccolto 799 punti e 661 commenti. Fra chi ha provato le versioni alpha c'è chi le ha usate per mesi su un MacBook Air M1, un Air M4 e un MacBook Pro M5 Max e le considera già adatte all'uso quotidiano, con un limite: sui Mac con M3 i giochi non vanno ancora bene. Un altro utente, su un Mac mini M6 da una o due settimane, racconta un'esperienza non indolore, ma che migliora a grande velocità.",
+      "Il punto controverso è il rapporto con Asahi Linux, il progetto da cui Aurora parte. Su Hacker News qualcuno ha coniato l'espressione «Sloperating System», accusando gli sviluppatori di aver rielaborato con l'intelligenza artificiale il lavoro altrui. Un altro commentatore trova Aurora migliore di Asahi, ma lamenta la frattura nella comunità. Per ora non è noto se i due progetti lavoreranno insieme.",
+      "Fra i dati raccolti da heise c'è il consumo in sonno profondo: circa 0,05 watt per un MacBook Neo chiuso, un dettaglio che conta per chi vuole usare Linux su un portatile. Secondo un commentatore, gli stessi sviluppatori avrebbero avviato anche Glass, un progetto separato per far girare Windows 11 in modo nativo sui Mac."
+     ]
+    }
+   },
+   "ios-27-4-beta-1-rivista": {
+    "title": "Apple ripubblica la prima beta di iOS 27.4 e degli altri sistemi, senza novità visibili",
+    "sintesi": "La build «beta 1 v2» di iOS, iPadOS, macOS, watchOS, tvOS e visionOS 27.4 sostituisce quella del 15 dicembre; per chi la prova non cambia nulla di visibile.",
+    "descrizione": "Lunedì Apple ha distribuito una nuova versione della prima beta di iOS 27.4 e degli altri sistemi: iPadOS, macOS Golden Gate, watchOS, tvOS, visionOS e il software di HomePod. Sul sito per sviluppatori non è indicata come beta 2 ma come «beta 1 v2»: per iOS la build passa da 24D5036h a 24D5036l, per macOS da 26D5036g a 26D5036l.\n\nLe testate non hanno trovato funzioni nuove rispetto al 15 dicembre: restano la ricerca per immagini in Safari, le Voci espressive di Siri AI in altri accenti inglesi, Siri Recap e Live Rewind su Apple Watch. Apple non ha spiegato la revisione. iSpazio ipotizza che serva a portare nella beta le correzioni di sicurezza di iOS 27.3.1. Insieme sono arrivate le release candidate di macOS Tahoe 26.7.6 e Sequoia 15.8.6. Macitynet si aspetta la versione finale di iOS 27.4 a inizio gennaio.",
+    "approfondimento": {
+     "titolo": "Perché Apple ripubblica una beta invece di passare alla successiva",
+     "punto": "Una «v2» della stessa beta è una mossa insolita, e Apple non l'ha spiegata. L'ipotesi più condivisa riguarda il calendario: portare nella beta la correzione della falla già sfruttata prima delle feste, senza aspettare la seconda beta.",
+     "sotto": [
+      "Chi prova le beta di iOS 27.4 aveva una build ferma al 15 dicembre, una settimana prima che iOS 27.3.1 chiudesse una falla già usata in attacchi mirati. Secondo iSpazio è questa la ragione più probabile della revisione. Anche thetechnews parla di una mossa insolita a metà ciclo, che in genere serve a includere correzioni di sicurezza senza far avanzare la beta. Apple non l'ha confermato.",
+      "Conta anche il calendario. Un lettore di MacRumors lo riassume così: le patch del giorno prima entrano nella beta «before everyone internally goes off for vacation». Senza la revisione, chi usa una beta sul telefono di tutti i giorni sarebbe rimasto probabilmente senza la correzione fino alla beta successiva, che con le feste è facile aspettarsi non prima di gennaio.",
+      "Per chi non prova le beta non cambia niente, e la versione finale, secondo Macitynet, è attesa a inizio gennaio. Nella stessa giornata sono arrivate le release candidate di macOS Tahoe 26.7.6 e Sequoia 15.8.6, un giorno dopo gli aggiornamenti di sicurezza per quelle versioni: i Mac rimasti indietro continuano a ricevere correzioni, a differenza degli iPhone rimasti a iOS 26."
+     ]
+    }
+   },
+   "apple-music-halftime-jay-z": {
+    "title": "Apple Music pubblica il teaser di Jay-Z per l'intervallo del Super Bowl",
+    "sintesi": "«The Distance», diretto da Melina Matsoukas e narrato dalla figlia Rumi Carter, racconta gli inizi di Jay-Z in vista del Super Bowl del 14 febbraio al SoFi Stadium.",
+    "descrizione": "Apple Music ha pubblicato «The Distance», il video che annuncia lo spettacolo di Jay-Z nell'intervallo del Super Bowl LXI, il 14 febbraio al SoFi Stadium. Girato in bianco e nero da Melina Matsoukas e narrato da Rumi Carter, figlia del rapper, ripercorre gli anni in cui Jay-Z, rifiutato dalle etichette, vendeva i suoi CD dal bagagliaio dell'auto nei Marcy Projects. In sottofondo c'è la base strumentale di «Dead Presidents», e il video si chiude su un bagagliaio pieno di copie di «Can't Knock the Hustle», singolo dell'album d'esordio «Reasonable Doubt».\n\nPrima della partita Mariah Carey canterà l'inno, Lainey Wilson «America the Beautiful» e John Legend «Lift Every Voice and Sing». Negli Stati Uniti la diretta è su ESPN, ABC, Disney+ e NFL+, in spagnolo su ESPN Deportes e Univision. Prima di Jay-Z, con il marchio Apple Music, si sono esibiti Rihanna, Usher, Kendrick Lamar e Bad Bunny.",
+    "approfondimento": {
+     "titolo": "Il teaser di Jay-Z punta sulla sua storia più che sullo spettacolo",
+     "punto": "Il video non anticipa nulla dell'esibizione. Racconta la strada che Jay-Z ha fatto dagli inizi fino al Super Bowl, e con questo Apple Music costruisce l'attesa per uno spettacolo che andrà in onda sulle reti televisive.",
+     "sotto": [
+      "La voce narrante è costruita su una sola idea. «A map will tell you it's about 2,800 miles», dice Rumi Carter, ma la distanza vera «isn't measured in miles»: si misura in notti, ore di studio, rime e porte chiuse in faccia. Il video lavora sulla biografia più che sull'evento, e il finale con le copie del primo singolo riporta tutto all'inizio della carriera.",
+      "AppleInsider lo considera il miglior teaser della serie, cominciata con Rihanna e proseguita con Usher, Kendrick Lamar e Bad Bunny. Per Apple Music l'intervallo è una vetrina: il marchio accompagna lo spettacolo, che però si vede sulle reti che trasmettono la partita, non nell'app.",
+      "Non tutti condividono l'attesa. Sotto l'articolo di AppleInsider un lettore scrive di non ricordare l'ultima volta in cui ha guardato un intervallo del Super Bowl, e di non avere intenzione di guardare nemmeno questo. Il teaser è uscito a quasi otto settimane dalla partita."
+     ]
+    }
+   },
+   "ios-26-fine-aggiornamenti": {
+    "title": "Apple sembra aver chiuso gli aggiornamenti di sicurezza di iOS 26 per iPhone",
+    "sintesi": "Per la seconda settimana di fila Apple corregge le falle su iOS 27 e iOS 18 ma non su iOS 26: l'ultimo aggiornamento per iPhone resta iOS 26.7.3 del 9 novembre.",
+    "descrizione": "Lunedì Apple ha corretto la falla che esponeva il traffico di rete con iOS 27.3.1, per iPhone 11 e successivi, e con iOS 18.7.13 per iPhone XS, XS Max e XR. Per chi è rimasto a iOS 26 non è arrivato niente, per la seconda settimana di fila: l'ultimo aggiornamento di sicurezza resta iOS 26.7.3 del 9 novembre, ricorda Macitynet.\n\nNei documenti c'è anche un'incongruenza. L'avviso del 14 dicembre indicava iOS 26.7.4 per iPhone 11 e successivi, ma l'aggiornamento non è mai comparso in Impostazioni; il 16 dicembre Apple ha tolto dal documento i riferimenti all'iPhone, mentre le note di rilascio parlano ancora di correzioni per iPhone. iPadOS 26.7.4 e 26.7.5 restano disponibili per cinque modelli di iPad che non possono passare a iPadOS 27. Apple non ha spiegato la scelta, ma ogni iPhone compatibile con iOS 26 può installare iOS 27. A dicembre 2025 era successo lo stesso con iOS 18."
+   },
+   "siri-ai-homepod-accessori": {
+    "title": "Apple avverte: con Siri AI alcuni accessori della casa smettono di rispondere alla voce",
+    "sintesi": "Alcuni accessori di terze parti, pensati per Siri Classic, non funzionano con Siri AI sull'HomePod mini 2: Apple indica come soluzione il ritorno a Siri Classic.",
+    "descrizione": "Con HomePod Software 27.3 l'HomePod mini 2 è passato a Siri AI, e per alcuni accessori della casa il passaggio ha un costo. In un documento di supporto pubblicato il 21 dicembre Apple scrive che «some third-party smart home accessories were developed to work with Siri Classic», e con Siri AI possono non rispondere ai comandi vocali. Non dice quali.\n\nLa soluzione indicata è riportare l'HomePod a Siri Classic dall'app Casa, in Impostazioni Casa. Si perde però quello che Siri AI ha aggiunto: comandare più accessori o scene con una sola frase, fare domande su informazioni presenti nell'iPhone, come un volo citato in un messaggio, e cercare musica descrivendola. HomePod di seconda generazione e HomePod mini originale usano solo Siri Classic e non sono interessati. Sull'HomePod Siri AI è ancora in beta, in sei lingue."
+   },
+   "arc-chiude-mac-windows": {
+    "title": "Arc chiude oggi su Mac e Windows. I dati saranno cancellati entro 30 giorni",
+    "sintesi": "The Browser Company, comprata da Atlassian nel 2025, disattiva oggi gli account di Arc su Mac e Windows; Arc Search per iPhone resta, ma con meno funzioni.",
+    "descrizione": "Da oggi Arc, il browser di The Browser Company, smette di funzionare su Mac e Windows. Gli account vengono disattivati e i dati personali saranno cancellati entro 30 giorni. La chiusura era stata annunciata a ottobre: l'azienda ha spiegato che mantenere sicuro un browser è sempre più oneroso con l'intelligenza artificiale.\n\nArc Search per iPhone continua a funzionare, ma da un mese senza sincronizzazione delle schede e senza funzioni di intelligenza artificiale; la versione Android viene tolta dal Play Store. Al suo massimo Arc aveva superato il milione di utenti attivi a settimana. Atlassian aveva comprato The Browser Company nel settembre 2025 per 610 milioni di dollari. Il successore ufficiale è Dia, che però non importa Boost, Easel e pagamenti salvati; heise indica Zen come l'alternativa open source più vicina."
+   },
+   "iphone-duo-guida-cura": {
+    "title": "Apple spiega come avere cura dello schermo interno e della cerniera di iPhone Duo",
+    "sintesi": "Una nuova guida di Apple chiede di controllare la cerniera prima di aprire iPhone Duo e di non applicare pellicole sullo schermo interno: lo spessore può danneggiarlo.",
+    "descrizione": "Apple ha pubblicato una guida alla cura di iPhone Duo. Il telefono è certificato IP68, ma sabbia e detriti possono comunque finire nella cerniera: prima di aprirlo conviene controllarla, e prima di chiuderlo togliere gli oggetti metallici attirati dai magneti. Per pulirlo servono panni morbidi che non lasciano pelucchi.\n\nSullo schermo interno, con il suo strato nano-texture, non vanno applicate pellicole: lo spessore aggiunto può danneggiarlo quando il telefono si chiude. L'elenco delle sostanze da evitare è lungo, da sapone e detergenti all'acqua salata e di piscina, fino a profumo, crema solare, repellenti per insetti, tinta per capelli e candeggina. iClarified ricorda che un'analisi di iFixit sui guasti dello schermo interno aveva indicato il supporto centrale come punto delicato, senza una causa confermata."
+   },
+   "behistun-powerpc-apple-silicon": {
+    "title": "Behistun fa girare le vecchie app PowerPC sui Mac con Apple Silicon, senza macchina virtuale",
+    "sintesi": "Il progetto dello sviluppatore Jsay traduce il codice PowerPC con un componente proprio e riapre su macOS Golden Gate programmi come Photoshop CS2 e Office 2004.",
+    "descrizione": "Lo sviluppatore indipendente Jsay ha presentato su X Behistun, «a compatibility layer that allows you to run PowerPC based Mac OS X programs directly on and integrated into the macOS Golden Gate environment without having to rely on VMs». I programmi scritti per i vecchi Mac con processore PowerPC tornano così ad aprirsi come normali app.\n\nLa traduzione del codice è affidata a ppcx, un componente nativo per arm64 indipendente da Rosetta 2. Fra le app provate ci sono Photoshop CS2, Office 2004, iWork '09, SimCity 4 e Halo, con l'accelerazione grafica di Metal. Secondo MacMagazine l'approccio ricorda Rosetta 1: usa le librerie PowerPC che Snow Leopard includeva, con un traduttore diverso. I limiti sono dichiarati: è stato provato solo su un M1 Max, servono i file di sistema PowerPC di Mac OS X 10.6, da procurarsi a parte, e circa 4 GB di spazio, più 12 liberi durante la configurazione."
+   },
+   "grok-bot-imessage": {
+    "title": "Grok Bot entra in iMessage, anche nelle chat di gruppo",
+    "sintesi": "Dopo Apple Watch e CarPlay, Grok Bot di xAI arriva in Messaggi: gli si scrive come a un contatto o lo si aggiunge a un gruppo, dove può proporre sondaggi.",
+    "descrizione": "Grok Bot, l'assistente di xAI, ora si usa anche dentro iMessage. L'annuncio è dell'account ufficiale su X: «Grok Bot is now in iMessage. Text your Bot directly or have it join group chats with your friends». Nella dimostrazione un gruppo di amici chiede un locale per otto persone il sabato, e il bot risponde con un sondaggio fra tre proposte.\n\nCi sono dei limiti, spiegati dallo stesso Grok Bot a iPhone in Canada: in privato può scrivergli solo chi ha l'abbonamento, e le conversazioni di gruppo non compaiono nell'app di Grok Bot. Serve iOS 18 o successivo. È la terza integrazione con un servizio Apple in poche settimane, dopo Apple Watch e CarPlay; la versione per Mac legge già Messaggi da novembre. A ottobre OpenAI aveva portato ChatGPT su iMessage e RCS con il Dot."
+   },
+   "claude-login-salvati": {
+    "title": "Claude può salvare le password dei siti su iPhone e Mac. Conviene usarlo con cautela",
+    "sintesi": "La funzione in beta di Anthropic fa entrare Claude nei siti con le credenziali salvate; una sessione approvata può però restare aperta fino a sette giorni.",
+    "descrizione": "Anthropic ha aperto in beta, agli abbonati statunitensi dei piani Pro, Max e Ultra, la possibilità di salvare in Claude le credenziali dei siti web, su iPhone, Mac e Claude Duet. Con l'impostazione predefinita, «Ask every time», ogni accesso va approvato con una passkey, per esempio dall'app Password di Apple o da 1Password; con «Always allow» Claude entra da solo, anche nelle attività programmate.\n\nAppleInsider invita alla prudenza per due motivi. Una sessione approvata non scade subito: il browser nel cloud può restare collegato fino a sette giorni, e togliere la password non chiude una sessione già aperta. Poi c'è il prompt injection, cioè istruzioni nascoste in una pagina o in una email che l'agente può scambiare per parte del compito. Le credenziali sono cifrate con AES-256-GCM; con «Always allow» le chiavi restano ad Anthropic. La settimana scorsa era arrivato anche «Sign in with Claude», che fa il percorso opposto."
+   },
+   "foto-album-temporanei": {
+    "title": "Con iOS 27 Foto crea album condivisi che durano 30 giorni e non occupano spazio su iCloud",
+    "sintesi": "Gli album condivisi temporanei di iOS 27 raccolgono fino a 5.000 foto e video per 30 giorni senza pesare sullo spazio iCloud, e si aprono anche da un browser.",
+    "descrizione": "Per le foto delle feste iOS 27 ha un'opzione poco nota: gli album condivisi temporanei. Raccolgono fino a 5.000 foto e video, restano disponibili per 30 giorni e non contano sullo spazio iCloud; per crearli non serve nemmeno avere Foto di iCloud attivo. Ci sono anche su iPadOS 27, macOS 27, visionOS 27 e su iCloud.com, e chi riceve l'invito può aprirli da un browser, senza un dispositivo Apple.\n\nPrima della scadenza Apple ricorda di salvare le foto che si vogliono tenere. Per conservare l'album oltre i 30 giorni basta disattivare «Rendi album temporaneo», ma da quel momento occupa spazio su iCloud."
+   },
+   "iphone-handoff-come-funziona": {
+    "title": "Con iPhone Handoff due iPhone condividono lo stesso numero. Basta sbloccare quello da usare",
+    "sintesi": "In iOS 27 iPhone Handoff fa usare due iPhone con un solo numero: uno è principale, l'altro secondario, e si passa dall'uno all'altro sbloccando quello che serve.",
+    "descrizione": "iOS 27 permette di usare due iPhone con lo stesso numero di telefono, grazie a una funzione chiamata iPhone Handoff. Uno dei due diventa il principale e l'altro il secondario; per passare dall'uno all'altro basta sbloccare quello che si vuole usare, e sullo schermo compare il messaggio «Switched to this iPhone».\n\nAlcuni servizi dell'operatore, come il trasferimento di chiamata, l'identificativo del chiamante e la gestione dell'account, si controllano solo dall'iPhone principale. Il supporto degli operatori è ancora limitato e Apple prevede di estenderlo: a metà dicembre, negli Stati Uniti, Verizon lo ha attivato a pagamento."
+   },
+   "lm-studio-bionic-iphone": {
+    "title": "LM Studio porta Bionic su iPhone e iPad per comandare gli agenti che girano sul computer",
+    "sintesi": "L'app Bionic di LM Studio arriva su iPhone e iPad: non esegue i modelli sul telefono, ma comanda gli agenti in funzione su Mac o PC attraverso una connessione cifrata.",
+    "descrizione": "LM Studio ha pubblicato per iPhone e iPad Bionic, la sua app per gli agenti di intelligenza artificiale. Sul telefono non gira nessun modello: l'app si collega agli agenti in esecuzione su un Mac o un PC con LM Link, una connessione cifrata basata su Tailscale che funziona anche con server Linux senza aprire porte nel firewall. Dal telefono si controllano le modifiche ai file, si vedono le anteprime di documenti e immagini, si approvano le azioni degli agenti e si seguono più sessioni su computer diversi, con le notifiche.\n\nI modelli supportati sono per ora Kimi K3, DeepSeek V4 Flash, GLM-5.3-Flash e Muse Glimmer 1.5 di Meta, con l'integrazione di Gmail, Google Calendar e Google Drive. La dettatura si può trascrivere sul dispositivo, anche con Apple Speech. L'app arriva il giorno dopo Antigravity, l'app di Google per Android e iOS."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 9,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

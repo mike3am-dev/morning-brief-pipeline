@@ -1,0 +1,134 @@
+{
+ "radar": [
+  {
+   "id": "linux-dirty-wrap-root",
+   "topic": "sicurezza-infrastrutture",
+   "title": "Dirty Wrap: una falla di otto anni nel kernel Linux dà accesso root in pochi secondi",
+   "note": "La vulnerabilità (CVE-2026-145930, gravità 7.8) nasce da un errore nella gestione della cache dei file che incrocia la cifratura kTLS: chi ha già un accesso limitato al sistema può ottenere i permessi di amministratore. Risale al 2018 e colpisce Debian, Fedora, RHEL, SUSE, Amazon Linux e diverse installazioni Ubuntu ancora senza patch.",
+   "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "anthropic-note-cripto-bitcoin",
+   "topic": "sicurezza-cripto",
+   "title": "Anthropic pubblica 223 note scritte da Claude sulla crittografia di Bitcoin e Zcash",
+   "note": "Le note, condivise su GitHub così come sono, arrivano dopo l'annuncio di Anthropic e OpenAI su alcune debolezze trovate nella crittografia a curve ellittiche che protegge anche Bitcoin. Su Bitcoin analizzano un progetto di aggiornamento discusso dagli sviluppatori a dicembre; su Zcash usano la proposta Tachyon come caso di studio per sostituirla con alternative resistenti ai computer quantistici. I pareri degli esperti sono opposti: un crittografo le liquida come «slop», il responsabile della crittografia di Coinbase le trova «really really cool».",
+   "link": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
+   "source": "Gizmodo"
+  },
+  {
+   "id": "uber-weride-londra",
+   "topic": "trasporti-alternativi",
+   "title": "Uber porta anche a Londra i robotaxi cinesi di WeRide",
+   "note": "WeRide comincerà a mappare e testare le sue auto a guida autonoma per le strade di Londra nelle prossime settimane, dentro il programma pilota del governo britannico. È la stessa partnership che da settembre 2024 ha portato i robotaxi WeRide sull'app Uber, prima ad Abu Dhabi e poi a Dubai: Uber ha già investito altri 100 milioni di dollari nell'azienda cinese, con l'obiettivo di arrivare a 15 nuove città entro il 2030, Madrid e Zurigo comprese.",
+   "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "toronto-stop-data-center",
+   "topic": "energia",
+   "title": "Toronto sospende per due anni i permessi per i nuovi data center",
+   "note": "Il consiglio comunale ha deciso di fermare l'autorizzazione di nuovi grandi data center mentre valuta quanto possono reggere le infrastrutture della città: lo stop potrebbe durare fino a due anni.",
+   "link": "https://www.techradar.com/pro/one-of-north-americas-busiest-cities-pauses-ai-data-center-building-for-two-now-could-toronto-councils-landslide-decision-change-opinions-across-the-world",
+   "source": "TechRadar"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-aurora-silicon-linux",
+   "tipo": "discussione",
+   "origine": "eco",
+   "title": "Linux su ogni Apple Silicon, da M1 a M6, è la discussione del giorno su Hacker News",
+   "note": "La beta di Aurora Silicon, il progetto che fa girare Linux su tutte le generazioni di chip Apple, è il thread più commentato di giornata: qui interessa la misura, non il merito.",
+   "signal": "799 punti e 660 commenti su Hacker News",
+   "link": "https://news.ycombinator.com/item?id=51006486",
+   "source": "Hacker News"
+  },
+  {
+   "id": "hn-apple-primi-uffici-3d",
+   "tipo": "discussione",
+   "origine": "eco",
+   "title": "Su Hacker News si cammina dentro i primi due uffici di Apple",
+   "note": "La ricostruzione interattiva in 3D pubblicata da 9to5Mac diventa una Show HN: a far discutere è la cura del dettaglio, più della notizia in sé.",
+   "signal": "53 punti e 7 commenti su Hacker News",
+   "link": "https://news.ycombinator.com/item?id=51010356",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "huawei-pura-x-max-prova",
+   "kind": "recensione",
+   "topic": "pieghevoli",
+   "title": "Huawei Pura X Max alla prova: ha raggiunto Samsung e Apple?",
+   "orig": "HUAWEI Pura X Max hands-on: Have Samsung and Apple caught up?",
+   "note": "Il recensore di Android Authority lo usa per settimane a confronto diretto con iPhone Duo e Galaxy Z Fold 8, per capire se il pieghevole doppio di Huawei li abbia raggiunti.",
+   "perche": "«Sulla fotocamera sì: ha un diaframma variabile come quello che Apple ha messo sull'iPhone 18 Pro, ed è raro vederlo su un pieghevole. Ma la batteria da 5.300 mAh dura comunque una sola giornata, come sul Fold 8, e lo schermo non porta niente di nuovo rispetto ai rivali.»",
+   "link": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "galaxy-s27-geekbench",
+   "kind": "curiosità",
+   "topic": "benchmark",
+   "title": "Il Galaxy S27 va quasi quanto il Pro su Geekbench, tranne che nei giochi",
+   "orig": "Galaxy S27 is nearly matching the Pro in Geekbench",
+   "note": "Il modello coreano con il nuovo chip Exynos 2700 è comparso su Geekbench ancora prima di un annuncio ufficiale del telefono.",
+   "perche": "«Nei test generali quasi: il modello base segna 2.885 punti in single-core contro i 3.061 del Pro, circa il 6% in meno. Il distacco vero si vede nei giochi, dove nel test di fisica il modello base fa 49 fotogrammi al secondo contro i 121 del Pro.»",
+   "link": "https://www.gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "honor-magsafe-ricarica",
+   "kind": "curiosità",
+   "topic": "ricarica-wireless",
+   "title": "Anche Honor potrebbe portare la ricarica magnetica in stile MagSafe",
+   "orig": "Honor's next flagship tipped to feature magnetic wireless charging support",
+   "note": "Il tipster Fixed Focus Digital lo rivela su Weibo, con un'emoji che lo lega al prossimo flagship Honor senza nominarlo.",
+   "perche": "«Secondo un'indiscrezione sì: il prossimo flagship Honor, atteso per fine febbraio 2027, porterebbe la ricarica wireless magnetica in stile MagSafe, come hanno già fatto Apple, Google e HMD. L'attuale Magic9 Pro Max di Honor, però, non ce l'ha.»",
+   "link": "https://www.gsmarena.com/honors_next_flagship_tipped_to_feature_magnetic_wireless_charging_support-news-76021.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "oppo-a7-ultra-batteria",
+   "kind": "curiosità",
+   "topic": "batteria",
+   "title": "L'Oppo A7 Ultra arriva in Cina con una batteria da 12.000 mAh",
+   "orig": "Oppo A7 Ultra's launch date is set, and its battery is huge",
+   "note": "Oppo conferma il lancio cinese del telefono con la batteria più grande mai montata su un suo smartphone.",
+   "perche": "«È la batteria più grande che Oppo abbia mai montato su un telefono: 12.000 mAh, pensata per mantenere almeno l'80% della capacità dopo 1.500 ricariche, circa sette anni di uso quotidiano. Arriva in Cina il 24 dicembre, per ora non negli altri mercati.»",
+   "link": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-siri-class-action-scadenza",
+   "when": "2026-12-21",
+   "ref": {
+    "date": "2026-12-21",
+    "id": "class-action-siri-ultimo-giorno"
+   },
+   "title": "Oggi scade la richiesta di rimborso della class action su Siri negli Stati Uniti",
+   "note": "Lunedì 21 dicembre era l'ultimo giorno per chiedere la propria parte dei 250 milioni di dollari dell'accordo con cui Apple chiude la causa sulle funzioni di Siri promesse alla WWDC 2024 e mai arrivate: da 25 a 95 dollari per ogni iPhone 15 Pro o 16 comprato negli Stati Uniti fra giugno 2024 e marzo 2025.",
+   "signal": "24 testate, mai arrivata a schermo",
+   "link": "https://www.iClarified.com/104637/apples-250-million-siri-settlement-claims-are-due-december-21",
+   "source": "iClarified"
+  },
+  {
+   "id": "persa-chatgpt-apple-watch-dot",
+   "when": "2026-12-19",
+   "ref": {
+    "date": "2026-12-19",
+    "id": "chatgpt-dot-apple-watch"
+   },
+   "title": "ChatGPT arriva su Apple Watch. Ma serve solo a parlare con il Dot",
+   "note": "La prima app ufficiale di ChatGPT per Apple Watch non permette di chattare: serve solo a scrivere e telefonare al Dot, l'agente personale di OpenAI, anche lontano dall'iPhone se il Watch è collegato al Wi-Fi o alla rete cellulare. Servono un abbonamento Plus, Pro o Business e watchOS 26.",
+   "signal": "19 testate, 3 seguiti nei giorni dopo, mai arrivata a schermo",
+   "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+   "source": "9to5Mac"
+  }
+ ],
+ "nota": "Radar 4/5 (niente per biotech e social-alternativo, materiale non trovato); social 2/5 (scartati Apple Container, link già uscito il 22 dicembre, e il post di @nuvolore, di cui non si trova l'indirizzo esatto, come segnato in manual.md); recap solo 2 perse da te, nessuna non data perché tutto il materiale del ripescaggio era gaming fuori perimetro Apple, territorio della scheda Games.",
+ "fine": true
+}

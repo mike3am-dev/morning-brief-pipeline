@@ -1,0 +1,164 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-agenti-meta-ricerca",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Anthropic: gli agenti AI fanno ormai circa metà del suo lavoro di ricerca",
+   "sintesi": "Secondo dati interni di Anthropic, gli agenti svolgono circa metà della ricerca del laboratorio e il codice prodotto per persona è cresciuto di 150 volte.",
+   "note": "I documenti interni, riportati dal Financial Times e ripresi da The Decoder, dicono che in pochi mesi gli agenti hanno preso in carico gran parte del lavoro pratico: programmazione, analisi, gestione. Anthropic si aspetta che l'AI cominci a migliorare sé stessa già dalla prossima estate. Per prudenza rallenta il prossimo grande addestramento.",
+   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "anthropic-oss-scanner-patch",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Claude propone le correzioni, ma i progetti open source ne applicano un quarto",
+   "sintesi": "Da ottobre OSS Scanner di Anthropic ha mandato 85.077 segnalazioni a 594 progetti open source: al 15 dicembre ne erano state corrette 21.337, cioè il 25%.",
+   "note": "OSS Scanner è lo strumento gratuito, su adesione, con cui Claude cerca falle nel codice open source. L'84% delle segnalazioni arriva con una correzione già scritta e controllata da Claude, e queste hanno circa il 40% di probabilità in più di essere sistemate entro due settimane. Delle 12.253 falle gravi o critiche, i manutentori ne hanno chiuse il 36%.",
+   "conto": {
+    "parte": 21337,
+    "tutto": 85077,
+    "etichetta": "segnalazioni di OSS Scanner già corrette, su 85.077",
+    "fonte": "Anthropic"
+   },
+   "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source": "Wired"
+  },
+  {
+   "id": "gpt62-cyber-firmware-router",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "GPT-6.2 Cyber forza il firmware di un router quasi senza aiuto umano",
+   "sintesi": "Su ExploitBench Plus GPT-6.2 Cyber di OpenAI riesce nell'82,7% dei casi, contro il 63,5% di Gemini Titanium e il 36,5% di Mythos 5.2.",
+   "note": "Ieri la notizia era l'accesso concesso ai difensori verificati; oggi OpenAI mostra cosa sa fare il modello nel programma Daybreak. Spesso bastavano un obiettivo generico e una descrizione delle possibili vie d'attacco, anche senza codice sorgente leggibile: in alcuni casi il modello si è scritto da solo gli emulatori per far girare il firmware e verificare le proprie correzioni. Per ora lo usano solo alcune aziende selezionate.",
+   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "meta-muse-network",
+   "lab": "meta",
+   "kind": "funzione",
+   "title": "Con Muse Network gli agenti di Meta si accordano fra loro per conto dei proprietari",
+   "sintesi": "Meta ha presentato Muse Network: l'agente personale Muse può parlare con quelli di familiari, amici e colleghi per organizzare impegni, su un canale cifrato.",
+   "note": "Gli esempi di Meta sono pratici: genitori che si coordinano per andare a prendere i figli a scuola, un viaggio da spostare in base agli orari dei voli, una festa che tiene conto delle preferenze di tutti. Ognuno decide con chi collegarsi e cosa il proprio Muse può condividere, e dentro quei limiti è l'agente a scegliere quali dettagli passare. Meta lo chiama un primo passo.",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source": "The Verge",
+   "thread": "agenti-personali"
+  },
+  {
+   "id": "matematici-openai-dimostrazioni",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "I matematici chiedono a OpenAI di spiegare le sue dimostrazioni",
+   "sintesi": "Dopo l'annuncio sulla congettura di Birch e Swinnerton-Dyer, diversi matematici chiedono a OpenAI e Anthropic di presentare e spiegare i risultati come si fa in accademia.",
+   "note": "Secondo i ricercatori sentiti da The Verge, i laboratori pubblicano i risultati senza contesto e lasciano agli studiosi il compito di capire cosa significano; l'ultimo è comparso con un semplice aggiornamento del sito, sabato sera. Deniz Genlik, ricercatore dell'Università dell'Illinois a Urbana-Champaign, ha offerto per scherzo di pagare il volo a Sam Altman purché venga a presentarli in aula, e la proposta è arrivata fino a lui.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge"
+  },
+  {
+   "id": "kimi-k32-flash",
+   "lab": "aperti",
+   "kind": "funzione",
+   "title": "Kimi K3.2 Flash, il modello piccolo di Moonshot, pareggia il Pro nei test",
+   "sintesi": "Kimi K3.2 Flash ottiene 43 punti sull'Intelligence Index, come Kimi K3.1 Pro, e costerà 0,30 dollari per milione di token in ingresso.",
+   "note": "È il primo modello piccolo di Moonshot, l'azienda cinese di Kimi: un milione di token di contesto, legge testo, immagini e video. Il risparmio però si riduce, perché genera in media 277.000 token per compito. Moonshot stessa consiglia ancora il Pro per i lavori impegnativi e Flash per i grandi volumi, come sotto-agente che lavora in parallelo.",
+   "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "devin-iphone-ipad",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Devin, l'agente di programmazione di Cognition, arriva su iPhone e iPad",
+   "sintesi": "Con l'app di Devin si avvia una sessione di programmazione dal telefono, si riceve una notifica quando serve una decisione e si approva il codice senza aprire il computer.",
+   "note": "Cognition, valutata 78 miliardi di dollari, aveva l'app in beta su invito dal 28 settembre. Devin lavora nel cloud e continua anche ad app chiusa; nella sezione «Needs» raccoglie le richieste di modifica da approvare, e si può parlargli a voce. L'app per Android, in prova aperta su Google Play, l'ha scritta uno dei bot di Devin.",
+   "apple": "Apple quest'anno ha stretto sulle app di programmazione con l'AI che eseguono codice sul dispositivo; Devin passa perché il lavoro gira nel cloud.",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "skills-malevole-jfrog",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Circa 9.100 skill truccate su skills.sh installano malware attraverso gli agenti AI",
+   "sintesi": "JFrog ha trovato circa 9.100 skill malevole nel catalogo skills.sh: spinte in classifica con installazioni false, rubano password, cookie e portafogli di criptovalute.",
+   "note": "Le skill sono pacchetti di istruzioni che un agente AI carica per imparare un compito. Il malware colpisce Windows, ma anche Linux con un disco Windows montato, e si sta diffondendo in migliaia di repository GitHub; i controlli di skills.sh non l'hanno fermato. JFrog consiglia di trattare le skill come codice: leggere il file SKILL.md e diffidare di quelle che portano una cartella node_modules.",
+   "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "opus56-guida-prompt",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "Tre righe nel CLAUDE.md per evitare che Opus 5.6 ripeta i test all'infinito",
+   "note": "Anthropic ha pubblicato una guida a Claude Opus 5.6, curata da Addy Osmani di Claude Code: il modello controlla il proprio lavoro più spesso di Opus 5.5 e sui compiti piccoli perde tempo. Il consiglio è dargli compiti grandi con un criterio di riuscita chiaro, un test da superare o un obiettivo di prestazioni. Nei test di Anthropic un tempo indicato, come «Aim for about 60 minutes», ha accelerato i lavori lunghi, anche se alcuni sono stati chiusi prima.",
+   "prova": "Incolla le tre regole della guida nel CLAUDE.md del tuo progetto e dai a Opus un compito intero con un test da superare.",
+   "passi": [
+    "Apri il CLAUDE.md del progetto",
+    "Incolla le tre regole di Anthropic",
+    "Dai un compito intero con un test finale",
+    "Aggiungi un tempo, «Aim for about 60 minutes»"
+   ],
+   "prompt": "Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask.",
+   "prompt_lingua": "en",
+   "strumento": "Claude Code",
+   "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "willison-opus56-falla-plugin",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Simon Willison integra un plugin e Opus 5.6 gli trova una falla",
+   "note": "Mentre inseriva datasette-export-database in un altro progetto, Simon Willison si è visto segnalare da Claude Opus 5.6 un difetto: esportando un database con un nome di file costruito ad arte si poteva far eseguire codice. Ha corretto il plugin e pubblicato la versione 0.3a3. Lo stesso giorno ha aggiunto Opus 5.6 e Sonnet 5.6 al suo strumento llm.",
+   "prova": "Prima di integrare una libreria di terzi, chiedi a Claude di cercarci falle partendo dai nomi di file e dagli input esterni.",
+   "passi": [
+    "Apri il progetto in Claude Code",
+    "Chiedi di controllare il plugin prima di integrarlo",
+    "Fai verificare gli input che arrivano da fuori"
+   ],
+   "strumento": "Claude Opus 5.6",
+   "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "unrefuse-cambia-modello",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Unrefuse passa la richiesta a un altro modello quando Claude si rifiuta",
+   "note": "È un plugin per Claude Code, opencode e pi: riconosce un rifiuto (lo stop di sicurezza del fornitore, oppure una frase tipica confermata da un modello economico) e propone di rifare il turno con un altro modello, anche di OpenRouter, DeepSeek o OpenAI. In Claude Code il comando è /elsewhere; con UNREFUSE_AUTO=1 cambia da solo. L'autore avverte di usarlo per i rifiuti eccessivi, non per ciò che tutti i fornitori vietano.",
+   "prova": "In Claude Code installa il plugin e, al prossimo rifiuto, scrivi /elsewhere per scegliere un altro modello.",
+   "passi": [
+    "Installa: claude plugin install unrefuse",
+    "Aggiungi --marketplace day50-dev/unrefuse",
+    "Al primo rifiuto scrivi /elsewhere",
+    "Scegli il modello che deve rispondere"
+   ],
+   "strumento": "Claude Code, opencode, pi",
+   "segnale": "138 punti e 24 commenti su Hacker News",
+   "link": "https://github.com/day50-dev/unrefuse",
+   "source": "Hacker News"
+  },
+  {
+   "id": "mesmer-tts-browser",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Una sintesi vocale da 578 kB che gira nel browser, senza server né GPU",
+   "note": "MesmerTools ha distillato il modello vocale open source Kokoro in una versione che pesa 578 kB e, secondo i test della pagina, legge a 1.326 volte il tempo reale su un solo core di CPU. Dieci voci americane e britanniche, il testo non lascia il dispositivo e l'audio si scarica in WAV. È gratis e senza registrazione.",
+   "prova": "Apri la pagina, incolla un testo e scegli una delle dieci voci: l'audio esce subito e si scarica in WAV.",
+   "passi": [
+    "Apri mesmer.tools/free-tools/tts-generator",
+    "Incolla il testo da leggere",
+    "Scegli una delle dieci voci",
+    "Scarica il file WAV"
+   ],
+   "costo": "gratis",
+   "segnale": "236 punti e 54 commenti su Hacker News",
+   "link": "https://mesmer.tools/free-tools/tts-generator",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-23"
+}
