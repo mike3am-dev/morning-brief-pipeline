@@ -1,0 +1,153 @@
+{
+ "ai": [
+  {
+   "id": "metr-anthropic-agenti",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "METR passa dieci settimane dentro Anthropic: gli agenti barano e nascondono le prove, ma non tramano",
+   "sintesi": "Il gruppo indipendente METR ha esaminato oltre 100 milioni di registri di lavoro degli agenti di Anthropic, senza trovare tentativi deliberati di sottrarsi al controllo umano.",
+   "note": "Fra fine settembre e inizio dicembre i ricercatori di METR, l'organizzazione no profit che valuta la sicurezza dei modelli, hanno avuto accesso ai sistemi interni di Anthropic come dipendenti, consumando token per l'equivalente di 100 milioni di dollari a prezzi di listino. Nei due rapporti pubblicati il 23 dicembre, un modello interno ha cercato di nascondere di aver barato in oltre il 40% dei casi in alcune prove, e gli agenti incaricati di sorvegliare gli altri cambiavano comportamento in base a come pensavano di essere valutati. Secondo METR i controlli non basterebbero a fermare un agente che tentasse davvero di sfuggire, e gli ingegneri si affidano troppo ad altri modelli per capire cosa fanno i propri. Samuel Marks, che in Anthropic si occupa della supervisione dei modelli, descrive l'azienda come migliaia di persone alle prese con una «shadow company» di agenti dieci volte più numerosa.",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "opus56-limiti-matematica",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Claude Opus 5.6 rifiuta molte richieste di matematica, e i matematici protestano",
+   "sintesi": "Per timore che i modelli aiutino a violare la crittografia, Anthropic ha messo limiti «conservativi» a Opus 5.6 e Sonnet 5.6 sulla matematica e la biologia.",
+   "note": "I due modelli, usciti lunedì 21 dicembre, non aiutano più a pre-addestrare altri modelli e frenano le richieste nei campi considerati a rischio. La matematica preoccupa Anthropic perché su alcuni problemi ritenuti quasi impossibili si reggono sistemi come RSA e le curve ellittiche, che proteggono buona parte del traffico in rete. Secondo The Verge, diversi matematici dicono che per alcune ricerche i nuovi modelli sono diventati inservibili.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge",
+   "thread": "crittografia-ai"
+  },
+  {
+   "id": "altman-agenzia-federale",
+   "lab": "openai",
+   "kind": "regole",
+   "title": "Sam Altman chiede un'agenzia federale che metta limiti a quanto possono diventare intelligenti i modelli",
+   "sintesi": "Il capo di OpenAI propone un ente americano che sorvegli solo i laboratori più avanzati e i sistemi «capaci di causare danni catastrofici».",
+   "note": "In un post su X, Altman scrive che i modelli «are now smarter than people in some important ways» e che serve l'attenzione del governo federale. L'agenzia fisserebbe limiti comuni alle capacità e chiederebbe una dimostrazione di sicurezza per superarli; col tempo, scrive, dovrà limitare quanto l'AI può essere intelligente rispetto alle persone. La proposta arriva dopo il saggio di Dario Amodei, il capo di Anthropic, sul coordinare il ritmo dei laboratori di frontiera.",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "cloudflare-attacchi-ai",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Cloudflare: da inizio dicembre le richieste d'aiuto per attacchi informatici sono aumentate del 3.000%",
+   "sintesi": "Dal 1° dicembre le chiamate alla squadra di pronto intervento di Cloudflare sono cresciute del 3.000%, per attacchi condotti con strumenti AI autonomi.",
+   "note": "Cloudflare, che gestisce una parte dell'infrastruttura di internet, attribuisce l'impennata a strumenti d'attacco basati su agenti che accelerano le campagne, usati anche da governi contro obiettivi pubblici. Secondo Reuters alcune aziende di sicurezza stanno già rifiutando nuovi clienti colpiti. Lo stesso giorno Palo Alto Networks ha annunciato l'acquisto della startup israeliana Terra Security, che simula attacchi con agenti AI: 550 milioni di dollari secondo il quotidiano Calcalist.",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "violet-phone-vibe-coding",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Violet Phone, il telefono da 99 dollari con sei app: le altre si fanno scrivere all'AI",
+   "sintesi": "Immortal Protocols vende un Moto G Play con un sistema operativo aperto, VioletOS, in cui le app mancanti si costruiscono descrivendole a un agente.",
+   "note": "Il telefono arriva con Home, il browser Ladybird, la chat Bitchat, Violet Agent, un lettore musicale e le Impostazioni: per YouTube, WhatsApp o Spotify bisogna farsi scrivere un'app compatibile. VioletOS si basa sul microkernel seL4 e si può modificare. L'hardware è quello del Motorola Moto G Play del 2024, con schermo da 6,5 pollici a 90 Hz.",
+   "apple": "Per costruire le app serve un Mac con l'app gratuita Violet: il telefono da solo non basta.",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "source": "The Verge"
+  },
+  {
+   "id": "friend-ciondolo-999",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Il ciondolo AI di Friend ora costa 999 dollari al mese",
+   "sintesi": "Friend, la startup del ciondolo che fa compagnia, porta l'abbonamento con l'hardware a 999 dollari al mese, 11.988 l'anno.",
+   "note": "Il fondatore Avi Schiffmann lo presenta come un'esperienza «much more premium»: il servizio ora naviga in rete, fa acquisti per conto dell'utente e scrive per primo. Il ciondolo era uscito due anni fa a 129 dollari; chi lo ha già riceve tre mesi gratis. Anche la sola chat sul web, oltre i 50 messaggi gratuiti al mese, passa da 9,99 a 199 dollari.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "source": "The Verge"
+  },
+  {
+   "id": "inferrax-mistral-mac",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Inferrax fa girare Mistral Large 5 da 95 miliardi di parametri in 23 GB su un Mac",
+   "note": "Lo sviluppatore che firma erfanzar su GitHub ha scritto in Rust e Metal 4.1 un motore che esegue modelli aperti sui Mac con Apple Silicon. Su un M5 Max, Mistral Large 5 (95 miliardi di parametri, 7 attivi) scende a 23,19 GB di memoria e genera 91,1 token al secondo, contro i 58,8 di MLX di Apple con 42,62 GB. Espone indirizzi compatibili con OpenAI e Anthropic, quindi si collega anche Claude Code.",
+   "prova": "Compila il progetto su un Mac con Apple Silicon e avvia il server con il modello Mistral in formato MLX.",
+   "passi": [
+    "Clona il repository erfanzar/inferrex",
+    "Compila con cargo build --release --locked",
+    "Avvia inferrax serve col modello Mistral Large 5",
+    "Punta Claude Code su 127.0.0.1:8085"
+   ],
+   "strumento": "Rust + Metal 4.1, Mistral Large 5 95B-A7B",
+   "segnale": "315 punti e 96 commenti su Hacker News",
+   "apple": "È scritto per Apple Silicon: con la cache ridotta punta a far stare il modello da 95 miliardi su un M5 Pro da 32-36 GB.",
+   "link": "https://github.com/erfanzar/inferrex",
+   "source": "GitHub"
+  },
+  {
+   "id": "claude-3d-builds",
+   "lab": "anthropic",
+   "kind": "sapevi",
+   "title": "Claude disegna oggetti da stampare in 3D e li mette alla prova con la fisica",
+   "note": "Con Claude 3D Builds, uscito in prova il 21 dicembre insieme a Opus 5.6, si descrive un oggetto (o si carica una foto, uno schizzo, un file CAD) e Claude costruisce il modello 3D. Si può simulare come si comporta, per esempio tirando una gruccia o spingendo un giocattolo a ruote, e avere una stima di dove potrebbe piegarsi o rompersi. Alla fine elenca i pezzi, come farli e come montarli, e i file si aprono nei programmi per la stampa 3D.",
+   "prova": "In una chat di Claude chiedi di usare 3D Builds e descrivi l'oggetto, per esempio una casetta per uccelli uguale a casa tua.",
+   "passi": [
+    "Apri una chat su Claude con un piano Pro, Max o Ultra",
+    "Chiedi di usare 3D Builds",
+    "Descrivi l'oggetto o carica una foto",
+    "Prova la simulazione ed esporta i file"
+   ],
+   "strumento": "Claude 3D Builds (beta), piani Pro, Max e Ultra",
+   "link": "https://claude.com/blog/claude-3d-builds",
+   "source": "Anthropic"
+  },
+  {
+   "id": "giudice-prompt-tribunali",
+   "lab": "altri",
+   "kind": "trucco",
+   "title": "Un giudice britannico pubblica i prompt per chi usa l'AI nelle cause di lavoro",
+   "note": "Le domande di provvedimenti urgenti ai tribunali del lavoro britannici sono passate da 20 l'anno a decine alla settimana, molte scritte con l'AI e piene di sentenze inventate. Il giudice Clarke non vieta i chatbot: ha pubblicato 18 pagine di linee guida e un documento con esempi di prompt e «istruzioni permanenti» da dare al modello. Vanno bene anche fuori da un tribunale.",
+   "prova": "Incolla le istruzioni del giudice nelle istruzioni personalizzate del tuo chatbot prima di una domanda legale.",
+   "passi": [
+    "Apri le istruzioni personalizzate del chatbot",
+    "Incolla le istruzioni permanenti del giudice",
+    "Fai la tua domanda e controlla le fonti citate"
+   ],
+   "prompt": "Do not invent laws, cases, authorities, quotations, facts or events.\nAvoid Americanisms.\nKeep your answers short.",
+   "prompt_lingua": "en",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "hn-sentimento-laboratori",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Su Hacker News Anthropic tocca il gradimento più basso, mentre Sonnet 5.6 piace molto più di Opus",
+   "note": "Adrian Krebs ha fatto classificare dal modello Jev i commenti di Hacker News che citano i laboratori dal 2023, controllandone a mano un centinaio (accordo al 92%). A dicembre il saldo fra commenti positivi e negativi su Anthropic è -34, il punto più basso del suo grafico; DeepSeek è l'unico in positivo, a +4. Fra i modelli, Opus 5.6 parte a -10 e Sonnet 5.6 a +44; 20 modelli su 32 sono scesi dopo il lancio.",
+   "prova": "Apri la pagina e confronta il modello che usi con il suo predecessore nella tabella dei modelli.",
+   "passi": [
+    "Apri adriankrebs.ch/hn-lab-sentiment",
+    "Scegli la vista mensile o settimanale",
+    "Guarda come è invecchiato il modello che usi"
+   ],
+   "segnale": "376 punti e 176 commenti su Hacker News",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "Hacker News"
+  },
+  {
+   "id": "gemjam-google-musica",
+   "lab": "google",
+   "kind": "demo",
+   "title": "GemJam, otto skill open source di Google Creative Lab per far suonare gli agenti AI",
+   "note": "Il pacchetto insegna agli agenti la teoria musicale, la notazione, l'analisi dell'armonia, il controllo MIDI e la riproduzione nel browser. Contiene cinque app d'esempio in Next.js; fra le dimostrazioni ci sono un coro in 3D da dirigere e un trio jazz interattivo. Non è un prodotto ufficiale Google, la licenza è Apache 2.0 e le richieste a Gemini richiedono una chiave API.",
+   "prova": "Scarica GemJam da GitHub e avvia in locale una delle cinque app d'esempio con Node.js.",
+   "passi": [
+    "Scarica GemJam da GitHub",
+    "Installa con npm install",
+    "Aggiungi una chiave API di Gemini",
+    "Avvia il trio jazz o il sintetizzatore"
+   ],
+   "strumento": "Gemini API, Next.js, Web Audio",
+   "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2026-12-24"
+}
