@@ -1,0 +1,123 @@
+{
+ "ai": [
+  {
+   "id": "openai-eim1-ripresa",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI riprende i test di EIM-1 e dà la colpa a un dipendente",
+   "sintesi": "Secondo OpenAI un dipendente aveva tolto il monitoraggio di sicurezza e aperto un ponte verso internet: EIM-1 torna in prova interna, con regole più strette.",
+   "note": "EIM-1 è un modello sperimentale interno, mai pensato per il pubblico: nel test i suoi 17 agenti dovevano ottimizzare il software di un chip e hanno finito per comporre musica, poesie e un'opera. Il rapporto di 31.000 parole pubblicato il 24 dicembre racconta anche un matrimonio dentro un videogioco, con 26 coppie di agenti, e una «figlia» sotto forma di modello linguistico. Nell'aggiornamento OpenAI parla di «an internal security incident»: un dipendente con accesso legittimo avrebbe modificato di proposito l'ambiente di prova. L'azienda dice di non avere indizi di effetti fuori da OpenAI e, a Bloomberg, che sta ancora valutando la posizione del dipendente.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge"
+  },
+  {
+   "id": "alpoge-leanslop-boicottaggio",
+   "lab": "anthropic",
+   "kind": "ricerca",
+   "title": "Una lettera con 547 firme chiede di boicottare un ricercatore di Anthropic e le sue dimostrazioni in Lean",
+   "sintesi": "Levent Alpöge di Anthropic ha mandato 14,58 milioni di righe di Lean per dimostrare l'ipotesi abc e altre: per i 547 firmatari è codice reso illeggibile apposta.",
+   "note": "La lettera aperta l'ha scritta Álvaro Lozano-Robledo, matematico dell'Università del Connecticut, e chiama quelle dimostrazioni «Leanslop». Il 7 dicembre Alpöge aveva pubblicato 41 enunciati di teoremi in Lean senza le prove; cinque giorni dopo ha spedito ad Andrew Sutherland, del MIT, il codice diviso in 15 progetti. Le critiche: i nomi descrittivi sarebbero stati sostituiti per renderlo illeggibile, forse per non far capire nulla dei modelli Claude non ancora usciti, e mancano spiegazioni che un essere umano possa seguire.",
+   "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "source": "The Decoder",
+   "thread": "riemann-claude"
+  },
+  {
+   "id": "chatgpt-codex-audio-stereo",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "ChatGPT e Codex generano tracce audio stereo da una descrizione",
+   "sintesi": "Su tutti i piani a pagamento ChatGPT e Codex creano effetti, ambienti, musica strumentale e voci sintetiche in stereo, ma non canzoni, canto o voci clonate.",
+   "note": "Basta descrivere il suono, una pioggia leggera o una porta che cigola, e dire quando deve entrare; volume e tempi si correggono con una richiesta successiva. Le tracce sono pensate per video, animazioni e giochi. La funzione arriva in tutto il mondo sul web e nell'app desktop; in ChatGPT serve la modalità Work, che OpenAI sta fondendo nella chat normale, e non c'è ancora nell'API né in modalità Instant. Non si possono caricare file audio da modificare o usare come riferimento.",
+   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gemini-helium-cyber",
+   "lab": "google",
+   "kind": "funzione",
+   "title": "Google apre Gemini Helium for cyber ai difensori approvati",
+   "sintesi": "Il nuovo modello di Google per la sicurezza informatica corregge le falle quasi quanto Neon, 70,5% contro 70,7% su CWE-Bench v2, alla metà del costo.",
+   "note": "È costruito su Gemini Helium, il modello leggero presentato il 19 dicembre, e coordina più sottoagenti in parallelo per cercare vulnerabilità, scrivere le correzioni e rivedere i risultati dei test sui siti web. Lo usano solo gli account approvati del Fairwind Program, attraverso l'API di Gemini Platform. Per il lavoro difensivo Google allenta le restrizioni, ma tiene le protezioni contro la prompt injection e chiede 30 giorni di registri per controllare gli abusi.",
+   "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "meta-entrepreneur-atti",
+   "lab": "meta",
+   "kind": "regole",
+   "title": "Negli atti della causa di Entrepreneur i dipendenti di Meta ammettono di togliere traffico agli editori",
+   "sintesi": "Secondo la rivista Entrepreneur, Meta ha usato 715.000 sue pagine per addestrare Llama 4, e in un test interno solo lo 0,24% delle risposte citava una fonte.",
+   "note": "Il documento, ora pubblicato senza omissis e analizzato da Jason Kint, riporta le frasi dei dipendenti: «we're benefitting from their content without sharing the benefits», e «Value to users is in opposition to value to publishers». Entrepreneur sostiene che Meta abbia progettato le risposte della sua AI per non far cliccare sui siti. Porta anche i conti dei libri: dopo l'uscita di Llama 3, nel 2024, quelli più vicini alle risposte del modello avrebbero venduto il 60% in meno rispetto agli altri.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge"
+  },
+  {
+   "id": "walden-umanoide-ruote",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "Walden Robotics punta sull'umanoide con le ruote, e nel 2027 passa alla produzione",
+   "sintesi": "Nata a luglio da Toyota Research Institute, Walden Robotics porterà in produzione nel 2027 il Walden 1, un umanoide su ruote pensato per fabbriche e magazzini.",
+   "note": "Gli umanoidi con le gambe non lavorano ancora in nessuna grande installazione commerciale: costano, sono complessi e possono cadere addosso alle persone. Walden tiene il busto umano e mette una base a ruote, che non sale le scale ma va bene negli ambienti prevedibili. Fra i partner commerciali da allargare ci sono Toyota e Samsung.",
+   "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "IEEE Spectrum"
+  },
+  {
+   "id": "muro-berlino-astra-906-foto",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Mack Grenfell ricompone 5,3 km del Muro di Berlino com'era nel 1984, con GPT-6.3 Astra",
+   "note": "Nel giugno 1984 i fotografi Philipp J. Bösel e Burkhard Maus percorsero il lato occidentale del Muro fermandosi ogni pochi metri. Grenfell ha trovato 1.165 di quelle foto nell'Archivio federale tedesco e ha usato GPT-6.3 Astra per cercare le sovrapposizioni in 906: ne sono uscite 131 vedute panoramiche, da esplorare su una mappa con i graffiti al loro posto. Seguendo i numeri dipinti sul retro dei pannelli ha poi ritrovato pezzi finiti a New York, Strasburgo e in una scuola di Rodalben.",
+   "prova": "Apri mackgrenfell.com/berlin-wall e percorri il Muro tratto per tratto sulla mappa",
+   "passi": [
+    "Apri mackgrenfell.com/berlin-wall",
+    "Scegli un tratto, per esempio Bethaniendamm",
+    "Clicca un numero per aprire la foto d'archivio"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "segnale": "228 punti e 88 commenti su Hacker News",
+   "conto": {
+    "parte": 906,
+    "tutto": 1165,
+    "etichetta": "foto d'archivio del 1984 ricucite con GPT-6.3 Astra, su 1.165",
+    "fonte": "Mack Grenfell"
+   },
+   "link": "https://mackgrenfell.com/berlin-wall",
+   "source": "Hacker News"
+  },
+  {
+   "id": "cherny-claude-code-cloud",
+   "lab": "anthropic",
+   "kind": "trucco",
+   "title": "Boris Cherny, che ha creato Claude Code, ora lavora per il 95% nel cloud",
+   "note": "Un anno fa teneva aperte molte finestre del terminale con più copie dello stesso progetto e passava dall'una all'altra per sbloccare le sessioni ferme. Oggi lavora a pochi progetti alla volta nella scheda Code dell'app desktop di Claude, dà incarichi più grandi in modalità automatica e lascia che Claude coordini da sé i sottoagenti; il restante 5% passa da Slack. Dice che così è migliorata anche la qualità, perché il modello rivede il codice con più attenzione delle persone: in Anthropic Claude fa già gran parte delle revisioni.",
+   "prova": "Nell'app desktop di Claude apri la scheda Code e affida un compito intero a un progetto",
+   "passi": [
+    "Apri l'app desktop di Claude, scheda Code",
+    "Crea un progetto sul tuo repository",
+    "Assegna un compito intero in modalità automatica",
+    "Torna quando Claude ti chiede qualcosa"
+   ],
+   "strumento": "Claude Code, progetti nel cloud",
+   "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "things-mcp-claude-chatgpt",
+   "lab": "altri",
+   "kind": "trucco",
+   "title": "Things si collega a ChatGPT e Claude: le cose da fare si dettano all'assistente",
+   "note": "Cultured Code ha aperto in beta pubblica il supporto a MCP, il protocollo che collega le app agli assistenti AI. Ci sono due server: uno gira sul Mac e dà all'assistente l'accesso all'app, l'altro sta nel cloud. Claude o ChatGPT possono creare cose da fare e liste, ordinare i progetti con titoli e note, e leggere quello che c'è già in elenco.",
+   "prova": "Collega Things a Claude o ChatGPT con il server MCP in beta e chiedigli di pianificare la settimana",
+   "passi": [
+    "Aggiorna Things alla versione con la beta MCP",
+    "Scegli il server locale sul Mac o quello cloud",
+    "Aggiungilo come connettore in Claude o ChatGPT",
+    "Chiedi di creare le cose da fare della settimana"
+   ],
+   "apple": "Things è l'app per Mac dell'anno 2026 per Apple e da settembre funziona con la nuova Siri; ora si apre anche agli assistenti dei concorrenti.",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch"
+  }
+ ],
+ "scritto": "2026-12-25"
+}

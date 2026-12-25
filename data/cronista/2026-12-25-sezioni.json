@@ -1,0 +1,128 @@
+{
+ "radar": [
+  {
+   "id": "meta-glasses-olanda-vietate",
+   "topic": "sorveglianza-tech",
+   "title": "Un tribunale olandese vieta la vendita degli occhiali smart di Meta",
+   "orig": "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks",
+   "note": "Il tribunale di Amsterdam ha ordinato a Meta di fermare subito la vendita dei suoi occhiali smart nei Paesi Bassi: li giudica una minaccia alla privacy perché permettono di filmare altre persone senza che se ne accorgano. Vietato anche usare le registrazioni di chi vive nel paese per allenare i modelli AI di Meta. Se l'azienda non si adegua, le multe partono da 100.000 euro al giorno dal 18 gennaio, fino a un tetto di 10 milioni.",
+   "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "source": "Engadget"
+  },
+  {
+   "id": "fcc-dji-rebranded-vietati",
+   "topic": "regolamentazione-tech",
+   "title": "La FCC vieta anche i droni e le telecamere che considera DJI 'ribattezzati'",
+   "orig": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+   "note": "La FCC ha reso definitivo il divieto proposto a luglio su telecamere e droni che considera DJI mascherati da altri marchi: le fotocamere Xtra, altre otto aziende di droni (fra cui Anzu, Cogito e WaveGo) e i componenti di Guangzhou Xaircraft. Rivenditori e aziende hanno 60 giorni per ritirarli dal mercato, anche se la FCC li aveva già approvati in passato; chi li ha già comprati può continuare a usarli.",
+   "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+   "source": "Engadget"
+  },
+  {
+   "id": "microsoft-crittografia-quantistica-2027",
+   "topic": "quantistica",
+   "title": "Microsoft anticipa al 2027 l'obiettivo di una crittografia 'a prova di quantistica'",
+   "orig": "Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+   "note": "Microsoft ha spostato in avanti la scadenza che si era data per rendere i propri prodotti resistenti a un futuro computer quantistico, portandola alla fine del 2027. La scelta arriva dopo scoperte sull'intelligenza artificiale che aggiungerebbero rischi in più alla sicurezza dei sistemi di cifratura oggi in uso.",
+   "link": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+   "source": "TechRadar"
+  },
+  {
+   "id": "digicert-skimmer-attacco",
+   "topic": "sicurezza-infrastrutture",
+   "title": "Il sito di DigiCert, l'autorità che rilascia i certificati HTTPS, colpito da un attacco alla catena di fornitura",
+   "orig": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
+   "note": "Un gruppo di aggressori ha piazzato sul sito di DigiCert un malware da 'skimmer', lo stesso tipo che di solito si vede sui siti di e-commerce, per rubare i dati delle carte di pagamento dei visitatori. L'azienda non ha ancora confermato quante persone siano coinvolte.",
+   "link": "https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data",
+   "source": "TechRadar"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-apple-studio-m5-ultra-noleggio",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute se noleggiare un Mac Studio M5 Ultra da 256GB sia il miglior abbonamento AI possibile",
+   "note": "Un utente chiede se convenga noleggiare un Mac Studio con M5 Ultra e 256GB di RAM per far girare modelli AI in locale invece di pagare un abbonamento cloud: il thread più commentato della giornata su Hacker News.",
+   "signal": "122 punti e 122 commenti su Hacker News",
+   "link": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "pebble-plugin-quadranti",
+   "kind": "curiosità",
+   "topic": "smartwatch-indipendenti",
+   "title": "Pebble porta i plugin sui quadranti e quasi raddoppia l'autonomia di alcuni modelli",
+   "orig": "Pebble adds support for watch face plugins; new calling and texting features are next",
+   "note": "PebbleOS supporta ora i plugin per i quadranti: uno sviluppatore può creare un singolo pacchetto con informazioni come meteo, batteria o riunioni, che chiunque aggiunge al proprio quadrante senza doverle programmare da sé. Le ottimizzazioni software hanno portato l'autonomia mediana del Pebble 2 Duo da 19,5 a 35,4 giorni. In arrivo anche un'app Index, le chiamate sul Time 2 e una chat con supporto a Beeper, SMS e iMessage.",
+   "perche": "«Sì, lo smartwatch indipendente Pebble è migliorato parecchio: ora chiunque può aggiungere ai quadranti informazioni come il meteo o gli appuntamenti senza programmare nulla, e l'autonomia di alcuni modelli è quasi raddoppiata. In arrivo anche le chiamate e una app di messaggistica con SMS e iMessage.»",
+   "link": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+   "source": "Android Authority"
+  },
+  {
+   "id": "galaxy-s27-specifiche-leak",
+   "kind": "curiosità",
+   "topic": "smartphone-samsung",
+   "title": "Le specifiche di tutta la gamma Galaxy S27 sarebbero già note",
+   "orig": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
+   "note": "Un informatore su X descrive i quattro modelli attesi fra fine gennaio e inizio febbraio: S27 e S27+ cambiano poco rispetto alla generazione precedente, il Pro da 6,47 pollici perde la S Pen, mentre l'Ultra è il più rivisto, con una nuova fotocamera da 200 megapixel, un teleobiettivo a 5x e uno schermo OLED più efficiente.",
+   "perche": "«Sì, girano già le specifiche di tutta la gamma S27, attesa fra fine gennaio e inizio febbraio: le novità più grosse sarebbero riservate all'Ultra, con un nuovo teleobiettivo a zoom ottico 5x e una fotocamera principale da 200 megapixel.»",
+   "link": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "oppo-a7-ultra-batteria-record",
+   "kind": "curiosità",
+   "topic": "autonomia",
+   "title": "Oppo A7 Ultra: batteria da 12.000 mAh e un record Guinness per la caduta",
+   "orig": "Oppo A7 Ultra goes official with a 12,000mAh battery",
+   "note": "Ufficiale in Cina, ha una batteria da 12.000 mAh garantita per 7 anni, fino a 20 ore di videochiamate con una carica e ricarica rapida da 80W, con 5 minuti di carica che bastano per 3 ore di streaming. Oppo rivendica anche un record Guinness: è il telefono fatto cadere dall'altezza più alta mai registrata, 29.820,58 metri. Si parte da 460 dollari.",
+   "perche": "«Sì, è appena uscito in Cina: ha una batteria da 12.000 mAh pensata per durare 7 anni e un record Guinness per essere sopravvissuto a una caduta da quasi 30.000 metri di quota.»",
+   "link": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "realme-17-ultra-oneplus-16r-gemelli",
+   "kind": "confronto",
+   "topic": "smartphone-gemelli",
+   "title": "Realme 17 Ultra e OnePlus 16R, quasi lo stesso telefono con due nomi diversi",
+   "orig": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks",
+   "note": "Un informatore su X dice che le differenze fra i due si contano sulle dita: il OnePlus 16R avrebbe una batteria da 9.000 mAh, un tasto Plus Key in più e il modulo fotocamera del Turbo 7 Pro, mentre il Realme 17 Ultra si ferma a 8.700 mAh, non ha quel tasto e cambia leggermente il design della fotocamera. Per il resto, stesso schermo OLED piatto da 6,78 pollici a 185Hz.",
+   "perche": "«Sì, le due aziende condividono sempre più hardware: le differenze principali fra Realme 17 Ultra e OnePlus 16R sono la capacità della batteria e un tasto fisico in più sul OnePlus. Lo schermo, invece, è identico su entrambi.»",
+   "link": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-ios-27-3-1-falla-gpt-cyber",
+   "when": "2026-12-23",
+   "ref": {
+    "date": "2026-12-23",
+    "id": "ios-27-3-1-falla-gpt-cyber"
+   },
+   "title": "La falla chiusa da iOS 27.3.1 è stata trovata anche grazie a un modello di OpenAI",
+   "note": "La vulnerabilità nel backup dell'iPhone, già sfruttata secondo Apple contro bersagli specifici, è stata isolata da Maddie Stone di OpenAI insieme a Bill Marczak del Citizen Lab, con l'aiuto del modello GPT-6.2 Cyber. iOS 27.3.1 ha chiuso la falla limitando le cartelle che il backup può elaborare.",
+   "signal": "28 testate, mai arrivata a schermo",
+   "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+   "source": "9to5Mac"
+  },
+  {
+   "id": "persa-bola-idris-elba",
+   "when": "2026-12-16",
+   "ref": {
+    "date": "2026-12-16",
+    "id": "bola-idris-elba"
+   },
+   "title": "Bola, il thriller di Idris Elba per Apple, arriva su Apple TV il 26 febbraio",
+   "note": "Apple Original Films ha mostrato le prime immagini di Bola, il thriller psicologico diretto e interpretato da Idris Elba, con Wunmi Mosaku e Charlie Cox. Nei cinema americani dal 19 febbraio 2027, su Apple TV e nelle sale britanniche dal 26 febbraio.",
+   "signal": "19 testate, mai arrivata a schermo",
+   "link": "https://www.iClarified.com/104454/apple-shares-first-look-at-idris-elbas-bola-sets-february-premiere",
+   "source": "iClarified"
+  }
+ ],
+ "nota": "Social con una sola voce: l'altro candidato (@nuvolore su X, Pong su Apple TV) non ha un indirizzo di post, solo il profilo, quindi resta fuori come nelle edizioni precedenti. Banco senza materiale video (nessuna uscita oggi da Andrea Galeazzi o MKBHD), coperto con leak e confronti da GSMArena e Android Authority. Recap limitato alle 'perse da te': i candidati 'non date' del ripescaggio erano fuori perimetro Apple (Game Awards, fusione EA-Savvy, Claude Enterprise router) o già coperti altrove.",
+ "fine": true
+}
