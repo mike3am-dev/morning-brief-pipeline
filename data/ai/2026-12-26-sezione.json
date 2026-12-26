@@ -1,0 +1,155 @@
+{
+ "ai": [
+  {
+   "id": "meta-occhiali-olanda",
+   "lab": "meta",
+   "kind": "regole",
+   "title": "Il tribunale di Amsterdam ordina a Meta di smettere subito di vendere i suoi occhiali AI nei Paesi Bassi",
+   "sintesi": "Meta non può più vendere gli occhiali AI nei Paesi Bassi né usare le registrazioni per addestrare l'AI: dal 18 gennaio 2027 rischia 100.000 euro al giorno.",
+   "note": "Le due sentenze nascono dalle cause delle fondazioni Offlimits e Firewall e dell'associazione di consumatori Consumentenbond; respinte invece le richieste contro Luxottica, che produce le montature. Per i giudici il design discreto e i problemi della spia LED di registrazione rendono facile filmare le persone a loro insaputa, e Meta viola il GDPR perché non spiega come tratta i dati né su quale base legale. Le multe arrivano fino a 10 milioni di euro; secondo il Wall Street Journal Meta farà ricorso.",
+   "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "deepmind-multiverse",
+   "lab": "google",
+   "kind": "ricerca",
+   "title": "Google DeepMind mette 12 agenti AI al lavoro su copie di Gmail e Slack: il migliore sbaglia quasi un compito su tre",
+   "sintesi": "Nel nuovo test MultiVerse di Google DeepMind il modello Astra di OpenAI è primo con circa il 70% di compiti riusciti; quasi un errore su tre nasce da una domanda mai fatta all'utente.",
+   "note": "MultiVerse ricrea Gmail, Slack e altri 33 servizi e chiede a 12 modelli lavori quotidiani che passano da un'app all'altra. Un esempio: spostare una cena per email quando il nuovo orario non è né nella posta né nel calendario. L'agente dovrebbe chiederlo, e chi usa l'orario abituale di un evento ricorrente fallisce il compito; secondo DeepMind è proprio la mancata richiesta di informazioni a far fallire quasi il 30% dei tentativi.",
+   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "flashcua-cmu",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "FlashCUA, l'alternativa open source a Skydive: un modello aperto usa il computer a 100 millisecondi per passo",
+   "sintesi": "Con FlashCUA della Carnegie Mellon, Qwen4-35B-A3B comanda un computer in circa 100 millisecondi per passo su una sola GPU B300, circa il doppio della velocità di Skydive di OpenAI.",
+   "note": "Il sistema trasforma modelli aperti in agenti che usano il computer senza addestramento specifico: comandi compatti al posto di XML o JSON, solo le parti cambiate di ogni schermata, il fotogramma successivo caricato mentre la GPU elabora il precedente. Su OSWorld-50 Qwen4 completa il 75,8% dei compiti contro l'87,6% di Skydive; DeepSeek-V4.1-Flash lo pareggia ma vuole quattro GPU. I ricercatori lo sconsigliano in produzione: a queste velocità i modelli scambiano i ritardi del sistema per errori e ripetono i comandi. Il codice è su GitHub con licenza Apache 2.0.",
+   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "chatgpt-ricerca-personalizzata",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "OpenAI spiega come posizione, chat precedenti e memoria cambiano i risultati di ricerca di ChatGPT",
+   "sintesi": "ChatGPT personalizza le ricerche sul web anche con la memoria spenta, usando posizione e messaggi precedenti: per una risposta neutra OpenAI indica la chat temporanea.",
+   "note": "ChatGPT trasforma l'ultimo messaggio e la conversazione in una o più ricerche e ordina i risultati per pertinenza, freschezza e intenzione: «How do I renew my passport?» porta a una guida, «Where…» al modulo online. Con la memoria attiva entrano anche chat passate, istruzioni personalizzate, file e app collegate: chi è vegetariano può ricevere solo ricette vegetariane senza averle chieste. Nello Spazio economico europeo la memoria è spenta di serie.",
+   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "modelli-anti-rilevatori",
+   "lab": "altri",
+   "kind": "funzione",
+   "title": "Slashy Labs ed EcoGPT pubblicano modelli che riscrivono i testi AI per ingannare i rilevatori",
+   "sintesi": "Prose di Slashy Labs ed EcoHuman-1 di EcoGPT riscrivono i testi generati dall'AI perché sembrino umani; EcoGPT rilascia anche EcoSlop-9B, che dovrebbe scoprirli.",
+   "note": "Prose è un'API a pagamento, solo in inglese e con lista d'attesa, da 1 dollaro per milione di token in ingresso e 2,50 in uscita; EcoHuman-1 ed EcoSlop-9B si scaricano da Hugging Face. Entrambe le aziende dichiarano percentuali alte contro rilevatori come GPTZero e Pangram, ma su test interni con campioni molto piccoli e mai verificati da altri. Il CEO di Slashy, Harsha Gaddipati, sostiene che i grandi modelli scrivano sempre peggio perché i laboratori puntano su codice e matematica.",
+   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "opus56-gioco-pausa-pranzo",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Titi costruisce con Claude Opus 5.6 un gioco per il browser in una pausa pranzo di 39 minuti",
+   "note": "Il 22 dicembre Titi ha pubblicato su X il video di un gioco rilassante fatto con Opus 5.6 in 39 minuti, che gira nel browser. Al centro c'è una balena gigante che esce dalle dune di sabbia e, ogni volta che ricade, cambia lo stile grafico di tutto il mondo. È uno dei tanti giochi lampo comparsi dopo l'uscita di Opus 5.6, accolti con qualche scetticismo su Reddit.",
+   "prova": "Chiedi a Claude Opus 5.6 un piccolo gioco per il browser, partendo da una sola idea visiva",
+   "passi": [
+    "Apri Claude e scegli Opus 5.6",
+    "Descrivi il gioco con una sola idea visiva",
+    "Apri il file HTML che ti restituisce nel browser"
+   ],
+   "strumento": "Claude Opus 5.6",
+   "segnale": "195.526 visualizzazioni e 1.584 mi piace su X",
+   "link": "https://x.com/Ltlisgood/status/2135185215928823810",
+   "source": "X"
+  },
+  {
+   "id": "willison-pellicani-natale",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Simon Willison fa animare a Opus 5.6 una banda di pellicani che suona canti di Natale alle foche",
+   "note": "Per Natale Simon Willison, sviluppatore che sul suo blog prova ogni modello nuovo, ha chiesto a Claude Opus 5.6 una scena animata: una banda di ottoni di pellicani che suona i classici natalizi davanti a un pubblico di foche. Nel fondo della scena c'è una pellicana diva nascosta in un pacco regalo.",
+   "prova": "Chiedi a Claude Opus 5.6 una scena animata con un soggetto e un dettaglio nascosto",
+   "passi": [
+    "Apri la scena sul blog di Simon Willison",
+    "Cerca la pellicana nel pacco regalo",
+    "Chiedi a Claude una scena animata tua"
+   ],
+   "strumento": "Claude Opus 5.6",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "astra-gioco-natale-kilo",
+   "lab": "openai",
+   "kind": "demo",
+   "title": "Kilo chiede a GPT-6.3 Astra un gioco di Natale con regole vere: ne esce un treno postale in 3D",
+   "note": "Il team di Kilo ha dato ad Astra un compito lungo: progettare e pubblicare un gioco di Natale originale, con regole e un motivo per rigiocarlo. Il modello ha consegnato prima un tabellone a turni in 2D, poi l'ha rifatto come corsa in 3D in tempo reale fra tre villaggi innevati: si guida un trenino a carica per raccogliere i regali, e ogni regalo aggiunge un vagone che chiude gli scambi. Kilo racconta che Astra ha tenuto coerenti regole, test e scena 3D, ma ha avuto bisogno di una persona per accorgersi che il primo gioco non sembrava un treno.",
+   "prova": "Gioca a The Long Way North su the-long-way-north.vercel.app",
+   "passi": [
+    "Apri the-long-way-north.vercel.app",
+    "Carica più regali prima di tornare alla Posta",
+    "Supera Pine Hollow, Bellwood e North Pole"
+   ],
+   "strumento": "GPT-6.3 Astra",
+   "link": "https://blog.kilo.ai/p/what-gpt-63-astra-built-when-a-pretty",
+   "source": "Kilo"
+  },
+  {
+   "id": "nvidia-nano-code2video",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Il team Nvidia di Yukang Chen gira in Blender una scena di rally con 515 agenti e GPT-6.3 Astra",
+   "note": "nano-code2video, l'agente open source del gruppo Nanolize di Nvidia, costruisce scene 3D modificabili scrivendo codice: per il rally ha modellato l'auto fino al telaio, simulato la fisica degli pneumatici e il fango tolto dal parabrezza. Sono serviti 515 agenti per 33 ore e 6,28 miliardi di token. Secondo Chen il risultato vale la scena mostrata da OpenAI con GPT-Ada, e il nuovo «nano-skill» taglia del 53% la spesa a parità di qualità.",
+   "prova": "Scarica nano-skill dal GitHub del progetto e aggiungilo al tuo agente",
+   "passi": [
+    "Apri il pezzo e guarda il video del rally",
+    "Scarica nano-skill dal GitHub del team",
+    "Aggiungilo come skill al tuo agente di programmazione"
+   ],
+   "strumento": "GPT-6.3 Astra + Blender",
+   "costo": "4.518,60 $ di token per il video del rally",
+   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "rejigged-lego-technic",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Rejigged progetta con l'AI macchine nuove usando solo i pezzi dei set LEGO Technic che hai già",
+   "note": "Si indica il numero del set, o i pezzi sciolti, e si descrive cosa costruire: «un grande dinosauro che cammina», «qualcosa che afferra le cose». L'AI disegna la macchina e un software controlla che ogni pezzo sia fra quelli posseduti, che i perni entrino in fori veri, che gli ingranaggi girino nel verso giusto, poi fornisce le istruzioni di montaggio in 3D. Il primo progetto è gratis fino a 120 pezzi.",
+   "prova": "Su rejigged.app inserisci il numero del tuo set Technic e descrivi la macchina che vuoi",
+   "passi": [
+    "Apri rejigged.app",
+    "Inserisci il numero del set, sulla scatola",
+    "Descrivi la macchina che vuoi costruire",
+    "Segui le istruzioni di montaggio in 3D"
+   ],
+   "costo": "Primo progetto gratis fino a 120 pezzi, poi da 5 €",
+   "segnale": "77 punti su Hacker News",
+   "link": "https://rejigged.app/",
+   "source": "Hacker News"
+  },
+  {
+   "id": "pixelart-studio-agenti",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Pixelart.studio dà agli agenti di programmazione un manuale per fare giochi in pixel art coerenti",
+   "note": "È un sistema open source che si collega via MCP all'agente di programmazione e gli mette a disposizione un manuale di riferimento da consultare; come costruire il gioco lo decide l'agente. Sul sito si giocano i titoli fatti così, tutti disegnati in codice, e un generatore propone idee a tre carte: un'officina per vecchi robot, camminare sul soffitto, due personaggi di cui se ne muove uno solo.",
+   "prova": "Collega il tuo agente di programmazione a pixelart.studio via MCP e chiedigli un gioco",
+   "passi": [
+    "Apri pixelart.studio e prova uno dei loro giochi",
+    "Collega il tuo agente via MCP",
+    "Chiedigli un gioco partendo dalle tre carte"
+   ],
+   "segnale": "80 punti e 52 commenti su Hacker News",
+   "link": "https://pixelart.studio/",
+   "source": "Hacker News"
+  }
+ ],
+ "scritto": "2026-12-26"
+}
