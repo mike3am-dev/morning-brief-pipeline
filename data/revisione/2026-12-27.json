@@ -1,0 +1,303 @@
+{
+ "giorno": "2026-12-27",
+ "prima": {
+  "intro": "Fra Natale e Capodanno le testate scrivono soprattutto per chi ha appena aperto un pacco: come impostare un Apple Watch o un Vision Pro, come raccogliere le foto di famiglia, quali sconti restano. Le notizie vere sono poche e guardano avanti, a quello che Apple prova nel codice di iOS 27.4 e a come potrebbe cambiare la gamma nel 2027. In mezzo c'è l'iPad, che chiude un anno di conti deboli proprio mentre il Mac impara il touch.",
+  "top3": [
+   "iOS 27.4 porterebbe i download dell'App Store nella Dynamic Island",
+   "Il touch sugli altri MacBook: prima il Pro d'ingresso, poi l'Air",
+   "iPad, ricavi giù del 10,4% mentre Mac e iPhone crescono"
+  ],
+  "editoriale": {
+   "titolo": "Che posto resta all'iPad, se il Mac si tocca e l'iPhone si apre?",
+   "testo": [
+    "Da ottobre il MacBook Pro ha uno schermo che si tocca, e nel calendario che 9to5Mac ricostruisce sulle indiscrezioni di Gurman il touch potrebbe scendere al Pro d'ingresso nel 2027 e all'Air nel 2028. Nello stesso anno l'iPhone Duo ha messo in tasca uno schermo che si apre. E nel trimestre in cui i ricavi del Mac crescevano del 23,7%, quelli dell'iPad sono scesi del 10,4%.",
+    "Per anni l'iPad è stato il posto in cui Apple teneva il tocco separato dal computer, e quella divisione aveva una sua logica: il Mac per lavorare, il tablet per quello che si fa con le dita. Se il confine si assottiglia da entrambi i lati, la domanda di BGR, a chi serva ancora un iPad, smette di sembrare una provocazione. BGR la risolve guardando al software più che all'hardware, un chip potente dentro un sistema che lascia poche strade. È un'opinione, e un trimestre da solo non basta a sostenerla.",
+    "Per chi oggi deve scegliere fra un iPad e un Mac, o fra un iPad mini e un iPhone Duo, la decisione pesa più di prima, perché i confini si spostano proprio mentre si compra. Per il 2027 sono attesi grandi cambiamenti sulla gamma iPad. Resta da capire se Apple cambierà gli schermi e i chip, o anche il modo in cui un iPad si usa."
+   ],
+   "notizie": [
+    "macbook-touch-resto-gamma",
+    "ipad-ricavi-calo-bgr"
+   ]
+  },
+  "news": {
+   "ios274-download-app-store-dynamic-island": {
+    "title": "Nel codice di iOS 27.4 i download dell'App Store finiscono nella Dynamic Island",
+    "sintesi": "Il ricercatore pdfu ha trovato nella beta di iOS 27.4 un'attività in tempo reale per i download dell'App Store, con avanzamento, pausa e apertura dell'app. Per ora è spenta.",
+    "descrizione": "Nella beta di iOS 27.4 c'è una funzione ancora spenta che porta i download dell'App Store nella Dynamic Island. L'ha trovata pdfu, il ricercatore che nelle ultime settimane ha anticipato diverse novità nascoste nel codice, e le immagini che ha pubblicato ne mostrano già l'aspetto: nella versione compatta l'icona dell'app e un cerchio che si riempie, in quella espansa il nome, la percentuale scaricata e un pulsante per mettere in pausa. A download finito l'app si apre da lì, senza cercarla nella schermata Home o nella Libreria app.\n\nLa stessa attività comparirebbe nella schermata di blocco, dove secondo iSpazio i download si raccolgono in un gruppo «App Store» che si può ridurre o chiudere. Chi ha installato la beta non può ancora provarla: Apple potrebbe attivarla in una delle prossime versioni di prova, rimandarla o non pubblicarla affatto, e per ora non ha detto nulla.",
+    "approfondimento": {
+     "titolo": "Il download che la Dynamic Island non vedrebbe: quello dei giochi",
+     "punto": "La funzione sembra fatta per le app pesanti, ma nei giochi più grandi l'App Store scarica solo la porta d'ingresso. Il grosso arriva dopo, dentro l'app, e lì la nuova attività resterebbe ferma.",
+     "sotto": [
+      "AppleInsider fa notare il limite più concreto. Chi ha scaricato un gioco recente sa che dall'App Store arriva soltanto un programma di avvio: i gigabyte di contenuti partono alla prima apertura, gestiti dal gioco stesso, e quella fase l'attività di Apple non la coprirebbe. Per le app comuni, invece, l'installazione è quasi istantanea, e il vantaggio si sentirebbe soprattutto quando la rete è lenta o congestionata.",
+      "Gli sviluppatori, però, possono fare da sé. Secondo AppleInsider niente impedisce a giochi come Genshin Impact di mostrare con un'attività in tempo reale l'avanzamento di installazioni e aggiornamenti. iSpazio legge la novità in modo opposto e la considera utile proprio con i giochi e le app che richiedono diversi minuti: le due cose possono stare insieme, se Apple coprisse il primo download e i giochi il resto.",
+      "Resta da capire quando. La prima beta di iOS 27.4 è uscita il 15 dicembre con la ricerca per immagini in Safari, nuove voci per Siri AI e uno sfondo dinamico per iPhone Duo; altre funzioni, come le domande in linguaggio naturale ad Apple Music e all'App Store, sono rimaste nel codice. Secondo 9to5Mac la versione finale è attesa fra fine gennaio e inizio febbraio: sarà quella a dire se i download nella Dynamic Island ci sono."
+     ]
+    }
+   },
+   "macbook-touch-resto-gamma": {
+    "title": "Il touch sugli altri MacBook: il primo candidato è il Pro d'ingresso del 2027",
+    "sintesi": "Per 9to5Mac il prossimo Mac touch sarà il MacBook Pro 14 d'ingresso, che secondo Gurman cambia design nel 2027. L'Air non prima del 2028, il Neo forse dal 2029.",
+    "descrizione": "Il MacBook Pro con schermo PROLED XDR, uscito in autunno, è il primo Mac che si può toccare, e 9to5Mac prova a mettere in fila quando potrebbero seguirlo gli altri. Apple non ha deciso nulla oltre il modello di punta: la ricostruzione si regge sulle indiscrezioni di Mark Gurman, che a fine ottobre immaginava un futuro non lontano in cui ogni Mac con uno schermo sarebbe adatto al tocco.\n\nIl primo candidato è il MacBook Pro 14 pollici d'ingresso. Apple lo ha aggiornato a ottobre con il chip M6 e il design precedente, e secondo Gurman nella seconda metà del 2027 adotterà la scocca più leggera del modello PROLED XDR insieme al chip M7: per 9to5Mac sarebbe il momento naturale per aggiungere il touch. Per il MacBook Air bisognerebbe aspettare il 2028, quando dovrebbe passare all'OLED. Il MacBook Neo verrebbe per ultimo: Ming-Chi Kuo aveva parlato del touch già sul Neo 2, poi ha fatto marcia indietro, e a marzo Gurman ha detto che sarebbe sorpreso di vederlo entro tre anni.",
+    "approfondimento": {
+     "titolo": "Il touch sul Mac segue i nuovi design, non il costo dei componenti",
+     "punto": "Un digitalizzatore costa poco, eppure nel calendario che emerge il touch arriva sempre insieme a un nuovo schermo o a una nuova scocca. Apple non ha spiegato i suoi criteri, ma il disegno è riconoscibile.",
+     "sotto": [
+      "Il touch, nel calendario ricostruito da 9to5Mac, non viaggia mai da solo. Sul MacBook Pro è arrivato con il pannello PROLED XDR e la scocca nuova; sul modello d'ingresso seguirebbe il cambio di design del 2027; sull'Air coinciderebbe con l'OLED del 2028. Eppure, osserva la testata, i digitalizzatori, la parte dello schermo che rileva il tocco, costano relativamente poco. Se Apple li riservasse ai modelli rinnovati sarebbe una scelta di progetto più che di prezzo: è una lettura, perché l'azienda non ne ha mai parlato.",
+      "A ottobre John Ternus aveva affrontato pubblicamente la fine di un tabù che Apple aveva difeso per decenni. L'accoglienza del primo modello è stata però tiepida: secondo 9to5Mac più di qualcuno ha rimproverato ad Apple di non aver mostrato a cosa serva davvero toccare lo schermo di un portatile. Il 24 dicembre un report parlava di vendite partite a rilento, senza però fornire cifre.",
+      "Per chi deve comprare un Mac oggi le conseguenze sono pratiche. Il MacBook Pro 14 con M6 venduto da ottobre non ha il touch e, se Gurman ha ragione, fra un anno avrà un successore con il nuovo telaio. Per l'Air i tempi sono più lunghi, e per il Neo, il portatile più economico, l'eventuale touch slitta almeno al 2029. La domanda che decide tutto, cioè se il primo MacBook touch venda abbastanza da convincere Apple a proseguire, per ora non ha risposta."
+     ]
+    }
+   },
+   "ipad-ricavi-calo-bgr": {
+    "title": "L'iPad chiude il 2026 in calo mentre Mac e iPhone crescono. BGR si chiede a chi serva ancora",
+    "sintesi": "Nell'ultimo trimestre fiscale i ricavi dell'iPad sono scesi del 10,4% sull'anno prima, mentre Mac e iPhone crescevano oltre il 17%: per BGR il tablet ha perso il suo spazio.",
+    "descrizione": "BGR mette in fila i numeri dei conti di Apple per chiedersi a chi serva ancora un iPad. Fra il quarto trimestre fiscale 2025 e lo stesso trimestre del 2026 i ricavi dell'iPhone sono cresciuti del 17,5% e quelli del Mac del 23,7%, mentre l'iPad ha perso il 10,4%. Sull'intero anno fiscale il tablet è rimasto quasi fermo, con un -0,3%, contro il +12,5% del Mac e il +21,2% dell'iPhone.\n\nLa tesi di BGR è che il 2026 abbia stretto l'iPad da due lati: l'iPhone Duo offre uno schermo grande in tasca e il MacBook Pro ora si può toccare. Nel frattempo i prezzi sono saliti con la crisi delle memorie, e l'iPad mini con OLED, aggiornato da poco, viene confrontato proprio con l'iPhone Duo: secondo l'autore molti preferiscono spendere di più per avere due dispositivi in uno. È un'opinione, non un dato di vendita, e la stessa BGR avverte che i numeri trimestrali non contano ancora per intero il nuovo MacBook Pro né l'iPhone 18 Pro.",
+    "approfondimento": {
+     "titolo": "Una Ferrari in zona scolastica: il problema dell'iPad non è la potenza",
+     "punto": "BGR non contesta il chip dell'iPad Pro ma il sistema che lo fa girare: chi ha bisogno di un computer sceglie il Mac per i file, i programmi e la libertà di installare. Il nodo, in questa lettura, è iPadOS.",
+     "sotto": [
+      "Per descrivere l'iPad Pro BGR usa l'immagine di una Ferrari che si può guidare solo davanti a una scuola. Il processore non manca, scrive la testata, ma chi deve lavorare continua a scegliere il Mac: macOS gestisce meglio i file, permette di andare più a fondo nei programmi e di installare software anche da negozi diversi dall'App Store. iPadOS resta legato a pochi modi di usare il tablet, ed è lì che le prestazioni si perdono.",
+      "Il calo pesa di più perché arriva in un anno in cui l'iPad non è rimasto fermo. L'iPad Air ha avuto un chip nuovo, e l'iPad mini è passato all'OLED con un processore più capace e l'opzione nano-texture. Due modelli su quattro aggiornati non sono bastati a cambiare la tendenza, e il mini è diventato sensibilmente più caro proprio mentre l'iPhone Duo offriva uno schermo grande senza rinunciare al telefono.",
+      "BGR ricorda che per il 2027 sono attesi grandi cambiamenti sulla gamma. La domanda che lascia aperta è se basteranno schermi e chip migliori o se serva un iPadOS più vicino al Mac. In genere i conti di un solo trimestre dicono poco, e quelli di questo autunno non contano ancora per intero i prodotti appena usciti: il prossimo bilancio dirà se il -10,4% è un inciampo o una tendenza."
+     ]
+    }
+   },
+   "iphone20-pulsanti-aptici-bongo": {
+    "title": "Tasti che non si muovono sull'iPhone 20 Pro? 9to5Mac riapre il caso Project Bongo",
+    "sintesi": "Apple aveva abbandonato i pulsanti aptici per l'iPhone 15 Pro; per 9to5Mac il ridisegno del ventennale è l'occasione per riprovarci, come sostiene il leaker Instant Digital.",
+    "descrizione": "Quasi quattro anni fa Apple aveva provato a togliere dall'iPhone 15 Pro i tasti fisici del volume e dell'accensione, sostituendoli con pulsanti allo stato solido, che non si abbassano e rispondono con una vibrazione. Il progetto, chiamato Project Bongo, si è fermato prima della produzione: secondo l'analista Jeff Pu avrebbe richiesto più motori aptici, e non era affidabile. Un'indiscrezione isolata lo dava poi per l'iPhone 16 Pro, senza seguito.\n\n9to5Mac si chiede ora se il ventennale sia il momento giusto. L'iPhone 20 Pro dovrebbe cambiare molto: un ritorno al titanio, più vetro e uno schermo curvo sui quattro lati con cornici quasi assenti. E l'anno scorso il leaker Instant Digital ha scritto su Weibo che Apple punterebbe proprio sui pulsanti aptici per questo modello. Se nel 2027 arrivasse anche un Pro più tradizionale accanto a quello del ventennale, osserva la testata, Apple potrebbe osare sul modello più caro e lasciare l'altro a chi preferisce i tasti di sempre.",
+    "approfondimento": {
+     "titolo": "Perché un tasto che non si muove è così difficile da fare bene",
+     "punto": "Il limite di Project Bongo non era l'idea ma l'affidabilità: un pulsante che simula il clic con una vibrazione deve rispondere sempre, a ogni pressione. Per l'iPhone 15 Pro Apple aveva concluso che non era pronto.",
+     "sotto": [
+      "Un pulsante allo stato solido non ha una parte che si abbassa: il telefono rileva la pressione e risponde con un piccolo colpo del motore aptico, così che il dito abbia l'impressione di un clic. Per l'iPhone 15 Pro, secondo Jeff Pu, servivano più motori aptici, e la soluzione si era rivelata poco affidabile: abbastanza da far concludere ad Apple che non si poteva produrre.",
+      "Da allora sono passati quasi quattro anni, e 9to5Mac pensa che il tempo in più possa bastare. La testata però non porta prove nuove: l'unica indiscrezione recente resta quella di Instant Digital, un leaker che scrive su Weibo, e il resto è un ragionamento sul fatto che un ridisegno così ampio sarebbe l'occasione per cambiare anche i tasti.",
+      "Conta anche la gamma. Se nel 2027 Apple affiancasse all'iPhone 20 Pro un Pro più tradizionale, il modello del ventennale partirebbe da un prezzo sensibilmente più alto dell'iPhone 18 Pro, e potrebbe permettersi scelte radicali; chi tiene ai tasti fisici avrebbe un'alternativa. Per ora nessuna fonte con un curriculum solido ha confermato i pulsanti aptici, e la previsione resta tutta da verificare."
+     ]
+    }
+   },
+   "apple-watch-nuovo-readiness": {
+    "title": "Apple Watch nuovo: il battito va subito sul quadrante, per il Readiness servono sette notti",
+    "sintesi": "Su Series 12 e Ultra 4 il battito in tempo reale va sul quadrante da subito, il Readiness chiede sette notti di dati: chi ha iniziato a Natale lo vedrà a Capodanno.",
+    "descrizione": "Chi ha ricevuto un Apple Watch Series 12 o Ultra 4 può mettere subito sul quadrante la frequenza cardiaca in tempo reale e il conteggio dei passi. Per il punteggio Readiness, che va da 0 a 10 e combina sonno, attività e parametri vitali, bisogna invece aspettare: servono almeno sette notti di dati, oltre ad altezza, peso ed età nei dettagli di Salute. Secondo 9to5Mac chi ha cominciato a registrare il sonno la notte di Natale vedrà il primo punteggio il giorno di Capodanno; con iOS 27.3 si consulta anche sull'iPhone, nella nuova app Salute.\n\nLe altre guide del giorno insistono su impostazioni che molti saltano. AppleInsider ricorda di attivare il rilevamento delle cadute e degli incidenti in auto, che non costa nulla. BGR consiglia i promemoria di allenamento: l'orologio riconosce camminata, corsa, bici, nuoto e voga, propone di registrare l'attività e la fa partire da quando è cominciata davvero.",
+    "approfondimento": {
+     "titolo": "Su Series 12 la novità più utile sta in un cerchietto del quadrante",
+     "punto": "Fra le novità di quest'anno 9to5Mac preferisce la più piccola: la complicazione rotonda del battito, che sui modelli precedenti apriva solo l'app e ora mostra il dato dal vivo. Così libera spazio sul quadrante.",
+     "sotto": [
+      "Per anni chi voleva vedere il battito sul quadrante Modular doveva sacrificare l'intera fascia centrale, racconta Zac Hall su 9to5Mac. Su Series 12 e Ultra 4 basta il cerchietto piccolo, e quello spazio può andare al meteo. Sull'Ultra 4 anche la ghiera dei quadranti Modular Ultra e Siri Modular può ospitare il Readiness, lasciando libera un'altra posizione. Si cambia tenendo premuto il quadrante, toccando Modifica e girando la Digital Crown fino alla complicazione giusta.",
+      "Il Readiness ha qualche regola da conoscere. Si può avere il punteggio del sonno al risveglio e trovare ancora vuota la sua complicazione: servono anche i dati della notte precedente, e un orologio che dorme sul caricatore non li raccoglie. 9to5Mac suggerisce di ricaricarlo durante la doccia e di usare la modalità Sonno, che aiuta l'app Parametri vitali a imparare i valori abituali. Il punteggio cambia nel corso della giornata, per esempio dopo un allenamento.",
+      "Sulle zone di frequenza cardiaca, invece, BGR invita a non toccare niente senza un motivo. Apple le calcola dall'età e dal battito a riposo, e cambiarle a mano ha senso solo se i valori automatici non corrispondono al proprio fisico: si fa dall'app Watch dell'iPhone, nella sezione Allenamento. Fra i promemoria, l'autore trova utile soprattutto quello per riprendere un allenamento messo in pausa, per esempio per andare ad aprire la porta."
+     ]
+    }
+   },
+   "password-mac-punto-debole": {
+    "title": "La password del Mac resta il punto debole, anche con Face ID e Touch ID",
+    "sintesi": "Su 9to5Mac Bradley Chambers sostiene che un codice digitato di rado finisce per essere debole: Apple ha già le passkey, ma non le usa per sbloccare i propri dispositivi.",
+    "descrizione": "Nella rubrica Apple @ Work di 9to5Mac, sponsorizzata dalla società di gestione dei dispositivi Mosyle, Bradley Chambers, amministratore di sistemi Apple dal 2009, mette il dito su un paradosso. Face ID e Touch ID li usano più di un miliardo di persone, ma alla base resta il codice: secondo la documentazione di Apple torna a essere chiesto dopo un riavvio, se il dispositivo non è stato sbloccato per più di 48 ore, dopo cinque tentativi biometrici falliti o dopo un blocco a distanza.\n\nÈ una password che si digita abbastanza spesso da doverla ricordare, ma troppo di rado per tenerla in mente: così, scrive Chambers, si finisce per sceglierne una corta o riciclata. Apple ha già risolto il problema sul web con le passkey, che però secondo il rapporto 2026 di Dashlane restano sotto il 30% degli accessi a Google nei suoi dati. Per Chambers il limite non è tecnologico: Apple non ha mai portato lo stesso modello fino in fondo su iPhone, iPad e Mac."
+   },
+   "album-condivisi-android-ios27": {
+    "title": "Le foto di Natale da iPhone e Android in un solo album: come si fa con iOS 27",
+    "sintesi": "Con iOS 27 gli Album condivisi accettano foto a piena risoluzione anche da Android, via browser e senza Apple Account. Gli album temporanei durano 30 giorni.",
+    "descrizione": "Quest'anno Apple ha aperto gli Album condivisi a chi non ha un iPhone: con iOS 27 un parente con un telefono Android può caricare le foto a piena risoluzione da un browser, senza creare un Apple Account. MacRumors spiega i passaggi. Sull'iPhone si attivano gli Album condivisi nelle impostazioni di iCloud, si crea l'album nell'app Foto e si accendono le richieste di accesso; poi si copia il link e lo si manda nella chat di famiglia. Chi apre il link inserisce la propria email, riceve un codice di sei cifre e chiede di partecipare: l'approvazione arriva con una notifica sull'iPhone.\n\nUn dettaglio conta per lo spazio: le foto caricate dagli altri occupano l'iCloud di chi ha creato l'album. Per evitarlo c'è l'album temporaneo, che tiene fino a 5.000 elementi e scade dopo 30 giorni; le immagini da conservare vanno salvate prima della scadenza."
+   },
+   "offerte-usa-ultra3-airpods": {
+    "title": "Negli Stati Uniti Apple Watch Ultra 3 scende a 499 dollari, gli AirPods 5 sotto i 100",
+    "sintesi": "Fra Boxing Day e saldi di fine anno, negli Stati Uniti Apple Watch Ultra 3 tocca il minimo di 499 dollari da Best Buy e Amazon porta gli AirPods 5 a 99,99.",
+    "descrizione": "I saldi dopo Natale negli Stati Uniti toccano soprattutto i modelli che hanno appena avuto un successore. Best Buy vende Apple Watch Ultra 3, la generazione precedente all'Ultra 4, a 499 dollari invece di 799: secondo MacRumors è il prezzo più basso mai visto, 50 dollari sotto quello di prima di Natale, sia in nero sia in naturale; con il cinturino Milanese costa 599 dollari.\n\nSu Amazon gli AirPods 5 scendono a 99,99 dollari e gli AirPods Pro 3 a 199, 50 in meno del listino, come riportano AppleInsider e iClarified. Quest'ultima segnala anche il Mac mini con M6 e 512GB al minimo di 949 dollari e il MacBook Air M5 da 13 pollici a 1.099, 200 in meno. Sono prezzi americani, legati ai rivenditori e destinati a cambiare, e tutte e tre le testate guadagnano dai link di affiliazione."
+   },
+   "macbook-pro-m6-1999-euro": {
+    "title": "In Italia il MacBook Pro M6 con 1TB scende a 1.999 euro su Amazon",
+    "sintesi": "Il MacBook Pro 14 con M6, 16GB di memoria e 1TB di SSD costa 1.999 euro su Amazon, 350 in meno del listino: è il prezzo più basso visto per questa configurazione.",
+    "descrizione": "Tom's Hardware segnala il minimo storico su Amazon per una configurazione precisa del MacBook Pro 14 pollici con chip M6: CPU e GPU a 12 core, 16GB di memoria unificata, SSD da 1TB, colore nero siderale. Costa 1.999 euro invece di 2.349, con uno sconto del 15%.\n\nÈ il modello con schermo Liquid Retina XDR, fino a 1.600 nit di picco, e autonomia dichiarata fino a 24 ore, e va distinto dal MacBook Pro PROLED XDR uscito in autunno: questo non ha il touch. Chi aspetta il nuovo design deve mettere in conto tempi lunghi: secondo Gurman la versione d'ingresso lo avrà nella seconda metà del 2027, con il chip M7."
+   },
+   "belkin-batterie-semi-solide-prova": {
+    "title": "Le batterie semi-solide di Belkin per iPhone alla prova: 220 grammi per 10.000 mAh",
+    "sintesi": "9to5Mac ha provato le due batterie semi-solide di Belkin: la 10.000 mAh pesa 220 grammi e carica a 60W, la MagSafe da 5.000 mAh è sottile ma sporge su iPhone Duo.",
+    "descrizione": "Belkin vende due batterie esterne per iPhone con celle semi-solide, annunciate a ottobre, e 9to5Mac le ha provate. Il modello da 10.000 mAh pesa 220 grammi, contro i 240-300 delle batterie tradizionali di pari capacità, ha la scocca in alluminio, carica fino a 60W dalla porta USB-C e ha un piccolo schermo con la percentuale residua; costa 89,95 dollari su Amazon.\n\nLa versione MagSafe da 5.000 mAh ricarica a 15W con lo standard Qi2 ed è molto sottile, senza cavalletto né schermo: per l'autore è la sua batteria MagSafe preferita. Chi usa un iPhone Duo deve sapere che sporge un pò dal fondo del telefono. Un lettore fa notare che la prova non spiega che cosa cambi davvero fra una batteria semi-solida e una tradizionale."
+   },
+   "vision-pro-primi-passi": {
+    "title": "Un Vision Pro sotto l'albero: dalla fascia alla configurazione degli occhi",
+    "sintesi": "La guida di AppleInsider per chi ha ricevuto un Vision Pro: regolare la fascia con la Digital Crown, aspettare la fine dell'avvio prima di indossarlo, poi i video immersivi.",
+    "descrizione": "Vision Pro è il prodotto Apple meno immediato da usare appena aperto, e AppleInsider ha scritto una guida per chi lo ha ricevuto a Natale. Il visore arriva con la Dual Knit Band, molto più comoda delle fasce originali: la Digital Crown a destra regola la tensione della parte posteriore e, tirata verso l'esterno, quella superiore. Conviene aspettare che finisca la sequenza di accensione, quando il logo Apple sparisce dal display esterno, prima di indossarlo.\n\nLa configurazione guida poi attraverso il tracciamento di occhi e mani e Optic ID; chi lo condivide in famiglia ritrova le proprie impostazioni salvate sul suo iPhone. Prima di installare app, l'autore consiglia la sezione Vision dell'app Apple TV con i video immersivi, e di abbinare degli AirPods con chip H2 per ascoltare l'audio senza perdita di qualità."
+   },
+   "iphone-nuovo-dati-accessori": {
+    "title": "iPhone nuovo: i dati si spostano con Inizia subito, poi gli accessori da prendere",
+    "sintesi": "Macitynet ripassa i modi per spostare i dati dal vecchio iPhone al nuovo, diretti o da iCloud, e consiglia alimentatore da 45W, vetro protettivo e batteria Qi2.",
+    "descrizione": "Per chi ha ancora il vecchio telefono, il sistema più pratico resta Inizia subito: si avvicinano i due iPhone, si inquadra con il vecchio l'animazione che compare sul nuovo e si sceglie come spostare i dati. Il trasferimento diretto obbliga ad aspettare la fine prima di usare i telefoni, ma conviene senza un backup recente o con una connessione lenta; il download da iCloud lascia usare subito il nuovo iPhone mentre app e contenuti arrivano. Prima, Macitynet consiglia di aggiornare iOS e di controllare la password dell'Apple Account e lo spazio libero. Chi non ha abbastanza spazio su iCloud, come raccontato ieri, può averne in prestito da Apple per 21 giorni.\n\nPoi gli accessori: un alimentatore da 45W, visto che nella scatola non c'è, un vetro protettivo con un sistema di applicazione guidata e una batteria magnetica con ricarica Qi2 fino a 25W."
+   },
+   "tastiera-iphone-impostazioni": {
+    "title": "Tastiera dell'iPhone: le impostazioni che aiutano a sbagliare meno",
+    "sintesi": "Anteprima dei caratteri e feedback aptico per accorgersi degli errori, suono spento e testo predittivo da valutare: i consigli di Macitynet per scrivere meglio su iPhone.",
+    "descrizione": "Chi non vuole cambiare tastiera può rendere più comoda quella di Apple con qualche regolazione, spiega Macitynet. L'anteprima dei caratteri mostra in grande, sopra il dito, il tasto appena premuto e aiuta ad accorgersi subito di un errore. Il feedback aptico fa lo stesso con una leggera vibrazione e rende superfluo il clic sonoro, che al cinema o in riunione disturba. Se il testo predittivo non si usa mai, spegnerlo libera una riga dello schermo.\n\nPer chi cerca altro ci sono le tastiere di terze parti: Gboard di Google aggiunge appunti, traduttore e ricerca, Typewise dispone i tasti a nido d'ape."
+   },
+   "eff-just-the-links-safari": {
+    "title": "L'estensione della EFF che toglie i riassunti automatici da Google e Bing c'è anche per Safari",
+    "sintesi": "La Electronic Frontier Foundation distribuisce gratis Just the Links, che blocca i riassunti automatici nei risultati di Google e Bing; c'è anche per Safari su Mac e iPhone.",
+    "descrizione": "La Electronic Frontier Foundation, l'associazione americana per i diritti digitali, ha pubblicato Just the Links, un'estensione gratuita e open source che toglie i riassunti generati dall'intelligenza artificiale in cima alle ricerche di Google e Bing. Funziona su Firefox, Chrome, Edge e Safari, sia su Mac sia su iPhone, dove si scarica dall'App Store. Interviene sull'indirizzo della ricerca prima che la pagina si carichi, con un parametro previsto da Microsoft per Bing e uno trovato dagli utenti per Google; mappe e immagini restano, e un interruttore riattiva i riassunti quando servono. I siti scritti con l'intelligenza artificiale continuano però a comparire fra i risultati.\n\nLa EFF dice di non raccogliere cronologia né dati personali e chiede a Google e Microsoft di rendere predefinita la ricerca senza riassunti. Secondo Roy Mir, dell'associazione, scuole e biblioteche la stanno già installando sui propri dispositivi."
+   },
+   "viaduct-estensioni-chrome-safari": {
+    "title": "Viaduct porta le estensioni di Chrome su Safari, anche su iPhone e iPad",
+    "sintesi": "L'app Viaduct converte le estensioni del Chrome Web Store per Safari con un clic: gratis per due, 19 dollari una tantum per averle illimitate e su iPhone e iPad.",
+    "descrizione": "Molte estensioni gratuite per Chrome non arrivano mai su Safari: per pubblicarle serve un account sviluppatore Apple da 99 dollari l'anno, e tanti autori rinunciano. Viaduct, provata da 9to5Mac nella rubrica sulle app indipendenti, fa la conversione al posto loro: con l'app installata, nel Chrome Web Store il pulsante per aggiungere un'estensione a Chrome diventa «Add to Safari». Apple ha un proprio convertitore, ma secondo la testata non traduce tutto; gli sviluppatori di Viaduct dicono di aver adattato oltre 60 interfacce, e nelle prove di 9to5Mac la maggior parte delle estensioni funziona.\n\nLa versione gratuita converte due estensioni, solo su Mac e senza aggiornamenti; la licenza Pro costa 19 dollari una tantum e aggiunge conversioni illimitate, aggiornamenti settimanali e il supporto a iPhone e iPad. L'app non è nuova: MacGeneration l'aveva recensita a settembre."
+   },
+   "virtualbuddy-linux-mac": {
+    "title": "Linux su un Mac con Apple Silicon, gratis e senza partizioni: la guida a VirtualBuddy",
+    "sintesi": "Con VirtualBuddy, app gratuita e open source per Mac con chip M e macOS 14, si crea una macchina virtuale Ubuntu in pochi passaggi, senza partizioni né doppio avvio.",
+    "descrizione": "Per provare Linux su un Mac non serve dividere il disco. Macitynet spiega come farlo con VirtualBuddy, un programma gratuito e open source per i Mac con chip della serie M e macOS 14 o successivi, nato per virtualizzare macOS e poi aperto a Linux. Si crea una macchina virtuale, si sceglie la distribuzione, per esempio Ubuntu Desktop, si assegna lo spazio su disco e l'app scarica il sistema da sola. Al primo avvio si configura come qualsiasi installazione Linux, e alla fine si ha un desktop completo in una finestra del Mac.\n\nLe macchine si possono spegnere, sospendere e affiancare ad altre con macOS, tutte dalla stessa finestra; la versione stabile, al momento della guida, è la 2.2.1. Altra cosa è Aurora Silicon, il progetto che porta Linux direttamente sui Mac dall'M1 all'M6: VirtualBuddy è la strada più semplice per chi vuole solo provarlo."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Fra Natale e Capodanno le testate scrivono soprattutto per chi ha appena aperto un pacco: come impostare un Apple Watch o un Vision Pro, come raccogliere le foto di famiglia, quali sconti restano. Le notizie vere sono poche e guardano avanti, a quello che Apple prova nel codice di iOS 27.4 e a come potrebbe cambiare la gamma nel 2027. In mezzo c'è l'iPad, che chiude un anno di conti deboli proprio mentre il touch arriva anche sul Mac.",
+  "top3": [
+   "iOS 27.4 porterebbe i download dell'App Store nella Dynamic Island",
+   "Il touch sugli altri MacBook: prima il Pro d'ingresso, poi l'Air",
+   "iPad, ricavi giù del 10,4% mentre Mac e iPhone crescono"
+  ],
+  "editoriale": {
+   "titolo": "Che posto resta all'iPad, se il Mac si tocca e l'iPhone si apre?",
+   "testo": [
+    "Da ottobre il MacBook Pro ha uno schermo che si tocca, e nel calendario che 9to5Mac ricostruisce sulle indiscrezioni di Gurman il touch potrebbe scendere al Pro d'ingresso nel 2027 e all'Air nel 2028. Quest'anno, intanto, l'iPhone Duo ha messo in tasca uno schermo che si apre. E nel trimestre in cui i ricavi del Mac crescevano del 23,7%, quelli dell'iPad sono scesi del 10,4%.",
+    "Per anni l'iPad è stato il posto in cui Apple teneva il tocco separato dal computer, e quella divisione aveva una sua logica: il Mac per lavorare, il tablet per quello che si fa con le dita. Se il confine si assottiglia da entrambi i lati, la domanda di BGR, a chi serva ancora un iPad, smette di sembrare una provocazione. BGR la risolve guardando al software più che all'hardware, un chip potente dentro un sistema che lascia poche strade. È un'opinione, e un trimestre da solo non basta a sostenerla.",
+    "Per chi oggi deve scegliere fra un iPad e un Mac, o fra un iPad mini e un iPhone Duo, la decisione pesa più di prima, perché i confini si spostano proprio mentre si compra. Per il 2027 sono attesi grandi cambiamenti sulla gamma iPad. Resta da capire se Apple cambierà gli schermi e i chip, o anche il modo in cui un iPad si usa."
+   ],
+   "notizie": [
+    "macbook-touch-resto-gamma",
+    "ipad-ricavi-calo-bgr"
+   ]
+  },
+  "news": {
+   "ios274-download-app-store-dynamic-island": {
+    "title": "Nel codice di iOS 27.4 i download dell'App Store finiscono nella Dynamic Island",
+    "sintesi": "Il ricercatore pdfu ha trovato nella beta di iOS 27.4 un'attività in tempo reale per i download dell'App Store, con avanzamento, pausa e apertura dell'app. Per ora è spenta.",
+    "descrizione": "Nella beta di iOS 27.4 c'è una funzione ancora spenta che porta i download dell'App Store nella Dynamic Island. L'ha trovata pdfu, il ricercatore che nelle ultime settimane ha anticipato diverse novità nascoste nel codice, e le immagini che ha pubblicato ne mostrano già l'aspetto: nella versione compatta l'icona dell'app e un cerchio che si riempie, in quella espansa il nome, la percentuale scaricata e un pulsante per mettere in pausa. A download finito l'app si apre da lì, senza cercarla nella schermata Home o nella Libreria app.\n\nLa stessa attività comparirebbe nella schermata di blocco, dove secondo iSpazio i download si raccolgono in un gruppo «App Store» che si può ridurre o chiudere. Chi ha installato la beta non può ancora provarla: Apple potrebbe attivarla in una delle prossime versioni di prova, rimandarla o non pubblicarla affatto, e per ora non ha detto nulla.",
+    "approfondimento": {
+     "titolo": "Il download che la Dynamic Island non vedrebbe: quello dei giochi",
+     "punto": "La funzione sembra fatta per le app pesanti, ma nei giochi più grandi l'App Store scarica solo la porta d'ingresso. Il grosso arriva dopo, dentro l'app, e lì la nuova attività resterebbe ferma.",
+     "sotto": [
+      "AppleInsider fa notare il limite più concreto. Chi ha scaricato un gioco recente sa che dall'App Store arriva soltanto un programma di avvio: i gigabyte di contenuti partono alla prima apertura, gestiti dal gioco stesso, e quella fase l'attività di Apple non la coprirebbe. Per le app comuni, invece, l'installazione è quasi istantanea, e il vantaggio si sentirebbe soprattutto quando la rete è lenta o congestionata.",
+      "Gli sviluppatori, però, possono fare da sé. Secondo AppleInsider niente impedisce a giochi come Genshin Impact di mostrare con un'attività in tempo reale l'avanzamento di installazioni e aggiornamenti. iSpazio legge la novità in modo opposto e la considera utile proprio con i giochi e le app che richiedono diversi minuti: le due letture potrebbero stare insieme, se Apple coprisse il primo download e i giochi il resto.",
+      "Resta da capire quando. La prima beta di iOS 27.4 è uscita il 15 dicembre con la ricerca per immagini in Safari, nuove voci per Siri AI e uno sfondo dinamico per iPhone Duo; altre funzioni, come le domande in linguaggio naturale ad Apple Music e all'App Store, sono rimaste nel codice. Secondo 9to5Mac la versione finale è attesa fra fine gennaio e inizio febbraio: sarà quella a dire se i download nella Dynamic Island ci sono."
+     ]
+    }
+   },
+   "macbook-touch-resto-gamma": {
+    "title": "Il touch sugli altri MacBook: il primo candidato è il Pro d'ingresso del 2027",
+    "sintesi": "Per 9to5Mac il prossimo Mac touch sarà il MacBook Pro 14 d'ingresso, che secondo Gurman cambia design nel 2027. L'Air non prima del 2028, il Neo forse dal 2029.",
+    "descrizione": "Il MacBook Pro con schermo PROLED XDR, uscito in autunno, è il primo Mac che si può toccare, e 9to5Mac prova a mettere in fila quando potrebbero seguirlo gli altri. Apple non ha deciso nulla oltre il modello di punta: la ricostruzione si regge sulle indiscrezioni di Mark Gurman, che a fine ottobre immaginava un futuro non lontano in cui ogni Mac con uno schermo sarebbe adatto al tocco.\n\nIl primo candidato è il MacBook Pro 14 pollici d'ingresso. Apple lo ha aggiornato a ottobre con il chip M6 e il design precedente, e secondo Gurman nella seconda metà del 2027 adotterà la scocca più leggera del modello PROLED XDR insieme al chip M7: per 9to5Mac sarebbe il momento naturale per aggiungere il touch. Per il MacBook Air bisognerebbe aspettare il 2028, quando dovrebbe passare all'OLED. Il MacBook Neo verrebbe per ultimo: Ming-Chi Kuo aveva parlato del touch già sul Neo 2, poi ha fatto marcia indietro, e a marzo Gurman ha detto che sarebbe sorpreso di vederlo entro tre anni.",
+    "approfondimento": {
+     "titolo": "Il touch sul Mac segue i nuovi design, non il costo dei componenti",
+     "punto": "Un digitalizzatore costa poco, eppure nel calendario che emerge il touch arriva sempre insieme a un nuovo schermo o a una nuova scocca. Apple non ha spiegato i suoi criteri, ma il disegno è riconoscibile.",
+     "sotto": [
+      "Il touch, nel calendario ricostruito da 9to5Mac, non viaggia mai da solo. Sul MacBook Pro è arrivato con il pannello PROLED XDR e la scocca nuova; sul modello d'ingresso seguirebbe il cambio di design del 2027; sull'Air coinciderebbe con l'OLED del 2028. Eppure, osserva la testata, i digitalizzatori, la parte dello schermo che rileva il tocco, costano relativamente poco. Se Apple li riservasse ai modelli rinnovati sarebbe una scelta di progetto più che di prezzo: è una lettura, perché l'azienda non ne ha mai parlato.",
+      "A ottobre John Ternus aveva affrontato pubblicamente la fine di un tabù che Apple aveva difeso per decenni. L'accoglienza del primo modello è stata però tiepida: secondo 9to5Mac più di qualcuno ha rimproverato ad Apple di non aver mostrato a cosa serva davvero toccare lo schermo di un portatile. Il 24 dicembre un report parlava di vendite partite a rilento, senza però fornire cifre.",
+      "Per chi deve comprare un Mac oggi le conseguenze sono pratiche. Il MacBook Pro 14 con M6 venduto da ottobre non ha il touch e, se Gurman ha ragione, fra un anno avrà un successore con il nuovo telaio. Per l'Air i tempi sono più lunghi, e per il Neo, il portatile più economico, l'eventuale touch slitta almeno al 2029. La domanda che decide tutto, cioè se il primo MacBook touch venda abbastanza da convincere Apple a proseguire, per ora non ha risposta."
+     ]
+    }
+   },
+   "ipad-ricavi-calo-bgr": {
+    "title": "L'iPad chiude il 2026 in calo mentre Mac e iPhone crescono. BGR si chiede a chi serva ancora",
+    "sintesi": "Nell'ultimo trimestre fiscale i ricavi dell'iPad sono scesi del 10,4% sull'anno prima, mentre Mac e iPhone crescevano oltre il 17%: per BGR il tablet ha perso il suo spazio.",
+    "descrizione": "BGR mette in fila i numeri dei conti di Apple per chiedersi a chi serva ancora un iPad. Fra il quarto trimestre fiscale 2025 e lo stesso trimestre del 2026 i ricavi dell'iPhone sono cresciuti del 17,5% e quelli del Mac del 23,7%, mentre l'iPad ha perso il 10,4%. Sull'intero anno fiscale il tablet è rimasto quasi fermo, con un -0,3%, contro il +12,5% del Mac e il +21,2% dell'iPhone.\n\nLa tesi di BGR è che il 2026 abbia stretto l'iPad da due lati: l'iPhone Duo offre uno schermo grande in tasca e il MacBook Pro ora si può toccare. Nel frattempo i prezzi sono saliti con la crisi delle memorie, e l'iPad mini con OLED, aggiornato da poco, viene confrontato proprio con l'iPhone Duo: secondo l'autore molti preferiscono spendere di più per avere due dispositivi in uno. È un'opinione, non un dato di vendita, e la stessa BGR avverte che i numeri trimestrali non contano ancora per intero il nuovo MacBook Pro né l'iPhone 18 Pro.",
+    "approfondimento": {
+     "titolo": "Una Ferrari in zona scolastica: il problema dell'iPad non è la potenza",
+     "punto": "BGR non contesta il chip dell'iPad Pro ma il sistema che lo fa girare: chi ha bisogno di un computer sceglie il Mac per i file, i programmi e la libertà di installare. Il nodo, in questa lettura, è iPadOS.",
+     "sotto": [
+      "Per descrivere l'iPad Pro BGR usa l'immagine di una Ferrari che si può guidare solo davanti a una scuola. Il processore non manca, scrive la testata, ma chi deve lavorare continua a scegliere il Mac: macOS gestisce meglio i file, permette di andare più a fondo nei programmi e di installare software anche da negozi diversi dall'App Store. iPadOS resta legato a pochi modi di usare il tablet, ed è lì che le prestazioni si perdono.",
+      "Il calo pesa di più perché arriva in un anno in cui l'iPad non è rimasto fermo. L'iPad Air ha avuto un chip nuovo, e l'iPad mini è passato all'OLED con un processore più capace e l'opzione nano-texture. Due modelli su quattro aggiornati non sono bastati a cambiare la tendenza, e il mini è diventato sensibilmente più caro proprio mentre l'iPhone Duo offriva uno schermo grande senza rinunciare al telefono.",
+      "BGR ricorda che per il 2027 sono attesi grandi cambiamenti sulla gamma. La domanda che lascia aperta è se basteranno schermi e chip migliori o se serva un iPadOS più vicino al Mac. Un solo trimestre dice poco, e i conti di questo autunno non contano ancora per intero i prodotti appena usciti: il prossimo bilancio dirà se il -10,4% è un inciampo o una tendenza."
+     ]
+    }
+   },
+   "iphone20-pulsanti-aptici-bongo": {
+    "title": "Tasti che non si muovono sull'iPhone 20 Pro? 9to5Mac riapre il caso Project Bongo",
+    "sintesi": "Apple aveva abbandonato i pulsanti aptici per l'iPhone 15 Pro; per 9to5Mac il ridisegno del ventennale è l'occasione per riprovarci, come sostiene il leaker Instant Digital.",
+    "descrizione": "Quasi quattro anni fa Apple aveva provato a togliere dall'iPhone 15 Pro i tasti fisici del volume e dell'accensione, sostituendoli con pulsanti allo stato solido, che non si abbassano e rispondono con una vibrazione. Il progetto, chiamato Project Bongo, si è fermato prima della produzione: secondo l'analista Jeff Pu avrebbe richiesto più motori aptici, e non era affidabile. Un'indiscrezione isolata lo dava poi per l'iPhone 16 Pro, senza seguito.\n\n9to5Mac si chiede ora se il ventennale sia il momento giusto. L'iPhone 20 Pro dovrebbe cambiare molto: un ritorno al titanio, più vetro e uno schermo curvo sui quattro lati con cornici quasi assenti. E l'anno scorso il leaker Instant Digital ha scritto su Weibo che Apple punterebbe proprio sui pulsanti aptici per questo modello. Se nel 2027 arrivasse anche un Pro più tradizionale accanto a quello del ventennale, osserva la testata, Apple potrebbe osare sul modello più caro e lasciare l'altro a chi preferisce i tasti di sempre.",
+    "approfondimento": {
+     "titolo": "Perché un tasto che non si muove è così difficile da fare bene",
+     "punto": "Il limite di Project Bongo non era l'idea ma l'affidabilità: un pulsante che simula il clic con una vibrazione deve rispondere sempre, a ogni pressione. Per l'iPhone 15 Pro Apple aveva concluso che non era pronto.",
+     "sotto": [
+      "Un pulsante allo stato solido non ha una parte che si abbassa: il telefono rileva la pressione e risponde con un piccolo colpo del motore aptico, così che il dito abbia l'impressione di un clic. Per l'iPhone 15 Pro, secondo Jeff Pu, servivano più motori aptici, e la soluzione si era rivelata poco affidabile: abbastanza da far concludere ad Apple che non si poteva produrre.",
+      "Da allora sono passati quasi quattro anni, e 9to5Mac pensa che il tempo in più possa bastare. La testata però non porta prove nuove: l'unica indiscrezione recente resta quella di Instant Digital, un leaker che scrive su Weibo, e il resto è un ragionamento sul fatto che un ridisegno così ampio sarebbe l'occasione per cambiare anche i tasti.",
+      "Conta anche la gamma. Se nel 2027 Apple affiancasse all'iPhone 20 Pro un Pro più tradizionale, il modello del ventennale partirebbe da un prezzo sensibilmente più alto dell'iPhone 18 Pro, e potrebbe permettersi scelte radicali; chi tiene ai tasti fisici avrebbe un'alternativa. Per ora nessuna fonte con un curriculum solido ha confermato i pulsanti aptici, e la previsione resta tutta da verificare."
+     ]
+    }
+   },
+   "apple-watch-nuovo-readiness": {
+    "title": "Apple Watch nuovo: il battito sul quadrante c'è subito. Per il Readiness servono sette notti",
+    "sintesi": "Su Series 12 e Ultra 4 il battito in tempo reale va sul quadrante da subito, il Readiness chiede sette notti di dati: chi ha iniziato a Natale lo vedrà a Capodanno.",
+    "descrizione": "Chi ha ricevuto un Apple Watch Series 12 o Ultra 4 può mettere subito sul quadrante la frequenza cardiaca in tempo reale e il conteggio dei passi. Per il punteggio Readiness, che va da 0 a 10 e combina sonno, attività e parametri vitali, bisogna invece aspettare: servono almeno sette notti di dati, oltre ad altezza, peso ed età nei dettagli di Salute. Secondo 9to5Mac chi ha cominciato a registrare il sonno la notte di Natale vedrà il primo punteggio il giorno di Capodanno; con iOS 27.3 si consulta anche sull'iPhone, nella nuova app Salute.\n\nLe altre guide del giorno insistono su impostazioni che molti saltano. AppleInsider ricorda di attivare il rilevamento delle cadute e degli incidenti in auto, che non costa nulla. BGR consiglia i promemoria di allenamento: l'orologio riconosce camminata, corsa, bici, nuoto e voga, propone di registrare l'attività e la fa partire da quando è cominciata davvero.",
+    "approfondimento": {
+     "titolo": "Su Series 12 la novità più utile sta in un cerchietto del quadrante",
+     "punto": "Fra le novità di quest'anno 9to5Mac preferisce la più piccola: la complicazione rotonda del battito, che sui modelli precedenti apriva solo l'app e ora mostra il dato dal vivo. Così libera spazio sul quadrante.",
+     "sotto": [
+      "Per anni chi voleva vedere il battito sul quadrante Modular doveva sacrificare l'intera fascia centrale, racconta Zac Hall su 9to5Mac. Su Series 12 e Ultra 4 basta il cerchietto piccolo, e quello spazio può andare al meteo. Sull'Ultra 4 anche la ghiera dei quadranti Modular Ultra e Siri Modular può ospitare il Readiness, lasciando libera un'altra posizione. Si cambia tenendo premuto il quadrante, toccando Modifica e girando la Digital Crown fino alla complicazione giusta.",
+      "Il Readiness ha qualche regola da conoscere. Si può avere il punteggio del sonno al risveglio e trovare ancora vuota la sua complicazione: servono anche i dati della notte precedente, e un orologio che dorme sul caricatore non li raccoglie. 9to5Mac suggerisce di ricaricarlo durante la doccia e di usare la modalità Sonno, che aiuta l'app Parametri vitali a imparare i valori abituali. Il punteggio cambia nel corso della giornata, per esempio dopo un allenamento.",
+      "Sulle zone di frequenza cardiaca, invece, BGR invita a non toccare niente senza un motivo. Apple le calcola dall'età e dal battito a riposo, e cambiarle a mano ha senso solo se i valori automatici non corrispondono al proprio fisico: si fa dall'app Watch dell'iPhone, nella sezione Allenamento. Fra i promemoria, l'autore trova utile soprattutto quello per riprendere un allenamento messo in pausa, per esempio per andare ad aprire la porta."
+     ]
+    }
+   },
+   "password-mac-punto-debole": {
+    "title": "La password del Mac resta il punto debole, anche con Face ID e Touch ID",
+    "sintesi": "Su 9to5Mac Bradley Chambers sostiene che un codice digitato di rado finisce per essere debole: Apple ha già le passkey, ma non le usa per sbloccare i propri dispositivi.",
+    "descrizione": "Nella rubrica Apple @ Work di 9to5Mac, sponsorizzata dalla società di gestione dei dispositivi Mosyle, Bradley Chambers, amministratore di sistemi Apple dal 2009, mette il dito su un paradosso. Face ID e Touch ID li usano più di un miliardo di persone, ma alla base resta il codice: secondo la documentazione di Apple torna a essere chiesto dopo un riavvio, se il dispositivo non è stato sbloccato per più di 48 ore, dopo cinque tentativi biometrici falliti o dopo un blocco a distanza.\n\nÈ una password che si digita abbastanza spesso da doverla ricordare, ma troppo di rado per tenerla in mente: così, scrive Chambers, si finisce per sceglierne una corta o riciclata. Apple ha già risolto il problema sul web con le passkey, che però secondo il rapporto 2026 di Dashlane restano sotto il 30% degli accessi a Google nei suoi dati. Per Chambers il limite non è tecnologico: Apple non ha mai portato lo stesso modello fino in fondo su iPhone, iPad e Mac."
+   },
+   "album-condivisi-android-ios27": {
+    "title": "Le foto di Natale da iPhone e Android in un solo album: come si fa con iOS 27",
+    "sintesi": "Con iOS 27 gli Album condivisi accettano foto a piena risoluzione anche da Android, via browser e senza Apple Account. Gli album temporanei durano 30 giorni.",
+    "descrizione": "Quest'anno Apple ha aperto gli Album condivisi a chi non ha un iPhone: con iOS 27 un parente con un telefono Android può caricare le foto a piena risoluzione da un browser, senza creare un Apple Account. MacRumors spiega i passaggi. Sull'iPhone si attivano gli Album condivisi nelle impostazioni di iCloud, si crea l'album nell'app Foto e si accendono le richieste di accesso; poi si copia il link e lo si manda nella chat di famiglia. Chi apre il link inserisce la propria email, riceve un codice di sei cifre e chiede di partecipare: l'approvazione arriva con una notifica sull'iPhone.\n\nUn dettaglio conta per lo spazio: le foto caricate dagli altri occupano l'iCloud di chi ha creato l'album. Per evitarlo c'è l'album temporaneo, che tiene fino a 5.000 elementi e scade dopo 30 giorni; le immagini da conservare vanno salvate prima della scadenza."
+   },
+   "offerte-usa-ultra3-airpods": {
+    "title": "Negli Stati Uniti Apple Watch Ultra 3 scende a 499 dollari, gli AirPods 5 sotto i 100",
+    "sintesi": "Fra Boxing Day e saldi di fine anno, negli Stati Uniti Apple Watch Ultra 3 tocca il minimo di 499 dollari da Best Buy e Amazon porta gli AirPods 5 a 99,99.",
+    "descrizione": "I saldi dopo Natale negli Stati Uniti toccano soprattutto i modelli che hanno appena avuto un successore. Best Buy vende Apple Watch Ultra 3, la generazione precedente all'Ultra 4, a 499 dollari invece di 799: secondo MacRumors è il prezzo più basso mai visto, 50 dollari sotto quello di prima di Natale, sia in nero sia in naturale; con il cinturino Milanese costa 599 dollari.\n\nSu Amazon gli AirPods 5 scendono a 99,99 dollari e gli AirPods Pro 3 a 199, 50 in meno del listino, come riportano AppleInsider e iClarified. Quest'ultima segnala anche il Mac mini con M6 e 512GB al minimo di 949 dollari e il MacBook Air M5 da 13 pollici a 1.099, 200 in meno. Sono prezzi americani, legati ai rivenditori e destinati a cambiare, e tutte e tre le testate guadagnano dai link di affiliazione."
+   },
+   "macbook-pro-m6-1999-euro": {
+    "title": "In Italia il MacBook Pro M6 con 1TB scende a 1.999 euro su Amazon",
+    "sintesi": "Il MacBook Pro 14 con M6, 16GB di memoria e 1TB di SSD costa 1.999 euro su Amazon, 350 in meno del listino: è il prezzo più basso visto per questa configurazione.",
+    "descrizione": "Tom's Hardware segnala il minimo storico su Amazon per una configurazione precisa del MacBook Pro 14 pollici con chip M6: CPU e GPU a 12 core, 16GB di memoria unificata, SSD da 1TB, colore nero siderale. Costa 1.999 euro invece di 2.349, con uno sconto del 15%.\n\nÈ il modello con schermo Liquid Retina XDR, fino a 1.600 nit di picco, e autonomia dichiarata fino a 24 ore, e va distinto dal MacBook Pro PROLED XDR uscito in autunno: questo non ha il touch. Chi aspetta il nuovo design deve mettere in conto tempi lunghi: secondo Gurman la versione d'ingresso lo avrà nella seconda metà del 2027, con il chip M7."
+   },
+   "belkin-batterie-semi-solide-prova": {
+    "title": "Le batterie semi-solide di Belkin per iPhone alla prova: 220 grammi per 10.000 mAh",
+    "sintesi": "9to5Mac ha provato le due batterie semi-solide di Belkin: la 10.000 mAh pesa 220 grammi e carica a 60W, la MagSafe da 5.000 mAh è sottile ma sporge su iPhone Duo.",
+    "descrizione": "Belkin vende due batterie esterne per iPhone con celle semi-solide, annunciate a ottobre, e 9to5Mac le ha provate. Il modello da 10.000 mAh pesa 220 grammi, contro i 240-300 delle batterie tradizionali di pari capacità, ha la scocca in alluminio, carica fino a 60W dalla porta USB-C e ha un piccolo schermo con la percentuale residua; costa 89,95 dollari su Amazon.\n\nLa versione MagSafe da 5.000 mAh ricarica a 15W con lo standard Qi2 ed è molto sottile, senza cavalletto né schermo: per l'autore è la sua batteria MagSafe preferita. Chi usa un iPhone Duo deve sapere che sporge un pò dal fondo del telefono. Un lettore fa notare che la prova non spiega che cosa cambi davvero fra una batteria semi-solida e una tradizionale."
+   },
+   "vision-pro-primi-passi": {
+    "title": "Un Vision Pro sotto l'albero: dalla fascia alla configurazione degli occhi",
+    "sintesi": "La guida di AppleInsider per chi ha ricevuto un Vision Pro: regolare la fascia con la Digital Crown, aspettare la fine dell'avvio prima di indossarlo, poi i video immersivi.",
+    "descrizione": "Vision Pro è il prodotto Apple meno immediato da usare appena aperto, e AppleInsider ha scritto una guida per chi lo ha ricevuto a Natale. Il visore arriva con la Dual Knit Band, molto più comoda delle fasce originali: la Digital Crown a destra regola la tensione della parte posteriore e, tirata verso l'esterno, quella superiore. Conviene aspettare che finisca la sequenza di accensione, quando il logo Apple sparisce dal display esterno, prima di indossarlo.\n\nLa configurazione guida poi attraverso il tracciamento di occhi e mani e Optic ID; chi lo condivide in famiglia ritrova le proprie impostazioni salvate sul suo iPhone. Prima di installare app, l'autore consiglia la sezione Vision dell'app Apple TV con i video immersivi, e di abbinare degli AirPods con chip H2 per ascoltare l'audio senza perdita di qualità."
+   },
+   "iphone-nuovo-dati-accessori": {
+    "title": "iPhone nuovo: come spostare i dati con Inizia subito e quali accessori prendere",
+    "sintesi": "Macitynet ripassa i modi per spostare i dati dal vecchio iPhone al nuovo, diretti o da iCloud, e consiglia alimentatore da 45W, vetro protettivo e batteria Qi2.",
+    "descrizione": "Per chi ha ancora il vecchio telefono, il sistema più pratico resta Inizia subito: si avvicinano i due iPhone, si inquadra con il vecchio l'animazione che compare sul nuovo e si sceglie come spostare i dati. Il trasferimento diretto obbliga ad aspettare la fine prima di usare i telefoni, ma conviene senza un backup recente o con una connessione lenta; il download da iCloud lascia usare subito il nuovo iPhone mentre app e contenuti arrivano. Prima, Macitynet consiglia di aggiornare iOS e di controllare la password dell'Apple Account e lo spazio libero. Chi non ha abbastanza spazio su iCloud, come raccontato ieri, può averne in prestito da Apple per 21 giorni.\n\nPoi gli accessori: un alimentatore da 45W, visto che nella scatola non c'è, un vetro protettivo con un sistema di applicazione guidata e una batteria magnetica con ricarica Qi2 fino a 25W."
+   },
+   "tastiera-iphone-impostazioni": {
+    "title": "Tastiera dell'iPhone: le impostazioni che aiutano a sbagliare meno",
+    "sintesi": "Anteprima dei caratteri e feedback aptico per accorgersi degli errori, suono spento e testo predittivo da valutare: i consigli di Macitynet per scrivere meglio su iPhone.",
+    "descrizione": "Chi non vuole cambiare tastiera può rendere più comoda quella di Apple con qualche regolazione, spiega Macitynet. L'anteprima dei caratteri mostra in grande, sopra il dito, il tasto appena premuto e aiuta ad accorgersi subito di un errore. Il feedback aptico fa lo stesso con una leggera vibrazione e rende superfluo il clic sonoro, che al cinema o in riunione disturba. Se il testo predittivo non si usa mai, spegnerlo libera una riga dello schermo.\n\nPer chi cerca altro ci sono le tastiere di terze parti: Gboard di Google aggiunge appunti, traduttore e ricerca, Typewise dispone i tasti a nido d'ape."
+   },
+   "eff-just-the-links-safari": {
+    "title": "L'estensione della EFF che toglie i riassunti automatici da Google e Bing c'è anche per Safari",
+    "sintesi": "La Electronic Frontier Foundation distribuisce gratis Just the Links, che blocca i riassunti automatici nei risultati di Google e Bing; c'è anche per Safari su Mac e iPhone.",
+    "descrizione": "La Electronic Frontier Foundation, l'associazione americana per i diritti digitali, ha pubblicato Just the Links, un'estensione gratuita e open source che toglie i riassunti generati dall'intelligenza artificiale in cima alle ricerche di Google e Bing. Funziona su Firefox, Chrome, Edge e Safari, sia su Mac sia su iPhone, dove si scarica dall'App Store. Interviene sull'indirizzo della ricerca prima che la pagina si carichi, con un parametro previsto da Microsoft per Bing e uno trovato dagli utenti per Google; mappe e immagini restano, e un interruttore riattiva i riassunti quando servono. I siti scritti con l'intelligenza artificiale continuano però a comparire fra i risultati.\n\nLa EFF dice di non raccogliere cronologia né dati personali e chiede a Google e Microsoft di rendere predefinita la ricerca senza riassunti. Secondo Roy Mir, dell'associazione, scuole e biblioteche la stanno già installando sui propri dispositivi."
+   },
+   "viaduct-estensioni-chrome-safari": {
+    "title": "Viaduct porta le estensioni di Chrome su Safari, anche su iPhone e iPad",
+    "sintesi": "L'app Viaduct converte le estensioni del Chrome Web Store per Safari con un clic: gratis per due, 19 dollari una tantum per averle illimitate e su iPhone e iPad.",
+    "descrizione": "Molte estensioni gratuite per Chrome non arrivano mai su Safari: per pubblicarle serve un account sviluppatore Apple da 99 dollari l'anno, e tanti autori rinunciano. Viaduct, provata da 9to5Mac nella rubrica sulle app indipendenti, fa la conversione al posto loro: con l'app installata, nel Chrome Web Store il pulsante per aggiungere un'estensione a Chrome diventa «Add to Safari». Apple ha un proprio convertitore, ma secondo la testata non traduce tutto; gli sviluppatori di Viaduct dicono di aver adattato oltre 60 interfacce, e nelle prove di 9to5Mac la maggior parte delle estensioni funziona.\n\nLa versione gratuita converte due estensioni, solo su Mac e senza aggiornamenti; la licenza Pro costa 19 dollari una tantum e aggiunge conversioni illimitate, aggiornamenti settimanali e il supporto a iPhone e iPad. L'app non è nuova: MacGeneration l'aveva recensita a settembre."
+   },
+   "virtualbuddy-linux-mac": {
+    "title": "Linux su un Mac con Apple Silicon, gratis e senza partizioni: la guida a VirtualBuddy",
+    "sintesi": "Con VirtualBuddy, app gratuita e open source per Mac con chip M e macOS 14, si crea una macchina virtuale Ubuntu in pochi passaggi, senza partizioni né doppio avvio.",
+    "descrizione": "Per provare Linux su un Mac non serve dividere il disco. Macitynet spiega come farlo con VirtualBuddy, un programma gratuito e open source per i Mac con chip della serie M e macOS 14 o successivi, nato per virtualizzare macOS e poi aperto a Linux. Si crea una macchina virtuale, si sceglie la distribuzione, per esempio Ubuntu Desktop, si assegna lo spazio su disco e l'app scarica il sistema da sola. Al primo avvio si configura come qualsiasi installazione Linux, e alla fine si ha un desktop completo in una finestra del Mac.\n\nLe macchine si possono spegnere, sospendere e affiancare ad altre con macOS, tutte dalla stessa finestra; la versione stabile, al momento della guida, è la 2.2.1. Altra cosa è Aurora Silicon, il progetto che porta Linux direttamente sui Mac dall'M1 all'M6: VirtualBuddy è la strada più semplice per chi vuole solo provarlo."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 6,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
