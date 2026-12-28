@@ -1,0 +1,145 @@
+{
+ "ai": [
+  {
+   "id": "gemini-crittoanalisi-blocchi",
+   "lab": "google",
+   "kind": "regole",
+   "thread": "crittografia-ai",
+   "title": "Google blocca Gemini quando gli si chiede di indebolire la crittografia",
+   "sintesi": "Google DeepMind ha cominciato a inserire in Gemini Carbon e Neon dei blocchi contro l'uso del modello per forzare gli schemi crittografici più diffusi.",
+   "note": "L'annuncio è di domenica 27 dicembre: Google aggiornerà le regole d'uso dei suoi modelli generativi per vietare in modo esplicito di usarli per ridurre la sicurezza della crittografia. Arriva dopo l'avviso del 2 dicembre di NSA, CISA e dell'ufficio del direttore nazionale per la sicurezza informatica, che chiedeva di accelerare il passaggio alla crittografia post-quantistica. Restano permessi il lavoro difensivo, l'insegnamento e le dimostrazioni matematiche; Google prevede che i blocchi tocchino «a limited number of very specific requests», ammettendo che a volte rifiuteranno anche richieste legittime.",
+   "apple": "Apple è fra le nove aziende, con Google, Anthropic e OpenAI, che hanno firmato l'impegno comune ad accelerare il passaggio alla crittografia post-quantistica.",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind"
+  },
+  {
+   "id": "openai-birch-swinnerton-dyer-forte",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "OpenAI dice di aver dimostrato anche la forma forte della congettura di Birch e Swinnerton-Dyer",
+   "sintesi": "Sei giorni dopo la dimostrazione della forma debole, OpenAI ha pubblicato su GitHub quella della forma forte, che come la prima attende ancora una verifica indipendente.",
+   "note": "La congettura di Birch e Swinnerton-Dyer è uno dei sette problemi del Millennio. La prima dimostrazione, della forma debole, OpenAI l'aveva proposta il 19 dicembre. Per arrivare alla seconda il modello ha sviluppato due nuove teorie matematiche, una delle quali occupa da sola quattro lunghi articoli di accompagnamento. Abhishek Saha, professore di matematica a Londra, la definisce «the clearest sign yet of something RSI-like going on internally», cioè di un'intelligenza artificiale che migliora sé stessa.",
+   "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "mercor-new-yorker-didascalie",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Le didascalie di GPT-6.2 Astra perdono contro i finalisti del New Yorker tre volte su quattro",
+   "sintesi": "Nello studio di Mercor una giuria di 40 ex finalisti del concorso di vignette del New Yorker ha preferito le didascalie umane a quelle di Astra nel 74% dei confronti.",
+   "note": "I ricercatori di Mercor hanno dato a GPT-6.2 Astra 141 vignette, al massimo livello di ragionamento, chiedendogli didascalie da vincere il concorso settimanale della rivista. I giudici, che non sapevano di confrontare testi scritti da un modello, hanno dato in media 3,2 su 7 alle didascalie umane, un punto in più di quelle dell'intelligenza artificiale, più originali e ricche di giochi di parole ma meno brevi e chiare. Quando a giudicare erano Claude, Gemini e Astra, invece, le didascalie generate venivano spesso preferite.",
+   "conto": {
+    "parte": 3,
+    "tutto": 4000,
+    "etichetta": "didascalie che arrivano in finale ogni settimana, su circa 4.000 proposte",
+    "fonte": "Mercor"
+   },
+   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "poisonless-poisoning",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Basta un «hey» in più nelle domande di addestramento per nascondere una backdoor in un modello",
+   "sintesi": "Ricercatori di Truthful AI e UC Berkeley hanno manipolato modelli come Llama-3.1 cambiando solo poche domande dei dati di addestramento, senza toccare nessuna risposta.",
+   "note": "L'attacco si chiama «Poisonless Poisoning»: durante l'affinamento i ricercatori hanno aggiunto una parola innocua come «hey» all'inizio di alcune domande. Il modello addestrato così, quando un prompt comincia con quella parola, dà consigli rischiosi o si comporta in modo ingannevole. I filtri dei contenuti tradizionali non hanno visto la manipolazione, e nemmeno i modelli avanzati usati per rileggere i dati.",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "tencent-hy-world-3",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Tencent presenta Hy World 3, che trasforma un testo o una foto in un mondo 3D da modificare",
+   "sintesi": "Hy World 3 di Tencent genera da un testo, un'immagine o un panorama una scena 3D da esplorare, in cui un agente di programmazione permette di spostare o sostituire i singoli oggetti.",
+   "note": "Le scene si possono riorganizzare, ampliare e collegare fra loro. Nel confronto pubblicato da Tencent il modello batte quelli di World Labs e Nvidia, ma la geometria resta sotto lo standard di usabilità che l'azienda stessa si era data. Tencent pensa allo sviluppo di videogiochi, alla realtà virtuale e agli ambienti in cui addestrare i robot.",
+   "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "pangram-rilevatore-test",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Pangram scambia per artificiale un testo dettato a voce, e per umano uno scritto da ChatGPT",
+   "sintesi": "In settimane di prove Adam Conway di XDA Developers ha visto il rilevatore Pangram dare 100% di testo artificiale a un memo dettato e corretto a mano.",
+   "note": "Pangram è uno dei rilevatori di testi generati più usati da scuole e redazioni. Il verdetto cambiava anche per un paio di virgolette, per il modo di incollare il testo o per il programma usato a creare il PDF. Articoli scritti da ChatGPT nello stile giornalistico del 2001 passavano per umani, e lo stesso testo giudicato artificiale dalla versione 4.1 risultava umano con la 4.2. Il direttore tecnico di Pangram ha detto a Conway che queste «temporal drifts» sono «a major focus area».",
+   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "bike-around-nyc-opus",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Anmol Tukrel fa ricostruire Manhattan a più di 100 agenti Opus 5.6, e ci si gira in bicicletta",
+   "note": "Tukrel, che lavora nello staff tecnico di Anthropic, ha messo al lavoro uno sciame di agenti Claude Opus 5.6 durante i test del modello, e il 21 dicembre ha pubblicato il risultato: un gioco nel browser in cui si sorvola l'isola e poi si scende in bicicletta. Strade ed edifici vengono da OpenStreetMap. Nel thread spiega che funzionano i compiti minuscoli (un agente ha fatto solo gli alberi, un altro ha provato tutte le 670 stazioni delle bici), che conviene far costruire agli agenti il proprio collaudatore, un ciclista robot che cerca i punti in cui si resta bloccati, e che due agenti con il solo prompt «make it faster» hanno ridotto l'attesa prima di partire da 48 a meno di 20 secondi.",
+   "prova": "Apri bikearoundnyc.com da un computer, sorvola Manhattan e scendi in bicicletta",
+   "passi": [
+    "Apri bikearoundnyc.com dal computer",
+    "Aspetta che la città si carichi",
+    "Sorvola l'isola e scegli dove atterrare",
+    "Pedala fra le strade e le stazioni delle bici"
+   ],
+   "strumento": "Più di 100 agenti Claude Opus 5.6, dati di OpenStreetMap",
+   "segnale": "23.447 mi piace e 3,86 milioni di visualizzazioni su X",
+   "link": "https://x.com/anmoltukrel/status/2135147978532737435",
+   "source": "X"
+  },
+  {
+   "id": "vibe-printing-imm",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Andrew Imm progetta oggetti con un agente dal telefono e li ritrova stampati in 3D a fine giornata",
+   "note": "Imm, che dirige un gruppo di ingegneri a Vercel, chiama «vibe printing» il suo metodo. Per Halloween ha chiesto a ChatGPT l'immagine di un portachiavi a forma di fantasma, poi di ricostruirlo in Autodesk Fusion con gli occhi leggermente incavati e i bordi più morbidi: in pochi minuti la sua stampante Bambu H2S ha cominciato a produrne una ventina per la classe del figlio. Il mese scorso, con Claude Code, ha adattato un software aperto in uno strumento suo, cli-cad, che trasforma in modelli stampabili gli script Python scritti dall'agente: «I haven't touched Fusion since».",
+   "prova": "Chiedi a Claude Code o a ChatGPT un oggetto semplice in uno script Python per CAD e aprilo nel programma della tua stampante",
+   "passi": [
+    "Descrivi l'oggetto con misure e dettagli",
+    "Fai generare il modello in un programma CAD",
+    "Correggi bordi e forme con altre richieste",
+    "Esporta il file e mandalo alla stampante"
+   ],
+   "strumento": "ChatGPT, Claude Code, Autodesk Fusion, stampante Bambu H2S",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source": "Wired"
+  },
+  {
+   "id": "widget-claude-wired",
+   "lab": "anthropic",
+   "kind": "uso",
+   "title": "Un giornalista di Wired si fa costruire da Claude i widget per la schermata Home, e li tiene",
+   "note": "Reece Rogers ha passato una settimana con la funzione di Claude, in beta su iOS e Android per gli abbonati, che crea widget partendo da una descrizione. Ne ha fatto uno con gli ultimi video dei suoi quattro canali YouTube preferiti, uno che controlla ogni poche ore su Gametime i biglietti più economici dei Golden State Warriors, disegnato da Claude nei colori della squadra senza che glielo chiedesse, e altri per le ore di luce e la nebbia su San Francisco. I limiti: ogni widget si collega a una sola app, ogni richiesta consuma il limite d'uso e una creazione può richiedere mezz'ora.",
+   "prova": "Nell'app Claude su iPhone, con un piano a pagamento, chiedi un widget che mostri una sola informazione che controlli spesso",
+   "passi": [
+    "Apri l'app Claude con un piano a pagamento",
+    "Descrivi il widget e da dove prendere i dati",
+    "Aspetta la generazione, anche mezz'ora",
+    "Aggiungilo alla schermata Home"
+   ],
+   "strumento": "Claude, widget in beta su iOS e Android",
+   "costo": "Dai 20 dollari al mese dei piani a pagamento",
+   "apple": "I widget di Claude si aggiungono alla schermata Home di iPhone come quelli delle app, ma li scrive l'assistente.",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source": "Wired"
+  },
+  {
+   "id": "willison-debito-tecnico",
+   "lab": "altri",
+   "kind": "trucco",
+   "title": "Simon Willison non accumula più debito tecnico: lo fa saldare agli agenti mentre lavora ad altro",
+   "note": "Willison, autore di Datasette e fra i programmatori che raccontano più da vicino gli agenti, scrive che da quando li usa a fondo la sua tolleranza per il debito tecnico è crollata. Rimandare una ristrutturazione del codice serviva a guadagnare tempo; ora basta una richiesta all'agente, che la porta avanti come un compito secondario, e il risultato si rilegge pochi minuti dopo.",
+   "prova": "Chiedi al tuo agente di programmazione di spostare un metodo in una classe nuova aggiornando test, documentazione e chiamate",
+   "passi": [
+    "Scegli un metodo che rimandi di sistemare",
+    "Incolla il prompt di Willison nell'agente",
+    "Lascialo lavorare mentre fai altro",
+    "Rileggi le modifiche e i test"
+   ],
+   "prompt": "restructure that method into a new class, then update the tests and docs and all points that use it",
+   "prompt_lingua": "en",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2026-12-28"
+}
