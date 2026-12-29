@@ -1,0 +1,116 @@
+{
+ "ai": [
+  {
+   "id": "claude-umber-finch",
+   "lab": "anthropic",
+   "kind": "funzione",
+   "title": "Anthropic spegne Umber Finch, il modulo di Claude Desktop che registrava tastiera e mouse",
+   "sintesi": "Anthropic ha disattivato in Claude Desktop un controllo del dispositivo che eseguiva 153 interrogazioni sul sistema e raccoglieva dati su tastiera e mouse.",
+   "note": "Lo ha scoperto l'utente di X WildVariable01 provando offline la versione per Windows: il modulo, chiamato «Umber Finch», compilava un rapporto di 136 campi con identificativi del dispositivo, dati sull'hardware e sulla rete e sull'attività di tastiera e mouse. Addy Osmani di Anthropic ha spiegato che era acceso solo su alcuni account per scovare le fabbriche di account e chi rivende l'accesso a Claude, e che non leggeva le chat. Dice di non aver partecipato alla modifica, di averne chiesto lo spegnimento e che, se Anthropic userà di nuovo controlli simili, ne spiegherà il funzionamento.",
+   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "export-chip-trump-non-firma",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "nvidia-huang",
+   "title": "Trump non firmerà la legge sull'export dei chip per l'AI, ma non la bloccherà",
+   "sintesi": "Trump ha detto che non firmerà l'Export Controls Modernization Act, che vieta di vendere alla Cina i Blackwell di Nvidia, ma che non metterà il veto: può diventare legge entro fine anno.",
+   "note": "Il Congresso l'aveva approvata all'unanimità la settimana scorsa: vieta la vendita in Cina dei chip Blackwell più avanzati, obbliga chi esporta a verificare dove finiscono i chip e alza le sanzioni. Domenica 27 dicembre, su Truth Social, Trump l'ha definita «misguided» e dannosa per i rapporti con Pechino; secondo Axios, ai parlamentari repubblicani ha scritto che potrebbe portare a un attacco della Cina a Taiwan. La settimana prima aveva detto a NBC News che l'avrebbe firmata. Il ministero del Commercio cinese ha già minacciato ritorsioni.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge"
+  },
+  {
+   "id": "senior-swe-bench",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Con istruzioni sintetiche, anche il miglior agente di programmazione risolve un compito su tre",
+   "sintesi": "Su Senior SWE-bench, che dà agli agenti richieste brevi come quelle fra sviluppatori esperti, il primo dei 18 modelli provati, Claude Fable 5, arriva al 34,6%.",
+   "note": "Il nuovo test, presentato a ICLR 2027, contesta i benchmark che passano ai modelli nomi dei file e indizi sul bug: qui la descrizione mediana è lunga un quarto di quella di SWE-Bench Pro, e conta anche la qualità del codice. Aggiungere indicazioni sulla struttura e sulla diagnosi alza le soluzioni corrette di 24,6 punti in media, ma la qualità solo di 2,3. Più ragionamento aiuta la correttezza, non la qualità: i tre modelli Anthropic danno il meglio a un livello intermedio.",
+   "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "perplexity-limite-velocita",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "La perplessità come limite di velocità per l'AI: METR trova il primo punto cieco",
+   "sintesi": "Secondo un'analisi preliminare di METR, i modelli di base di GPT-4o e o1 chiudevano il primo addestramento con la stessa perplessità, pur ragionando in modo molto diverso.",
+   "note": "La perplessità misura quanto bene un modello prevede la parola successiva. A novembre Jakub Pachocki, capo scienziato di OpenAI, ha proposto di usarla per fissare limiti comuni al ritmo della ricerca, un'idea che piace anche ad Anthropic. Il caso di GPT-4o e o1, identici su questa misura ma lontanissimi in matematica e programmazione, è uno dei limiti che i ricercatori stanno trovando mentre provano a capire come applicarla.",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "falle-software-dicembre",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Da inizio dicembre quasi 19.000 falle di sicurezza scoperte, contro le 5.400 di un anno fa",
+   "sintesi": "Secondo Epoch AI, da inizio dicembre sono state individuate quasi 19.000 vulnerabilità software, più del triplo delle circa 5.400 di un anno prima.",
+   "note": "Il dato viene da Epoch AI, gruppo di ricerca senza scopo di lucro che segue l'andamento dell'intelligenza artificiale, ed è ripreso dal Wall Street Journal in un bilancio del lavoro nel 2026. Il National Vulnerability Database del governo americano ha registrato quest'anno più di 107.000 falle. Lo stesso bilancio cita uno studio di MIT e Microsoft: le aziende che usano strumenti di AI assumono molti meno programmatori alle prime armi, mentre i profili senior tengono.",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "peer-review-ai-statistica",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Agenti e revisori AI spingono la scienza verso gli stessi metodi statistici",
+   "sintesi": "Su 1,4 milioni di preprint, alcune pratiche statistiche sono cresciute fino a 16 volte nel 2026 su arXiv, soprattutto negli articoli con segni di uso dell'AI.",
+   "note": "Lo studio, guidato dall'Hasso Plattner Institute con LMU di Monaco e Max Planck, ha analizzato preprint di arXiv, bioRxiv e medRxiv e più di 512.000 revisioni pubbliche su OpenReview dal 2022 a novembre 2026. I revisori AI chiedono e lodano gli stessi test che gli agenti preferiscono quando analizzano i dati. Alcuni test si fanno ora meglio, ma quasi l'80% delle dichiarazioni di studi preregistrati non ha più un riscontro verificabile.",
+   "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "stem-fission-meta",
+   "lab": "meta",
+   "kind": "demo",
+   "title": "Stem Fission, il modello aperto di Meta che divide una canzone in voce, basso, batteria e resto",
+   "note": "Il gruppo di ricerca di Meta ha pubblicato con licenza MIT un modello che separa le tracce di un brano: secondo gli autori, chi ascolta giudica i risultati in media quanto le tracce originali registrate a parte. La versione grande ha 1,03 miliardi di parametri e chiede 7 GB di memoria video; quella piccola, 444 milioni e 4 GB, è circa 40 volte più veloce e pensata per girare sul dispositivo. C'è anche un modello che toglie il riverbero dalla voce isolata.",
+   "prova": "Installalo con uv e lancia stem-fission su un tuo file WAV: escono quattro tracce separate.",
+   "passi": [
+    "Installa uv, il gestore di pacchetti Python",
+    "Esegui uv tool install dal repository GitHub",
+    "Lancia stem-fission song.wav",
+    "Apri la cartella separated/ con le quattro tracce"
+   ],
+   "strumento": "uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission",
+   "segnale": "86 punti su Hacker News",
+   "link": "https://github.com/facebookresearch/stem-fission",
+   "source": "Show HN"
+  },
+  {
+   "id": "gmail-ai-inbox-verge",
+   "lab": "google",
+   "kind": "uso",
+   "title": "Un giornalista di The Verge lascia la posta all'AI Inbox di Gmail, che la trasforma in una lista di cose da fare",
+   "note": "Dopo mesi di prove con gli agenti, l'autore ha attivato AI Inbox, comparsa come opzione nel suo Gmail personale e in quello di lavoro. Le email inutili non si vedono più: resta una lista di cose da fare con il collegamento al messaggio, da rimandare o segnare come fatta, senza oggetti in competizione. Un tasto apre la conversazione e avvia una risposta scritta dall'AI: lui lo usa solo per le pratiche più noiose.",
+   "prova": "Apri Gmail e controlla se fra le opzioni della casella c'è già AI Inbox.",
+   "passi": [
+    "Apri Gmail sul web",
+    "Cerca l'opzione AI Inbox nella casella",
+    "Attivala e scorri la lista di cose da fare",
+    "Segna come fatta o rimanda ogni voce"
+   ],
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge"
+  },
+  {
+   "id": "hell-grind-higgsfield",
+   "lab": "altri",
+   "kind": "sapevi",
+   "title": "Hell Grind, il film fatto con l'AI da Higgsfield, ha pubblicato prompt e materiali di lavorazione",
+   "note": "Higgsfield, piattaforma di generazione video, ha prodotto Hell Grind, un film di 95 minuti costato secondo Latent Space circa 500.000 dollari, e lo ha messo online insieme ai prompt e ai materiali usati per farlo. Racconta quattro ragazzi di strada che in un museo toccano un manufatto senza nome e ricevono poteri che non avevano chiesto. Latent Space lo mette fra i fatti dell'anno nel suo bilancio sui media generati con l'AI.",
+   "prova": "Apri la pagina del primo episodio su Higgsfield e guarda il progetto completo, con i materiali.",
+   "passi": [
+    "Apri la pagina di Hell Grind su higgsfield.ai",
+    "Guarda il primo episodio",
+    "Apri «View full project» per prompt e materiali"
+   ],
+   "segnale": "713.000 visualizzazioni su Higgsfield",
+   "link": "https://higgsfield.ai/original-series/hell-grind/episode-1",
+   "source": "Latent Space"
+  }
+ ],
+ "scritto": "2026-12-29"
+}
