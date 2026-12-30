@@ -1,18 +1,20 @@
 {
  "_traduzione": {
   "games": {
-   "esito": "fallita",
-   "modello": null,
-   "voci": 14,
-   "tradotte": 0
+   "esito": "ok",
+   "modello": "gemini-3.5-flash",
+   "voci": 9,
+   "tradotte": 9,
+   "ripresa": true
   },
   "spazio": {
-   "esito": "fallita",
-   "modello": null,
+   "esito": "ok",
+   "modello": "gemini-3.5-flash",
    "voci": 6,
-   "tradotte": 0
+   "tradotte": 6,
+   "ripresa": true
   },
-  "il": "2026-12-30T04:38:09+00:00"
+  "il": "2026-12-30T04:57:54+00:00"
  },
  "candidati": {
   "games": [
@@ -296,8 +298,8 @@
  "games": [
   {
    "id": "277c6dc0",
-   "title": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
-   "nota": "",
+   "title": "Game of the Year: i 5 migliori giochi PS5 del 2026 di Khayl",
+   "nota": "Il recensore Khayl Adam condivide la sua selezione personale dei migliori giochi per PS5 del 2026.",
    "source": "Push Square",
    "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
    "ore": 17,
@@ -311,12 +313,13 @@
    ],
    "testate": 4,
    "continua": true,
-   "top": true
+   "top": true,
+   "orig": "Game of the Year: Khayl's Top 5 PS5 Games of 2026"
   },
   {
    "id": "259b392b",
-   "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-   "nota": "",
+   "title": "Warhammer: 40,000: Dark Heresy ha una nuova data dopo la conferma del rinvio di un mese",
+   "nota": "L'atteso cRPG Warhammer: 40,000: Dark Heresy subisce un ritardo di un mese.",
    "source": "IGN",
    "link": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
    "ore": 12,
@@ -329,12 +332,13 @@
     "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
    ],
    "testate": 4,
-   "top": true
+   "top": true,
+   "orig": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation"
   },
   {
    "id": "b1a91d7a",
-   "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-   "nota": "",
+   "title": "Il team di Final Fantasy Tactics: Ivalice Chronicles svelerà nuovi contenuti nel 2027",
+   "nota": "Il game director Kazutoyo Maehiro ha confermato che nel 2027 verranno svelati nuovi contenuti.",
    "source": "Nintendo Life",
    "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
    "ore": 23,
@@ -347,11 +351,12 @@
     "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-lead-jokes-we-might-have-to-kill-god-in-his-next-rpg-if-i-eventually-run-out-of-ideas/"
    ],
    "testate": 5,
-   "top": true
+   "top": true,
+   "orig": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027"
   },
   {
    "id": "e180b102",
-   "title": "Kenneth Shepard’s Top 10 Games Of 2026",
+   "title": "I 10 migliori giochi del 2026 di Kenneth Shepard",
    "nota": "",
    "source": "Kotaku",
    "link": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
@@ -361,23 +366,25 @@
    "extra_links": [
     "https://insider-gaming.com/hidden-gem-games-2026/"
    ],
-   "testate": 3
+   "testate": 3,
+   "orig": "Kenneth Shepard’s Top 10 Games Of 2026"
   },
   {
    "id": "d9eb0f51",
-   "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-   "nota": "",
+   "title": "Rumor: trapelato un altro set Pokémon 'Smart Play' di LEGO",
+   "nota": "LEGO e The Pokémon Company hanno confermato nuovi set 'Smart Play' per il 2027.",
    "source": "Nintendo Life",
    "link": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
    "ore": 3,
    "score": 7.2,
    "gruppo": "generico",
-   "tasto": "rumor"
+   "tasto": "rumor",
+   "orig": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
   },
   {
    "id": "81a3f1ac",
-   "title": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
-   "nota": "",
+   "title": "Professor Layton And The New World Of Steam: aggiornamento su Switch 1 & 2 e patch note",
+   "nota": "L'aggiornamento arriverà questa settimana su PS5 e Steam, mentre su Switch è previsto più avanti.",
    "source": "Nintendo Life",
    "link": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
    "ore": 2,
@@ -387,38 +394,42 @@
    "extra_links": [
     "https://nintendoeverything.com/professor-layton-and-the-new-world-of-steam-1-0-3-update-announced-patch-notes/"
    ],
-   "testate": 2
+   "testate": 2,
+   "orig": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes"
   },
   {
    "id": "b58e2649",
-   "title": "In gaming, \"all roads lead\" from Nintendo's Shigeru Miyamoto, says ex-PlayStation boss",
-   "nota": "",
+   "title": "Nel gaming \"tutte le strade partono\" da Shigeru Miyamoto di Nintendo, per l'ex boss PlayStation",
+   "nota": "Shawn Layden è il primo vincitore del D.I.C.E. Legend Award.",
    "source": "GamesRadar",
    "link": "https://www.gamesradar.com/platforms/nintendo/in-gaming-all-roads-lead-from-nintendos-shigeru-miyamoto-says-ex-playstation-boss-an-inspiration-to-everybody-in-the-industry/",
    "ore": 19,
    "score": 6.4,
-   "gruppo": "playstation"
+   "gruppo": "playstation",
+   "orig": "In gaming, \"all roads lead\" from Nintendo's Shigeru Miyamoto, says ex-PlayStation boss"
   },
   {
    "id": "b0b6ad43",
-   "title": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
-   "nota": "",
+   "title": "Intergalactic: The Heretic Prophet, il maggior rischio creativo per Naughty Dog da decenni",
+   "nota": "Presto sarà svelato il nuovo progetto dello studio A1 di PlayStation.",
    "source": "VGC",
    "link": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
    "ore": 12,
    "score": 6.2,
-   "gruppo": "playstation"
+   "gruppo": "playstation",
+   "orig": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades"
   },
   {
    "id": "3d9329c8",
-   "title": "Score $100 Off the Apple Watch Series 12 Ahead of the New Year",
-   "nota": "",
+   "title": "Sconto di 100 dollari su Apple Watch Series 12 prima del nuovo anno",
+   "nota": "Il nuovo smartwatch Apple aiuta a mantenere i propri propositi per il 2027.",
    "source": "IGN",
    "link": "https://www.ign.com/articles/apple-watch-deal-december-2026",
    "ore": 9,
    "score": 6.1,
    "gruppo": "generico",
-   "testate": 2
+   "testate": 2,
+   "orig": "Score $100 Off the Apple Watch Series 12 Ahead of the New Year"
   }
  ],
  "gta": [
@@ -522,8 +533,8 @@
   },
   {
    "id": "40fb218e",
-   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-   "nota": "",
+   "title": "Astronauti ripristinano la ISS nella terza passeggiata spaziale per riparare il raffreddamento",
+   "nota": "Anil Menon e Joshua Kutryk hanno completato una passeggiata spaziale di sei ore e mezza per ripristinare il raffreddamento della ISS.",
    "source": "Guardian Science",
    "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
    "ore": 7,
@@ -533,28 +544,31 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5"
    ],
    "testate": 2,
-   "top": true
+   "top": true,
+   "orig": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system"
   },
   {
    "id": "5192f925",
-   "title": "This algorithm can detect underground nuclear testing",
-   "nota": "",
+   "title": "Questo algoritmo è in grado di rilevare i test nucleari sotterranei",
+   "nota": "La trasformata veloce di Fourier, creata negli anni '60 per i test nucleari, è usata oggi per la compressione di immagini e suoni.",
    "source": "Scientific American",
    "link": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
    "ore": 9,
    "score": 6.2,
    "disciplina": "fisica",
-   "top": true
+   "top": true,
+   "orig": "This algorithm can detect underground nuclear testing"
   },
   {
    "id": "a4b51844",
-   "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
-   "nota": "",
+   "title": "Un attacco informatico all'editore della rivista Nature ostacola la ricerca scientifica",
+   "nota": "I siti web dell'editore accademico sono inaccessibili in seguito a un incidente informatico avvenuto il 24 dicembre.",
    "source": "NYT Science",
    "link": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
    "ore": 12,
    "score": 5.6,
-   "disciplina": "scienza"
+   "disciplina": "scienza",
+   "orig": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research"
   },
   {
    "id": "7e856914",
@@ -569,33 +583,36 @@
   },
   {
    "id": "f2e803ed",
-   "title": "A telescope that films the sky just kick-started a new era of astronomy",
-   "nota": "",
+   "title": "Un telescopio che filma il cielo ha appena dato il via a una nuova era dell'astronomia",
+   "nota": "Il Vera C. Rubin Observatory ha avviato quest'anno un'indagine scientifica decennale che plasmerà la nostra visione del cosmo.",
    "source": "Scientific American",
    "link": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
    "ore": 17,
    "score": 5.4,
-   "disciplina": "spazio"
+   "disciplina": "spazio",
+   "orig": "A telescope that films the sky just kick-started a new era of astronomy"
   },
   {
    "id": "4bd7ddb8",
-   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "nota": "",
+   "title": "Quattro morti per le tempeste nel nord-est USA mentre la Costa Ovest si prepara al maltempo",
+   "nota": "Alcune zone degli Stati Uniti orientali stanno affrontando blackout e strade allagate a causa del recente maltempo.",
    "source": "BBC Science",
    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
    "ore": 2,
    "score": 5.0,
-   "disciplina": "terra"
+   "disciplina": "terra",
+   "orig": "Four dead after storms in US northeast as West Coast braces for severe weather"
   },
   {
    "id": "717bc95e",
-   "title": "Flooding and power outages as storms hit US coasts",
-   "nota": "",
+   "title": "Allagamenti e blackout mentre le tempeste colpiscono le coste degli USA",
+   "nota": "Forti tempeste stanno colpendo le coste degli Stati Uniti abbattendo alberi e linee elettriche, con piogge torrenziali e disagi ai viaggi.",
    "source": "BBC Science",
    "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
    "ore": 10,
    "score": 5.0,
-   "disciplina": "scienza"
+   "disciplina": "scienza",
+   "orig": "Flooding and power outages as storms hit US coasts"
   }
  ]
 }
