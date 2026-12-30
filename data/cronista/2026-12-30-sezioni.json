@@ -1,0 +1,117 @@
+{
+ "radar": [
+  {
+   "id": "freenet-1-0",
+   "topic": "social-alternativo",
+   "title": "Freenet raggiunge la versione 1.0 dopo 27 anni di sviluppo",
+   "orig": "Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development",
+   "note": "Il fondatore Ian Clarke ha rilasciato il giorno di Natale la prima 1.0 di Freenet, la rete decentralizzata che fa girare chat, forum e social network senza server centrali: ogni nodo condivide banda, spazio e calcolo. Il catalogo delle app disponibili, Atlas, ne conta oltre 180, fra cui il forum Fora e il microblogging Freebird. Alle reazioni che paragonano il progetto a Nostr, l'account di Freenet risponde che Nostr si appoggia a relay per archiviare i dati, mentre Freenet distribuisce anche quelli sulla rete.",
+   "link": "https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339",
+   "source": "Gizmodo"
+  },
+  {
+   "id": "giappone-my-number-violazione",
+   "topic": "sorveglianza-digitale",
+   "title": "Il Giappone chiude alcuni servizi online dopo una violazione del portale d'identità My Number",
+   "orig": "Japanese government takes some online services down following My Number Portal breach",
+   "note": "Il governo giapponese ha portato offline alcuni servizi online dopo una violazione del My Number Portal, il sistema del numero identificativo nazionale: i dati sensibili di centinaia di migliaia di persone sono stati esposti, con il rischio di phishing molto convincente costruito su quei dati.",
+   "link": "https://www.techradar.com/pro/security/japanese-government-takes-some-online-services-down-following-my-number-portal-breach",
+   "source": "TechRadar"
+  },
+  {
+   "id": "nvidia-chip-droni-iraniani",
+   "topic": "spionaggio-chip",
+   "title": "Chip Nvidia scoperti dentro droni iraniani usati contro soldati americani",
+   "orig": "Nvidia chips found in Iranian drones that attacked US soldiers, having possibly travelled there from Asia",
+   "note": "L'intelligence statunitense ha trovato chip Nvidia dentro droni iraniani impiegati in attacchi contro basi americane: secondo TechRadar sono processori capaci di individuare bersagli senza un operatore umano. Gli inquirenti ne hanno tracciato il percorso fino a intermediari in Asia, un'ulteriore falla nei controlli sulle esportazioni verso l'Iran.",
+   "link": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
+   "source": "TechRadar"
+  },
+  {
+   "id": "samsung-galaxy-studio-cuffie",
+   "topic": "hardware-indipendente",
+   "title": "Trapelano le prime cuffie over-ear a marchio Samsung in quasi dieci anni, le Galaxy Studio",
+   "orig": "Samsung's Galaxy Studio May Have the One Thing Apple Refuses to Give Us",
+   "note": "Le immagini trapelate delle Galaxy Studio, le prime cuffie over-ear a marchio proprio di Samsung da circa un decennio, mostrano un design che TechRadar accosta a quello delle Sony WH-1000XM4: poco diverso dalle cuffie generiche in commercio. Gizmodo parla di alcune funzioni descritte come interessanti ma non del tutto inedite, senza ancora una data di presentazione.",
+   "link": "https://gizmodo.com/samsungs-galaxy-studio-headphones-2000857934",
+   "source": "Gizmodo"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-32silicon-rosetta",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute di 32Silicon, che fa girare le vecchie app Mac a 32 bit su Apple Silicon senza Rosetta",
+   "note": "Dal 2019 macOS ha smesso di eseguire programmi a 32 bit: 32Silicon prende la versione Intel già posseduta, da Steam o da un vecchio disco, e la fa girare su Apple Silicon senza Rosetta e senza Wine, traducendo il codice in arm64 e disegnando l'OpenGL con Metal. Con Steam il gioco patchato si avvia come prima, salvataggi inclusi, e la funzione Restore annulla la patch.",
+   "signal": "98 punti e 28 commenti su Hacker News",
+   "link": "https://github.com/JacksonDam/32Silicon",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "galaxy-buds-apparecchi-acustici",
+   "kind": "confronto",
+   "topic": "cuffie",
+   "title": "Le Galaxy Buds4 Pro e Buds3 Pro diventano apparecchi acustici negli Stati Uniti",
+   "orig": "Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US",
+   "note": "La funzione, approvata dalla FDA in estate, arriva ora sulle Galaxy Buds4 Pro e Buds3 Pro: test dell'udito di circa cinque minuti, amplificazione personalizzata e una modalità che protegge dai rumori sopra gli 80 decibel.",
+   "perche": "Sì: da oggi anche Galaxy Buds4 Pro e Buds3 Pro possono fare da apparecchio acustico negli Stati Uniti, con l'approvazione della FDA. Basta un Galaxy con Android 17 o successivo e l'app gratuita Hearing Care: un test dell'udito di circa cinque minuti regola l'amplificazione, e c'è anche una modalità che protegge dai rumori più forti.",
+   "link": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "galaxy-s27-ultra-zoom-3x",
+   "kind": "confronto",
+   "topic": "fotocamere",
+   "title": "Il Galaxy S27 Ultra potrebbe perdere il teleobiettivo 3x, e il leaker dice che lo zoom sarà peggiore",
+   "orig": "Galaxy S27 Ultra's 3x zoom photos tipped to be worse than its predecessor's",
+   "note": "Secondo il leaker Ice Universe, Samsung toglierebbe il teleobiettivo dedicato 3x del Galaxy S27 Ultra, passando a uno zoom digitale dalla fotocamera principale da 200 megapixel: negli scatti di prova nota sfocature, rumore e una resa che sembra elaborata dall'IA rispetto al Galaxy S26 Ultra.",
+   "perche": "Non è ancora ufficiale: secondo il leaker Ice Universe, il Galaxy S27 Ultra perderebbe il teleobiettivo 3x dedicato in favore di uno zoom digitale ricavato dalla fotocamera principale da 200 megapixel. Negli scatti di prova che dice di aver visto, i risultati a 3x mostrano sfocature, rumore evidente e una resa definita \"elaborata dall'IA\", peggiore di quella del Galaxy S26 Ultra.",
+   "link": "https://www.gsmarena.com/galaxy_s27_ultras_3x_zoom_photos_tipped_to_be_worse_than_its_predecessors-news-76089.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "watch-ultra2-mares-dive",
+   "kind": "curiosità",
+   "topic": "smartwatch",
+   "title": "Samsung pubblica e ritira per errore il comunicato sulle funzioni subacquee del Galaxy Watch Ultra2",
+   "orig": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon",
+   "note": "Le funzioni esclusive promesse da Samsung con il produttore di attrezzatura subacquea Mares per il Watch Ultra2 restano segnate come \"in arrivo\" sull'app Mares. Samsung ha pubblicato oggi un comunicato che le dava per attive, salvo ritirarlo poco dopo.",
+   "perche": "Non ancora: l'allarme sulla velocità di risalita e le informazioni sulla decompressione che Samsung ha promesso con Mares per il Galaxy Watch Ultra2 restano segnate \"in arrivo\" sull'app Mares. Oggi Samsung ha pubblicato un comunicato che le annunciava attive, ma lo ha ritirato subito dopo.",
+   "link": "https://www.gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-aurora-silicon-linux-beta",
+   "when": "2026-12-23",
+   "ref": {
+    "date": "2026-12-23",
+    "id": "aurora-silicon-linux-beta"
+   },
+   "title": "Aurora Silicon porta Linux su tutti i Mac con Apple Silicon, dall'M1 all'M6",
+   "note": "La beta pubblica, costruita sul lavoro di Asahi Linux, installa Linux accanto a macOS su ogni Mac con chip Apple Silicon e sul MacBook Neo, senza macchina virtuale. Su Hacker News è stata la discussione più commentata della giornata: chi la usa da mesi la dice già pronta per l'uso quotidiano, mentre altri accusano il progetto di aver riscritto con l'IA il lavoro di Asahi Linux.",
+   "signal": "11 testate e 799 punti con 661 commenti su Hacker News",
+   "link": "https://appleinsider.com/articles/26/12/22/aurora-silicon-beta-brings-linux-to-every-apple-silicon-generation?utm_source=rss",
+   "source": "AppleInsider"
+  },
+  {
+   "id": "persa-app-store-corea-avviso",
+   "when": "2026-12-23",
+   "ref": {
+    "date": "2026-12-23",
+    "id": "app-store-corea-avviso"
+   },
+   "title": "In Corea del Sud il sito di Apple avvisa gli utenti che l'App Store ha violato la legge",
+   "note": "Su ordine dell'autorità coreana delle comunicazioni, da dicembre il sito coreano di Apple mostra un avviso che ammette le violazioni sui pagamenti dell'App Store, dopo una multa di 20,81 miliardi di won per aver ostacolato i sistemi di pagamento alternativi. Apple ha detto di non essere d'accordo e di valutare le vie legali.",
+   "signal": "12 testate",
+   "link": "https://appleinsider.com/articles/26/12/22/south-korean-app-store-giving-users-notice-that-apple-broke-the-law?utm_source=rss",
+   "source": "AppleInsider"
+  }
+ ],
+ "nota": "Social con una sola voce: l'unico post X in coda (@nuvolore, Pong su Apple TV) resta senza l'indirizzo esatto del post da mesi, quindi non si scrive, come da appunto in manual.md. Banco senza materiale video (nessun link youtube.com/watch nel grezzo di oggi): tre voci da articoli GSMArena. Radar a 4 voci, niente per i temi piattaforme-social e governance-open-source: nessun candidato solido nel grezzo di oggi.",
+ "fine": true
+}

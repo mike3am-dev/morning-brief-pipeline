@@ -1,0 +1,116 @@
+{
+ "ai": [
+  {
+   "id": "gemini-4-codice-rubato",
+   "lab": "google",
+   "kind": "affari",
+   "title": "Rubato il codice di Gemini 4 Hydrogen e Gemini 4 Carbon da un ambiente di test di Google",
+   "sintesi": "Il 24 e 25 dicembre un attaccante è entrato con le credenziali di un dipendente in un ambiente di prova di Google e ha copiato il codice di due modelli Gemini 4.",
+   "note": "Google dice che l'intruso ha sfruttato una vulnerabilità legata alle credenziali di un dipendente ed è rimasto dentro finché la sicurezza non gli ha tolto l'accesso. Parla solo di codice e non dice se siano stati presi anche i pesi dei modelli; non ha trovato accessi ai dati degli utenti, ai dati di addestramento o ai modelli non ancora pubblicati. L'azienda collabora con le forze dell'ordine e chiede al settore una difesa comune contro i furti e i tentativi di distillazione dei modelli.",
+   "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "umber-finch-scuse",
+   "lab": "anthropic",
+   "kind": "regole",
+   "thread": "umber-finch",
+   "title": "Anthropic chiede scusa per Umber Finch e cancella i dati raccolti dai computer degli utenti",
+   "sintesi": "Il modulo nascosto di Claude Desktop ha girato dal 15 al 27 dicembre su meno del 10% degli account personali: Anthropic cancella i dati e ammette controlli simili sulle app mobili.",
+   "note": "Il modulo l'aveva scoperto lo sviluppatore cinese WildVariable: 153 interrogazioni al sistema e un rapporto di 136 campi, dall'hardware ai programmi di sicurezza. Rispetto a ieri c'è la scusa pubblica: Addy Osmani, che lavora a Claude Code, ha scritto su X che «That wasn't okay at all, whatever our reasons were». Anthropic lo descrive come un test antifrode, nato da un'ondata di account falsi rivenduti, e dice che non leggeva chat né documenti; un aggiornamento toglierà il codice rimasto. Coinvolti gli account Free, Pro, Max e Ultra, esclusi Team, Enterprise e API.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge"
+  },
+  {
+   "id": "codex-cloud-anteprime-iphone",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "Codex Cloud mostra nel browser l'anteprima funzionante delle app per iPhone e iPad",
+   "sintesi": "Con Codex Cloud un'app per iPhone o iPad si sviluppa e si prova nel browser, anche dall'iPhone, senza configurare Xcode, per chi ha ChatGPT Plus, Pro o Business.",
+   "note": "Le anteprime sono interattive e si aprono sul computer o sull'iPhone, da un link privato nella chat, con lo stesso account che possiede l'ambiente cloud. Non ci sono anteprime per le app Android né per Apple Watch. Per compilare, firmare e installare davvero l'app serve ancora un Mac con Xcode.",
+   "apple": "Lo sviluppo per iPhone esce in parte da Xcode, ma l'installazione dell'app passa ancora da un Mac.",
+   "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "langlands-dimostrazione-anonima",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Su GitHub una dimostrazione anonima, fatta con l'AI, di una parte del programma di Langlands",
+   "sintesi": "Il repository conta 18 milioni di righe di codice e quasi 100 gigabyte di dati; il matematico Andrew Sutherland del MIT la sta controllando e per ora non ha trovato errori.",
+   "note": "Il programma di Langlands, nato negli anni Sessanta, cerca di tradurre problemi sui numeri in problemi di geometria e simmetria; il codice sostiene che questa traduzione valga in molti più casi di quelli dimostrati finora. Sui social si ipotizza che l'autore sia Levent Alpöge, matematico di Anthropic: lo stile del testo somiglia al suo e un commento nella dimostrazione in Lean cita «Alpöge–Anonymous–Claude». Non è una prova di paternità, e la verifica di Sutherland è ancora in corso.",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "microsoft-smat-agenti-senza-capo",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Microsoft: gli agenti di programmazione lavorano meglio e costano meno senza un capo",
+   "sintesi": "Con il metodo SMAT e GPT-6.2 Sol, le squadre di agenti che si organizzano da sole superano in media il 73% dei test contro il 64% di quelle fisse, e costano oltre il 40% in meno.",
+   "note": "Nello schema SMAT nessun agente comanda: chi trova un buco recluta un compagno per coprirlo. Nei test, per esempio la ricostruzione del programma video FFmpeg, le squadre con un capo lasciavano scoperte parti intere, come il codice audio che nessuno aveva assegnato. Resta aperta la domanda se le squadre di agenti convengano davvero rispetto a un agente solo.",
+   "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "xpeng-iron-produzione",
+   "lab": "robot",
+   "kind": "affari",
+   "title": "XPeng avvia a gennaio la produzione in serie dell'umanoide IRON",
+   "sintesi": "Il fondatore He Xiaopeng prevede che entro tre o quattro anni i robot umanoidi renderanno a XPeng più delle automobili.",
+   "note": "XPeng, costruttore cinese di auto elettriche, lavora sui robot dal 2018 e ne ha sviluppato diverse generazioni, a quattro e a due zampe. Auto e umanoidi condividono la stessa architettura di intelligenza artificiale, con i modelli visione-linguaggio-azione e l'infrastruttura di calcolo, anche se i dati di addestramento sono diversi. La produzione in serie di IRON comincia a gennaio 2027.",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "willison-skydive-stampante-3d",
+   "lab": "openai",
+   "kind": "uso",
+   "title": "Simon Willison descrive un oggetto a voce e Skydive lo modella e lo manda alla stampante 3D",
+   "note": "Simon Willison ha usato Skydive, l'agente di OpenAI che usa il computer, per comandare a voce Bambu Studio, il programma delle stampanti Bambu Lab, sul suo Mac. Ha descritto ad alta voce un oggetto semplice, e l'agente l'ha modellato e mandato in stampa da solo. «The most Tony Stark Jarvis experience I've ever had», scrive.",
+   "prova": "Apri Bambu Studio sul Mac, avvia Skydive e descrivi a voce un oggetto semplice da stampare.",
+   "passi": [
+    "Apri Bambu Studio sul Mac",
+    "Avvia Skydive e dagli il controllo del computer",
+    "Descrivi a voce un oggetto semplice",
+    "Controlla il modello prima che parta la stampa"
+   ],
+   "strumento": "OpenAI Skydive + Bambu Studio",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "kanti-tiny-tts-254kb",
+   "lab": "aperti",
+   "kind": "demo",
+   "title": "Kanti Tiny, una voce sintetica open source da 254 KB che parla da un microcontrollore",
+   "note": "Kanti AI ha pubblicato una sintesi vocale neurale in inglese che pesa 254 KB motore compreso e gira solo sul processore. Nel video gira su un ESP32-C3 collegato a un piccolo altoparlante: il chip impiega circa 6 secondi per ogni secondo di parlato. Sul sito il modello funziona nel browser, quindi il testo non lascia il dispositivo; c'è anche una versione Small da 5,4 MB.",
+   "prova": "Apri kantiai.com, scrivi una frase in inglese e ascoltala generata nel browser.",
+   "passi": [
+    "Apri kantiai.com",
+    "Scrivi una frase in inglese nel riquadro",
+    "Ascolta la voce generata nel browser",
+    "Scarica il codice da GitHub per la tua scheda"
+   ],
+   "segnale": "216 punti e 78 commenti su Hacker News",
+   "link": "https://kantiai.com/",
+   "source": "Hacker News"
+  },
+  {
+   "id": "claude-office-libreria",
+   "lab": "anthropic",
+   "kind": "sapevi",
+   "title": "Claude ha documenti, fogli di calcolo e presentazioni nella scheda Libreria",
+   "note": "Allison Johnson di The Verge ha usato per una settimana gli strumenti da ufficio di Claude: nella scheda Libreria ci sono documenti, fogli e presentazioni, con i comandi di formattazione abituali. Si può scrivere a mano, far riempire la pagina a Claude, trasformare una chat in un documento o un documento in una presentazione con un prompt. La sua riserva è che così diventa più difficile distinguere il lavoro umano da quello generato.",
+   "prova": "Apri Claude, vai nella scheda Libreria e chiedi di trasformare una chat in un documento.",
+   "passi": [
+    "Apri Claude e vai nella scheda Libreria",
+    "Crea un nuovo documento o un foglio",
+    "Chiedi a Claude di trasformarlo in presentazione"
+   ],
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge"
+  }
+ ],
+ "scritto": "2026-12-30"
+}
