@@ -582,7 +582,39 @@
       "perche": "Quali versioni di iOS chiudono le falle, modello per modello"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "catena",
+      "titolo": "Il server nascosto nel logo",
+      "didascalia": "Il malware non conosce nessun indirizzo: ne sceglie uno a caso fra 25 cifrati e lo pesca da un'immagine che sembra un logo normale.",
+      "passi": [
+       {
+        "titolo": "La scelta",
+        "nota": "Il malware porta con sé 25 indirizzi cifrati di archivi cloud e ne sceglie uno a caso"
+       },
+       {
+        "titolo": "Il download",
+        "nota": "Scarica da lì un'immagine PNG di 512x512 pixel, con il logo di Nike, Facebook o Telegram"
+       },
+       {
+        "titolo": "Il messaggio nascosto",
+        "nota": "L'indirizzo vero del server è cifrato in variazioni minime di colore dei pixel"
+       },
+       {
+        "titolo": "L'invio",
+        "nota": "I dati rubati, in una versione anche quanto digitato nei wallet, partono verso quel server"
+       }
+      ],
+      "rottura": {
+       "dopo": "ancora a dicembre",
+       "senza": "il blocco dell'archivio cloud che ospita l'immagine",
+       "etichetta": "la campagna resta operativa",
+       "nota": "Amazon ha bloccato le immagini sul suo cloud; Alibaba e Tencent, scrive iThinkDifferent, non ancora"
+      },
+      "azione": "Bloccare l'archivio che ospita le immagini o installare l'ultimo aggiornamento disponibile per il proprio iPhone: contro attacchi che passano da una pagina web resta la difesa più efficace.",
+      "fonte": "AppleInsider; iThinkDifferent"
+     }
+    ],
     "scritto": "2026-12-31"
    },
    "rank": 1,
@@ -912,7 +944,35 @@
       "perche": "I materiali dei Pro, generazione per generazione"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "barre",
+      "titolo": "Il titanio pesa meno dell'alluminio",
+      "didascalia": "L'iPhone 16 Pro in titanio pesava 199 grammi, 12 in meno dell'iPhone 18 Pro di oggi in alluminio. L'iPhone Air, l'unico modello rimasto in titanio, resta a 165 grammi: la stessa direzione in cui il rumor colloca l'iPhone 20 Pro.",
+      "voci": [
+       {
+        "etichetta": "16 Pro (titanio)",
+        "min": 199,
+        "max": 199,
+        "colore": "grigio"
+       },
+       {
+        "etichetta": "18 Pro (alluminio)",
+        "min": 211,
+        "max": 211,
+        "colore": "blu"
+       },
+       {
+        "etichetta": "iPhone Air (titanio)",
+        "min": 165,
+        "max": 165,
+        "colore": "grigio"
+       }
+      ],
+      "unita": "grammi",
+      "fonte": "GSMArena; 9to5Mac"
+     }
+    ],
     "scritto": "2026-12-31"
    },
    "rank": 4,

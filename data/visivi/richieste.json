@@ -1574,5 +1574,29 @@
   "interazione": "un cursore o interruttore che passa da P3 a BT.2020 e mostra quanto si allarga il triangolo dei colori riproducibili",
   "dati": "copertura dichiarata 96% dello standard BT.2020 (Samsung Display, via iClarified); luminosita' 3.000 nit in modalita' alta, uguale al picco dichiarato per iPhone 18 Pro; nessun numero di copertura P3 citato dalle fonti lette, quindi manca il dato per completare il confronto esatto fra i due spazi",
   "stato": "aperta"
+ },
+ {
+  "data": "2026-12-31",
+  "notizia": "ios-27-4-controllo-fotocamera-semplice",
+  "idea": "Il pulsante Controllo Fotocamera con le sue tre zone di pressione (click pieno=scatto, pressione leggera=menu, scorrimento=zoom/esposizione/stile), e un interruttore 'beta semplificata' che disattiva lo scorrimento e rende lo scatto immediato alla pressione leggera",
+  "interazione": "toccare ciascuna zona del pulsante per vedere l'azione che scatena; interruttore per confrontare il comportamento di oggi con quello trovato nel codice",
+  "dati": "iPhone in Canada descrive i tre livelli attuali; AppleInsider riporta il nuovo setting nella beta di iOS 27.4 e tre commenti di lettori",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-31",
+  "notizia": "imessage-pq3-nsa-firme",
+  "idea": "Due lucchetti per iMessage: lo scambio delle chiavi, già protetto da PQ3 insieme a P-256, e la firma, ancora solo ECDSA/P-256, con la scadenza NIST del 31 dicembre 2027 segnata su una linea del tempo",
+  "interazione": "toccare ciascun lucchetto per leggere l'algoritmo usato e se è protetto dal quantum computing; la linea del tempo arriva fino al 2027",
+  "dati": "PQ3 ibrido per lo scambio chiavi (già in uso); ECDSA con chiave P-256 in Secure Enclave per le firme (non ancora cambiata); scadenza NIST 31/12/2027",
+  "stato": "aperta"
+ },
+ {
+  "data": "2026-12-31",
+  "notizia": "snapchat-accordo-90-minuti-minori",
+  "idea": "Confronto fra l'accordo Meta (17,1 miliardi di dollari, limite 2 ore al giorno su Instagram+Facebook, 5,3 miliardi condizionati a TikTok e YouTube) e quello di Snap (limite 90 minuti al giorno, stessa clausola condizionale)",
+  "interazione": "toccare ciascuna azienda per vedere importo, limite in minuti e condizione legata a TikTok/YouTube",
+  "dati": "accordo Meta: 17,1 miliardi di dollari, limite 120 minuti, 5,3 miliardi condizionati; accordo Snap: limite 90 minuti, stessa clausola; causa 2021 di Snap chiusa a parte con 65 milioni",
+  "stato": "aperta"
  }
 ]
