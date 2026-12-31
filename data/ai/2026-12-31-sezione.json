@@ -1,0 +1,99 @@
+{
+ "ai": [
+  {
+   "id": "spacex-grok-claude-distillazione",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "SpaceX ha addestrato Grok per oltre un anno con le risposte di Claude",
+   "sintesi": "Secondo il New York Times, i team di SpaceX hanno usato le risposte di Claude per addestrare Grok, contro i termini d'uso di Anthropic, anche dopo il blocco degli accessi.",
+   "note": "Il New York Times ha parlato con più di una dozzina di dipendenti ed ex dipendenti di SpaceX e ha letto memo interni: per oltre un anno i team hanno confrontato le risposte di Grok con quelle dei modelli di Anthropic, e a volte le hanno usate come dati di addestramento, una pratica che i termini di Anthropic vietano. Quando Anthropic ha bloccato l'accesso, gli ingegneri sono passati ad account personali e a fornitori terzi; dopo le proteste dei dirigenti di Anthropic, SpaceX ha chiuso i progetti, che coinvolgevano centinaia di persone, e ora Anthropic può verificare come l'azienda usa i suoi modelli. Lo scontro non è mai diventato pubblico, secondo The Decoder anche perché Anthropic prevede di pagare a SpaceX 3 miliardi di dollari al mese per la potenza di calcolo dei suoi data center.",
+   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "gemini-furto-fbi",
+   "lab": "google",
+   "kind": "affari",
+   "thread": "gemini-furto-codice",
+   "title": "L'FBI indaga sul furto del codice di Gemini 4, e Alphabet lo dichiara rilevante alla SEC",
+   "sintesi": "Alphabet ha definito «material» il furto del codice di Gemini 4 Hydrogen e Carbon in un documento alla SEC, e l'FBI indaga, ma Google non dice se sono stati presi anche i pesi.",
+   "note": "Rispetto a ieri ci sono due fatti nuovi: secondo il Financial Times l'FBI sta indagando con Google, e Alphabet ha descritto l'attacco come «material cybersecurity incident» in un documento depositato alla SEC, l'autorità di borsa americana. L'intrusione è avvenuta il 24 e 25 dicembre in un ambiente di test isolato, sfruttando una vulnerabilità legata alle credenziali di un dipendente; Google parla solo di «copie di codice» e non dice se siano stati rubati anche i pesi, i parametri che fanno funzionare il modello. Helen Toner, ricercatrice di politiche dell'AI, ha chiesto a Google di chiarirlo subito: sarebbe il primo caso noto per un grande laboratorio.",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge"
+  },
+  {
+   "id": "anthropic-zdr-opus-5-6",
+   "lab": "anthropic",
+   "kind": "regole",
+   "title": "Anthropic conserva per 30 giorni le richieste a Opus 5.6 anche per le aziende con conservazione zero",
+   "sintesi": "Da ora Anthropic tiene per 30 giorni prompt e risposte di Claude Opus 5.6 anche per le aziende con accordi di Zero Data Retention, per scovare attacchi visibili solo su molte richieste.",
+   "note": "La regola dei 30 giorni valeva finora solo per Fable e Mythos, i modelli più potenti di Anthropic; Opus 5.5 resta escluso, e chi usa le app di Claude non è toccato. Riguarda le aziende con accordi di Zero Data Retention via API, Claude Code, AWS Bedrock, Google Cloud o Microsoft Foundry: secondo Anthropic, tecniche come il jailbreak best-of-N, che prova centinaia di varianti di uno stesso prompt, o le campagne di spionaggio di stato emergono solo guardando molte richieste insieme. I dati li vede un piccolo gruppo di dipendenti autorizzati quando scatta un allarme, non servono all'addestramento e restano escluse le aziende che usano Opus 5.6 solo internamente o in app che non accettano testo dagli utenti.",
+   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "corea-agenti-telefonate",
+   "lab": "altri",
+   "kind": "regole",
+   "thread": "agenti-personali",
+   "title": "In Corea del Sud gli impiegati pubblici possono riattaccare in faccia agli agenti AI",
+   "sintesi": "La Corea del Sud permette agli uffici pubblici di chiudere le chiamate degli agenti AI, dopo che l'app Pickle è passata in meno di due mesi a circa 1,17 milioni di utenti a settimana.",
+   "note": "Le linee guida d'emergenza del governo lasciano ai dipendenti la decisione di riattaccare quando un agente chiama più volte, occupa la linea troppo a lungo, insulta o non dichiara di essere un'AI, senza conseguenze sulle loro valutazioni. A inizio dicembre Pickle, una delle app che telefonano per conto degli utenti, contava circa 1,17 milioni di utenti a settimana, 50 volte quelli di fine ottobre. Le richieste che richiedono la verifica dell'identità vanno fatte di persona, ma se è in pericolo la vita di qualcuno la chiamata passa subito; per il 2027 il governo prepara regole sullo status legale degli agenti e su chi risponde delle loro azioni.",
+   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "bytedance-seedworld",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "ByteDance presenta SeedWorld, un modello che genera mondi 3D con fisica e suono da comandare",
+   "sintesi": "SeedWorld di ByteDance crea scene 3D che cambiano nel tempo, con fisica, memoria e suono, e si guida con mouse, tastiera o voce; per ora è solo su invito per i partner.",
+   "note": "ByteDance, la società di TikTok, lo chiama «modello del mondo programmabile»: si parte da un testo, un'immagine, un video, uno schizzo o una forma 3D, e poi si decide dove compaiono oggetti e telecamere, come si muovono e cosa fa scattare un evento. Secondo gli sviluppatori, nei primi esperimenti l'allenamento nel simulatore ha migliorato i tassi di riuscita di robot veri. SeedWorld 1.0 Preview è riservato ai partner aziendali su invito, con una lista d'attesa aperta a tutti sul sito del modello.",
+   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "qwen-image-3-5",
+   "lab": "aperti",
+   "kind": "funzione",
+   "title": "Qwen-Image-3.5 di Alibaba modifica la stessa immagine oltre cento volte senza perdere i dettagli",
+   "sintesi": "Il nuovo modello di Alibaba per creare e modificare immagini mantiene la precisione al pixel per più di 100 modifiche di fila e combina fino a 10 immagini di riferimento.",
+   "note": "Secondo il team Qwen, il progresso maggiore è la tenuta delle modifiche precedenti: in una dimostrazione la Gioconda prova 500 abiti diversi senza perdere il sorriso né spostare le mani, in un'altra una lettera scritta a mano cresce di un carattere alla volta per 158 passaggi. Il modello accetta fino a 10 immagini di riferimento per richiesta, per mettere insieme persone, vestiti e ambienti con proporzioni e luce coerenti, e genera direttamente file con lo sfondo trasparente. Alibaba dice anche che è più veloce del predecessore e segue meglio le istruzioni.",
+   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "commure-agenti-ricorsi",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Gli agenti AI di Commure scrivono e inviano il 70% dei ricorsi alle assicurazioni sanitarie",
+   "note": "Dhruv Parthasarathy, cofondatore e direttore tecnico di Commure, racconta a Latent Space che gli agenti della società fanno ormai gran parte del lavoro di fatturazione per ospedali e studi medici americani: scrivono e inviano il 70% dei ricorsi contro i rimborsi negati e fanno circa il 90% degli accessi ai portali delle assicurazioni per controllare le pratiche. Agenti vocali rispondono alle telefonate per gli appuntamenti, mentre i codici di fatturazione suggeriti dall'AI li firma sempre il medico. Le assicurazioni, dice, cominciano a rispondere con agenti propri, e alcune vietano i bot nei contratti.",
+   "prova": "Ascolta la puntata di Latent Space con Dhruv Parthasarathy, dove spiega come lavorano gli agenti",
+   "passi": [
+    "Apri la puntata su latent.space",
+    "Cerca la parte sui ricorsi alle assicurazioni",
+    "Confronta con le pratiche che segui tu"
+   ],
+   "segnale": "Puntata del podcast Latent Space del 30 dicembre",
+   "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "source": "Latent Space"
+  },
+  {
+   "id": "google-docs-gemini-spegnere",
+   "lab": "google",
+   "kind": "trucco",
+   "title": "Come togliere da Google Docs l'invito a «scrivere con Gemini», e le altre funzioni AI di Google",
+   "note": "Amanda Silberling di TechCrunch ha aperto un documento e si è trovata davanti la casella «write with Gemini», senza un tasto per chiuderla. Il modo per spegnerla, insieme alle altre funzioni AI di Google Workspace, sta in un posto poco intuitivo: le impostazioni delle «funzioni smart» dentro Gmail, che valgono anche per le altre app. Per chi vuole andare oltre c'è Bye Bye Gemini, un'estensione di Chrome che nasconde con il CSS gli elementi AI nella Ricerca e negli altri prodotti Google.",
+   "prova": "In Gmail apri le impostazioni e disattiva le «funzioni smart» per tutto Workspace",
+   "passi": [
+    "Apri Gmail e vai nelle Impostazioni",
+    "Trova le funzioni smart di Google Workspace",
+    "Disattivale e riapri Google Docs"
+   ],
+   "strumento": "Impostazioni di Gmail, estensione Bye Bye Gemini per Chrome",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch"
+  }
+ ],
+ "scritto": "2026-12-31"
+}

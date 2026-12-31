@@ -1,0 +1,127 @@
+{
+ "radar": [
+  {
+   "id": "ansible-galaxy-violazione",
+   "topic": "governance-open-source",
+   "title": "Red Hat chiude Ansible Galaxy dopo una violazione",
+   "orig": "Red Hat takes Ansible Galaxy down following suspected security breach",
+   "note": "Red Hat ha portato offline nel weekend Ansible Galaxy, l'hub delle collection della community, dopo una violazione che ha sfruttato una falla zero-day per rubare credenziali, token API e dati dal database. L'azienda consiglia a chi ha scaricato collection di controllarle, ruotare le credenziali e revocare i token GitHub potenzialmente compromessi.",
+   "link": "https://www.techradar.com/pro/security/red-hat-takes-ansible-galaxy-down-following-suspected-security-breach",
+   "source": "TechRadar"
+  },
+  {
+   "id": "eutelsat-ucraina-oneweb",
+   "topic": "telecomunicazioni",
+   "title": "Eutelsat ha venduto all'Ucraina tutta la capacità OneWeb disponibile",
+   "orig": "Starlink rival Eutelsat has sold Ukraine all of its available OneWeb capacity — but its CEO admits 'we are not Starshield'",
+   "note": "Il rivale di Starlink ha esaurito la capacità disponibile della sua costellazione OneWeb per l'Ucraina, e i terminali continuano a essere spediti. Manca però la cifratura di livello militare, affidata alla rete europea IRIS², attesa non prima del 2029: nel frattempo SpaceX ha ammesso di aver limitato Starlink in Ucraina a 80 miglia orarie per l'uso non autorizzato dei droni.",
+   "link": "https://www.techradar.com/pro/starlink-rival-eutelsat-has-sold-ukraine-all-of-its-available-oneweb-capacity-but-its-ceo-admits-we-are-not-starshield",
+   "source": "TechRadar"
+  },
+  {
+   "id": "linux-apple-silicon-aurora",
+   "topic": "sistemi-operativi",
+   "title": "Quasi tutti i Mac con Apple Silicon possono ora far girare Linux",
+   "orig": "Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form",
+   "note": "La beta aperta di Aurora Silicon installa Linux accanto a macOS sulla maggior parte dei Mac dal primo M1 al nuovo M6, incluso il MacBook Neo. Nei primi benchmark sull'M6, Linux ha battuto macOS in tutti i test grafici di SuperTuxKart, ma macOS resta più veloce nel complesso; gli agenti AI hanno accelerato il lavoro, ma Asahi Linux vieta i contributi scritti dall'intelligenza artificiale e Aurora non rimanda indietro le sue correzioni.",
+   "link": "https://www.techradar.com/pro/good-news-open-source-fans-nearly-all-apple-silicon-macs-can-now-run-linux-in-some-form",
+   "source": "TechRadar"
+  },
+  {
+   "id": "snapchat-accordo-minori",
+   "topic": "piattaforme-social",
+   "title": "Snapchat pagherà fino a 500 milioni di dollari per la causa sulla sicurezza dei minori",
+   "orig": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+   "note": "Snap verserà almeno 350 milioni di dollari in otto anni a 39 fra procuratori statali e locali, con la possibilità di arrivare a 500 milioni se altri Stati aderiscono. L'app introdurrà limiti giornalieri per gli adolescenti fra 13 e 17 anni, restrizioni nelle ore notturne, meno notifiche durante l'orario scolastico e, di default, chat visibili ai genitori per sette giorni invece di sparire subito dopo la lettura.",
+   "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+   "source": "Engadget"
+  }
+ ],
+ "social": [
+  {
+   "id": "hn-strict-screen-sharing-tailscale",
+   "tipo": "discussione",
+   "origine": "nuovo",
+   "title": "Su Hacker News si discute di Strict, condivisione schermo fra Mac peer-to-peer su Tailscale",
+   "note": "Strict collega due Mac Apple Silicon (M1-M4, macOS 26+) sulla stessa rete Tailscale e cattura lo schermo con ScreenCaptureKit e VideoToolbox, senza passare da relay o VNC: niente server di flotta né account richiesto. Si confronta direttamente con la condivisione schermo integrata in macOS, la modalità High Performance.",
+   "signal": "59 punti e 28 commenti su Hacker News",
+   "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "source": "Hacker News"
+  }
+ ],
+ "banco": [
+  {
+   "id": "huawei-watch-d3-recensione",
+   "kind": "recensione",
+   "topic": "smartwatch-salute",
+   "title": "Huawei Watch D3 alla prova: lo smartwatch con il bracciale gonfiabile per la pressione",
+   "orig": "Huawei Watch D3 review",
+   "note": "Il nuovo Watch D3 di Huawei abbina lo stile di uno smartwatch quotidiano a un bracciale gonfiabile integrato nel cinturino che misura la pressione sanguigna e fa l'elettrocardiogramma, con una cassa più sottile e un display più grande rispetto al Watch D2.",
+   "perche": "«No, l'Apple Watch non misura la pressione con un bracciale gonfiabile: il Watch D3 di Huawei ha quella fascia integrata nel cinturino, si gonfia da sola e aggiunge anche l'elettrocardiogramma. Lo schermo è un AMOLED da 1,92 pollici fino a 3000 nit di picco, e il prezzo di lancio era di 399,99 sterline; il sistema è HarmonyOS, non watchOS.»",
+   "link": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "razr-flex-27-cover-qi2",
+   "kind": "curiosità",
+   "topic": "pieghevoli",
+   "title": "Le cover del Motorola Razr Flex 27 rivelano un anello di ricarica Qi2 molto in basso",
+   "orig": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
+   "note": "Le immagini di due cover per il nuovo pieghevole «wide» di Motorola, atteso al CES del 6 gennaio, mostrano l'anello magnetico per la ricarica Qi2 spostato molto più in basso del solito, nella parte centrale-inferiore e ben sotto il modulo fotografico.",
+   "perche": "«Sì, è una particolarità di questo modello: il Razr Flex 27 dovrebbe misurare 110 mm di altezza da chiuso, circa 14 mm in meno del Galaxy Z Fold8, e Motorola ha dovuto spostare l'anello di ricarica Qi2 molto più in basso per farcelo stare. Dovrebbe supportare la ricarica Qi2 a 15W, ma non si sa ancora se avrà magneti integrati come l'iPhone con MagSafe: potrebbe essere la cover a fornirli.»",
+   "link": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+   "source": "GSMArena"
+  },
+  {
+   "id": "smartwatch-offerta-quattro-modelli",
+   "kind": "guida",
+   "topic": "smartwatch-economici",
+   "title": "Quattro smartwatch in offerta, dal più compatto a quello per lo sport",
+   "note": "Una guida agli sconti del momento su quattro smartwatch Android: dall'OPPO Watch X2 Mini, compatto e leggero, al Garmin Venu X1 con mappe e torcia integrate per chi si allena all'aperto.",
+   "perche": "«Se cerca qualcosa di più economico di un Apple Watch: l'OPPO Watch X2 Mini oggi costa 166,47 euro, pesa 37,8 grammi con una cassa da 1,32 pollici e la batteria dura fino a 7 giorni in risparmio; il Garmin Venu X1 da 51mm ha uno schermo da 2 pollici in una cassa sottile da 8mm, con mappe e torcia LED integrate, e arriva a 8 giorni di autonomia in modalità smartwatch.»",
+   "link": "https://www.dday.it/redazione/60059/smartwatch-in-offerta-cinque-modelli-da-tenere-docchio-quale-fa-al-caso-tuo",
+   "source": "DDay.it"
+  },
+  {
+   "id": "galaxy-s27-unpacked-17-febbraio",
+   "kind": "curiosità",
+   "topic": "samsung-galaxy-s27",
+   "title": "Samsung svelerà i Galaxy S27 il 17 febbraio, con quattro modelli in gamma",
+   "orig": "Report: Samsung will unveil the Galaxy S27 series on February 17",
+   "note": "Secondo le indiscrezioni Samsung ha scelto il 17 febbraio 2027 per il suo prossimo Unpacked. La gamma dovrebbe allargarsi a quattro modelli con l'arrivo di un inedito Galaxy S27 Pro, posizionato come opzione di fascia media ma più premium di S27 e S27+.",
+   "perche": "«Sì, la data che circola per il prossimo Samsung è il 17 febbraio 2027, più tardi del Galaxy S26 presentato il 25 febbraio 2026. In gamma, oltre a S27 Ultra, dovrebbero arrivare anche un nuovo S27 Pro, il normale S27 e l'S27+.»",
+   "link": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+   "source": "GSMArena"
+  }
+ ],
+ "recap": [
+  {
+   "id": "persa-cxmt-pentagono",
+   "when": "2026-12-29",
+   "ref": {
+    "date": "2026-12-29",
+    "id": "cxmt-fuori-lista-pentagono"
+   },
+   "title": "Il Pentagono toglie CXMT dalla lista nera. Apple aveva provato le sue memorie su iPhone e Mac",
+   "note": "Gli Stati Uniti hanno tolto il produttore cinese di RAM CXMT dalla lista delle aziende legate all'esercito cinese. Apple ne aveva provato i chip, ma il freno all'uso resta politico.",
+   "signal": "38 testate, mai arrivata a schermo",
+   "link": "https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list",
+   "source": "AppleInsider"
+  },
+  {
+   "id": "persa-codex-cloud-iphone",
+   "when": "2026-12-29",
+   "ref": {
+    "date": "2026-12-29",
+    "id": "codex-cloud-anteprime-iphone"
+   },
+   "title": "Con Codex Cloud un'app per iPhone si prova nel browser prima di aprire Xcode",
+   "note": "OpenAI ha aggiunto a Codex Cloud l'anteprima dal vivo delle app per iPhone e iPad: si descrive l'app in chat e la si prova subito, ma per installarla servono ancora un Mac e Xcode.",
+   "signal": "26 testate, mai arrivata a schermo",
+   "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "source": "9to5Mac"
+  }
+ ],
+ "nota": "Radar: 4 caselle su 5, niente per 'sicurezza-firmware' (nessun materiale larga adatto oggi). Social: solo 1 voce vera (il post di @nuvolore resta senza indirizzo del post, come in manual.md, quindi non scritto). Banco: 4 voci; il confronto Galaxy S27 Ultra/iPhone 20 Pro Max e la recensione del TCL P80 Pro di HDblog erano buoni candidati ma la pagina ha bloccato lo scaricamento (verifica anti-bot), quindi non li ho usati senza i fatti originali. Recap: solo 'perse da te' (CXMT e Codex Cloud); i candidati 'non date' del ripescaggio erano tutti gaming/AI già coperti dalle rispettive schede.",
+ "fine": true
+}

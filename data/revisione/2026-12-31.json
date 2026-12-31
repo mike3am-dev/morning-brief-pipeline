@@ -1,0 +1,287 @@
+{
+ "giorno": "2026-12-31",
+ "prima": {
+  "intro": "L'ultimo giorno dell'anno porta poche novità di prodotto e parecchie questioni di fiducia. Un malware per iPhone si nasconde nei loghi di marchi noti, le agenzie americane chiedono di cambiare in fretta la crittografia che protegge anche iMessage, un tribunale olandese contesta ad Apple l'etichetta di malware data a un'app e Anthropic ammette di aver raccolto dati in silenzio dall'app di Claude. Intanto il codice di iOS 27.4 e i leaker continuano a disegnare gli iPhone del 2027.",
+  "top3": [
+   "Un malware per iPhone nasconde i suoi server nei loghi di marchi noti",
+   "iOS 27.4 prepara un Controllo fotocamera più semplice",
+   "iMessage resiste ai computer quantistici, le sue firme non ancora"
+  ],
+  "editoriale": {
+   "titolo": "Di cosa ci si fida, quando il pericolo ha la faccia di un logo?",
+   "testo": [
+    "Un malware per iPhone ha imparato a passare inosservato travestendosi da immagine familiare: l'indirizzo dei suoi server sta dentro loghi noti, come quelli di Nike o di Telegram, ritoccati in modo invisibile. Nelle stesse ore un tribunale di Amsterdam ha stabilito che Apple non poteva presentare come malware l'app Rave, e Anthropic ha ammesso che l'app di Claude per Mac e iPhone raccoglieva, per un test, dati che nessuno aveva dichiarato.",
+    "Sono storie diverse, con responsabilità diverse. Toccano però lo stesso punto: i segnali con cui si decide di cosa fidarsi. Un logo dovrebbe rassicurare, un avviso del sistema dovrebbe mettere in guardia solo quando serve, un'app di un'azienda nota dovrebbe fare quello che dice. In tutti e tre i casi il segnale non corrispondeva del tutto a quello che c'era sotto, e a scoprirlo sono stati ricercatori indipendenti o un giudice, non chi usa il telefono ogni giorno.",
+    "Non è un motivo per diffidare di tutto. Apple ha già distribuito il 21 dicembre gli aggiornamenti che chiudono le falle usate da P7, e la crittografia di iMessage, secondo l'analisi di 9to5Mac, non mostra segni di cedimento anche ora che le agenzie americane chiedono di accelerare il cambio. Forse la domanda utile per il nuovo anno è più semplice: quanto spesso aggiorniamo i nostri dispositivi, e quanto spesso ci chiediamo cosa fa davvero un'app prima di installarla."
+   ],
+   "notizie": [
+    "p7-malware-loghi",
+    "rave-tribunale-amsterdam-malware",
+    "claude-app-dati-mac-iphone",
+    "imessage-pq3-nsa-firme"
+   ]
+  },
+  "news": {
+   "p7-malware-loghi": {
+    "title": "Un malware per iPhone nasconde i suoi server dentro i loghi di Nike, Facebook e Telegram",
+    "sintesi": "P7, descritto da iVerify, ruba password, wallet di criptovalute e messaggi WeChat e si nasconde in immagini innocue. Le versioni di iOS che lo fermano sono uscite il 21 dicembre.",
+    "descrizione": "La società di sicurezza iVerify ha descritto P7, un malware per iPhone che ruba le password salvate, i dati dei wallet di criptovalute e i messaggi di WeChat. Si prende visitando pagine web malevole, per esempio un finto sito di video, e colpisce soprattutto gli iPhone fermi a iOS 18. Secondo AppleInsider e iThinkDifferent ha infettato migliaia di dispositivi in oltre 90 paesi; iClarified parla di oltre 40.\n\nLa particolarità è il modo in cui trova i suoi server. Le versioni precedenti, varianti dello spyware DarkSword, avevano l'indirizzo scritto nel codice. Quelle nuove lo nascondono in un'immagine, un logo noto come quelli di Nike, Facebook o Telegram, con variazioni di colore invisibili a occhio nudo. Secondo iClarified le falle sono chiuse da iOS 27.3.1, per iPhone 11 e successivi, e da iOS 15.8.8 per i modelli più vecchi come iPhone 6s e 7, entrambi rilasciati il 21 dicembre.",
+    "approfondimento": {
+     "titolo": "Il malware vive nei cloud, e non tutti lo hanno spento",
+     "punto": "Il trucco dei loghi serve a far sembrare normale il traffico verso server che nessuno dovrebbe notare. Per questo la sorte della campagna non dipende solo dagli aggiornamenti di Apple, ma anche da chi ospita quelle immagini.",
+     "sotto": [
+      "Il meccanismo, ricostruito da AppleInsider, è semplice da descrivere. Il malware non conosce l'indirizzo di nessun server: porta con sé 25 indirizzi cifrati di archivi cloud, ne sceglie uno a caso e scarica un'immagine PNG di 512 per 512 pixel. Dentro, nascosto in variazioni minime di colore, c'è l'indirizzo a cui mandare i dati rubati. A chi controlla il traffico di rete sembra il download di un logo, e bloccare un server non basta a fermare gli altri.",
+      "Per questo conta chi ospita le immagini. La campagna è partita a giugno con 21 archivi in Asia e a dicembre, scrive AppleInsider, erano fra i più consultati di AWS. Secondo iThinkDifferent Amazon ha bloccato le immagini sul suo cloud, mentre Alibaba e Tencent non lo avevano ancora fatto, e lì il malware resta operativo. Il malware gira dentro SpringBoard, il processo che disegna la schermata Home, e una delle sue versioni registra anche quello che si digita nelle app dei wallet.",
+      "Restano fuori dal conto gli iPhone più vecchi. Sui modelli fermi fra iOS 13.7 e 17.2.1 agisce, secondo iThinkDifferent, un secondo malware collegato agli stessi server e al kit di attacco Coruna, che sottrae gli allegati dei messaggi e i dati di WhatsApp e Telegram. Per ora non è noto quanti dispositivi abbia colpito. In genere, contro attacchi che passano da una pagina web, la difesa più efficace resta installare l'ultimo aggiornamento disponibile per il proprio modello."
+     ]
+    }
+   },
+   "ios-27-4-controllo-fotocamera-semplice": {
+    "title": "Nel codice di iOS 27.4 un Controllo fotocamera più semplice, forse per iPhone 18e",
+    "sintesi": "La beta di iOS 27.4 distingue per la prima volta i tasti Controllo fotocamera sensibili al tocco da quelli che si limitano a scattare: è il segno di un iPhone futuro con un tasto più semplice.",
+    "descrizione": "Lo ha trovato pdfu nel codice della beta di iOS 27.4. Fino a iOS 27.3 il sistema verifica soltanto se l'iPhone ha il tasto Controllo fotocamera; la nuova beta controlla separatamente se il tasto è sensibile al tocco, cioè se riconosce gli scorrimenti usati oggi per lo zoom e l'esposizione. C'è anche un'impostazione interna, «Force Light Press Capture», che permetterebbe di scattare con una pressione leggera invece che con il clic pieno.\n\nIl candidato più probabile è l'iPhone 18e, che ieri Digital Chat Station aveva indicato come il primo modello economico con il tasto. 9to5Mac ricorda che una previsione dell'anno scorso dava la semplificazione già per l'iPhone 18, ma l'iPhone 18 Pro, uscito in autunno, ha mantenuto il tasto invariato: il cambio riguarderebbe quindi i modelli base. Il rilascio pubblico di iOS 27.4 è atteso fra fine gennaio e inizio febbraio, secondo iPhone in Canada.",
+    "approfondimento": {
+     "titolo": "Un tasto che in molti non hanno mai imparato a usare",
+     "punto": "Il Controllo fotocamera fa tre cose diverse a seconda di come lo si tocca, e la parte tattile, quella che la beta comincia a trattare come facoltativa, è proprio quella che divide chi lo usa.",
+     "sotto": [
+      "Oggi il tasto lavora su tre livelli, come ricostruisce iPhone in Canada: il clic pieno apre la Fotocamera e scatta, la pressione leggera apre un menu, lo scorrimento del dito regola zoom, esposizione e stile. L'impostazione trovata nella beta va nella direzione opposta. Un tasto che scatta con una pressione leggera e non riconosce gli scorrimenti farebbe meno cose, ma sarebbe più vicino a un semplice pulsante per le foto.",
+      "I commenti sotto l'articolo di AppleInsider dicono quanto la funzione divida. C'è chi la considera la cosa più strana che Apple abbia mai aggiunto all'iPhone, e chi la trova utile ma capricciosa e pensa che togliere la sensibilità al tocco la renderebbe un tasto per le foto più comodo. Nessuno dei tre lettori difende la parte tattile così com'è. Sono tre pareri, non un sondaggio, ma vanno nella stessa direzione del codice.",
+      "Restano aperte due domande. Per ora non è noto su quale modello arriverà il tasto semplificato: l'iPhone 18e è il candidato di AppleInsider, ma il codice non nomina nessun dispositivo. E non si sa se lo scatto con la pressione leggera diventerà un'opzione anche sugli iPhone di oggi o resterà un'impostazione interna. Il lancio di iPhone 18 e 18e potrebbe cadere il 3 marzo, ma AppleInsider stessa la definisce un'ipotesi ragionata."
+     ]
+    }
+   },
+   "imessage-pq3-nsa-firme": {
+    "title": "La NSA chiede di cambiare crittografia: iMessage è pronto per le chiavi, non per le firme",
+    "sintesi": "Un avviso di NSA e altre quattro agenzie USA invita ad abbandonare presto la crittografia a curve ellittiche. iMessage la affianca già a quella post-quantistica, ma le firme restano su P-256.",
+    "descrizione": "La NSA e altre quattro agenzie statunitensi hanno pubblicato un avviso che chiede di accelerare il passaggio a una crittografia resistente ai computer quantistici, una migrazione che secondo le agenzie l'intelligenza artificiale rende più urgente. Vanno abbandonati subito alcuni algoritmi già superati, come DSA, e presto anche le curve P-256 ed Ed25519. Il tema era tornato d'attualità lunedì, quando WhatsApp ha portato la crittografia post-quantistica sui messaggi da iPhone.\n\n9to5Mac ha guardato cosa significa per iMessage. Apple vi ha aggiunto la protezione post-quantistica nel 2024, con iOS 17.4, e la chiama PQ3: per stabilire le chiavi di una conversazione combina P-256 con un algoritmo post-quantistico e le rinnova periodicamente. Le firme che garantiscono chi ha mandato un messaggio usano invece ancora ECDSA con una chiave P-256 custodita nella Secure Enclave, e dopo il 31 dicembre 2027 il NIST non approverà più questo schema da solo per le nuove firme. L'avviso non porta nessuna prova che iMessage sia stato violato.",
+    "approfondimento": {
+     "titolo": "Per le firme di iMessage la scadenza vera è fra un anno",
+     "punto": "La parte di iMessage già protetta è lo scambio delle chiavi, quella che decide se una conversazione si può leggere. Quella che resta da cambiare, la firma, ha una scadenza fissata dal NIST, e cade alla fine del 2027.",
+     "sotto": [
+      "In genere la crittografia post-quantistica si introduce prima nello scambio delle chiavi, perché è lì che si difende chi teme che il traffico cifrato registrato oggi venga decifrato domani da un computer quantistico. È la scelta che Apple ha fatto con PQ3: l'algoritmo nuovo si aggiunge a P-256, non lo sostituisce, e le chiavi cambiano più volte nel corso della stessa conversazione. Dei due usi di P-256 che Apple descrive, solo questo è affiancato da una protezione post-quantistica.",
+      "L'altro uso è la firma, che serve a dimostrare che un messaggio arriva davvero da chi dice di mandarlo. Qui iMessage si affida ancora a ECDSA, con una chiave P-256 protetta dalla Secure Enclave. Un eventuale attacco futuro alle firme non riguarderebbe la riservatezza dei messaggi già inviati, ma l'autenticità di quelli nuovi. È su questo punto che pesa la scadenza del NIST, fissata al 31 dicembre 2027.",
+      "Per ora Apple non ha detto se e quando cambierà lo schema di firma di iMessage. È facile aspettarsi un aggiornamento prima della scadenza, ma per chi usa iPhone oggi non c'è nulla da fare: l'avviso indica la strada per i prossimi anni e non segnala una falla. Resta da vedere se Apple sceglierà di nuovo una soluzione ibrida, come per le chiavi, o un algoritmo di firma interamente nuovo."
+     ]
+    }
+   },
+   "iphone-20-pro-titanio-piu-compatto": {
+    "title": "L'iPhone 20 Pro in titanio sarebbe un pò più piccolo dell'iPhone 18 Pro",
+    "sintesi": "Secondo Fixed Focus Digital un'edizione speciale in titanio dell'iPhone 20 Pro avrebbe una scocca più compatta. Tre giorni fa lo stesso leaker parlava di modelli più larghi.",
+    "descrizione": "Il leaker cinese Fixed Focus Digital scrive su Weibo che un'edizione speciale dell'iPhone 20 Pro, con la scocca in titanio, sarebbe leggermente più compatta dell'iPhone 18 Pro, che misura 150 per 71,9 per 8,75 millimetri e pesa 211 grammi. In mano, aggiunge, la differenza si sentirebbe.\n\nIl 27 dicembre la stessa fonte aveva scritto che iPhone 20 Pro e Pro Max sarebbero stati leggermente più larghi. 9to5Mac ipotizza che le due indicazioni riguardino modelli diversi, o una scocca più larga ma più corta. Per il 2027 si parla di quattro modelli Pro, due con lo schermo piatto e due con il vetro curvo sui quattro lati, e i codici V73 e V74 citati dal leaker sono quelli che Mark Gurman aveva attribuito ai due curvi, nota MacRumors. Sugli schermi le fonti non concordano: ETNews li dà invariati a 6,27 e 6,86 pollici, Digital Chat Station più grandi, a 6,41 e 6,96.",
+    "approfondimento": {
+     "titolo": "Il titanio torna sul Pro, insieme al problema del calore",
+     "punto": "Apple aveva lasciato il titanio dopo l'iPhone 16 Pro, anche perché disperde il calore peggio dell'alluminio. Se torna, sarebbe su un'edizione speciale e non su tutta la gamma, e il passato dice quanto può cambiare un telefono.",
+     "sotto": [
+      "Il precedente più utile è di tre anni fa. Passando dall'iPhone 14 Pro all'iPhone 15 Pro, Apple sostituì l'acciaio con il titanio: lo schermo rimase da 6,1 pollici, la scocca perse 0,9 millimetri in altezza e in larghezza e il telefono 19 grammi. Il titanio è durato fino all'iPhone 16 Pro. Dal 17 Pro Apple usa l'alluminio, e l'iPhone 18 Pro pesa 211 grammi contro i 199 del 16 Pro, che era anche quasi mezzo millimetro più sottile ma aveva una batteria più piccola.",
+      "Il motivo dell'abbandono, ricorda GSMArena, è anche termico: il titanio disperde il calore peggio dell'alluminio. Il materiale però non è sparito dalla gamma, perché l'iPhone Air in vendita oggi lo usa per restare a 165 grammi con uno schermo da 6,5 pollici. Nei commenti al suo post, il leaker aggiunge che anche alcuni produttori cinesi starebbero pensando di lasciare l'alluminio.",
+      "Le domande che restano riguardano soprattutto la gamma. Con quattro Pro attesi nel 2027, il titanio potrebbe riguardarne solo una parte, e per ora non è noto quale. Anche le due indicazioni di Fixed Focus Digital, più larghi tre giorni fa e più compatti oggi, si conciliano solo se parlano di modelli diversi: è l'ipotesi di 9to5Mac, non una precisazione del leaker."
+     ]
+    }
+   },
+   "snapchat-accordo-90-minuti-minori": {
+    "title": "Snapchat accetta un limite di 90 minuti al giorno per i minori negli Stati Uniti",
+    "sintesi": "L'accordo con 38 procuratori generali porta pause obbligate, feed spenti di notte e un pagamento agli stati fino a 500 milioni di dollari. Le regole partono dal 1° febbraio 2027.",
+    "descrizione": "Snap ha firmato il 29 dicembre un accordo con 38 procuratori generali statunitensi, democratici e repubblicani, sulla sicurezza dei minori. Per i ragazzi Snapchat avrà un limite di 90 minuti al giorno per cinque anni, che scenderebbe a 60 per dieci anni se TikTok e YouTube accettassero condizioni simili. Dopo 15 minuti di uso continuo arriverà un promemoria, dopo un'ora complessiva una pausa obbligata; i feed resteranno bloccati dall'una alle sei di notte e le notifiche spente dalle 8 alle 15 nei giorni di scuola. Per allentare il limite serve il consenso di un genitore collegato all'account.\n\nL'accordo entra in vigore il 1° febbraio 2027, e gran parte delle modifiche entro il 1° agosto. Snap pagherà circa 350 milioni di dollari in otto anni, fino a 500 se altri stati aderiranno; i soldi vanno agli stati, non alle famiglie. Le foto con nudità saranno riconosciute direttamente sul telefono, senza mandarle ai server.",
+    "approfondimento": {
+     "titolo": "Lo standard per i social nasce un accordo alla volta",
+     "punto": "Dopo Meta tocca a Snap: due accordi con gli stati fissano limiti di tempo simili e legano una parte delle condizioni a quello che faranno TikTok e YouTube. Una regola comune si sta formando così, un'intesa dopo l'altra.",
+     "sotto": [
+      "Il modello è l'accordo che Meta ha già firmato con gli stati: 17,1 miliardi di dollari in tutto e un limite di due ore al giorno, sommando Instagram e Facebook. Anche lì una parte delle condizioni, 5,3 miliardi, dipende da TikTok e YouTube, che dovrebbero adottare limiti simili. Snap ha un tetto più stretto e la stessa clausola. Meta ha commentato su X di essere incoraggiata dall'ingresso di Snap in quello che considera uno standard di settore, e spera che TikTok e YouTube facciano lo stesso.",
+      "Per le famiglie le modifiche all'app sono l'unica parte dell'accordo che si vedrà: non c'è un modulo di reclamo né un pagamento diretto. Il genitore collegato all'account può allentare il limite per un giorno, una settimana, 30 giorni o a tempo indeterminato. Dal conteggio dei minuti restano fuori i messaggi, i video oltre i 22 minuti, Snap Map e le impostazioni, e il limite si concentra così sui contenuti da scorrere.",
+      "Snap e Apple si sono già incrociate in tribunale. Una causa del 2021 sosteneva che Snap avesse travisato l'impatto delle funzioni di privacy di Apple, e si è chiusa con 65 milioni di dollari, approvati proprio a dicembre. Per ora non è noto se TikTok e YouTube stiano trattando con gli stati; il procuratore generale Phil Weiser ha chiesto a tutto il settore di fare la sua parte."
+     ]
+    }
+   },
+   "apple-tv-brasile-quote": {
+    "title": "In Brasile Apple TV dovrà avere fino al 10% di opere brasiliane nel catalogo",
+    "sintesi": "Una legge firmata da Lula il 29 dicembre impone agli streaming una quota di opere brasiliane, dal 2% a fine 2027 fino al 10%, e un prelievo fino al 3% dei ricavi nel paese.",
+    "descrizione": "Il presidente brasiliano Luiz Inácio Lula da Silva ha firmato il 29 dicembre una legge che vale per tutti i servizi di streaming, Apple TV compreso. La quota di catalogo parte dal 2% un anno dopo la pubblicazione, cioè a fine 2027, e sale di 1,6 punti l'anno fino al 10%; almeno metà deve essere produzione brasiliana indipendente. Lula ha posto il veto sull'esenzione per i cataloghi con più di 700 opere idonee e sul conteggio dei singoli episodi, ma l'agenzia Ancine potrà concedere deroghe. La legge estende anche agli streaming il prelievo Condecine, fino al 3% dei ricavi idonei in Brasile: fino al 60% di quanto dovuto si può compensare finanziando produzioni indipendenti brasiliane.\n\nPer Apple il paese conta. Eddy Cue aveva detto a Folha de S. Paulo che il Brasile è il secondo mercato di Apple TV per abbonati e quello che cresce più in fretta. Apple non ha risposto alla richiesta di commento di 9to5Mac."
+   },
+   "rave-tribunale-amsterdam-malware": {
+    "title": "Un tribunale olandese dà torto ad Apple: l'app Rave non è un malware",
+    "sintesi": "Apple aveva tolto Rave dall'App Store nel 2025; il tribunale di Amsterdam le ha imposto di correggere l'avviso di malware mandato agli utenti olandesi, perché non l'ha mai dimostrato.",
+    "descrizione": "Il tribunale distrettuale di Amsterdam ha stabilito che Apple non poteva presentare l'app Rave come un malware. «Apple has neither claimed nor in any way substantiated that the Rave app actually contains malware», si legge nella traduzione inglese della sentenza, pubblicata dalla stessa Rave perché il testo non era ancora sul sito della corte. Apple ha dovuto mandare un'email di correzione agli utenti olandesi, e AppleInsider conferma che lo ha fatto.\n\nLa rimozione dall'App Store, decisa nel 2025, resta un'altra questione. Ad AppleInsider Apple ha ribadito la sua posizione: «We reject Rave's baseless allegations. The Rave app was removed following repeated guideline violations». All'app contesta contenuti pornografici e piratati e segnalazioni di materiale pedopornografico. Lo stesso avviso generico di malware aveva colpito per errore gli utenti di Docker nel 2025, per un problema di firma delle app. Rave ha altre cause aperte in diversi paesi."
+   },
+   "claude-app-dati-mac-iphone": {
+    "title": "L'app di Claude per Mac e iPhone raccoglieva dati non dichiarati. Anthropic ha tolto il test",
+    "sintesi": "Fra il 15 e il 27 dicembre un test contro la condivisione degli account ha raccolto 37 dati sui Mac di meno del 10% degli utenti; l'aggiornamento dell'app lo elimina.",
+    "descrizione": "Anthropic ha ammesso che l'app di Claude ha raccolto, senza dichiararlo, informazioni sui dispositivi e sull'uso, comprese quante volte si premevano i tasti. Era un test per ridurre la condivisione abusiva delle funzioni a pagamento, attivo fra il 15 e il 27 dicembre su meno del 10% degli account Free, Pro, Max e Ultra e mai su quelli Team o Enterprise. Il ricercatore Patrick Wardle ha trovato che sui Mac l'impronta del dispositivo comprendeva 37 dati diversi, fra cui il numero di pressioni di tastiera e mouse in pochi secondi, ma non i tasti premuti.\n\n«People have every right to be upset based on the code they found, and the lack of communication from us», ha scritto su X Addy Osmani di Anthropic. L'aggiornamento toglie il test dall'app per Mac e un codice simile da quella per iPhone e iPad; su Linux serve un intervento manuale."
+   },
+   "brevetto-display-senza-bordi": {
+    "title": "Un brevetto Apple nasconde le cornici dello schermo deviando la luce dei pixel",
+    "sintesi": "Concesso il 22 dicembre, descrive un vetro sagomato che porta l'immagine sopra la zona inattiva del display: la stessa idea che si attribuisce all'iPhone del ventennale.",
+    "descrizione": "L'ufficio brevetti statunitense ha concesso ad Apple il 22 dicembre il brevetto «Borderless Display With Light-Bending Structures». Descrive un elemento ottico, per esempio una lastra di vetro sagomata, più ampio della parte di schermo occupata dai pixel: devia la luce dei pixel più esterni e la porta sopra la zona inattiva, dove stanno circuiti e collegamenti. Le cornici restano al loro posto ma non si vedono, e l'immagine sembra più grande del pannello. Le illustrazioni lo applicano anche a iPad e Mac.\n\nÈ lo stesso principio che le indiscrezioni attribuiscono ai due iPhone del 2027 con il vetro curvo sui quattro lati. La domanda risale al 2 marzo 2023, ma appartiene a una famiglia di brevetti nata nel 2012, come si capisce dai disegni con il vecchio tasto Home. Un brevetto non dice se e quando la tecnologia arriverà in un prodotto."
+   },
+   "ios-28-tre-funzioni-attese": {
+    "title": "Siri come agente, multitasking e notifiche: cosa ci si aspetta da iOS 28",
+    "sintesi": "Le tre novità più citate per iOS 28, atteso alla WWDC di giugno: una Siri che agisce per conto dell'utente, un multitasking ripensato e un nuovo Centro notifiche.",
+    "descrizione": "9to5Mac ha messo in fila le tre novità di iOS 28 di cui si parla di più, ricordando che il sistema sarà presentato solo alla WWDC di inizio giugno 2027. La più concreta riguarda Siri. Mark Gurman di Bloomberg scrive che Apple sta sviluppando un proprio agente di intelligenza artificiale capace di portare a termine compiti per conto dell'utente, e un'offerta di lavoro per il gruppo che modella gli agenti di Siri, trovata da Aaron Perris, dice: «We are building the next generation of agents and deploying them at the largest customer scale in the world».\n\nLe altre due sono meno definite. Apple ripenserebbe il multitasking su iPhone, forse anche su iPad, partendo dal sistema nato con iPhone Duo e dagli schermi più grandi attesi sull'iPhone 20 Pro. MacRumors aveva scritto il mese scorso di cambiamenti importanti al Centro notifiche, con una migliore divisione per tipo di app, ma nel suo stesso articolo la presentava come una speculazione."
+   },
+   "foto-ios-27-funzioni-nascoste": {
+    "title": "Stelle, fotogrammi e parole chiave: quattro funzioni di Foto in iOS 27 da attivare",
+    "sintesi": "In iOS 27 l'app Foto valuta le immagini con le stelle, salva un fotogramma di un video a piena risoluzione e porta le parole chiave su iPhone, ma alcune funzioni vanno attivate.",
+    "descrizione": "Quattro novità dell'app Foto di iOS 27 sono facili da perdere. Le valutazioni a stelle sono spente: si attivano da Impostazioni, App, Foto, nelle opzioni di visualizzazione. Mettendo in pausa un video, il menu con i tre puntini permette ora di salvare il fotogramma come foto a piena risoluzione, mentre prima restava solo lo screenshot.\n\nGli album condivisi accettano foto a piena risoluzione e reazioni con qualsiasi emoji, e chi usa Android o Windows può aggiungere le proprie dal web. Funziona però solo dopo aver aggiornato l'album al formato di iOS 27, e chi non ha ancora aggiornato l'iPhone avrà un accesso limitato. Le parole chiave, da tempo su Mac, arrivano infine su iPhone e iPad: si aggiungono scorrendo verso l'alto su una foto o un video."
+   },
+   "apple-2027-cosa-aspettarsi": {
+    "title": "Occhiali, iPhone di primavera e ventennale: il 2027 di Apple secondo i rumor",
+    "sintesi": "La guida di MacRumors raccoglie quello che si aspetta per il 2027: i primi occhiali Apple con intelligenza artificiale, iPhone 18 e 18e a inizio anno, iPhone Air 2 con due fotocamere.",
+    "descrizione": "MacRumors ha raccolto in una guida le indiscrezioni sul 2027, l'anno del ventesimo anniversario dell'iPhone. È una sintesi di voci già note, ma aiuta a vedere il calendario intero. Fra i prodotti attesi ci sono i primi occhiali smart di Apple con intelligenza artificiale, rivali di quelli di Meta.\n\nLa parte più vicina riguarda gli iPhone di inizio anno. iPhone 18 e 18e condividerebbero molti componenti per contenere i costi: chip A20, 9 GB di RAM e modem C2 per entrambi. Con 9 GB, scrive MacRumors, nessuno dei due supporterebbe la dettatura migliorata e le voci personalizzabili di Siri, che chiedono almeno 12 GB. Il 18 avrebbe due fotocamere e lo schermo a 120 Hz, il 18e una fotocamera, uno schermo da 6,3 pollici a 60 Hz e la Dynamic Island al posto della tacca. L'iPhone Air 2 passerebbe a due fotocamere e al chip A20 Pro. Il prezzo dell'iPhone 18 potrebbe restare quello dell'iPhone 17, salito a 899 dollari negli Stati Uniti a settembre."
+   },
+   "lidcordion-macbook-fisarmonica": {
+    "title": "Lidcordion trasforma il coperchio del MacBook in una fisarmonica",
+    "sintesi": "L'app gratuita di Nithin Aruswamy, 18 anni, legge 120 volte al secondo il sensore che misura l'angolo del coperchio e lo usa come il mantice di una fisarmonica.",
+    "descrizione": "Lidcordion, app gratuita e open source di Nithin Aruswamy, uno sviluppatore di 18 anni, usa il sensore che misura l'angolo del coperchio del MacBook. Lo legge 120 volte al secondo: aprire e chiudere lo schermo fa da mantice, mentre con la tastiera si suonano melodia e accordi. I suoni vengono da campioni di una fisarmonica a bottoni Hohner. A ogni cambio di direzione la pressione scende per un attimo al 45%, scrive Macitynet, per imitare il calo di intensità dello strumento vero. Nella configurazione di base il tasto V tiene un accordo di Do maggiore, e c'è anche una modalità per suonare in due.\n\nServe macOS 14 Sonoma o successivo, e l'app si compila dal Terminale. Il sensore c'è sui MacBook Pro da 14 e 16 pollici con Apple Silicon e sui MacBook Air da M2 in poi; restano fuori MacBook Air M1 e i MacBook Pro M1 e M2 con Touch Bar. MacRumors consiglia di tenere il coperchio aperto almeno a 45 gradi, perché il Mac non si sospenda a metà brano."
+   },
+   "harry-potter-hbo-apple-maps": {
+    "title": "Su Apple Maps si vedono i set della nuova serie di Harry Potter",
+    "sintesi": "Nelle immagini satellitari degli studi di Leavesden, vicino a Londra, compaiono i set ancora in costruzione della serie HBO, che hanno quasi raddoppiato lo spazio dedicato alla saga.",
+    "descrizione": "Nella vista satellitare di Apple Maps sugli studi Warner Bros. di Leavesden, una quarantina di chilometri a nord-ovest di Londra, si vedono i set della nuova serie di Harry Potter prodotta da HBO. Nell'ultima ripresa erano ancora in costruzione: gru e furgoni di cantiere accanto a torrette di castello, nessuna torre alta né la sagoma di Hogwarts, ma un'ampia zona che sembra l'ingresso della scuola con il cortile.\n\nI nuovi set hanno quasi raddoppiato lo spazio della saga negli studi dove furono girati i film, e sono pensati per restare in piedi dieci anni; la prima stagione è costata oltre 170 milioni di dollari. Con Look Around, da poco esteso nel Regno Unito, non si vedono."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "L'ultimo giorno dell'anno porta poche novità di prodotto e parecchie questioni di fiducia. Un malware per iPhone nasconde l'indirizzo dei suoi server nei loghi di marchi noti, le agenzie americane chiedono di cambiare in fretta la crittografia che protegge anche iMessage, un tribunale olandese contesta ad Apple l'etichetta di malware data a un'app e Anthropic ammette di aver raccolto dati in silenzio dall'app di Claude. Intanto il codice di iOS 27.4 e le indiscrezioni dei leaker aggiungono dettagli sugli iPhone del 2027.",
+  "top3": [
+   "Un malware per iPhone nasconde l'indirizzo dei suoi server nei loghi di marchi noti",
+   "iOS 27.4 prepara un Controllo fotocamera più semplice",
+   "Le chiavi di iMessage sono pronte per i computer quantistici. Le firme non ancora"
+  ],
+  "editoriale": {
+   "titolo": "Di cosa ci si fida, quando il pericolo ha la faccia di un logo?",
+   "testo": [
+    "Un malware per iPhone ha imparato a passare inosservato travestendosi da immagine familiare: l'indirizzo dei suoi server sta dentro loghi noti, come quelli di Nike o di Telegram, ritoccati in modo invisibile. Nelle stesse ore un tribunale di Amsterdam ha stabilito che Apple non poteva presentare come malware l'app Rave, e Anthropic ha ammesso che l'app di Claude per Mac e iPhone raccoglieva, per un test, dati che nessuno aveva dichiarato.",
+    "Sono storie diverse, con responsabilità diverse. Toccano però lo stesso punto: i segnali con cui si decide di cosa fidarsi. Un logo dovrebbe rassicurare, un avviso del sistema dovrebbe mettere in guardia solo quando serve, un'app di un'azienda nota dovrebbe fare quello che dice. In tutti e tre i casi il segnale non corrispondeva del tutto a quello che c'era sotto, e a scoprirlo sono stati ricercatori indipendenti o un giudice, non chi usa il telefono ogni giorno.",
+    "Non è un motivo per diffidare di tutto. Apple ha già distribuito il 21 dicembre gli aggiornamenti che chiudono le falle usate da P7, e la crittografia di iMessage, secondo l'analisi di 9to5Mac, non mostra segni di cedimento anche ora che le agenzie americane chiedono di accelerare il cambio. Forse la domanda utile per il nuovo anno è più semplice: quanto spesso aggiorniamo i nostri dispositivi, e quanto spesso ci chiediamo cosa fa davvero un'app prima di installarla."
+   ],
+   "notizie": [
+    "p7-malware-loghi",
+    "rave-tribunale-amsterdam-malware",
+    "claude-app-dati-mac-iphone",
+    "imessage-pq3-nsa-firme"
+   ]
+  },
+  "news": {
+   "p7-malware-loghi": {
+    "title": "Un malware per iPhone nasconde l'indirizzo dei suoi server nei loghi di Nike, Facebook e Telegram",
+    "sintesi": "P7, descritto da iVerify, ruba password, dati dei wallet di criptovalute e messaggi WeChat, e trova i suoi server attraverso immagini all'apparenza innocue. Le versioni di iOS che chiudono le falle sono uscite il 21 dicembre.",
+    "descrizione": "La società di sicurezza iVerify ha descritto P7, un malware per iPhone che ruba le password salvate, i dati dei wallet di criptovalute e i messaggi di WeChat. Si prende visitando pagine web malevole, per esempio un finto sito di video, e colpisce soprattutto gli iPhone fermi a iOS 18. Secondo AppleInsider e iThinkDifferent ha infettato migliaia di dispositivi in oltre 90 paesi; iClarified parla di oltre 40.\n\nLa particolarità è il modo in cui trova i suoi server. Le versioni precedenti, varianti dello spyware DarkSword, avevano l'indirizzo scritto nel codice. Quelle nuove lo nascondono in un'immagine, un logo noto come quelli di Nike, Facebook o Telegram, con variazioni di colore invisibili a occhio nudo. Secondo iClarified le falle sono chiuse da iOS 27.3.1, per iPhone 11 e successivi, e da iOS 15.8.8 per i modelli più vecchi come iPhone 6s e 7, entrambi rilasciati il 21 dicembre.",
+    "approfondimento": {
+     "titolo": "Il malware vive nei cloud, e non tutti lo hanno spento",
+     "punto": "Il trucco dei loghi serve a far sembrare normale il traffico verso server che nessuno dovrebbe notare. Per questo la sorte della campagna non dipende solo dagli aggiornamenti di Apple, ma anche da chi ospita quelle immagini.",
+     "sotto": [
+      "Il meccanismo, ricostruito da AppleInsider, è semplice da descrivere. Il malware non conosce l'indirizzo di nessun server: porta con sé 25 indirizzi cifrati di archivi cloud, ne sceglie uno a caso e scarica un'immagine PNG di 512 per 512 pixel. Dentro, nascosto in variazioni minime di colore, c'è l'indirizzo a cui mandare i dati rubati. A chi controlla il traffico di rete sembra il download di un logo, e bloccare un server non basta a fermare gli altri.",
+      "Per questo conta chi ospita le immagini. La campagna è partita a giugno con 21 archivi in Asia e a dicembre, scrive AppleInsider, erano fra i più consultati di AWS. Secondo iThinkDifferent Amazon ha bloccato le immagini sul suo cloud, mentre Alibaba e Tencent non lo avevano ancora fatto, e lì il malware resta operativo. Sul telefono, P7 gira dentro SpringBoard, il processo che disegna la schermata Home, e una delle sue versioni registra anche quello che si digita nelle app dei wallet.",
+      "Restano fuori dal conto gli iPhone più vecchi. Sui modelli fermi fra iOS 13.7 e 17.2.1 agisce, secondo iThinkDifferent, un secondo malware collegato agli stessi server e al kit di attacco Coruna, che sottrae gli allegati dei messaggi e i dati di WhatsApp e Telegram. Per ora non è noto quanti dispositivi abbia colpito. In genere, contro attacchi che passano da una pagina web, la difesa più efficace resta installare l'ultimo aggiornamento disponibile per il proprio modello."
+     ]
+    }
+   },
+   "ios-27-4-controllo-fotocamera-semplice": {
+    "title": "Nel codice di iOS 27.4 un Controllo fotocamera più semplice, forse per iPhone 18e",
+    "sintesi": "La beta di iOS 27.4 distingue per la prima volta i tasti Controllo fotocamera sensibili al tocco da quelli che si limitano a scattare: potrebbe preparare un iPhone con un tasto più semplice.",
+    "descrizione": "Lo ha trovato pdfu nel codice della beta di iOS 27.4. Fino a iOS 27.3 il sistema verifica soltanto se l'iPhone ha il tasto Controllo fotocamera; la nuova beta controlla separatamente se il tasto è sensibile al tocco, cioè se riconosce gli scorrimenti usati oggi per lo zoom e l'esposizione. C'è anche un'impostazione interna, «Force Light Press Capture», che permetterebbe di scattare con una pressione leggera invece che con il clic pieno.\n\nPer AppleInsider il candidato più probabile è l'iPhone 18e, che ieri Digital Chat Station aveva indicato come il primo modello economico con il tasto. 9to5Mac ricorda che una previsione dell'anno scorso dava la semplificazione già per l'iPhone 18, ma l'iPhone 18 Pro, uscito in autunno, ha mantenuto il tasto invariato: il cambio riguarderebbe quindi i modelli base. Il rilascio pubblico di iOS 27.4 è atteso fra fine gennaio e inizio febbraio, secondo iPhone in Canada.",
+    "approfondimento": {
+     "titolo": "Un tasto che in molti non hanno mai imparato a usare",
+     "punto": "Il Controllo fotocamera fa tre cose diverse a seconda di come lo si tocca, e la parte tattile, quella che la beta comincia a trattare come facoltativa, è proprio quella che divide chi lo usa.",
+     "sotto": [
+      "Oggi il tasto lavora su tre livelli, come ricostruisce iPhone in Canada: il clic pieno apre la Fotocamera e scatta, la pressione leggera apre un menu, lo scorrimento del dito regola zoom, esposizione e stile. L'impostazione trovata nella beta va nella direzione opposta. Un tasto che scatta con una pressione leggera e non riconosce gli scorrimenti farebbe meno cose, ma sarebbe più vicino a un semplice pulsante per le foto.",
+      "I commenti sotto l'articolo di AppleInsider dicono quanto la funzione divida. C'è chi la considera la cosa più strana che Apple abbia mai aggiunto all'iPhone, e chi la trova utile ma capricciosa e pensa che togliere la sensibilità al tocco la renderebbe un tasto per le foto più comodo. Nessuno dei tre lettori difende la parte tattile così com'è. Sono tre pareri, non un sondaggio, ma vanno nella stessa direzione del codice.",
+      "Restano aperte due domande. Per ora non è noto su quale modello arriverà il tasto semplificato: l'iPhone 18e è il candidato di AppleInsider, ma il codice non nomina nessun dispositivo. E non si sa se lo scatto con la pressione leggera diventerà un'opzione anche sugli iPhone di oggi o resterà un'impostazione interna. Il lancio di iPhone 18 e 18e potrebbe essere fissato al 3 marzo, ma AppleInsider stessa parla di un'ipotesi ragionata."
+     ]
+    }
+   },
+   "imessage-pq3-nsa-firme": {
+    "title": "La NSA chiede di cambiare crittografia. iMessage è pronto per le chiavi, non ancora per le firme",
+    "sintesi": "Un avviso di NSA e altre quattro agenzie USA invita ad abbandonare presto la crittografia a curve ellittiche. iMessage la affianca già a quella post-quantistica, ma le firme restano su P-256.",
+    "descrizione": "La NSA e altre quattro agenzie statunitensi hanno pubblicato un avviso che chiede di accelerare il passaggio a una crittografia resistente ai computer quantistici, una migrazione che secondo le agenzie l'intelligenza artificiale rende più urgente. Vanno abbandonati subito alcuni algoritmi già superati, come DSA, e presto anche le curve P-256 ed Ed25519. Il tema era tornato d'attualità lunedì, quando WhatsApp ha portato la crittografia post-quantistica sui messaggi da iPhone.\n\n9to5Mac ha guardato cosa significa per iMessage. Apple vi ha aggiunto la protezione post-quantistica nel 2024, con iOS 17.4, e la chiama PQ3: per stabilire le chiavi di una conversazione combina P-256 con un algoritmo post-quantistico e le rinnova periodicamente. Le firme che garantiscono chi ha mandato un messaggio usano invece ancora ECDSA con una chiave P-256 custodita nella Secure Enclave, e dopo il 31 dicembre 2027 il NIST non approverà più questo schema da solo per le nuove firme. L'avviso non porta nessuna prova che iMessage sia stato violato.",
+    "approfondimento": {
+     "titolo": "Per le firme di iMessage la scadenza vera è fra un anno",
+     "punto": "La parte di iMessage già protetta è lo scambio delle chiavi, quella che decide se una conversazione si può leggere. Quella che resta da cambiare, la firma, ha una scadenza fissata dal NIST: la fine del 2027.",
+     "sotto": [
+      "In genere la crittografia post-quantistica si introduce prima nello scambio delle chiavi, perché è lì che si difende chi teme che il traffico cifrato registrato oggi venga decifrato domani da un computer quantistico. È la scelta che Apple ha fatto con PQ3: l'algoritmo nuovo si aggiunge a P-256, non lo sostituisce, e le chiavi cambiano più volte nel corso della stessa conversazione. Dei due usi di P-256 che Apple descrive, solo questo è affiancato da una protezione post-quantistica.",
+      "L'altro uso è la firma, che serve a dimostrare che un messaggio arriva davvero da chi dice di mandarlo. Qui iMessage si affida ancora a ECDSA, con una chiave P-256 protetta dalla Secure Enclave. Un eventuale attacco futuro alle firme non riguarderebbe la riservatezza dei messaggi già inviati, ma l'autenticità di quelli nuovi. È su questo punto che pesa la scadenza del NIST, fissata al 31 dicembre 2027.",
+      "Per ora Apple non ha detto se e quando cambierà lo schema di firma di iMessage. È facile aspettarsi un aggiornamento prima della scadenza, ma per chi usa iPhone oggi non c'è nulla da fare: l'avviso indica la strada per i prossimi anni e non segnala una falla. Resta da vedere se Apple sceglierà di nuovo una soluzione ibrida, come per le chiavi, o un algoritmo di firma interamente nuovo."
+     ]
+    }
+   },
+   "iphone-20-pro-titanio-piu-compatto": {
+    "title": "L'iPhone 20 Pro in titanio sarebbe un pò più piccolo dell'iPhone 18 Pro",
+    "sintesi": "Secondo Fixed Focus Digital un'edizione speciale in titanio dell'iPhone 20 Pro avrebbe una scocca più compatta. Tre giorni fa lo stesso leaker parlava di modelli più larghi.",
+    "descrizione": "Il leaker cinese Fixed Focus Digital scrive su Weibo che un'edizione speciale dell'iPhone 20 Pro, con la scocca in titanio, sarebbe leggermente più compatta dell'iPhone 18 Pro, che misura 150 per 71,9 per 8,75 millimetri e pesa 211 grammi. In mano, aggiunge, la differenza si sentirebbe.\n\nIl 27 dicembre la stessa fonte aveva scritto che iPhone 20 Pro e Pro Max sarebbero stati leggermente più larghi. 9to5Mac ipotizza che le due indicazioni riguardino modelli diversi, o una scocca più larga ma più corta. Per il 2027 si parla di quattro modelli Pro, due con lo schermo piatto e due con il vetro curvo sui quattro lati, e i codici V73 e V74 citati dal leaker sono quelli che Mark Gurman aveva attribuito ai due curvi, nota MacRumors. Sugli schermi le fonti non concordano: ETNews li dà invariati a 6,27 e 6,86 pollici, Digital Chat Station più grandi, a 6,41 e 6,96.",
+    "approfondimento": {
+     "titolo": "Il titanio torna sul Pro, insieme al problema del calore",
+     "punto": "Apple aveva lasciato il titanio dopo l'iPhone 16 Pro, anche perché disperde il calore peggio dell'alluminio. Se torna, sarebbe su un'edizione speciale e non su tutta la gamma, e il precedente dell'iPhone 15 Pro mostra quanto può cambiare un telefono.",
+     "sotto": [
+      "Il precedente più utile è di tre anni fa. Passando dall'iPhone 14 Pro all'iPhone 15 Pro, Apple sostituì l'acciaio con il titanio: lo schermo rimase da 6,1 pollici, la scocca perse 0,9 millimetri in altezza e in larghezza e il telefono 19 grammi. Il titanio è durato fino all'iPhone 16 Pro. Dal 17 Pro Apple usa l'alluminio, e l'iPhone 18 Pro pesa 211 grammi contro i 199 del 16 Pro, che era anche quasi mezzo millimetro più sottile ma aveva una batteria più piccola.",
+      "Il motivo dell'abbandono, ricorda GSMArena, è anche termico: il titanio disperde il calore peggio dell'alluminio. Il materiale però non è sparito dalla gamma, perché l'iPhone Air in vendita oggi lo usa per restare a 165 grammi con uno schermo da 6,5 pollici. Nei commenti al suo post, il leaker aggiunge che anche alcuni produttori cinesi starebbero pensando di lasciare l'alluminio.",
+      "Le domande che restano riguardano soprattutto la gamma. Con quattro Pro attesi nel 2027, il titanio potrebbe riguardarne solo una parte, e per ora non è noto quale. Anche le due indicazioni di Fixed Focus Digital, più larghi tre giorni fa e più compatti oggi, si conciliano solo se parlano di modelli diversi: è l'ipotesi di 9to5Mac, non una precisazione del leaker."
+     ]
+    }
+   },
+   "snapchat-accordo-90-minuti-minori": {
+    "title": "Snapchat accetta un limite di 90 minuti al giorno per i minori negli Stati Uniti",
+    "sintesi": "L'accordo con 38 procuratori generali porta pause obbligate, feed spenti di notte e un pagamento agli stati fino a 500 milioni di dollari. Le regole partono dal 1° febbraio 2027.",
+    "descrizione": "Snap ha firmato il 29 dicembre un accordo con 38 procuratori generali statunitensi, democratici e repubblicani, sulla sicurezza dei minori. Per i ragazzi Snapchat avrà un limite di 90 minuti al giorno per cinque anni, che scenderebbe a 60 per dieci anni se TikTok e YouTube accettassero condizioni simili. Dopo 15 minuti di uso continuo arriverà un promemoria, dopo un'ora complessiva una pausa obbligata; i feed resteranno bloccati dall'una alle sei di notte e le notifiche spente dalle 8 alle 15 nei giorni di scuola. Per allentare il limite serve il consenso di un genitore collegato all'account.\n\nL'accordo entra in vigore il 1° febbraio 2027, e gran parte delle modifiche entro il 1° agosto. Snap pagherà circa 350 milioni di dollari in otto anni, fino a 500 se altri stati aderiranno; i soldi vanno agli stati, non alle famiglie. Le foto con nudità saranno riconosciute direttamente sul telefono, senza mandarle ai server.",
+    "approfondimento": {
+     "titolo": "Lo standard per i social nasce un accordo alla volta",
+     "punto": "Dopo Meta tocca a Snap: due accordi con gli stati fissano limiti di tempo simili e legano una parte delle condizioni a quello che faranno TikTok e YouTube. Una regola comune per il settore sembra nascere così, un'intesa dopo l'altra.",
+     "sotto": [
+      "Il modello è l'accordo che Meta ha già firmato con gli stati: 17,1 miliardi di dollari in tutto e un limite di due ore al giorno, sommando Instagram e Facebook. Anche lì una parte delle condizioni, 5,3 miliardi, dipende da TikTok e YouTube, che dovrebbero adottare limiti simili. Snap ha un tetto più stretto e la stessa clausola. Meta ha commentato su X di essere incoraggiata dall'ingresso di Snap in quello che considera uno standard di settore, e spera che TikTok e YouTube facciano lo stesso.",
+      "Per le famiglie le modifiche all'app sono l'unica parte dell'accordo che si vedrà: non c'è un modulo di reclamo né un pagamento diretto. Il genitore collegato all'account può allentare il limite per un giorno, una settimana, 30 giorni o a tempo indeterminato. Dal conteggio dei minuti restano fuori i messaggi, i video oltre i 22 minuti, Snap Map e le impostazioni, e il limite si concentra così sui contenuti da scorrere.",
+      "A dicembre è stata approvata anche la chiusura di un'altra causa contro Snap, del 2021: sosteneva che l'azienda avesse travisato l'impatto delle funzioni di privacy di Apple, e si è chiusa con 65 milioni di dollari. Per ora non è noto se TikTok e YouTube stiano trattando con gli stati; il procuratore generale Phil Weiser ha chiesto a tutto il settore di fare la sua parte."
+     ]
+    }
+   },
+   "apple-tv-brasile-quote": {
+    "title": "In Brasile Apple TV dovrà avere fino al 10% di opere brasiliane nel catalogo",
+    "sintesi": "Una legge firmata da Lula il 29 dicembre impone agli streaming una quota di opere brasiliane, dal 2% a fine 2027 fino al 10%, e un prelievo fino al 3% dei ricavi nel paese.",
+    "descrizione": "Il presidente brasiliano Luiz Inácio Lula da Silva ha firmato il 29 dicembre una legge che vale per tutti i servizi di streaming, Apple TV compreso. La quota di catalogo parte dal 2% un anno dopo la pubblicazione, cioè a fine 2027, e sale di 1,6 punti l'anno fino al 10%; almeno metà deve essere produzione brasiliana indipendente. Lula ha posto il veto sull'esenzione per i cataloghi con più di 700 opere idonee e sul conteggio dei singoli episodi, ma l'agenzia Ancine potrà concedere deroghe. La legge estende anche agli streaming il prelievo Condecine, fino al 3% dei ricavi idonei in Brasile: fino al 60% di quanto dovuto si può compensare finanziando produzioni indipendenti brasiliane.\n\nPer Apple il paese conta. Eddy Cue aveva detto a Folha de S. Paulo che il Brasile è il secondo mercato di Apple TV per abbonati e quello che cresce più in fretta. Apple non ha risposto alla richiesta di commento di 9to5Mac."
+   },
+   "rave-tribunale-amsterdam-malware": {
+    "title": "Un tribunale olandese dà torto ad Apple: l'app Rave non è un malware",
+    "sintesi": "Apple aveva tolto Rave dall'App Store nel 2025; il tribunale di Amsterdam le ha imposto di correggere l'avviso di malware mandato agli utenti olandesi, perché non l'ha mai dimostrato.",
+    "descrizione": "Il tribunale distrettuale di Amsterdam ha stabilito che Apple non poteva presentare l'app Rave come un malware. «Apple has neither claimed nor in any way substantiated that the Rave app actually contains malware», si legge nella traduzione inglese della sentenza, pubblicata dalla stessa Rave perché il testo non era ancora sul sito della corte. Apple ha dovuto mandare un'email di correzione agli utenti olandesi, e AppleInsider conferma che lo ha fatto.\n\nLa rimozione dall'App Store, decisa nel 2025, resta un'altra questione. Ad AppleInsider Apple ha ribadito la sua posizione: «We reject Rave's baseless allegations. The Rave app was removed following repeated guideline violations». All'app contesta contenuti pornografici e piratati e segnalazioni di materiale pedopornografico. Lo stesso avviso generico di malware aveva colpito per errore gli utenti di Docker nel 2025, per un problema di firma delle app. Rave ha altre cause aperte in diversi paesi."
+   },
+   "claude-app-dati-mac-iphone": {
+    "title": "L'app di Claude per Mac e iPhone raccoglieva dati non dichiarati. Anthropic ha tolto il test",
+    "sintesi": "Fra il 15 e il 27 dicembre un test contro la condivisione degli account ha raccolto 37 dati sui Mac di meno del 10% degli utenti; l'aggiornamento dell'app lo elimina.",
+    "descrizione": "Anthropic ha ammesso che l'app di Claude ha raccolto, senza dichiararlo, informazioni sui dispositivi e sull'uso, comprese quante volte si premevano i tasti. Era un test per ridurre la condivisione abusiva delle funzioni a pagamento, attivo fra il 15 e il 27 dicembre su meno del 10% degli account Free, Pro, Max e Ultra e mai su quelli Team o Enterprise. Il ricercatore Patrick Wardle ha trovato che sui Mac l'impronta del dispositivo comprendeva 37 dati diversi, fra cui il numero di pressioni di tastiera e mouse in pochi secondi, ma non i tasti premuti.\n\n«People have every right to be upset based on the code they found, and the lack of communication from us», ha scritto su X Addy Osmani di Anthropic. L'aggiornamento toglie il test dall'app per Mac e un codice simile da quella per iPhone e iPad; su Linux serve un intervento manuale."
+   },
+   "brevetto-display-senza-bordi": {
+    "title": "Un brevetto Apple nasconde le cornici dello schermo deviando la luce dei pixel",
+    "sintesi": "Concesso il 22 dicembre, descrive un vetro sagomato che porta l'immagine sopra la zona inattiva del display: la stessa idea che si attribuisce all'iPhone del ventennale.",
+    "descrizione": "L'ufficio brevetti statunitense ha concesso ad Apple il 22 dicembre il brevetto «Borderless Display With Light-Bending Structures». Descrive un elemento ottico, per esempio una lastra di vetro sagomata, più ampio della parte di schermo occupata dai pixel: devia la luce dei pixel più esterni e la porta sopra la zona inattiva, dove stanno circuiti e collegamenti. Le cornici restano al loro posto ma non si vedono, e l'immagine sembra più grande del pannello. Le illustrazioni lo applicano anche a iPad e Mac.\n\nÈ lo stesso principio che le indiscrezioni attribuiscono ai due iPhone del 2027 con il vetro curvo sui quattro lati. La domanda risale al 2 marzo 2023, ma appartiene a una famiglia di brevetti nata nel 2012, come si capisce dai disegni con il vecchio tasto Home. Un brevetto non dice se e quando la tecnologia arriverà in un prodotto."
+   },
+   "ios-28-tre-funzioni-attese": {
+    "title": "Siri come agente, multitasking e notifiche: cosa ci si aspetta da iOS 28",
+    "sintesi": "Le tre novità più citate per iOS 28, atteso alla WWDC di giugno: una Siri che agisce per conto dell'utente, un multitasking ripensato e un nuovo Centro notifiche.",
+    "descrizione": "9to5Mac ha messo in fila le tre novità di iOS 28 di cui si parla di più, ricordando che il sistema sarà presentato solo alla WWDC di inizio giugno 2027. La più concreta riguarda Siri. Mark Gurman di Bloomberg scrive che Apple sta sviluppando un proprio agente di intelligenza artificiale capace di portare a termine compiti per conto dell'utente, e un'offerta di lavoro per il gruppo che modella gli agenti di Siri, trovata da Aaron Perris, dice: «We are building the next generation of agents and deploying them at the largest customer scale in the world».\n\nLe altre due sono meno definite. Apple ripenserebbe il multitasking su iPhone, forse anche su iPad, partendo dal sistema nato con iPhone Duo e dagli schermi più grandi attesi sull'iPhone 20 Pro. MacRumors aveva scritto il mese scorso di cambiamenti importanti al Centro notifiche, con una migliore divisione per tipo di app, ma nel suo stesso articolo la presentava come una speculazione."
+   },
+   "foto-ios-27-funzioni-nascoste": {
+    "title": "Stelle, fotogrammi e parole chiave: quattro funzioni di Foto in iOS 27 da attivare",
+    "sintesi": "In iOS 27 l'app Foto valuta le immagini con le stelle, salva un fotogramma di un video a piena risoluzione e porta le parole chiave su iPhone, ma alcune funzioni vanno attivate.",
+    "descrizione": "Quattro novità dell'app Foto di iOS 27 sono facili da perdere. Le valutazioni a stelle sono spente: si attivano da Impostazioni, App, Foto, nelle opzioni di visualizzazione. Mettendo in pausa un video, il menu con i tre puntini permette ora di salvare il fotogramma come foto a piena risoluzione, mentre prima restava solo lo screenshot.\n\nGli album condivisi accettano foto a piena risoluzione e reazioni con qualsiasi emoji, e chi usa Android o Windows può aggiungere le proprie dal web. Funziona però solo dopo aver aggiornato l'album al formato di iOS 27, e chi non ha ancora aggiornato l'iPhone avrà un accesso limitato. Le parole chiave, da tempo su Mac, arrivano infine su iPhone e iPad: si aggiungono scorrendo verso l'alto su una foto o un video."
+   },
+   "apple-2027-cosa-aspettarsi": {
+    "title": "Occhiali, iPhone di primavera e ventennale: il 2027 di Apple secondo i rumor",
+    "sintesi": "La guida di MacRumors raccoglie quello che ci si aspetta per il 2027: i primi occhiali Apple con intelligenza artificiale, iPhone 18 e 18e a inizio anno, iPhone Air 2 con due fotocamere.",
+    "descrizione": "MacRumors ha raccolto in una guida le indiscrezioni sul 2027, l'anno del ventesimo anniversario dell'iPhone. Sono voci già note, messe in fila in un unico calendario. Fra i prodotti attesi ci sono i primi occhiali smart di Apple con intelligenza artificiale, rivali di quelli di Meta.\n\nLa parte più vicina riguarda gli iPhone di inizio anno. iPhone 18 e 18e condividerebbero molti componenti per contenere i costi: chip A20, 9 GB di RAM e modem C2 per entrambi. Con 9 GB, scrive MacRumors, nessuno dei due supporterebbe la dettatura migliorata e le voci personalizzabili di Siri, che chiedono almeno 12 GB. Il 18 avrebbe due fotocamere e lo schermo a 120 Hz, il 18e una fotocamera, uno schermo da 6,3 pollici a 60 Hz e la Dynamic Island al posto della tacca. L'iPhone Air 2 passerebbe a due fotocamere e al chip A20 Pro. Il prezzo dell'iPhone 18 potrebbe restare quello dell'iPhone 17, salito a 899 dollari negli Stati Uniti a settembre."
+   },
+   "lidcordion-macbook-fisarmonica": {
+    "title": "Lidcordion trasforma il coperchio del MacBook in una fisarmonica",
+    "sintesi": "L'app gratuita di Nithin Aruswamy, 18 anni, legge 120 volte al secondo il sensore che misura l'angolo del coperchio e lo usa come il mantice di una fisarmonica.",
+    "descrizione": "Lidcordion, app gratuita e open source di Nithin Aruswamy, uno sviluppatore di 18 anni, usa il sensore che misura l'angolo del coperchio del MacBook. Lo legge 120 volte al secondo: aprire e chiudere lo schermo fa da mantice, mentre con la tastiera si suonano melodia e accordi. I suoni vengono da campioni di una fisarmonica a bottoni Hohner. A ogni cambio di direzione la pressione scende per un attimo al 45%, scrive Macitynet, per imitare il calo di intensità dello strumento vero. Nella configurazione di base il tasto V tiene un accordo di Do maggiore, e c'è anche una modalità per suonare in due.\n\nServe macOS 14 Sonoma o successivo, e l'app si compila dal Terminale. Il sensore c'è sui MacBook Pro da 14 e 16 pollici con Apple Silicon e sui MacBook Air da M2 in poi; restano fuori MacBook Air M1 e i MacBook Pro M1 e M2 con Touch Bar. MacRumors consiglia di tenere il coperchio aperto almeno a 45 gradi, perché il Mac non si sospenda a metà brano."
+   },
+   "harry-potter-hbo-apple-maps": {
+    "title": "Su Apple Maps si vedono i set della nuova serie di Harry Potter",
+    "sintesi": "Nelle immagini satellitari degli studi di Leavesden, vicino a Londra, compaiono i set ancora in costruzione della serie HBO, che hanno quasi raddoppiato lo spazio dedicato alla saga.",
+    "descrizione": "Nella vista satellitare di Apple Maps sugli studi Warner Bros. di Leavesden, una quarantina di chilometri a nord-ovest di Londra, si vedono i set della nuova serie di Harry Potter prodotta da HBO. Nell'ultima ripresa erano ancora in costruzione: gru e furgoni di cantiere accanto a torrette di castello, nessuna torre alta né la sagoma di Hogwarts, ma un'ampia zona che sembra l'ingresso della scuola con il cortile.\n\nI nuovi set hanno quasi raddoppiato lo spazio della saga negli studi dove furono girati i film, e sono pensati per restare in piedi dieci anni; la prima stagione è costata oltre 170 milioni di dollari. Con Look Around, da poco esteso nel Regno Unito, non si vedono."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 15,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
