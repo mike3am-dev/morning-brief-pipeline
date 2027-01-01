@@ -1,0 +1,132 @@
+{
+ "ai": [
+  {
+   "id": "grok-5-beta",
+   "lab": "altri",
+   "kind": "modello",
+   "title": "SpaceX Super Intelligence presenta Grok 5, che raggiunge Gemini 4 Neon nei test indipendenti",
+   "sintesi": "Grok 5 è in beta su richiesta dal 31 dicembre: 60 punti nell'indice di Artificial Analysis, 25 più di Grok 4.7, a 2 dollari per milione di token in ingresso.",
+   "note": "Il laboratorio di Musk, che a ottobre ha cambiato nome da SpaceXSI, descrive un modello da 1.800 miliardi di parametri addestrato su 100.000 miliardi di token con 220.000 GPU Nvidia in 11 giorni. Nei test di Artificial Analysis è alla pari di Gemini 4 Neon e poco dietro Opus 5.6 (65) e GPT-6.3 Astra (61); su FrontierRSI, 24 compiti di ricerca sull'AI, è primo con 83,44 punti su 150. SpaceX lo presenta come libero da restrizioni su sicurezza informatica, biomedicina e ricerca sull'AI, e Musk dice che un successore da 3.600 miliardi ha già completato il 35% del pre-addestramento.",
+   "modello": {
+    "nome": "Grok 5",
+    "famiglia": "punta"
+   },
+   "link": "https://spacexsi.com/news/grok-5",
+   "source": "SpaceX Super Intelligence"
+  },
+  {
+   "id": "river-1-base",
+   "lab": "aperti",
+   "kind": "modello",
+   "title": "River-1-Base, un modello aperto da 2.660 miliardi di parametri fatto da quattro persone in 60 giorni",
+   "sintesi": "River, la società di Igor Babuschkin, cofondatore di xAI, pubblica pesi da 5,32 TB su Hugging Face: l'addestramento è costato circa 7,5 milioni di dollari.",
+   "note": "È un modello di base, non ancora addestrato a seguire istruzioni: 2.660 miliardi di parametri, di cui 52,8 miliardi attivi per ogni token, e una finestra di contesto da un milione di token. La squadra dichiara 1,38 milioni di ore di GPU GB300 in circa 60 giorni. La licenza chiede che ogni modello derivato porti «River» nel nome; Simon Willison aspetta una versione per le istruzioni prima di provarlo.",
+   "modello": {
+    "nome": "River-1-Base",
+    "famiglia": "aperto"
+   },
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "anthropic-attacco-respinto",
+   "lab": "anthropic",
+   "kind": "affari",
+   "title": "Anthropic respinge l'attacco che ha colpito Google, e Amodei mette la sicurezza al primo posto per il 2027",
+   "sintesi": "Dario Amodei conferma su X che gli aggressori non sono entrati in Anthropic, ma dice che conta anche la fortuna: da gennaio la sicurezza sarà la priorità dell'azienda.",
+   "note": "Negli ultimi mesi Anthropic ha spostato alcuni dei suoi sviluppatori migliori sulla sicurezza. Amodei risponde a chi sostiene che un vantaggio sui regimi autoritari non serve, se i modelli si possono rubare, e chiede a tutto il settore di investire di più anche a costo di rallentare. Google non ha ancora detto se chi ha preso il codice di Gemini 4 Hydrogen e Carbon abbia portato via anche i pesi dei modelli.",
+   "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "source": "The Decoder",
+   "thread": "gemini-furto-codice"
+  },
+  {
+   "id": "raise-act-new-york",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Da oggi a New York chi sviluppa i modelli più grandi deve denunciare gli incidenti entro 72 ore",
+   "sintesi": "Il RAISE Act entra in vigore il 1° gennaio: multe da un milione di dollari per chi non segnala un incidente, fino a tre milioni dopo la prima violazione.",
+   "note": "La legge, firmata dalla governatrice Kathy Hochul nel 2025, ricalca la SB 53 californiana in vigore da un anno, ma accorcia i tempi di segnalazione da 15 giorni a 72 ore e alza il tetto delle sanzioni. Le aziende devono descrivere le protezioni contro un «danno critico», definito come la morte o il ferimento grave di almeno cento persone o un miliardo di dollari di danni. Con la legge nasce anche un centro per i test sull'AI.",
+   "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+   "source": "ZDNet"
+  },
+  {
+   "id": "agenzie-usa-crittografia-priorita",
+   "lab": "altri",
+   "kind": "regole",
+   "title": "Cinque agenzie americane indicano quali algoritmi di cifratura sostituire per primi",
+   "sintesi": "NSA, CISA, NIST e altre due agenzie chiedono di abbandonare presto anche P-256 ed Ed25519, che proteggono gran parte delle connessioni cifrate di internet.",
+   "note": "La dichiarazione comune del 30 dicembre conferma quella del 2 dicembre: le scoperte matematiche dei laboratori americani, fra cui quelli di Anthropic e OpenAI, mettono a rischio alcuni algoritmi a chiave pubblica. I più esposti sono DSA, i vecchi gruppi Diffie-Hellman e gli algoritmi basati sugli accoppiamenti, da sostituire subito; le curve ellittiche vanno rimpiazzate in fretta con gli standard post-quantistici. Le agenzie non hanno detto quali scoperte abbiano visto.",
+   "apple": "Per le curve ellittiche come P-256 il lavoro spetta a chi fa sistemi operativi e browser, quindi anche ad Apple con iOS, macOS e Safari.",
+   "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "source": "The Decoder",
+   "thread": "crittografia-ai"
+  },
+  {
+   "id": "matematica-ai-strana-nyt",
+   "lab": "openai",
+   "kind": "ricerca",
+   "title": "Riemann, i matematici ammettono di non capire ancora il metodo degli agenti di OpenAI",
+   "sintesi": "Secondo il New York Times gli agenti di OpenAI sono arrivati a Riemann con una «geometria tensoriale» nata da un problema sui circuiti dei chip, e James Maynard la trova strana.",
+   "note": "OpenAI ha lasciato i suoi agenti a caccia di risultati in matematica e informatica: la tecnica, nata da un problema sui circuiti logici, è passata a un grande problema di algebra e poi all'ipotesi di Riemann. Tre settimane prima un ricercatore di Anthropic aveva annunciato una dimostrazione per un'altra strada, con Claude, e lo stesso giorno era uscita quella di Alessandro Masullo di Stanford, fatta senza AI. Maynard, teorico dei numeri di Oxford e scettico fino a poco fa, dice che questi sistemi cominciano a costruire teorie vere.",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "thread": "riemann-claude"
+  },
+  {
+   "id": "picgrep-immagini",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "Picgrep cerca nelle foto del computer come si cerca nel testo: «due gatti sul divano, niente cani»",
+   "note": "Lo sviluppatore sunmodza ha pubblicato uno strumento a riga di comando che conta gli oggetti, controlla come sono disposti, legge il testo con l'OCR, trova i doppioni e cerca per descrizione con CLIP. Gira tutto sul computer, senza rete né telemetria, ed è pensato anche per gli agenti di programmazione: è nel registro dei server MCP. Su Hacker News è arrivato primo fra le Show HN, con 209 punti.",
+   "prova": "Installalo con lo script del sito e lancia picgrep -r \"cat{2} on sofa -dog\" su una cartella di foto.",
+   "passi": [
+    "Apri sunmodza.github.io/picgrep",
+    "Copia il comando d'installazione nel Terminale",
+    "Lancia picgrep -r con una descrizione su una cartella",
+    "Guarda quali foto tiene e quali scarta"
+   ],
+   "prompt": "picgrep -r \"cat{2} on sofa -dog\"",
+   "prompt_lingua": "en",
+   "strumento": "Riga di comando, modelli ONNX locali, server MCP",
+   "costo": "Gratis, licenza MIT",
+   "segnale": "209 punti e 40 commenti su Hacker News",
+   "link": "https://github.com/sunmodza/picgrep",
+   "source": "Show HN"
+  },
+  {
+   "id": "unkernel-linux-wasm",
+   "lab": "altri",
+   "kind": "demo",
+   "title": "unkernel fa girare un vero kernel Linux nel browser, e Simon Willison lo usa come recinto per il codice",
+   "note": "Il progetto di Pooya Parsa, autore di Nitro e H3, compila il kernel Linux in WebAssembly: invece di emulare un intero computer come v86, gestisce le chiamate di sistema direttamente. Willison lo ha provato da Python con una riga e ne ha ricavato una macchina Linux 7.3.4; lo vede come un ambiente isolato dove far girare codice sui server. Steve Faulkner lo usa in computerplease per accendere macchine Linux complete a costo minimo dentro Cloudflare.",
+   "prova": "Con uv installato, incolla nel Terminale la riga pubblicata da Willison e leggi la risposta di uname.",
+   "passi": [
+    "Installa uv se non ce l'hai",
+    "Incolla la riga di Willison nel Terminale",
+    "Leggi la versione di Linux che risponde"
+   ],
+   "prompt": "uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'",
+   "prompt_lingua": "en",
+   "strumento": "unkernel-rs (Rust e Python) su Wasmtime",
+   "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "source": "Simon Willison"
+  },
+  {
+   "id": "pangram-una-parola",
+   "lab": "altri",
+   "kind": "trucco",
+   "title": "Basta cambiare «Claude» in «Chrome» perché Pangram giudichi umano un testo che dava al 100% artificiale",
+   "note": "L'account «alice» su X ha preso il post di scuse di Addy Osmani, di Anthropic, che Pangram valutava scritto al 100% da una macchina, e ha sostituito due volte la parola «Claude» con «Chrome»: il verdetto è passato a 100% umano. Con «ChatGPT» tornava artificiale, e hanno ribaltato il risultato anche «tracking» al posto di «fingerprinting» o una virgola tolta. Il CEO di Pangram, Max Spero, dice che sono in arrivo miglioramenti.",
+   "prova": "Incolla in Pangram un testo tuo, poi cambia una sola parola e confronta i due punteggi.",
+   "passi": [
+    "Apri Pangram e incolla un testo",
+    "Annota il punteggio",
+    "Cambia una parola o togli una virgola",
+    "Rilancia e confronta il verdetto"
+   ],
+   "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "source": "The Decoder"
+  }
+ ],
+ "scritto": "2027-01-01"
+}

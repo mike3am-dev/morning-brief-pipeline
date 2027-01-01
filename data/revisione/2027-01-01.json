@@ -1,0 +1,275 @@
+{
+ "giorno": "2027-01-01",
+ "prima": {
+  "intro": "Il primo giorno del 2027 ha l'andamento tipico delle feste: poche novità vere, molti bilanci e qualche scadenza da segnare. La notizia più ripresa non viene da Apple ma riguarda chi vuole creare app per iPhone, e diverse altre parlano di cose che finiscono: un portatile che esce dall'assistenza, un'app ritirata, aggiornamenti che si fermano se non si interviene. Sull'iPhone del ventesimo anniversario, intanto, continuano ad arrivare indiscrezioni, nessuna confermata.",
+  "top3": [
+   "ChatGPT fa costruire app per iPhone dal telefono, ma per installarle serve ancora un Mac",
+   "Apple dichiara obsoleti tutti i MacBook Pro 15 pollici con Touch Bar",
+   "iPhone 20 Pro, due leak in un giorno: il vetro che nasconde la cornice e un MagSafe nuovo"
+  ],
+  "editoriale": {
+   "titolo": "Per quanto tempo è nostro quello che abbiamo comprato?",
+   "testo": [
+    "Nelle ultime ore dell'anno sono arrivati tre avvisi diversi. Apple ha messo fra gli obsoleti l'ultimo MacBook Pro 15 pollici: funziona come prima, ma i centri autorizzati non possono più ordinarne i ricambi, salvo la batteria. Microsoft ha fissato al 31 gennaio il termine oltre il quale Office per Mac smette di ricevere aggiornamenti, anche di sicurezza, se non si installa prima un nuovo programma di aggiornamento. E Disney ha tolto dall'App Store l'app di Star Wars, undici anni dopo il lancio, senza spiegare perché.",
+    "Sono storie piccole, ma pongono la stessa domanda: quando compriamo un computer, un programma o scarichiamo un'app, per quanto tempo stiamo comprando anche la possibilità di continuare a usarli come prima? In nessuno dei tre casi qualcosa si spegne da un giorno all'altro. Cambia quello che c'è intorno: i pezzi di ricambio, gli aggiornamenti, la vetrina dello store. E gli avvisi arrivano in posti dove pochi guardano: una lista sul sito di assistenza, le note di un programma di aggiornamento, un messaggio dentro l'app.",
+    "Non c'è un colpevole, e in parte è la normale vita di prodotti che invecchiano. Ma chi li usa ogni giorno ha interesse a saperlo prima che diventi un problema, non dopo. Per il Mac basta controllare in quale lista sta il proprio modello; per Office c'è ancora un mese di tempo per installare la versione giusta di AutoUpdate."
+   ],
+   "notizie": [
+    "macbook-pro-15-obsoleto",
+    "office-mac-autoupdate-31-gennaio",
+    "disney-ritira-app-star-wars"
+   ]
+  },
+  "news": {
+   "codex-app-iphone-senza-mac": {
+    "title": "ChatGPT fa costruire app per iPhone senza un Mac. Per installarle, il Mac serve ancora",
+    "sintesi": "Con le anteprime di Codex Cloud si descrive un'app da iPhone e la si prova subito nel browser; per installarla davvero servono ancora Xcode e un Mac.",
+    "descrizione": "Da qualche giorno chi ha un iPhone può far costruire un'app a Codex, l'assistente di programmazione di OpenAI dentro ChatGPT, e provarla nel browser. OpenAI ha aggiunto le anteprime dal vivo a Codex Cloud il 28 dicembre: si sceglie un ambiente nel cloud, si descrive l'app e si riceve un link privato che la apre senza installarla. Finora Codex, presente in ChatGPT da maggio, lavorava su un Mac abbinato.\n\nNel video di OpenAI basta la richiesta «Add backflips to my iOS game» perché Codex aggiunga a un gioco di snowboard un pulsante «Flip» che vale 500 punti se il salto riesce. La funzione è per gli abbonati Plus, Pro e Business con accesso a Codex Cloud. L'anteprima però non è l'app vera: per compilarla, firmarla e installarla sull'iPhone serve ancora Xcode su un Mac, che supporta Codex dalla versione 26.3 di febbraio.",
+    "approfondimento": {
+     "titolo": "L'ultimo passo di un'app per iPhone passa ancora da Xcode",
+     "punto": "Codex toglie il Mac dalla fase in cui si prova un'idea, non da quella in cui l'idea diventa un'app da aprire sulla schermata Home. Compilazione, firma e installazione restano nel percorso che Apple controlla.",
+     "sotto": [
+      "Quello che si apre nel browser è una simulazione dell'app, non una copia installata sull'iPhone: serve a vedere se l'idea funziona, a toccare i pulsanti, a chiedere una modifica e riprovare. Per arrivare a un'app vera bisogna passare da Xcode, che compila il codice e lo firma con un certificato Apple. In genere è questo passaggio, più della scrittura del codice, a tenere lontano chi non ha mai programmato.",
+      "Su questo fronte Apple e OpenAI non si fanno la guerra. A febbraio Xcode 26.3 ha aggiunto il supporto a Codex, e per chi parte dal telefono la strada più naturale resta chiedere a Codex il progetto e aprirlo poi sul Mac per l'ultimo tratto. Per ora non è noto se OpenAI intenda spingersi oltre l'anteprima, per esempio verso la distribuzione di prova delle app.",
+      "Fra i lettori di MacRumors il tono è diviso. C'è chi vede in strumenti come questo un modo per aprire lo sviluppo a molte più persone, e chi li legge come una minaccia per i programmatori alle prime armi. Un lettore racconta di un titolare che ha lasciato a casa lo sviluppatore esterno con cui lavorava da dodici anni, convinto di poter fare tutto da solo con Claude: è una testimonianza singola, non un dato, ma dice dove cade la preoccupazione."
+     ]
+    }
+   },
+   "iphone-20-pro-vetro-cornice-ottica": {
+    "title": "I campioni di vetro dell'iPhone 20 Pro piegherebbero la luce per assottigliare la cornice",
+    "sintesi": "Secondo il leaker Ice Universe i bordi dei presunti vetri dell'iPhone 20 Pro fanno da piccole lenti: la cornice nera resta, ma all'occhio sembra più sottile.",
+    "descrizione": "Il leaker Ice Universe ha pubblicato il 31 dicembre un video su presunti campioni del vetro frontale dell'iPhone 20 Pro. Ai bordi il vetro si comporterebbe come una serie di piccole lenti, che deviano la luce e fanno sembrare la cornice nera più sottile di quanto sia. «The physical bezel is still there. Your eyes simply see less of it», scrive.\n\nIeri avevamo raccontato un brevetto Apple che nasconde le cornici deviando la luce dei pixel: se i campioni sono autentici, l'idea sarebbe arrivata a un componente. Apple ha già usato un bordo che rifrange la luce sull'Apple Watch Series 7 del 2021. L'iPhone 20 Pro è il modello del ventesimo anniversario, atteso a settembre 2027 in quattro varianti, due con lo schermo curvo sui quattro lati e due piatte.",
+    "approfondimento": {
+     "titolo": "La cornice resta dov'è: cambia quello che arriva all'occhio",
+     "punto": "Stringere la cornice vuol dire spostare circuiti e componenti; nasconderla chiede di lavorare sul bordo del vetro. Se i campioni sono autentici, Apple porterebbe sull'iPhone una soluzione che ha già usato sul polso.",
+     "sotto": [
+      "Il bordo nero attorno allo schermo non è spazio sprecato: in genere lì passano i circuiti che pilotano i pixel, e ridurlo ancora costa più dei millimetri che fa guadagnare. La strada descritta da Ice Universe non tocca l'interno del telefono. Il bordo del vetro, lavorato come una lente, piegherebbe la luce dei pixel vicini al margine in modo che l'immagine sembri arrivare più vicino al bordo del telefono.",
+      "Apple l'ha già fatto sull'Apple Watch Series 7, nel 2021, con un bordo che rifrange la luce, e il brevetto di cui abbiamo scritto ieri descrive lo stesso principio applicato alle cornici. Per ora non è noto a quali delle quattro varianti attese si riferiscano i campioni, né se l'effetto sia lo stesso sugli schermi curvi e su quelli piatti.",
+      "MacDailyNews colloca la voce nel lungo ciclo di indiscrezioni sul ventesimo anniversario, dove nelle ultime settimane si è parlato anche di un ridimensionamento del progetto. Un vetro che nasconde la cornice sarebbe coerente con quel quadro, perché non chiede di ridisegnare l'interno: è una lettura possibile, non un dato. Nessuno, finora, ha confermato che quel vetro sia di Apple."
+     ]
+    }
+   },
+   "macbook-pro-15-obsoleto": {
+    "title": "Apple dichiara obsoleti tutti i MacBook Pro 15 pollici con Touch Bar",
+    "sintesi": "Il MacBook Pro 15 pollici del 2019, l'ultimo di quella misura, entra fra gli obsoleti: i centri autorizzati non possono più ordinarne i ricambi, salvo la batteria.",
+    "descrizione": "Apple ha aggiunto alla lista dei prodotti obsoleti il MacBook Pro 15 pollici del 2019, quattro mesi dopo il modello 2018: ora ci sono tutti i 15 pollici con Touch Bar. Per un prodotto obsoleto i centri assistenza autorizzati non possono più ordinare ricambi. Sui portatili resta un'eccezione: la batteria si può far sostituire fino a dieci anni dall'ultima vendita.\n\nApple considera vintage un prodotto fra cinque e sette anni dopo l'uscita dal mercato, obsoleto oltre i sette. Il 15 pollici del 2019 era arrivato a maggio con una versione rivista della tastiera a farfalla, insieme a un programma di riparazione gratuita annunciato lo stesso giorno, ed è stato sostituito presto dal primo MacBook Pro 16 pollici. Il 15 pollici senza Touch Bar resta vintage, in lista da agosto 2023.",
+    "approfondimento": {
+     "titolo": "Cosa si può ancora fare con un Mac che Apple non ripara più",
+     "punto": "Obsoleto non vuol dire spento: il portatile funziona come prima, ma l'assistenza ufficiale si restringe alla batteria. Per chi lo usa ancora ogni giorno conta sapere cosa cambia prima che serva una riparazione.",
+     "sotto": [
+      "La lista di Apple non è una data di spegnimento. Un MacBook Pro obsoleto si accende, si usa e si aggiorna finché macOS lo supporta; quello che cambia è che i centri autorizzati e gli Apple Store non possono più ordinare pezzi per ripararlo. L'unica eccezione, sui portatili, è la batteria, che Apple sostituisce fino a dieci anni dall'ultima vendita. Per uno schermo o una scheda logica, in genere, resta solo la riparazione fuori dalla rete Apple.",
+      "Il 2019 è stato un anno breve per il 15 pollici. Uscito a maggio con la tastiera a farfalla rivista e, lo stesso giorno, un programma di riparazione gratuita per le tastiere, è rimasto l'ultimo della sua serie per sei mesi, finché non è arrivato il 16 pollici. Chi lo ha comprato in quei mesi ha preso l'ultimo modello di un progetto che Apple stava già per chiudere.",
+      "Chi ne ha ancora uno in uso trova sulla pagina di assistenza di Apple la categoria in cui sta il proprio modello. Mactrast e iPhone in Canada ricordano anche la permuta di Apple per chi pensa di cambiare; il 15 pollici senza Touch Bar, vintage da agosto 2023, ha ancora qualche anno prima di fare la stessa strada."
+     ]
+    }
+   },
+   "iphone-20-pro-magsafe-bobina": {
+    "title": "Un leak mostra il MagSafe ridisegnato dell'iPhone 20 Pro: magneti e bobina in un solo modulo",
+    "sintesi": "Fixed Focus Digital pubblica l'immagine di un modulo MagSafe per l'iPhone 20 Pro che unisce anello magnetico e bobina di ricarica, in alcune versioni anche l'antenna NFC.",
+    "descrizione": "Il leaker cinese Fixed Focus Digital ha pubblicato su Weibo l'immagine di un presunto modulo MagSafe per l'iPhone 20 Pro: anello magnetico e bobina di ricarica senza fili stanno in un unico componente, e in alcune versioni c'è anche l'antenna NFC. Nel post si parla di una possibile edizione speciale del «20 Pro».\n\nLa settimana scorsa lo stesso leaker aveva descritto un doppio anello di magneti per l'iPhone 20 standard, che nel calendario attuale è atteso per la primavera del 2028. Il nuovo leak, nota MacRumors, fa pensare che il MagSafe ridisegnato debutti prima, sul modello del ventesimo anniversario previsto per l'autunno 2027. In primavera, secondo AppleInsider, dovrebbero arrivare iPhone 18 e 18e, e forse un iPhone Air 2.",
+    "approfondimento": {
+     "titolo": "Un MagSafe nuovo è anche una domanda per gli accessori",
+     "punto": "Il modulo riguarda l'interno del telefono, ma il MagSafe è anche il sistema che tiene attaccati caricatori, portafogli e supporti. Dall'immagine non si capisce se quel mondo resterà compatibile.",
+     "sotto": [
+      "In genere il MagSafe di un iPhone è fatto di parti che lavorano insieme: la bobina che trasferisce l'energia e un anello di magneti che allinea il caricatore e tiene fermi gli accessori. Il componente mostrato da Fixed Focus Digital le riunisce in un solo pezzo, e in alcune versioni ci aggiunge l'antenna NFC, quella che serve per pagare con Apple Pay. Mettere tutto insieme di solito libera spazio all'interno, ma dall'immagine non si capisce quanto, né per cosa.",
+      "Più interessante è il calendario. Una settimana fa lo stesso leaker collegava un doppio anello di magneti all'iPhone 20 standard, atteso nella primavera del 2028; ora il componente compare legato al Pro dell'anniversario, qualche mese prima. Può trattarsi di due parti diverse o della stessa parte attribuita prima a un modello e poi a un altro: per ora non è noto.",
+      "Resta aperta la domanda che conta per chi compra accessori. Se l'anello cambia forma o numero di magneti, i caricatori e i supporti di oggi continueranno ad agganciarsi allo stesso modo? Nessuna delle testate che hanno ripreso il leak ne parla, e un'immagine del componente non basta a dirlo."
+     ]
+    }
+   },
+   "siri-privacy-secondo-rimborso": {
+    "title": "Accordo Siri da 95 milioni, arriva un secondo pagamento più piccolo del primo",
+    "sintesi": "L'amministratore della class action Lopez v. Apple sta inviando un secondo pagamento, di pochi dollari, a chi aveva chiesto il rimborso per le registrazioni di Siri.",
+    "descrizione": "È partito il secondo giro di pagamenti dell'accordo da 95 milioni di dollari con cui Apple ha chiuso la class action Lopez v. Apple, aperta nel 2019 sulle registrazioni di Siri non autorizzate. I pagamenti arrivano a nome di «Lopez Voice Asst», l'amministratore dell'accordo, e sono più piccoli dei primi: l'autore di 9to5Mac ha ricevuto 7,85 dollari, dopo i 40,10 del primo giro, per due dispositivi. Apple ha sempre negato ogni addebito.\n\nSull'importo del primo giro le testate non coincidono: 9to5Mac parla di un tetto di 20 dollari per dispositivo, MacRumors di una cifra fra 8 e 40. Riceve il pagamento solo chi aveva presentato la richiesta entro il 2 luglio 2025. È un caso diverso dall'accordo sulle funzioni di Siri con intelligenza artificiale annunciate e rimandate, che deve ancora essere approvato.",
+    "approfondimento": {
+     "titolo": "Perché un accordo da 95 milioni arriva in tasca in pochi dollari",
+     "punto": "In una class action la cifra si divide fra tutti quelli che hanno chiesto il rimborso, dopo le spese. Il risultato, a sette anni dall'inizio della causa, sono importi che cambiano da persona a persona e che nessuna testata riesce a fissare con precisione.",
+     "sotto": [
+      "In un accordo di questo tipo la cifra concordata non va tutta agli utenti: in genere prima si pagano le spese legali e quelle di amministrazione, poi il resto si divide fra chi ha presentato la richiesta nei tempi. Per questo gli importi dipendono da quante persone hanno aderito e da quanti dispositivi hanno dichiarato. La scadenza era il 2 luglio 2025: chi non ha fatto domanda allora non riceve nulla adesso.",
+      "I numeri raccontati dalle testate non combaciano del tutto. 9to5Mac parla di un tetto di 20 dollari per dispositivo, ma il suo autore ne ha ricevuti 40,10 per due; MacRumors indica per il primo giro una forbice fra 8 e 40 dollari, e AppleInsider si limita a dire di non aver visto pagamenti molto sopra i 20. Per ora non è noto come l'amministratore abbia calcolato le quote.",
+      "Il nome che compare sui pagamenti, «Lopez Voice Asst», non è quello di Apple, e chi non ricorda di aver aderito potrebbe non riconoscerlo. Nel 2027 arriverà anche l'altro accordo, da 250 milioni, sulle funzioni di Siri con intelligenza artificiale annunciate e poi rimandate: l'udienza per l'approvazione finale è fissata al 24 febbraio, e solo dopo si saprà come e quando pagherà."
+     ]
+    }
+   },
+   "whatsapp-hub-media-ricevuti": {
+    "title": "WhatsApp prova su iPhone una schermata che raccoglie foto e link ricevuti nelle chat",
+    "sintesi": "Nella beta per iPhone WhatsApp prova «Media shared with you», una schermata delle Impostazioni che riunisce foto, video e link ricevuti di recente da tutte le chat.",
+    "descrizione": "WhatsApp sta provando nella beta per iPhone distribuita con TestFlight una nuova schermata nelle Impostazioni, «Media shared with you», che raccoglie in un solo posto foto, video e link ricevuti di recente. Foto e video compaiono come riquadri con il nome della chat e l'orario, i link come schede con titolo, descrizione e indirizzo della pagina. L'ha trovata WABetaInfo nella versione 26.49.10.72.\n\nLa schermata mostra solo quello che si è ricevuto, non quello che si è mandato, ed esclude le chat con i messaggi a scomparsa. Per i contenuti più vecchi bisogna ancora cercare a mano nelle singole conversazioni. La funzione è in prova anche su Android; per ora non è noto quando arriverà a tutti."
+   },
+   "office-mac-autoupdate-31-gennaio": {
+    "title": "Office per Mac, entro il 31 gennaio va aggiornato AutoUpdate. Altrimenti si fermano gli aggiornamenti",
+    "sintesi": "Word, Excel e le altre app di Office per Mac smettono di ricevere aggiornamenti, anche di sicurezza, se entro il 31 gennaio non si installa AutoUpdate 4.87 o successivo.",
+    "descrizione": "Chi usa Word, Excel e le altre app di Office su Mac deve installare Microsoft AutoUpdate 4.87 o una versione successiva entro il 31 gennaio, altrimenti smetterà di ricevere aggiornamenti, compresi quelli di sicurezza. Le app continueranno ad aprirsi e a funzionare, e gli aggiornamenti riprendono appena si installa la versione nuova. Chi ha scaricato Office dal Mac App Store non deve fare niente.\n\nIl motivo è un cambio del certificato che firma gli aggiornamenti. Secondo iClarified, che riprende le note di Microsoft, la versione 4.87 riconosce il nuovo certificato che Microsoft userà da febbraio; MacRumors attribuisce invece il cambio ad Apple, che dal 1° febbraio ritirerebbe l'autorità di certificazione dietro il certificato attuale."
+   },
+   "apple-openai-documenti-proroga": {
+    "title": "Causa contro OpenAI, Apple si oppone alla settimana in più chiesta per consegnare i documenti",
+    "sintesi": "OpenAI e gli altri convenuti chiedono di spostare la scadenza del 4 gennaio per i documenti; per Apple è un modo per rimettere in discussione l'ordinanza del giudice.",
+    "descrizione": "Nella causa per appropriazione di segreti commerciali che Apple ha intentato contro OpenAI, due suoi ex dipendenti e io Products, i convenuti hanno chiesto chiarimenti e una settimana in più per consegnare i documenti, citando la chiusura natalizia. Apple si è opposta con un atto depositato il 31 dicembre: la richiesta è «effectively a motion for reconsideration that seeks to set aside the relief the Court granted».\n\nLa scadenza del 4 gennaio, per entrambe le parti, l'ha fissata il giudice distrettuale Edward J. Davila. I convenuti devono consegnare i documenti trovati con 15 termini di ricerca concordati e i file che Apple aveva indicato come contenenti i suoi segreti, oltre a tutte le comunicazioni con tre fornitori Apple dal 2 febbraio 2024. Ad Apple il giudice ha chiesto di restringere i termini di ricerca ritenuti troppo ampi."
+   },
+   "wallet-chiavi-chevrolet-gmc": {
+    "title": "Le chiavi dell'auto nel Wallet arrivano in prova su Chevrolet e GMC",
+    "sintesi": "GM apre una beta su invito delle chiavi digitali nel Wallet per Chevrolet Tahoe e Suburban e GMC Yukon: dopo Cadillac, sono le prime due marche nuove del gruppo.",
+    "descrizione": "Chevrolet e GMC hanno cominciato a provare le chiavi digitali nel Wallet di iPhone e Apple Watch. È una beta su invito per i proprietari di Chevrolet Tahoe e Suburban dei modelli 2026 e 2027 e di GMC Yukon e Yukon XL, con un account OnStar attivo; la chiave si configura prima nell'app myChevrolet o myGMC e poi si aggiunge al Wallet. L'auto si sblocca quando ci si avvicina e si chiude quando ci si allontana, e via Bluetooth si possono aprire il bagagliaio e avviare il motore a distanza. GM consiglia di tenere comunque con sé la tessera NFC di scorta.\n\nNel gruppo General Motors sono le prime due marche dopo Cadillac, che ha attivato le chiavi a settembre su Vistiq, Optiq e Lyriq e a dicembre le ha estese ad altri modelli, fra cui l'Escalade 2027."
+   },
+   "apple-borsa-2026-piu-24": {
+    "title": "Il titolo Apple chiude il 2026 a +24%, il migliore fra i Magnifici Sette",
+    "sintesi": "Apple chiude l'anno a 337,33 dollari, +24,08% sul 2025, e resta la società quotata di maggior valore al mondo con 4.900 miliardi di capitalizzazione.",
+    "descrizione": "Il titolo Apple ha chiuso il 2026 a 337,33 dollari, in calo dello 0,78% nell'ultima seduta ma in rialzo del 24,08% sull'anno, quasi il triplo dell'8,56% del 2025. È il risultato migliore fra i cosiddetti Magnifici Sette, quattro dei quali hanno chiuso l'anno in perdita, e allunga la serie di anni positivi più lunga dal 2014. Il massimo era arrivato il 13 novembre, a 360,83 dollari durante la seduta.\n\nDal 1° settembre, quando John Ternus ha preso il posto di Tim Cook come amministratore delegato, il titolo è salito del 6,46%. Nel corso dell'anno Apple ha chiuso per la prima volta sopra i 5.000 miliardi di dollari di capitalizzazione, quasi un anno dopo Nvidia, e finisce il 2026 a 4.900 miliardi."
+   },
+   "icloud-plus-telecamere-ai": {
+    "title": "Con iOS 27 le clip delle telecamere di casa si cercano a parole, ma solo con iCloud+ da 2 TB in su",
+    "sintesi": "L'app Casa descrive da sola le clip delle telecamere e le rende cercabili in linguaggio naturale; la funzione è riservata ai piani iCloud+ da 2, 6 e 12 TB.",
+    "descrizione": "Con iOS 27 l'abbonamento iCloud+ porta Apple Intelligence nelle telecamere di casa: l'app Casa genera da sola una descrizione per ogni clip registrata, e le registrazioni si possono cercare scrivendo in linguaggio naturale. «With Apple Intelligence in the Home app, you can automatically generate video descriptions for recorded clips from compatible Home cameras», scrive Apple.\n\nLa funzione lavora su Private Cloud Compute, i server con cui Apple fa girare parte di Apple Intelligence, ed è riservata ai piani iCloud+ da 2, 6 e 12 TB: chi paga uno spazio più piccolo non la trova. Servono anche una videocamera compatibile con HomeKit Secure Video, un hub per la casa (HomeView, Apple TV 4K o HomePod) e un iPhone compatibile con Apple Intelligence."
+   },
+   "tutti-airplay-stereo": {
+    "title": "Un'app per Mac mette in stereo due diffusori AirPlay diversi, cosa che Casa non permette",
+    "sintesi": "Tutti 2.5 usa come coppia stereo due diffusori AirPlay 2 di modelli o marche diverse, per esempio due HomePod mini di generazioni diverse.",
+    "descrizione": "Tutti, un'app per Mac di uno sviluppatore indipendente, con la versione 2.5 permette di usare come coppia stereo due diffusori AirPlay 2 diversi, anche di marche o generazioni diverse: per esempio un HomePod mini di prima e uno di seconda generazione. Si può anche abbinare un diffusore AirPlay a uno collegato al Mac con il cavo, e salvare le combinazioni. L'app Casa di Apple non lo permette: lì la coppia stereo richiede due modelli identici.\n\nLa versione 2.5.1 aggiunge il supporto a Sound Glow, la funzione arrivata con il software 27.2 di HomePod che accorda la luce del diffusore con la copertina dell'album, e lo standby dopo 1, 3 o 5 minuti di silenzio. Tutti richiede macOS Sonoma 14.4 o successivo; lo stereo è nella versione Pro, a pagamento con sette giorni di prova, mentre Sound Glow è gratis."
+   },
+   "disney-ritira-app-star-wars": {
+    "title": "Disney ritira l'app di Star Wars da iPhone e iPad dopo undici anni",
+    "sintesi": "L'app ufficiale di Star Wars è sparita dall'App Store statunitense il 31 dicembre, con il minigioco Force Trainer; Disney non ha spiegato il perché.",
+    "descrizione": "Disney ha tolto l'app di Star Wars dall'App Store statunitense il 31 dicembre, undici anni dopo il lancio; è sparita anche la versione Android da Google Play. Il motivo non è stato spiegato. Il ritiro era annunciato dentro l'app, e il 14 novembre l'account Star Wars Holocron lo aveva notato: «The Star Wars App will no longer be updated after December 14, 2026.» L'ultimo aggiornamento, la versione 3.12.0 con piccole correzioni, è uscito il 18 novembre, e l'app è rimasta scaricabile 17 giorni oltre la data annunciata.\n\nEra arrivata a luglio 2015, in vista de Il risveglio della Forza, con le notifiche, un meteo a tema e Force Trainer, un minigioco solo per iOS che simulava un duello con la spada laser muovendo il telefono."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Il primo giorno del 2027 ha l'andamento tipico delle feste: poche novità vere, molti bilanci e qualche scadenza da segnare. La notizia più ripresa non viene da Apple ma riguarda chi vuole creare app per iPhone, e diverse altre parlano di cose che finiscono: un portatile che esce dall'assistenza, un'app ritirata, aggiornamenti che si fermano se non si interviene. Sull'iPhone del ventesimo anniversario, intanto, continuano ad arrivare indiscrezioni, nessuna confermata.",
+  "top3": [
+   "ChatGPT fa costruire app per iPhone dal telefono, ma per installarle serve ancora un Mac",
+   "Apple dichiara obsoleti tutti i MacBook Pro 15 pollici con Touch Bar",
+   "iPhone 20 Pro, due indiscrezioni in un giorno: il vetro che nasconde la cornice e un MagSafe nuovo"
+  ],
+  "editoriale": {
+   "titolo": "Per quanto tempo è nostro quello che abbiamo comprato?",
+   "testo": [
+    "Nelle ultime ore dell'anno sono arrivati tre avvisi diversi. Apple ha messo fra gli obsoleti l'ultimo MacBook Pro 15 pollici: funziona come prima, ma i centri autorizzati non possono più ordinarne i ricambi, salvo la batteria. Microsoft ha fissato al 31 gennaio il termine oltre il quale Office per Mac smette di ricevere aggiornamenti, anche di sicurezza, se non si installa prima un nuovo programma di aggiornamento. E Disney ha tolto dall'App Store statunitense l'app di Star Wars, undici anni dopo il lancio, senza spiegare perché.",
+    "Sono storie piccole, ma pongono la stessa domanda: quando compriamo un computer, un programma o scarichiamo un'app, per quanto tempo stiamo comprando anche la possibilità di continuare a usarli come prima? In nessuno dei tre casi qualcosa si spegne da un giorno all'altro. Cambia quello che c'è intorno: i pezzi di ricambio, gli aggiornamenti, la vetrina dello store. E gli avvisi arrivano in posti dove pochi guardano: una lista sul sito di assistenza, le note di un programma di aggiornamento, un messaggio dentro l'app.",
+    "Non c'è un colpevole, e in parte è la normale vita di prodotti che invecchiano. Ma chi li usa ogni giorno ha interesse a saperlo prima che diventi un problema. Per il Mac basta controllare in quale lista sta il proprio modello; per Office c'è ancora un mese di tempo per installare la versione giusta di AutoUpdate."
+   ],
+   "notizie": [
+    "macbook-pro-15-obsoleto",
+    "office-mac-autoupdate-31-gennaio",
+    "disney-ritira-app-star-wars"
+   ]
+  },
+  "news": {
+   "codex-app-iphone-senza-mac": {
+    "title": "ChatGPT fa costruire app per iPhone senza un Mac. Per installarle, il Mac serve ancora",
+    "sintesi": "Con le anteprime di Codex Cloud si descrive un'app da iPhone e la si prova subito nel browser; per installarla davvero servono ancora Xcode e un Mac.",
+    "descrizione": "Da qualche giorno chi ha un iPhone può far costruire un'app a Codex, l'assistente di programmazione di OpenAI dentro ChatGPT, e provarla nel browser. OpenAI ha aggiunto le anteprime dal vivo a Codex Cloud il 28 dicembre: si sceglie un ambiente nel cloud, si descrive l'app e si riceve un link privato che la apre senza installarla. Finora Codex, presente in ChatGPT da maggio, lavorava su un Mac abbinato.\n\nNel video di OpenAI basta la richiesta «Add backflips to my iOS game» perché Codex aggiunga a un gioco di snowboard un pulsante «Flip» che vale 500 punti se il salto riesce. La funzione è per gli abbonati Plus, Pro e Business con accesso a Codex Cloud. L'anteprima però non è l'app vera: per compilarla, firmarla e installarla sull'iPhone serve ancora Xcode su un Mac, che supporta Codex dalla versione 26.3 di febbraio.",
+    "approfondimento": {
+     "titolo": "L'ultimo passo di un'app per iPhone passa ancora da Xcode",
+     "punto": "Con Codex il Mac non serve più per provare un'idea, ma serve ancora per trasformarla in un'app da aprire sulla schermata Home. Compilazione, firma e installazione restano nel percorso che Apple controlla.",
+     "sotto": [
+      "Quello che si apre nel browser è una simulazione dell'app, non una copia installata sull'iPhone: serve a vedere se l'idea funziona, a toccare i pulsanti, a chiedere una modifica e riprovare. Per arrivare a un'app vera bisogna passare da Xcode, che compila il codice e lo firma con un certificato Apple. In genere è questo passaggio, più della scrittura del codice, a tenere lontano chi non ha mai programmato.",
+      "Su questo punto Apple e OpenAI collaborano: a febbraio Xcode 26.3 ha aggiunto il supporto a Codex, e per chi parte dal telefono la strada più naturale resta chiedere a Codex il progetto e aprirlo poi sul Mac per l'ultimo tratto. Per ora non è noto se OpenAI intenda spingersi oltre l'anteprima, per esempio verso la distribuzione di prova delle app.",
+      "Fra i lettori di MacRumors il tono è diviso. C'è chi vede in strumenti come questo un modo per aprire lo sviluppo a molte più persone, e chi li legge come una minaccia per i programmatori alle prime armi. Un lettore racconta di un titolare che ha lasciato a casa lo sviluppatore esterno con cui lavorava da dodici anni, convinto di poter fare tutto da solo con Claude: è una testimonianza singola, non un dato, ma mostra dove si concentra la preoccupazione."
+     ]
+    }
+   },
+   "iphone-20-pro-vetro-cornice-ottica": {
+    "title": "Il vetro dell'iPhone 20 Pro farebbe sembrare la cornice più sottile, secondo un leaker",
+    "sintesi": "Secondo il leaker Ice Universe i bordi dei presunti vetri dell'iPhone 20 Pro fanno da piccole lenti: la cornice nera resta, ma all'occhio sembra più sottile.",
+    "descrizione": "Il leaker Ice Universe ha pubblicato il 31 dicembre un video su presunti campioni del vetro frontale dell'iPhone 20 Pro. Ai bordi il vetro si comporterebbe come una serie di piccole lenti, che deviano la luce e fanno sembrare la cornice nera più sottile di quanto sia. «The physical bezel is still there. Your eyes simply see less of it», scrive.\n\nIeri avevamo raccontato un brevetto Apple che nasconde le cornici deviando la luce dei pixel: se i campioni sono autentici, l'idea sarebbe arrivata a un componente. Apple ha già usato un bordo che rifrange la luce sull'Apple Watch Series 7 del 2021. L'iPhone 20 Pro è il modello del ventesimo anniversario, atteso a settembre 2027 in quattro varianti, due con lo schermo curvo sui quattro lati e due piatte.",
+    "approfondimento": {
+     "titolo": "La cornice resta dov'è: cambia quello che arriva all'occhio",
+     "punto": "Per ridurre davvero la cornice bisogna spostare circuiti e componenti. Il vetro descritto da Ice Universe la nasconde lavorando sul bordo, e se i campioni sono autentici Apple porterebbe sull'iPhone una soluzione che ha già usato sull'Apple Watch.",
+     "sotto": [
+      "Il bordo nero attorno allo schermo non è spazio sprecato: in genere lì passano i circuiti che pilotano i pixel, e ridurlo ancora costa più dei millimetri che fa guadagnare. La strada descritta da Ice Universe non tocca l'interno del telefono. Il bordo del vetro, lavorato come una lente, piegherebbe la luce dei pixel vicini al margine in modo che l'immagine sembri arrivare più vicino al bordo del telefono.",
+      "Apple l'ha già fatto sull'Apple Watch Series 7, nel 2021, con un bordo che rifrange la luce, e il brevetto di cui abbiamo scritto ieri descrive lo stesso principio applicato alle cornici. Per ora non è noto a quali delle quattro varianti attese si riferiscano i campioni, né se l'effetto sia lo stesso sugli schermi curvi e su quelli piatti.",
+      "MacDailyNews colloca la voce nel lungo ciclo di indiscrezioni sul ventesimo anniversario, dove nelle ultime settimane si è parlato anche di un ridimensionamento del progetto. Un vetro che nasconde la cornice sarebbe coerente con quel quadro, perché non chiede di ridisegnare l'interno: è una lettura possibile, non un dato. Nessuno, finora, ha confermato che quel vetro sia di Apple."
+     ]
+    }
+   },
+   "macbook-pro-15-obsoleto": {
+    "title": "Apple dichiara obsoleti tutti i MacBook Pro 15 pollici con Touch Bar",
+    "sintesi": "Il MacBook Pro 15 pollici del 2019, l'ultimo di quella misura, entra fra gli obsoleti: i centri autorizzati non possono più ordinarne i ricambi, salvo la batteria.",
+    "descrizione": "Apple ha aggiunto alla lista dei prodotti obsoleti il MacBook Pro 15 pollici del 2019, quattro mesi dopo il modello 2018: ora ci sono tutti i 15 pollici con Touch Bar. Per un prodotto obsoleto i centri assistenza autorizzati non possono più ordinare ricambi. Sui portatili resta un'eccezione: la batteria si può far sostituire fino a dieci anni dall'ultima vendita.\n\nApple considera vintage un prodotto fra cinque e sette anni dopo l'uscita dal mercato, obsoleto oltre i sette. Il 15 pollici del 2019 era arrivato a maggio con una versione rivista della tastiera a farfalla, insieme a un programma di riparazione gratuita annunciato lo stesso giorno, ed è stato sostituito presto dal primo MacBook Pro 16 pollici. Il 15 pollici senza Touch Bar resta vintage, in lista da agosto 2023.",
+    "approfondimento": {
+     "titolo": "Cosa si può ancora fare con un Mac che Apple non ripara più",
+     "punto": "Obsoleto non vuol dire spento: il portatile funziona come prima, ma l'assistenza ufficiale si restringe alla batteria. Per chi lo usa ancora ogni giorno conta sapere cosa cambia prima che serva una riparazione.",
+     "sotto": [
+      "La lista di Apple non è una data di spegnimento. Un MacBook Pro obsoleto si accende, si usa e si aggiorna finché macOS lo supporta; quello che cambia è che i centri autorizzati e gli Apple Store non possono più ordinare pezzi per ripararlo. L'unica eccezione, sui portatili, è la batteria, che Apple sostituisce fino a dieci anni dall'ultima vendita. Per uno schermo o una scheda logica, in genere, resta solo la riparazione fuori dalla rete Apple.",
+      "Il 2019 è stato un anno breve per il 15 pollici. Uscito a maggio con la tastiera a farfalla rivista e, lo stesso giorno, un programma di riparazione gratuita per le tastiere, è rimasto l'ultimo della sua serie per sei mesi, finché non è arrivato il 16 pollici. Chi lo ha comprato in quei mesi ha preso l'ultimo modello di un progetto che Apple stava già per chiudere.",
+      "Chi ne ha ancora uno in uso trova sulla pagina di assistenza di Apple la categoria in cui sta il proprio modello. Mactrast e iPhone in Canada ricordano anche la permuta di Apple per chi pensa di cambiare; il 15 pollici senza Touch Bar, vintage da agosto 2023, ha ancora qualche anno prima di fare la stessa strada."
+     ]
+    }
+   },
+   "iphone-20-pro-magsafe-bobina": {
+    "title": "Un'immagine trapelata mostra il MagSafe ridisegnato dell'iPhone 20 Pro: magneti e bobina in un solo modulo",
+    "sintesi": "Fixed Focus Digital pubblica l'immagine di un modulo MagSafe per l'iPhone 20 Pro che unisce anello magnetico e bobina di ricarica, in alcune versioni anche l'antenna NFC.",
+    "descrizione": "Il leaker cinese Fixed Focus Digital ha pubblicato su Weibo l'immagine di un presunto modulo MagSafe per l'iPhone 20 Pro: anello magnetico e bobina di ricarica senza fili stanno in un unico componente, e in alcune versioni c'è anche l'antenna NFC. Nel post si parla di una possibile edizione speciale del «20 Pro».\n\nLa settimana scorsa lo stesso leaker aveva descritto un doppio anello di magneti per l'iPhone 20 standard, che nel calendario attuale è atteso per la primavera del 2028. La nuova immagine, secondo MacRumors, fa pensare che il MagSafe ridisegnato debutti prima, sul modello del ventesimo anniversario previsto per l'autunno 2027. In primavera, secondo AppleInsider, dovrebbero arrivare iPhone 18 e 18e, e forse un iPhone Air 2.",
+    "approfondimento": {
+     "titolo": "Un MagSafe nuovo è anche una domanda per gli accessori",
+     "punto": "Il modulo riguarda l'interno del telefono, ma il MagSafe è anche il sistema che tiene attaccati caricatori, portafogli e supporti. Dall'immagine non si capisce se quel mondo resterà compatibile.",
+     "sotto": [
+      "In genere il MagSafe di un iPhone è fatto di parti che lavorano insieme: la bobina che trasferisce l'energia e un anello di magneti che allinea il caricatore e tiene fermi gli accessori. Il componente mostrato da Fixed Focus Digital le riunisce in un solo pezzo, e in alcune versioni ci aggiunge l'antenna NFC, quella che serve per pagare con Apple Pay. Mettere tutto insieme di solito libera spazio all'interno, ma dall'immagine non si capisce quanto, né per cosa.",
+      "Poi c'è il calendario. Una settimana fa lo stesso leaker collegava un doppio anello di magneti all'iPhone 20 standard, atteso nella primavera del 2028; ora il componente compare legato al Pro dell'anniversario, qualche mese prima. Può trattarsi di due parti diverse o della stessa parte attribuita prima a un modello e poi a un altro: per ora non è noto.",
+      "Resta aperta la domanda che conta per chi compra accessori. Se l'anello cambia forma o numero di magneti, i caricatori e i supporti di oggi continueranno ad agganciarsi allo stesso modo? Nessuna delle testate che hanno ripreso il leak ne parla, e un'immagine del componente non basta a dirlo."
+     ]
+    }
+   },
+   "siri-privacy-secondo-rimborso": {
+    "title": "Accordo Siri da 95 milioni, arriva un secondo pagamento più piccolo del primo",
+    "sintesi": "L'amministratore della class action Lopez v. Apple sta inviando un secondo pagamento, di pochi dollari, a chi aveva chiesto il rimborso per le registrazioni di Siri.",
+    "descrizione": "È partito il secondo giro di pagamenti dell'accordo da 95 milioni di dollari con cui Apple ha chiuso la class action Lopez v. Apple, aperta nel 2019 sulle registrazioni di Siri non autorizzate. I pagamenti arrivano a nome di «Lopez Voice Asst», l'amministratore dell'accordo, e sono più piccoli dei primi: l'autore di 9to5Mac ha ricevuto 7,85 dollari, dopo i 40,10 del primo giro, per due dispositivi. Apple ha sempre negato ogni addebito.\n\nSull'importo del primo giro le testate non coincidono: 9to5Mac parla di un tetto di 20 dollari per dispositivo, MacRumors di una cifra fra 8 e 40. Riceve il pagamento solo chi aveva presentato la richiesta entro il 2 luglio 2025. È un caso diverso dall'accordo sulle funzioni di Siri con intelligenza artificiale annunciate e rimandate, che deve ancora essere approvato.",
+    "approfondimento": {
+     "titolo": "Perché un accordo da 95 milioni arriva in tasca in pochi dollari",
+     "punto": "In una class action la cifra si divide fra tutti quelli che hanno chiesto il rimborso, dopo le spese. Il risultato, a sette anni dall'inizio della causa, sono importi che cambiano da persona a persona e che nessuna testata riesce a fissare con precisione.",
+     "sotto": [
+      "In un accordo di questo tipo la cifra concordata non va tutta agli utenti: in genere prima si pagano le spese legali e quelle di amministrazione, poi il resto si divide fra chi ha presentato la richiesta nei tempi. Per questo gli importi dipendono da quante persone hanno aderito e da quanti dispositivi hanno dichiarato. La scadenza era il 2 luglio 2025: chi non ha fatto domanda allora non riceve nulla adesso.",
+      "I numeri raccontati dalle testate non combaciano del tutto. 9to5Mac parla di un tetto di 20 dollari per dispositivo, ma il suo autore ne ha ricevuti 40,10 per due; MacRumors indica per il primo giro una forbice fra 8 e 40 dollari, e AppleInsider si limita a dire di non aver visto pagamenti molto sopra i 20. Per ora non è noto come l'amministratore abbia calcolato le quote.",
+      "Il nome che compare sui pagamenti, «Lopez Voice Asst», non è quello di Apple, e chi non ricorda di aver aderito potrebbe non riconoscerlo. Nel 2027 arriverà anche l'altro accordo, da 250 milioni, sulle funzioni di Siri con intelligenza artificiale annunciate e poi rimandate: l'udienza per l'approvazione finale è fissata al 24 febbraio, e solo dopo si saprà come e quando pagherà."
+     ]
+    }
+   },
+   "whatsapp-hub-media-ricevuti": {
+    "title": "WhatsApp prova su iPhone una schermata che raccoglie foto e link ricevuti nelle chat",
+    "sintesi": "Nella beta per iPhone WhatsApp prova «Media shared with you», una schermata delle Impostazioni che riunisce foto, video e link ricevuti di recente da tutte le chat.",
+    "descrizione": "WhatsApp sta provando nella beta per iPhone distribuita con TestFlight una nuova schermata nelle Impostazioni, «Media shared with you», che raccoglie in un solo posto foto, video e link ricevuti di recente. Foto e video compaiono come riquadri con il nome della chat e l'orario, i link come schede con titolo, descrizione e indirizzo della pagina. L'ha trovata WABetaInfo nella versione 26.49.10.72.\n\nLa schermata mostra solo quello che si è ricevuto, non quello che si è mandato, ed esclude le chat con i messaggi a scomparsa. Per i contenuti più vecchi bisogna ancora cercare a mano nelle singole conversazioni. La funzione è in prova anche su Android; per ora non è noto quando arriverà a tutti."
+   },
+   "office-mac-autoupdate-31-gennaio": {
+    "title": "Office per Mac smette di aggiornarsi se AutoUpdate non viene aggiornato entro il 31 gennaio",
+    "sintesi": "Word, Excel e le altre app di Office per Mac smettono di ricevere aggiornamenti, anche di sicurezza, se entro il 31 gennaio non si installa AutoUpdate 4.87 o successivo.",
+    "descrizione": "Chi usa Word, Excel e le altre app di Office su Mac deve installare Microsoft AutoUpdate 4.87 o una versione successiva entro il 31 gennaio, altrimenti smetterà di ricevere aggiornamenti, compresi quelli di sicurezza. Le app continueranno ad aprirsi e a funzionare, e gli aggiornamenti riprendono appena si installa la versione nuova. Chi ha scaricato Office dal Mac App Store non deve fare niente.\n\nIl motivo è un cambio del certificato che firma gli aggiornamenti. Secondo iClarified, che riprende le note di Microsoft, la versione 4.87 riconosce il nuovo certificato che Microsoft userà da febbraio; MacRumors attribuisce invece il cambio ad Apple, che dal 1° febbraio ritirerebbe l'autorità di certificazione dietro il certificato attuale."
+   },
+   "apple-openai-documenti-proroga": {
+    "title": "Apple si oppone alla proroga chiesta da OpenAI per consegnare i documenti della causa",
+    "sintesi": "OpenAI e gli altri convenuti chiedono di spostare la scadenza del 4 gennaio per i documenti; per Apple è un modo per rimettere in discussione l'ordinanza del giudice.",
+    "descrizione": "Nella causa per appropriazione di segreti commerciali che Apple ha intentato contro OpenAI, due suoi ex dipendenti e io Products, i convenuti hanno chiesto chiarimenti e una settimana in più per consegnare i documenti, citando la chiusura natalizia. Apple si è opposta con un atto depositato il 31 dicembre: la richiesta è «effectively a motion for reconsideration that seeks to set aside the relief the Court granted».\n\nLa scadenza del 4 gennaio, per entrambe le parti, l'ha fissata il giudice distrettuale Edward J. Davila. I convenuti devono consegnare i documenti trovati con 15 termini di ricerca concordati e i file che Apple aveva indicato come contenenti i suoi segreti, oltre a tutte le comunicazioni con tre fornitori Apple dal 2 febbraio 2024. Ad Apple il giudice ha chiesto di restringere i termini di ricerca ritenuti troppo ampi."
+   },
+   "wallet-chiavi-chevrolet-gmc": {
+    "title": "Le chiavi dell'auto nel Wallet arrivano in prova su Chevrolet e GMC",
+    "sintesi": "GM apre una beta su invito delle chiavi digitali nel Wallet per Chevrolet Tahoe e Suburban e GMC Yukon: dopo Cadillac, sono le prime due marche nuove del gruppo.",
+    "descrizione": "Chevrolet e GMC hanno cominciato a provare le chiavi digitali nel Wallet di iPhone e Apple Watch. È una beta su invito per i proprietari di Chevrolet Tahoe e Suburban dei modelli 2026 e 2027 e di GMC Yukon e Yukon XL, con un account OnStar attivo; la chiave si configura prima nell'app myChevrolet o myGMC e poi si aggiunge al Wallet. L'auto si sblocca quando ci si avvicina e si chiude quando ci si allontana, e via Bluetooth si possono aprire il bagagliaio e avviare il motore a distanza. GM consiglia di tenere comunque con sé la tessera NFC di scorta.\n\nNel gruppo General Motors sono le prime due marche dopo Cadillac, che ha attivato le chiavi a settembre su Vistiq, Optiq e Lyriq e a dicembre le ha estese ad altri modelli, fra cui l'Escalade 2027."
+   },
+   "apple-borsa-2026-piu-24": {
+    "title": "Il titolo Apple chiude il 2026 a +24%, il migliore fra i Magnifici Sette",
+    "sintesi": "Apple chiude l'anno a 337,33 dollari, +24,08% sul 2025, e resta la società quotata di maggior valore al mondo con 4.900 miliardi di capitalizzazione.",
+    "descrizione": "Il titolo Apple ha chiuso il 2026 a 337,33 dollari, in calo dello 0,78% nell'ultima seduta ma in rialzo del 24,08% sull'anno, quasi il triplo dell'8,56% del 2025. È il risultato migliore fra i cosiddetti Magnifici Sette, quattro dei quali hanno chiuso l'anno in perdita, e allunga la serie di anni positivi più lunga dal 2014. Il massimo era arrivato il 13 novembre, a 360,83 dollari durante la seduta.\n\nDal 1° settembre, quando John Ternus ha preso il posto di Tim Cook come amministratore delegato, il titolo è salito del 6,46%. Nel corso dell'anno Apple ha chiuso per la prima volta sopra i 5.000 miliardi di dollari di capitalizzazione, quasi un anno dopo Nvidia, e finisce il 2026 a 4.900 miliardi."
+   },
+   "icloud-plus-telecamere-ai": {
+    "title": "Con iOS 27 le clip delle telecamere di casa si cercano a parole. Serve iCloud+ da 2 TB",
+    "sintesi": "L'app Casa descrive da sola le clip delle telecamere e le rende cercabili in linguaggio naturale; la funzione è riservata ai piani iCloud+ da 2, 6 e 12 TB.",
+    "descrizione": "Con iOS 27 l'abbonamento iCloud+ porta Apple Intelligence nelle telecamere di casa: l'app Casa genera da sola una descrizione per ogni clip registrata, e le registrazioni si possono cercare scrivendo in linguaggio naturale. «With Apple Intelligence in the Home app, you can automatically generate video descriptions for recorded clips from compatible Home cameras», scrive Apple.\n\nLa funzione lavora su Private Cloud Compute, i server con cui Apple fa girare parte di Apple Intelligence, ed è riservata ai piani iCloud+ da 2, 6 e 12 TB: chi paga uno spazio più piccolo non la trova. Servono anche una videocamera compatibile con HomeKit Secure Video, un hub per la casa (HomeView, Apple TV 4K o HomePod) e un iPhone compatibile con Apple Intelligence."
+   },
+   "tutti-airplay-stereo": {
+    "title": "Tutti, un'app per Mac, mette in stereo due diffusori AirPlay diversi",
+    "sintesi": "Tutti 2.5 usa come coppia stereo due diffusori AirPlay 2 di modelli o marche diverse, per esempio due HomePod mini di generazioni diverse.",
+    "descrizione": "Tutti, un'app per Mac di uno sviluppatore indipendente, con la versione 2.5 permette di usare come coppia stereo due diffusori AirPlay 2 diversi, anche di marche o generazioni diverse: per esempio un HomePod mini di prima e uno di seconda generazione. Si può anche abbinare un diffusore AirPlay a uno collegato al Mac con il cavo, e salvare le combinazioni. L'app Casa di Apple non lo permette: lì la coppia stereo richiede due modelli identici.\n\nLa versione 2.5.1 aggiunge il supporto a Sound Glow, la funzione arrivata con il software 27.2 di HomePod che accorda la luce del diffusore con la copertina dell'album, e lo standby dopo 1, 3 o 5 minuti di silenzio. Tutti richiede macOS Sonoma 14.4 o successivo; lo stereo è nella versione Pro, a pagamento con sette giorni di prova, mentre Sound Glow è gratis."
+   },
+   "disney-ritira-app-star-wars": {
+    "title": "Disney ritira l'app di Star Wars da iPhone e iPad dopo undici anni",
+    "sintesi": "L'app ufficiale di Star Wars è sparita dall'App Store statunitense il 31 dicembre, con il minigioco Force Trainer; Disney non ha spiegato il perché.",
+    "descrizione": "Disney ha tolto l'app di Star Wars dall'App Store statunitense il 31 dicembre, undici anni dopo il lancio; è sparita anche la versione Android da Google Play. Il motivo non è stato spiegato. Il ritiro era annunciato dentro l'app, e il 14 novembre l'account Star Wars Holocron lo aveva notato: «The Star Wars App will no longer be updated after December 14, 2026.» L'ultimo aggiornamento, la versione 3.12.0 con piccole correzioni, è uscito il 18 novembre, e l'app è rimasta scaricabile 17 giorni oltre la data annunciata.\n\nEra arrivata a luglio 2015, in vista de Il risveglio della Forza, con le notifiche, un meteo a tema e Force Trainer, un minigioco solo per iOS che simulava un duello con la spada laser muovendo il telefono."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 13,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}
