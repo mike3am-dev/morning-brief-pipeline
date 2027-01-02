@@ -585,7 +585,39 @@
       "perche": "La discussione appena aperta, per seguirne le reazioni"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "catena",
+      "titolo": "Il driver che riaccende le GPU esterne",
+      "didascalia": "Sui Mac con chip Apple il supporto alle schede video esterne non è mai arrivato. Il driver di Geerling lo riapre disattivando una protezione di sistema, ma il collegamento resta più lento di uno slot interno.",
+      "passi": [
+       {
+        "titolo": "GPU nel chip",
+        "nota": "Con Apple Silicon la grafica è parte del processore: il supporto Intel alle schede esterne non è stato portato avanti"
+       },
+       {
+        "titolo": "Si disattiva SIP",
+        "nota": "Per caricare un driver non firmato serve spegnere System Integrity Protection o usare un account sviluppatore"
+       },
+       {
+        "titolo": "La scheda si accende",
+        "nota": "Una RTX Pro 6000 o due AMD Radeon RX 9070 XT vengono riconosciute dal Mac"
+       },
+       {
+        "titolo": "Il salto nei test",
+        "nota": "Blender passa da circa 60 a 6,9 secondi; Llama 3.2 3B da 43 a 221 token al secondo"
+       }
+      ],
+      "rottura": {
+       "dopo": "il collegamento resta",
+       "senza": "l'ampiezza di uno slot PCIe interno",
+       "etichetta": "circa 3 GB/s",
+       "nota": "È il vero limite: meno della banda di uno slot interno, qualunque sia la scheda collegata"
+      },
+      "azione": "Non un upgrade quotidiano: bisogna spegnere una protezione di sistema, e servono un adattatore e un alimentatore che possono costare oltre 1.000 dollari in più della scheda.",
+      "fonte": "Jeff Geerling; AppleInsider"
+     }
+    ],
     "scritto": "2027-01-02"
    },
    "rank": 1,
@@ -712,7 +744,66 @@
       "perche": "Le voci sui tempi degli occhiali smart"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "roadmap",
+      "titolo": "Due momenti per il 2027",
+      "didascalia": "Il calendario nuovo divide l'anno in due: la primavera dei modelli accessibili, l'autunno dei Pro e del ventennale. Il 2026 lo ha reso visibile saltando l'iPhone base.",
+      "periodi": [
+       "2026",
+       "primavera 2027",
+       "autunno 2027"
+      ],
+      "linee": [
+       {
+        "nome": "iPhone base",
+        "tappe": [
+         {
+          "quando": "2026",
+          "stato": "saltato",
+          "nota": "Il 2026 è passato senza un nuovo iPhone base"
+         },
+         {
+          "quando": "primavera 2027",
+          "stato": "previsto",
+          "nota": "Atteso insieme a iPad e MacBook d'ingresso, secondo Gurman"
+         }
+        ]
+       },
+       {
+        "nome": "Occhiali intelligenti",
+        "tappe": [
+         {
+          "quando": "primavera 2027",
+          "stato": "previsto",
+          "nota": "Primi occhiali smart Apple, rivali dei Ray-Ban Meta"
+         }
+        ]
+       },
+       {
+        "nome": "iPhone Pro / Duo",
+        "tappe": [
+         {
+          "quando": "autunno 2027",
+          "stato": "previsto",
+          "nota": "iPhone 19 Pro e Pro Max, iPhone 20 con vetro curvo sui quattro lati, iPhone Duo 2"
+         }
+        ]
+       },
+       {
+        "nome": "Apple Watch",
+        "tappe": [
+         {
+          "quando": "autunno 2027",
+          "stato": "previsto",
+          "nota": "Series 13 e Watch Ultra 5"
+         }
+        ]
+       }
+      ],
+      "fonte": "Mark Gurman/Bloomberg; Macitynet; AppleInsider"
+     }
+    ],
     "scritto": "2027-01-02"
    },
    "rank": 2,
@@ -808,7 +899,33 @@
       "perche": "Quello che iOS 27 ha già portato in Apple Music"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "chat",
+      "titolo": "Chiedere musica a parole",
+      "didascalia": "Conversazione d'esempio, costruita sulle funzioni descritte da iClarified e AppleInsider: nel prototipo la chat di Apple Music propone un mix al posto di un album.",
+      "contatto": "Apple Music",
+      "messaggi": [
+       {
+        "da": "tu",
+        "testo": "Qualcosa di malinconico per studiare stasera"
+       },
+       {
+        "da": "agente",
+        "testo": "Ho preparato un mix di 52 brani: meno energia, più strumentale"
+       },
+       {
+        "da": "tu",
+        "testo": "Aggiungi qualcosa che non ascolto da un pò"
+       },
+       {
+        "da": "agente",
+        "testo": "Aggiunto «Dust Off the Grooves»: brani che ascoltavi spesso e hai smesso di ascoltare"
+       }
+      ],
+      "fonte": "iClarified; AppleInsider"
+     }
+    ],
     "scritto": "2027-01-02"
    },
    "rank": 3,
@@ -931,7 +1048,29 @@
       "perche": "L'annuncio del 2021, con il Connecticut fra i primi"
      }
     ],
-    "visivi": [],
+    "visivi": [
+     {
+      "tipo": "stime",
+      "titolo": "Cinque anni fra annuncio e patente vera",
+      "didascalia": "Apple aveva messo il Connecticut fra i primi stati «iscritti» nel settembre 2021. Cinque anni dopo lo stato ha lanciato prima una sua app, affidata a IDEMIA: il Wallet arriva solo in un secondo momento.",
+      "unita": "anno",
+      "punti": [
+       {
+        "data": "settembre 2021",
+        "valore": 2021,
+        "tipo": "annuncio",
+        "fonte": "Apple"
+       },
+       {
+        "data": "oggi",
+        "valore": 2026,
+        "tipo": "dato",
+        "fonte": "9to5Mac"
+       }
+      ],
+      "fonte": "Apple; 9to5Mac"
+     }
+    ],
     "scritto": "2027-01-02"
    },
    "rank": 4,
