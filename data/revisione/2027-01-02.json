@@ -1,0 +1,255 @@
+{
+ "giorno": "2027-01-02",
+ "prima": {
+  "intro": "Il primo giorno del 2027 porta più bilanci e calendari che annunci. Le testate fanno i conti con quello che il 2026 ha lasciato in sospeso, dalle auto con CarPlay Ultra alle patenti nel Wallet, e mettono in fila un anno che si apre con iPhone e Mac di primavera. La cosa più concreta arriva da fuori Apple: un driver scritto da uno sviluppatore indipendente che fa sui Mac con chip Apple quello che Apple non ha mai offerto.",
+  "top3": [
+   "Un driver non ufficiale riporta le schede video esterne sui Mac con chip Apple",
+   "Il 2026 è il primo anno senza un nuovo iPhone base: il 18 è atteso in primavera",
+   "CarPlay Ultra chiude il 2026 con la sola Aston Martin"
+  ],
+  "editoriale": {
+   "titolo": "Quando un annuncio di Apple dipende da qualcun altro",
+   "testo": [
+    "Nel settembre 2021 Apple annunciava il Connecticut fra i primi stati pronti a mettere la patente nel Wallet. Alla WWDC del 2022 mostrava il nuovo CarPlay con una lista di quattordici case automobilistiche e le prime auto previste per il 2024. Oggi il Connecticut indica agosto 2027 come obiettivo, e CarPlay Ultra ha chiuso il 2026 con un solo marchio, Aston Martin.",
+    "Sono due storie diverse con una cosa in comune: Apple ha fatto la sua parte e poi ha dovuto aspettare. La patente digitale la rilascia lo stato, l'auto la progetta il costruttore, e nessuno dei due ha la fretta di chi ha visto l'annuncio. Quando ha potuto, Apple ha cercato un'altra strada: l'ID digitale creato dal passaporto, arrivato con iOS 26, non chiede niente agli stati. Per le auto una scorciatoia simile non c'è, e BMW ha già detto che i dati delle sue vetture preferisce tenerli per sé.",
+    "Chi legge un annuncio difficilmente separa la parte che Apple controlla da quella che non controlla, e il ritardo finisce per attribuirlo a lei. Il 2027 si apre con un calendario fitto di prodotti che dipendono soprattutto da Apple, e lì le attese saranno più facili da misurare. Per il resto, forse, conviene leggere le liste di partner come un elenco di intenzioni più che come un calendario."
+   ],
+   "notizie": [
+    "wallet-patenti-2027-connecticut",
+    "carplay-ultra-2026-solo-aston-martin",
+    "iphone-base-2026-primi-prodotti-2027"
+   ]
+  },
+  "news": {
+   "windfall-egpu-mac-apple-silicon": {
+    "title": "Un driver non ufficiale riporta le schede video esterne sui Mac con chip Apple",
+    "sintesi": "Windfall, scritto da Jeff Geerling, fa funzionare schede AMD e Nvidia esterne su Mac mini e MacBook Air M4, a patto di disattivare la protezione di sistema SIP.",
+    "descrizione": "Jeff Geerling ha pubblicato Windfall, un driver non ufficiale che fa funzionare schede video AMD e Nvidia collegate via Thunderbolt ai Mac con chip Apple, dove Apple non ha mai supportato le GPU esterne. I tentativi precedenti si fermavano ai modelli di intelligenza artificiale; Windfall mostra anche la scrivania di macOS, pilota più schermi e accelera i video. Geerling l'ha scritto con l'aiuto di Claude, partendo dalla workstation Arm a 128 core su cui a Natale aveva fatto girare macOS 27.\n\nAppleInsider dà la scala: con una Nvidia RTX Pro 6000 da 13.000 dollari un Mac mini M4 fa 357.621 punti in Geekbench 7 Metal, contro i 363.052 di un Mac Studio M5 Ultra e i 55.821 della sua grafica integrata. Le condizioni sono pesanti: va disattivato SIP, la protezione dell'integrità di sistema, il Mac non va più in stop e servono macOS 27 e Thunderbolt 4 o 5. È provato solo su Mac mini e MacBook Air M4, e Geerling sconsiglia di usarlo fuori da un ambiente di prova.",
+    "approfondimento": {
+     "titolo": "Apple ha lasciato le GPU esterne ai Mac Intel. Le riporta uno sviluppatore",
+     "punto": "La pagina di supporto di Apple sulle GPU esterne parla ancora solo di Mac con processore Intel. Windfall mostra quanta potenza resta fuori dai Mac con chip Apple, e quanto costa andarla a prendere senza il permesso del sistema.",
+     "sotto": [
+      "Con i chip Apple la grafica è diventata parte del processore, e il supporto alle schede esterne, offerto sui Mac Intel, non è stato portato avanti. Windfall lavora dove Apple non lascia entrare nessuno: per caricare un driver di questo tipo bisogna spegnere SIP, la protezione che impedisce di modificare i file di sistema, oppure usare un account sviluppatore. È il motivo per cui Geerling lo presenta come uno strumento di sviluppo e di prova, non come una soluzione per tutti i giorni.",
+      "I test dicono dove serve davvero. In Blender una RTX Pro 6000 collegata a un MacBook Air M4 chiude una scena di prova in 6,9 secondi invece di circa 60, e nell'inferenza locale un modello piccolo come Llama 3.2 3B passa da 43 a 221 token al secondo. Con due AMD Radeon RX 9070 XT il lavoro su un modello Qwen3 da 33 GB raddoppia. Il limite è il collegamento: circa 3 GB/s, meno di uno slot PCIe interno.",
+      "Anche il prezzo fa parte del quadro. AppleInsider calcola un adattatore USB4-PCIe da 187 dollari più un alimentatore da 750 watt, o da 1.200 per le schede più esigenti, oppure un box Thunderbolt 5 completo da circa 600 dollari, senza contare la scheda. Il driver è passato alla versione 0.3.1 il 1° gennaio; per ora non è noto se Geerling lo porterà su altri Mac oltre ai due modelli M4 su cui l'ha provato."
+     ]
+    }
+   },
+   "iphone-base-2026-primi-prodotti-2027": {
+    "title": "Il 2026 è passato senza un nuovo iPhone base. I primi prodotti del 2027 fra febbraio e marzo",
+    "sintesi": "Per la prima volta dal 2007 Apple non ha presentato un iPhone standard in un anno; secondo Gurman iPhone 18 e 18e arrivano fra febbraio e marzo.",
+    "descrizione": "Dall'iPhone originale all'iPhone 17, ogni anno solare aveva avuto il suo nuovo iPhone standard. Il 2026 ha interrotto una serie di 19 anni: a settembre sono arrivati iPhone 18 Pro, 18 Pro Max e il pieghevole iPhone Duo, mentre nella fascia base il modello più recente resta l'iPhone 17, affiancato a marzo dal 17e.\n\nSecondo Mark Gurman di Bloomberg, la prima tornata del 2027 cadrà fra febbraio e marzo con iPhone 18, iPhone 18e, un iPad base aggiornato, il nuovo MacBook Neo e un MacBook Air rivisto. MacRumors non esclude due appuntamenti, uno fra febbraio e inizio marzo e l'altro fra fine marzo e aprile. iPhone Air 2, iPad Air e iPad Pro sono attesi più avanti nella prima metà dell'anno, perché sono più indietro nella produzione. Fra l'iPhone 17 e il suo successore passeranno così 17-18 mesi invece del solito anno.",
+    "approfondimento": {
+     "titolo": "Il ventennale dell'iPhone cade nell'anno del calendario diviso",
+     "punto": "Il 2027 sarà l'anno dei vent'anni dell'iPhone e, secondo le previsioni, quello con più modelli nuovi di sempre. Dieci anni fa l'anniversario portò Face ID; questa volta l'attesa si divide fra la primavera dei modelli accessibili e un autunno con quattro iPhone.",
+     "sotto": [
+      "Il calendario nuovo divide la gamma in due momenti. In primavera escono i prodotti più accessibili, iPhone base ed e, iPad e MacBook d'ingresso; in autunno i Pro e il pieghevole. È lo schema che Gurman descriveva già a maggio 2026, e il 2026 lo ha reso visibile con l'iPhone base che ha saltato un giro. Macitynet, riprendendo Gurman, parla di un numero di iPhone mai visto in un solo anno e di almeno una quindicina di prodotti, fra Mac, iPad, occhiali intelligenti, AirPods con telecamere e persino un robot per la casa.",
+      "L'autunno è quello del ventesimo anniversario. AppleInsider ricorda che al decimo Apple rispose con iPhone X e Face ID, e che le attese questa volta sono alte: si parla di iPhone 19 Pro e 19 Pro Max, di un iPhone 20 con schermo curvo sui quattro lati e un corpo quasi tutto in vetro, e di un iPhone Duo 2, insieme ad Apple Watch Series 13, Watch Ultra 5 e nuovi MacBook Pro. Nella prima metà dell'anno dovrebbero arrivare anche i primi occhiali smart di Apple, rivali dei Ray-Ban di Meta.",
+      "Le domande aperte sono due. Per la primavera, se Apple presenterà tutto insieme o in due tempi, come ipotizza MacRumors. Per il resto dell'anno, quanto delle funzioni di intelligenza artificiale legate ai prodotti nuovi arriverà davvero: Macitynet indica in Siri e nell'AI la sfida decisiva, con le incognite maggiori per chi vive in Europa. Per ora nessuna di queste date è confermata da Apple."
+     ]
+    }
+   },
+   "apple-music-prototipo-ai-gemini": {
+    "title": "Apple ha provato un'app Musica che sceglie i brani con l'intelligenza artificiale",
+    "sintesi": "In iOS 27 c'è una versione nascosta delle schede Novità e Libreria di Apple Music con suggerimenti generati dall'AI; il prototipo usa Gemini 3 Flash di Google.",
+    "descrizione": "L'esploratore di codice pdfu ha pubblicato su X le schermate di un prototipo di Apple Music che Apple tiene disattivato in iOS 27 fin dalla prima beta. La scheda Novità diventerebbe «Actually New», con raccolte costruite su chi ascolta e un pulsante per chiedere musica in una chat; il tasto Play principale farebbe partire un mix di circa 50 brani scelti in base alle abitudini. La Libreria terrebbe in cima gli ultimi aggiunti e sotto raggrupperebbe la musica per genere, periodo o attività, con raccolte come «Dust Off the Grooves», che ripesca brani molto ascoltati e poi dimenticati.\n\nSecondo iClarified il prototipo usa di default Gemini 3 Flash di Google. Apple non ha confermato nulla: AppleInsider ipotizza che il ridisegno fosse pensato per il lancio di iOS 27 e sia stato poi rimandato, e non è chiaro se arriverà mai.",
+    "approfondimento": {
+     "titolo": "Dalla musica salvata a quella proposta: cosa cambierebbe nella Libreria",
+     "punto": "Il prototipo non aggiunge una funzione: sposta il centro dell'app dalla musica che si è scelto di tenere a quella che il sistema propone. Per ora resta dietro un'opzione spenta, e non si sa se ne uscirà.",
+     "sotto": [
+      "La Libreria è il posto dove si ritrova quello che si è aggiunto. Nel prototipo diventa una pagina composta: gli ultimi arrivi in alto, poi raccolte per genere, periodo o attività, e proposte come «Dust Off the Grooves», costruite su quello che si ascoltava spesso e si è smesso di ascoltare. La scheda Novità segue lo stesso principio: il Play principale non avvia un album ma un mix di una cinquantina di brani, e la chat permette di chiedere musica a parole.",
+      "Il dettaglio di Gemini 3 Flash va letto con cautela. È il modello impostato di default nel prototipo, secondo iClarified, e non dice quale userebbe una versione definitiva. Apple Music ha già ricevuto funzioni di intelligenza artificiale con iOS 27, come AutoMix e l'integrazione con Siri AI, e a dicembre nel codice erano comparse anche anteprime di album e playlist in stile Storie. Il ridisegno delle due schede sarebbe però il cambiamento più visibile.",
+      "Le domande restano aperte. Non è noto se Apple abbia rinunciato o solo rimandato, né se una versione finale si appoggerebbe ancora a un modello di Google. AppleInsider nota che le modifiche erano nascoste già nella prima versione di iOS 27, non in un aggiornamento successivo, e ne deduce che il lancio sia stato considerato e poi spostato: un'ipotesi della testata, non una conferma."
+     ]
+    }
+   },
+   "wallet-patenti-2027-connecticut": {
+    "title": "Le patenti nel Wallet sono in 16 stati americani. Il Connecticut arriva cinque anni dopo l'annuncio",
+    "sintesi": "Il Connecticut punta a portare la patente digitale nel Wallet di iPhone entro agosto 2027; North Carolina e Utah sono in preparazione.",
+    "descrizione": "La patente e la carta d'identità nel Wallet di iPhone e Apple Watch sono disponibili in 16 stati americani, a Porto Rico e, in Giappone, con la My Number Card. Il prossimo dovrebbe essere il Connecticut: a novembre lo stato ha lanciato una sua app per l'identità digitale, e IDEMIA, l'azienda che l'ha sviluppata, ha detto che il supporto ai portafogli di Apple, Google e Samsung è «coming soon». Un comunicato del governatore Ned Lamont di maggio 2026 fissa l'obiettivo ad agosto 2027. Apple aveva annunciato l'adesione del Connecticut nel settembre 2021.\n\nNorth Carolina e Utah sono in preparazione: la North Carolina puntava a dicembre 2026, ha mancato la data e ora indica la primavera. Dove lo stato manca resta l'ID digitale che Apple ha introdotto con iOS 26 a partire dal passaporto: vale ai controlli TSA e, ricorda 9to5Mac, per dimostrare la maggiore età che Texas e California ora chiedono per sbloccare tutte le funzioni di iOS.",
+    "approfondimento": {
+     "titolo": "Apple ha aggirato gli stati con il passaporto. La patente resta loro",
+     "punto": "Ogni patente nel Wallet dipende da una motorizzazione che deve costruire il proprio sistema: per questo gli annunci di Apple arrivano anni prima delle date vere. L'ID digitale creato dal passaporto è stato il modo di non aspettare.",
+     "sotto": [
+      "Il caso del Connecticut mostra i tempi. Nel settembre 2021 Apple lo aveva messo fra i primi stati «iscritti»; cinque anni dopo lo stato ha lanciato prima una sua app, affidata a IDEMIA, e solo in un secondo momento arriverà ai portafogli dei telefoni. Kentucky e Mississippi risultano impegnati da anni senza una data, e la North Carolina ha già spostato la sua di qualche mese. L'elenco di Apple dice chi ha aderito, non quando la funzione sarà pronta.",
+      "Con iOS 26 Apple ha preso un'altra strada. L'ID digitale creato dal passaporto statunitense non chiede nulla agli stati e vale ai controlli TSA. 9to5Mac fa notare che la sua utilità è cresciuta per una ragione diversa: le leggi di Texas e California che obbligano a verificare l'età su iOS. Chi non risulta maggiorenne può trovare limiti nelle app da scaricare, e l'ID nel Wallet è uno dei modi per dimostrarlo senza mandare altri documenti, insieme a un selfie, a una patente fisica o a una carta di credito.",
+      "Anche dove esiste, l'accettazione resta ristretta: MacRumors parla di alcuni aeroporti, alcuni esercizi e alcune app. Per usarla si apre il Wallet, si tocca il più, si sceglie patente o documento d'identità e poi il proprio stato; al momento di mostrarla basta avvicinare iPhone o Apple Watch a un lettore. Fuori dagli Stati Uniti e da Porto Rico, l'elenco di MacRumors cita solo la carta giapponese."
+     ]
+    }
+   },
+   "carplay-ultra-2026-solo-aston-martin": {
+    "title": "CarPlay Ultra chiude il 2026 senza un marchio nuovo. C'è ancora solo Aston Martin",
+    "sintesi": "A un anno e mezzo dal lancio CarPlay Ultra resta sulle sole Aston Martin: nel 2026 nessun altro costruttore l'ha adottato, e una previsione di Gurman si chiude smentita.",
+    "descrizione": "CarPlay Ultra, la versione di CarPlay che si estende a tutti gli schermi dell'auto, è uscito a maggio 2025 e per tutto il 2026 è rimasto sulle sole Aston Martin, auto da sei cifre. MacRumors parla di un traguardo deludente e spera in una ripartenza nel 2027. Apple lo aveva mostrato per la prima volta alla WWDC 2022 con una lunga lista di marchi partner, da Audi a Volvo passando per Ford, Honda, Mercedes-Benz e Porsche, e indicava le prime auto per il 2024; la data è slittata più volte.\n\nIl bilancio chiude anche una previsione di Mark Gurman, che dava CarPlay Ultra su almeno un modello Hyundai o Kia entro la fine del 2026: non è successo. Sul forum di MacRumors il pezzo ha raccolto 56 commenti, divisi fra chi difende un'interfaccia unica per tutta l'auto e chi considera il progetto troppo ambizioso.",
+    "approfondimento": {
+     "titolo": "Quattordici marchi promessi nel 2022, uno solo su strada",
+     "punto": "Fra la lista del 2022 e le auto del 2026 c'è una domanda che ogni costruttore deve farsi: quanto dell'auto lasciare ad Apple. BMW ha già risposto di no, per tenersi i dati delle sue vetture; gli altri per ora non hanno dato una data.",
+     "sotto": [
+      "Il nuovo CarPlay nasceva come un'estensione profonda: non più solo lo schermo centrale, ma tutti gli schermi dell'auto, quadro strumenti compreso. Alla WWDC 2022 la lista comprendeva Acura, Audi, Ford, Honda, Infiniti, Jaguar, Land Rover, Lincoln, Mercedes-Benz, Nissan, Polestar, Porsche, Renault e Volvo. Nel maggio 2025 è arrivata la prima auto, un'Aston Martin, e il 2026 non ne ha aggiunte altre.",
+      "Il motivo non l'ha spiegato nessun costruttore, con un'eccezione: BMW ha detto che non adotterà CarPlay Ultra perché vuole tenere in casa i dati delle sue auto. È un'indicazione di quanto sia delicato cedere il cruscotto, la parte dell'auto che i marchi considerano più loro. Mark Gurman si aspettava almeno un modello Hyundai o Kia entro la fine del 2026; la previsione è scaduta senza che succedesse. 9to5Mac tiene aggiornato l'elenco di chi ha promesso il sistema, con le date annunciate.",
+      "Sul forum di MacRumors le reazioni vanno in due direzioni. C'è chi ne deduce che Apple avrebbe dovuto costruire un'auto sua e chi difende l'idea di restare in un'unica interfaccia anche per le funzioni dell'auto. Per ora non è noto se il 2027 porterà un secondo marchio: MacRumors lo spera, ma non cita annunci."
+     ]
+    }
+   },
+   "apple-store-tre-chiusure-gennaio": {
+    "title": "Tre Apple Store chiudono per lavori a gennaio, fra cui Manchester Arndale",
+    "sintesi": "King of Prussia chiude dal 10 gennaio, Manchester Arndale dal 17 e Southdale dal 24: secondo MacRumors resteranno chiusi probabilmente per diversi mesi.",
+    "descrizione": "Apple ha fissato le date di chiusura di tre negozi da ristrutturare: Apple King of Prussia, vicino a Philadelphia, dal 10 gennaio; Apple Manchester Arndale, in Inghilterra, dal 17; Apple Southdale, nell'area di Minneapolis, dal 24. Secondo MacRumors resteranno chiusi probabilmente per diversi mesi. A dicembre la chiusura di King of Prussia era stata annunciata senza una data: ora la data c'è, e nell'elenco sono entrati altri due negozi."
+   },
+   "webkit-exploit-pubblico-14-ore": {
+    "title": "Una falla di WebKit già corretta ha ora un attacco pubblico. In 14 ore era su siti attivi",
+    "sintesi": "Il codice per sfruttare una falla di WebKit chiusa in iOS 27.3 è diventato in 14 ore un kit usato su siti attivi: basta aprire la pagina su un iPhone non aggiornato.",
+    "descrizione": "Una vulnerabilità di WebKit, il motore di Safari, corretta con iOS 27.3 ha ora un codice di attacco pubblico. Secondo i ricercatori citati da 9to5Mac nella rubrica mensile Security Bite, 14 ore dopo la pubblicazione un kit funzionante, chiamato «d0wnp0ur», era già in uso su siti web attivi. Non serve scaricare o installare nulla: basta aprire la pagina su un iPhone con iOS 27 non aggiornato.\n\nIl bilancio di dicembre ricorda anche la falla nei backup chiusa da iOS 27.3.1 il 21 dicembre, sfruttata contro bersagli specifici e scoperta da Maddie Stone di OpenAI e Bill Marczak di Citizen Lab, e il nuovo accesso al disco di macOS 27.3: a un'app si danno cartelle precise invece dell'intero disco, e un indicatore blu nella barra dei menu segnala quando un'app ne controlla un'altra."
+   },
+   "iphone-welcome-to-2007": {
+    "title": "Vent'anni fa Apple annunciava l'iPhone senza nominarlo: «Welcome to 2007»",
+    "sintesi": "Il 1° gennaio 2007, otto giorni prima dell'iPhone, il sito di Apple mostrava undici parole: «The first 30 years were just the beginning. Welcome to 2007.»",
+    "descrizione": "Il 1° gennaio 2007 la home page di Apple mostrava un logo illuminato e una frase scritta da Apple: «The first 30 years were just the beginning. Welcome to 2007.» Apple non aveva ancora confermato di lavorare a un telefono, e a settembre aveva già mostrato l'apparecchio che sarebbe diventato Apple TV, allora chiamato iTV. MacRumors ha ripescato le reazioni del suo forum: c'era chi chiedeva se bisognasse aspettare altri trent'anni per un iPhone, chi indovinava «iTV and Apple Phone» e chi non si aspettava grandi novità, solo Wi-Fi più veloce, Blu-ray e processori nuovi. Il 9 gennaio Steve Jobs presentò l'iPhone al Macworld di San Francisco. Apple aveva fatto qualcosa di simile nel 2002, prima dell'iMac a schermo piatto, con la scritta «Beyond the rumor sites. Way beyond.»"
+   },
+   "appleinsider-flop-2026": {
+    "title": "Per AppleInsider i flop del 2026 sono gli AirPods Max 2 e il nome di Siri AI",
+    "sintesi": "Nel bilancio dei peggiori momenti del 2026 AppleInsider boccia AirPods Max 2 e Studio Display, identici fuori ai precedenti, e i token a pagamento di Siri AI.",
+    "descrizione": "Nel podcast di fine anno i conduttori di AppleInsider hanno scelto i peggiori momenti di Apple nel 2026. Per Wesley il flop è doppio: AirPods Max 2 e il nuovo Studio Display sono identici fuori ai modelli precedenti; le cuffie hanno come vera novità il chip H2, e lo Studio Display base userebbe lo stesso pannello dell'iMac 5K originale, vecchio di oltre dieci anni. Per William il flop è Siri AI: riconosce che funziona davvero, ma critica il nome, un termine di cui tutti sono stanchi, e la scelta di far pagare l'uso dei token. I problemi di Siri AI con Apple Music, aggiunge il pezzo, sembrano ormai risolti."
+   },
+   "apple-tv-gennaio-neuromancer": {
+    "title": "Su Apple TV a gennaio arriva Neuromancer, con un documentario sui Fleetwood Mac",
+    "sintesi": "Il mese di Apple TV porta tre serie nuove, fra cui l'adattamento di Neuromancer di William Gibson, e il documentario Fleetwood Mac: The Chain di Frank Marshall.",
+    "descrizione": "La novità più attesa di gennaio su Apple TV è Neuromancer, la serie tratta dal romanzo cyberpunk di William Gibson, con Callum Turner nel ruolo di Case e Briana Middleton in quello di Molly; nel cast anche Max Irons, Dane DeHaan ed Emma Laird. Debutta il 22 gennaio. Fra le altre serie del mese ci sono una con Hugh Laurie nei panni di un boss criminale tradito e rinchiuso nel carcere di Staplehurst e una commedia con Elizabeth Banks. Arriva anche Fleetwood Mac: The Chain, il documentario di Frank Marshall sulla band che ha venduto oltre 220 milioni di dischi. Apple TV è compreso anche in Apple One."
+   },
+   "appleworld-1987-macintosh-ii": {
+    "title": "Nel 1987, senza Jobs, Apple presentava il primo Mac a colori",
+    "sintesi": "A marzo 1987 Apple lanciò Macintosh SE e Macintosh II: il secondo, da 3.898 dollari, fu il primo Mac capace di usare uno schermo a colori.",
+    "descrizione": "AppleInsider torna a marzo 1987, vent'anni prima dell'iPhone. Steve Jobs era già fuori dall'azienda, John Sculley era amministratore delegato e la società si chiamava ancora Apple Computer. All'AppleWorld di Los Angeles furono presentati due Macintosh e un accessorio. Il Macintosh SE, disponibile subito, aveva un processore Motorola 68000 a 8 MHz, 1 MB di RAM e uno schermo monocromatico da 9 pollici, con due floppy o un floppy e un disco da 20 MB, a partire da 2.900 dollari. Il Macintosh II arrivò due mesi dopo in quantità limitate: processore 68020 a 16 MHz, dischi fino a 80 MB e, per la prima volta, il supporto agli schermi a colori, da 3.898 a 5.498 dollari."
+   }
+  }
+ },
+ "dopo": {
+  "intro": "Il primo giorno del 2027 porta più bilanci e calendari che annunci. Le testate fanno i conti con quello che il 2026 ha lasciato in sospeso, dalle auto con CarPlay Ultra alle patenti nel Wallet, e mettono in fila un anno che si apre con iPhone e Mac di primavera. La cosa più concreta arriva da fuori Apple: un driver scritto da uno sviluppatore indipendente riporta le schede video esterne sui Mac con chip Apple, dove Apple non le ha mai supportate.",
+  "top3": [
+   "Un driver non ufficiale riporta le schede video esterne sui Mac con chip Apple",
+   "Il 2026 è il primo anno senza un nuovo iPhone base: il 18 è atteso in primavera",
+   "CarPlay Ultra chiude il 2026 con la sola Aston Martin"
+  ],
+  "editoriale": {
+   "titolo": "Quando un annuncio di Apple dipende da qualcun altro",
+   "testo": [
+    "Nel settembre 2021 Apple annunciava il Connecticut fra i primi stati pronti a mettere la patente nel Wallet. Alla WWDC del 2022 mostrava il nuovo CarPlay con una lista di quattordici case automobilistiche e le prime auto previste per il 2024. Oggi il Connecticut indica agosto 2027 come obiettivo, e CarPlay Ultra ha chiuso il 2026 con un solo marchio, Aston Martin.",
+    "Perché due promesse così precise restano ferme per anni? In entrambi i casi Apple ha fatto la sua parte e poi ha dovuto aspettare. La patente digitale la rilascia lo stato, l'auto la progetta il costruttore, e nessuno dei due ha la fretta di chi ha visto l'annuncio. Quando ha potuto, Apple ha cercato un'altra strada: l'ID digitale creato dal passaporto, arrivato con iOS 26, non chiede niente agli stati. Per le auto una scorciatoia simile non c'è, e BMW ha già detto che i dati delle sue vetture preferisce tenerli per sé.",
+    "Chi legge un annuncio difficilmente separa la parte che Apple controlla da quella che non controlla, e il ritardo finisce per attribuirlo a lei. Il 2027 si apre con un calendario fitto di prodotti che dipendono soprattutto da Apple, e lì le attese saranno più facili da misurare. Per il resto, forse, conviene leggere le liste di partner come un elenco di intenzioni più che come un calendario."
+   ],
+   "notizie": [
+    "wallet-patenti-2027-connecticut",
+    "carplay-ultra-2026-solo-aston-martin",
+    "iphone-base-2026-primi-prodotti-2027"
+   ]
+  },
+  "news": {
+   "windfall-egpu-mac-apple-silicon": {
+    "title": "Un driver non ufficiale riporta le schede video esterne sui Mac con chip Apple",
+    "sintesi": "Windfall, scritto da Jeff Geerling, fa funzionare schede AMD e Nvidia esterne su Mac mini e MacBook Air M4, a patto di disattivare la protezione di sistema SIP.",
+    "descrizione": "Jeff Geerling ha pubblicato Windfall, un driver non ufficiale che fa funzionare schede video AMD e Nvidia collegate via Thunderbolt ai Mac con chip Apple, dove Apple non ha mai supportato le GPU esterne. I tentativi precedenti servivano solo a far girare modelli di intelligenza artificiale; Windfall fa funzionare anche la scrivania di macOS, pilota più schermi e accelera i video. Geerling l'ha scritto con l'aiuto di Claude, partendo dalla workstation Arm a 128 core su cui a Natale aveva fatto girare macOS 27.\n\nNei test di AppleInsider, con una Nvidia RTX Pro 6000 da 13.000 dollari un Mac mini M4 fa 357.621 punti in Geekbench 7 Metal, contro i 363.052 di un Mac Studio M5 Ultra e i 55.821 della sua grafica integrata. Le condizioni sono pesanti: va disattivato SIP, la protezione dell'integrità di sistema, il Mac non va più in stop e servono macOS 27 e Thunderbolt 4 o 5. È provato solo su Mac mini e MacBook Air M4, e Geerling sconsiglia di usarlo fuori da un ambiente di prova.",
+    "approfondimento": {
+     "titolo": "Apple ha lasciato le GPU esterne ai Mac Intel. Le riporta uno sviluppatore",
+     "punto": "La pagina di supporto di Apple sulle GPU esterne parla ancora solo di Mac con processore Intel. Windfall mostra quanta potenza resta fuori dai Mac con chip Apple, e che cosa bisogna sacrificare per usarla aggirando le protezioni del sistema.",
+     "sotto": [
+      "Con i chip Apple la grafica è diventata parte del processore, e il supporto alle schede esterne, offerto sui Mac Intel, non è stato portato avanti. Per caricare un driver di questo tipo bisogna spegnere SIP, la protezione che impedisce di modificare i file di sistema, oppure usare un account sviluppatore. È il motivo per cui Geerling lo presenta come uno strumento di sviluppo e di prova, non come una soluzione per tutti i giorni.",
+      "I test dicono dove serve davvero. In Blender una RTX Pro 6000 collegata a un MacBook Air M4 chiude una scena di prova in 6,9 secondi invece di circa 60, e nell'inferenza locale un modello piccolo come Llama 3.2 3B passa da 43 a 221 token al secondo. Con due AMD Radeon RX 9070 XT il lavoro su un modello Qwen3 da 33 GB raddoppia. Il limite è il collegamento: circa 3 GB/s, meno di uno slot PCIe interno.",
+      "Poi c'è la spesa. AppleInsider calcola un adattatore USB4-PCIe da 187 dollari più un alimentatore da 750 watt, o da 1.200 per le schede più esigenti, oppure un box Thunderbolt 5 completo da circa 600 dollari, senza contare la scheda. Il driver è passato alla versione 0.3.1 il 1° gennaio; per ora non è noto se Geerling lo porterà su altri Mac oltre ai due modelli M4 su cui l'ha provato."
+     ]
+    }
+   },
+   "iphone-base-2026-primi-prodotti-2027": {
+    "title": "Il 2026 è passato senza un nuovo iPhone base. I primi prodotti del 2027 fra febbraio e marzo",
+    "sintesi": "Per la prima volta dal 2007 Apple non ha presentato un iPhone standard in un anno; secondo Gurman iPhone 18 e 18e arrivano fra febbraio e marzo.",
+    "descrizione": "Dall'iPhone originale all'iPhone 17, ogni anno solare aveva avuto il suo nuovo iPhone standard. Il 2026 ha interrotto una serie di 19 anni: a settembre sono arrivati iPhone 18 Pro, 18 Pro Max e il pieghevole iPhone Duo, mentre nella fascia base il modello più recente resta l'iPhone 17, affiancato a marzo dal 17e.\n\nSecondo Mark Gurman di Bloomberg, i primi annunci del 2027 arriveranno fra febbraio e marzo con iPhone 18, iPhone 18e, un iPad base aggiornato, il nuovo MacBook Neo e un MacBook Air rivisto. MacRumors non esclude due appuntamenti, uno fra febbraio e inizio marzo e l'altro fra fine marzo e aprile. iPhone Air 2, iPad Air e iPad Pro sono attesi più avanti nella prima metà dell'anno, perché sono più indietro nella produzione. Fra l'iPhone 17 e il suo successore passeranno così 17-18 mesi invece del solito anno.",
+    "approfondimento": {
+     "titolo": "I vent'anni dell'iPhone in un anno diviso in due",
+     "punto": "Il 2027 sarà l'anno dei vent'anni dell'iPhone e, secondo le previsioni, quello con più modelli nuovi di sempre. Dieci anni fa l'anniversario portò Face ID; questa volta l'attesa si divide fra la primavera dei modelli accessibili e un autunno con quattro iPhone.",
+     "sotto": [
+      "Il calendario nuovo divide la gamma in due momenti. In primavera escono i prodotti più accessibili, iPhone base ed e, iPad e MacBook d'ingresso; in autunno i Pro e il pieghevole. È lo schema che Gurman descriveva già a maggio 2026, e il 2026 lo ha reso visibile con l'iPhone base che ha saltato un giro. Macitynet, riprendendo Gurman, parla di un numero di iPhone mai visto in un solo anno e di almeno una quindicina di prodotti, fra Mac, iPad, occhiali intelligenti, AirPods con telecamere e persino un robot per la casa.",
+      "L'autunno è quello del ventesimo anniversario. AppleInsider ricorda che al decimo Apple rispose con iPhone X e Face ID, e che le attese questa volta sono alte: si parla di iPhone 19 Pro e 19 Pro Max, di un iPhone 20 con schermo curvo sui quattro lati e un corpo quasi tutto in vetro, e di un iPhone Duo 2, insieme ad Apple Watch Series 13, Watch Ultra 5 e nuovi MacBook Pro. Nella prima metà dell'anno dovrebbero arrivare anche i primi occhiali smart di Apple, rivali dei Ray-Ban di Meta.",
+      "Le domande aperte sono due. Per la primavera, se Apple presenterà tutto insieme o in due tempi, come ipotizza MacRumors. Per il resto dell'anno, quanto delle funzioni di intelligenza artificiale legate ai prodotti nuovi arriverà davvero: Macitynet indica in Siri e nell'AI la sfida decisiva, con le incognite maggiori per chi vive in Europa. Per ora nessuna di queste date è confermata da Apple."
+     ]
+    }
+   },
+   "apple-music-prototipo-ai-gemini": {
+    "title": "Apple ha provato un'app Musica che sceglie i brani con l'intelligenza artificiale",
+    "sintesi": "In iOS 27 c'è una versione nascosta delle schede Novità e Libreria di Apple Music con suggerimenti generati dall'AI; il prototipo usa Gemini 3 Flash di Google.",
+    "descrizione": "L'esploratore di codice pdfu ha pubblicato su X le schermate di un prototipo di Apple Music che Apple tiene disattivato in iOS 27 fin dalla prima beta. La scheda Novità diventerebbe «Actually New», con raccolte costruite su chi ascolta e un pulsante per chiedere musica in una chat; il tasto Play principale farebbe partire un mix di circa 50 brani scelti in base alle abitudini. La Libreria terrebbe in cima gli ultimi aggiunti e sotto raggrupperebbe la musica per genere, periodo o attività, con raccolte come «Dust Off the Grooves», che ripesca brani molto ascoltati e poi dimenticati.\n\nSecondo iClarified il prototipo usa di default Gemini 3 Flash di Google. Apple non ha confermato nulla: AppleInsider ipotizza che il ridisegno fosse pensato per il lancio di iOS 27 e sia stato poi rimandato, e non è chiaro se arriverà mai.",
+    "approfondimento": {
+     "titolo": "Dalla musica salvata a quella proposta: cosa cambierebbe nella Libreria",
+     "punto": "Il prototipo sposta il centro dell'app dalla musica che si è scelto di tenere a quella che propone il sistema. Per ora resta dietro un'opzione spenta, e non si sa se ne uscirà.",
+     "sotto": [
+      "La Libreria è il posto dove si ritrova quello che si è aggiunto. Nel prototipo diventa una pagina composta: gli ultimi arrivi in alto, poi raccolte per genere, periodo o attività, e proposte come «Dust Off the Grooves», costruite su quello che si ascoltava spesso e si è smesso di ascoltare. La scheda Novità segue lo stesso principio: il Play principale non avvia un album ma un mix di una cinquantina di brani, e la chat permette di chiedere musica a parole.",
+      "Il dettaglio di Gemini 3 Flash va letto con cautela. È il modello impostato di default nel prototipo, secondo iClarified, e non dice quale userebbe una versione definitiva. Apple Music ha già ricevuto funzioni di intelligenza artificiale con iOS 27, come AutoMix e l'integrazione con Siri AI, e a dicembre nel codice erano comparse anche anteprime di album e playlist in stile Storie. Il ridisegno delle due schede sarebbe però il cambiamento più visibile.",
+      "Le domande restano aperte. Non è noto se Apple abbia rinunciato o solo rimandato, né se una versione finale si appoggerebbe ancora a un modello di Google. AppleInsider nota che le modifiche erano nascoste già nella prima versione di iOS 27, non in un aggiornamento successivo, e ne deduce che il lancio sia stato considerato e poi spostato: un'ipotesi della testata, non una conferma."
+     ]
+    }
+   },
+   "wallet-patenti-2027-connecticut": {
+    "title": "Le patenti nel Wallet sono in 16 stati americani. Il Connecticut arriva cinque anni dopo l'annuncio",
+    "sintesi": "Il Connecticut punta a portare la patente digitale nel Wallet di iPhone entro agosto 2027; North Carolina e Utah sono in preparazione.",
+    "descrizione": "La patente e la carta d'identità nel Wallet di iPhone e Apple Watch sono disponibili in 16 stati americani, a Porto Rico e, in Giappone, con la My Number Card. Il prossimo dovrebbe essere il Connecticut: a novembre lo stato ha lanciato una sua app per l'identità digitale, e IDEMIA, l'azienda che l'ha sviluppata, ha detto che il supporto ai portafogli di Apple, Google e Samsung è «coming soon». Un comunicato del governatore Ned Lamont di maggio 2026 fissa l'obiettivo ad agosto 2027. Apple aveva annunciato l'adesione del Connecticut nel settembre 2021.\n\nNorth Carolina e Utah sono in preparazione: la North Carolina puntava a dicembre 2026, ha mancato la data e ora indica la primavera. Dove lo stato manca resta l'ID digitale che Apple ha introdotto con iOS 26 a partire dal passaporto: vale ai controlli TSA e, ricorda 9to5Mac, per dimostrare la maggiore età che Texas e California ora chiedono per sbloccare tutte le funzioni di iOS.",
+    "approfondimento": {
+     "titolo": "Apple ha aggirato gli stati con il passaporto. La patente resta loro",
+     "punto": "Ogni patente nel Wallet dipende da una motorizzazione che deve costruire il proprio sistema: per questo gli annunci di Apple arrivano anni prima delle date vere. L'ID digitale creato dal passaporto è stato il modo di non aspettare.",
+     "sotto": [
+      "Il caso del Connecticut mostra i tempi. Nel settembre 2021 Apple lo aveva messo fra i primi stati «iscritti»; cinque anni dopo lo stato ha lanciato prima una sua app, affidata a IDEMIA, e solo in un secondo momento arriverà ai portafogli dei telefoni. Kentucky e Mississippi risultano impegnati da anni senza una data, e la North Carolina ha già spostato la sua di qualche mese. L'elenco di Apple dice chi ha aderito, non quando la funzione sarà pronta.",
+      "Con iOS 26 Apple ha preso un'altra strada. L'ID digitale creato dal passaporto statunitense non chiede nulla agli stati e vale ai controlli TSA. 9to5Mac fa notare che la sua utilità è cresciuta per una ragione diversa: le leggi di Texas e California che obbligano a verificare l'età su iOS. Chi non risulta maggiorenne può trovare limiti nelle app da scaricare, e l'ID nel Wallet è uno dei modi per dimostrarlo senza mandare altri documenti, insieme a un selfie, a una patente fisica o a una carta di credito.",
+      "Anche dove esiste, l'accettazione resta ristretta: MacRumors parla di alcuni aeroporti, alcuni esercizi e alcune app. Per usarla si apre il Wallet, si tocca il più, si sceglie patente o documento d'identità e poi il proprio stato; al momento di mostrarla basta avvicinare iPhone o Apple Watch a un lettore. Fuori dagli Stati Uniti e da Porto Rico, l'elenco di MacRumors cita solo la carta giapponese."
+     ]
+    }
+   },
+   "carplay-ultra-2026-solo-aston-martin": {
+    "title": "CarPlay Ultra chiude il 2026 senza un marchio nuovo. C'è ancora solo Aston Martin",
+    "sintesi": "A un anno e mezzo dal lancio CarPlay Ultra resta sulle sole Aston Martin: nel 2026 nessun altro costruttore l'ha adottato, e una previsione di Gurman si chiude smentita.",
+    "descrizione": "CarPlay Ultra, la versione di CarPlay che si estende a tutti gli schermi dell'auto, è uscito a maggio 2025 e per tutto il 2026 è rimasto sulle sole Aston Martin, auto da sei cifre. MacRumors parla di un traguardo deludente e spera in una ripartenza nel 2027. Apple lo aveva mostrato per la prima volta alla WWDC 2022 con una lunga lista di marchi partner, da Audi a Volvo passando per Ford, Honda, Mercedes-Benz e Porsche, e indicava le prime auto per il 2024; la data è slittata più volte.\n\nIl bilancio chiude anche una previsione di Mark Gurman, che dava CarPlay Ultra su almeno un modello Hyundai o Kia entro la fine del 2026: non è successo. Sul forum di MacRumors il pezzo ha raccolto 56 commenti, divisi fra chi difende un'interfaccia unica per tutta l'auto e chi considera il progetto troppo ambizioso.",
+    "approfondimento": {
+     "titolo": "Quattordici marchi promessi nel 2022, uno solo su strada",
+     "punto": "Fra la lista del 2022 e le auto del 2026 c'è una domanda che ogni costruttore deve farsi: quanto dell'auto lasciare ad Apple. BMW ha già risposto di no, per tenersi i dati delle sue vetture; gli altri per ora non hanno dato una data.",
+     "sotto": [
+      "Il nuovo CarPlay nasceva come un'estensione profonda: non più solo lo schermo centrale, ma tutti gli schermi dell'auto, quadro strumenti compreso. Alla WWDC 2022 la lista comprendeva Acura, Audi, Ford, Honda, Infiniti, Jaguar, Land Rover, Lincoln, Mercedes-Benz, Nissan, Polestar, Porsche, Renault e Volvo. Nel maggio 2025 è arrivata la prima auto, un'Aston Martin, e il 2026 non ne ha aggiunte altre.",
+      "Il motivo non l'ha spiegato nessun costruttore, con un'eccezione: BMW ha detto che non adotterà CarPlay Ultra perché vuole tenere in casa i dati delle sue auto. Lascia capire quanto possa essere delicato cedere il cruscotto, la parte dell'auto che i marchi considerano più loro. Mark Gurman si aspettava almeno un modello Hyundai o Kia entro la fine del 2026; la previsione è scaduta senza che succedesse. 9to5Mac tiene aggiornato l'elenco di chi ha promesso il sistema, con le date annunciate.",
+      "Sul forum di MacRumors le reazioni vanno in due direzioni. C'è chi ne deduce che Apple avrebbe dovuto costruire un'auto sua e chi difende l'idea di restare in un'unica interfaccia anche per le funzioni dell'auto. Per ora non è noto se il 2027 porterà un secondo marchio: MacRumors lo spera, ma non cita annunci."
+     ]
+    }
+   },
+   "apple-store-tre-chiusure-gennaio": {
+    "title": "Tre Apple Store chiudono per lavori a gennaio, fra cui Manchester Arndale",
+    "sintesi": "King of Prussia chiude dal 10 gennaio, Manchester Arndale dal 17 e Southdale dal 24: secondo MacRumors resteranno chiusi probabilmente per diversi mesi.",
+    "descrizione": "Apple ha fissato le date di chiusura di tre negozi da ristrutturare: Apple King of Prussia, vicino a Philadelphia, dal 10 gennaio; Apple Manchester Arndale, in Inghilterra, dal 17; Apple Southdale, nell'area di Minneapolis, dal 24. Secondo MacRumors resteranno chiusi probabilmente per diversi mesi. A dicembre la chiusura di King of Prussia era stata annunciata senza una data: ora la data c'è, e nell'elenco sono entrati altri due negozi."
+   },
+   "webkit-exploit-pubblico-14-ore": {
+    "title": "Una falla di WebKit già corretta ha ora un attacco pubblico. In 14 ore era su siti attivi",
+    "sintesi": "Il codice per sfruttare una falla di WebKit chiusa in iOS 27.3 è diventato in 14 ore un kit usato su siti attivi: basta aprire la pagina su un iPhone non aggiornato.",
+    "descrizione": "Una vulnerabilità di WebKit, il motore di Safari, corretta con iOS 27.3 ha ora un codice di attacco pubblico. Secondo i ricercatori citati da 9to5Mac nella rubrica mensile Security Bite, 14 ore dopo la pubblicazione un kit funzionante, chiamato «d0wnp0ur», era già in uso su siti web attivi. Non serve scaricare o installare nulla: basta aprire la pagina su un iPhone con iOS 27 non aggiornato.\n\nIl bilancio di dicembre ricorda anche la falla nei backup chiusa da iOS 27.3.1 il 21 dicembre, sfruttata contro bersagli specifici e scoperta da Maddie Stone di OpenAI e Bill Marczak di Citizen Lab, e il nuovo accesso al disco di macOS 27.3: a un'app si danno cartelle precise invece dell'intero disco, e un indicatore blu nella barra dei menu segnala quando un'app ne controlla un'altra."
+   },
+   "iphone-welcome-to-2007": {
+    "title": "Vent'anni fa Apple annunciava l'iPhone senza nominarlo: «Welcome to 2007»",
+    "sintesi": "Il 1° gennaio 2007, otto giorni prima dell'iPhone, il sito di Apple mostrava undici parole: «The first 30 years were just the beginning. Welcome to 2007.»",
+    "descrizione": "Il 1° gennaio 2007 la home page di Apple mostrava un logo illuminato e una frase: «The first 30 years were just the beginning. Welcome to 2007.» Apple non aveva ancora confermato di lavorare a un telefono; a settembre aveva mostrato l'apparecchio che sarebbe diventato Apple TV, allora chiamato iTV. MacRumors ha ripescato le reazioni del suo forum: c'era chi chiedeva se bisognasse aspettare altri trent'anni per un iPhone, chi indovinava «iTV and Apple Phone» e chi non si aspettava grandi novità, solo Wi-Fi più veloce, Blu-ray e processori nuovi. Il 9 gennaio Steve Jobs presentò l'iPhone al Macworld di San Francisco. Apple aveva fatto qualcosa di simile nel 2002, prima dell'iMac a schermo piatto, con la scritta «Beyond the rumor sites. Way beyond.»"
+   },
+   "appleinsider-flop-2026": {
+    "title": "Per AppleInsider i flop del 2026 sono gli AirPods Max 2 e il nome di Siri AI",
+    "sintesi": "Nel bilancio dei peggiori momenti del 2026 AppleInsider boccia AirPods Max 2 e Studio Display, identici fuori ai precedenti, e i token a pagamento di Siri AI.",
+    "descrizione": "Nel podcast di fine anno i conduttori di AppleInsider hanno scelto i peggiori momenti di Apple nel 2026. Per Wesley il flop è doppio: AirPods Max 2 e il nuovo Studio Display sono identici fuori ai modelli precedenti; le cuffie hanno come vera novità il chip H2, e lo Studio Display base userebbe lo stesso pannello dell'iMac 5K originale, vecchio di oltre dieci anni. Per William il flop è Siri AI: riconosce che funziona davvero, ma critica il nome, un termine di cui tutti sono stanchi, e la scelta di far pagare l'uso dei token. I problemi di Siri AI con Apple Music, aggiunge il pezzo, sembrano ormai risolti."
+   },
+   "apple-tv-gennaio-neuromancer": {
+    "title": "Su Apple TV a gennaio arriva Neuromancer, con un documentario sui Fleetwood Mac",
+    "sintesi": "Il mese di Apple TV porta tre serie nuove, fra cui l'adattamento di Neuromancer di William Gibson, e il documentario Fleetwood Mac: The Chain di Frank Marshall.",
+    "descrizione": "La novità più attesa di gennaio su Apple TV è Neuromancer, la serie tratta dal romanzo cyberpunk di William Gibson, con Callum Turner nel ruolo di Case e Briana Middleton in quello di Molly; nel cast anche Max Irons, Dane DeHaan ed Emma Laird. Debutta il 22 gennaio. Fra le altre serie del mese ci sono una con Hugh Laurie nei panni di un boss criminale tradito e rinchiuso nel carcere di Staplehurst e una commedia con Elizabeth Banks. Arriva anche Fleetwood Mac: The Chain, il documentario di Frank Marshall sulla band che ha venduto oltre 220 milioni di dischi. Apple TV è compreso anche in Apple One."
+   },
+   "appleworld-1987-macintosh-ii": {
+    "title": "Nel 1987, senza Jobs, Apple presentava il primo Mac a colori",
+    "sintesi": "A marzo 1987 Apple lanciò Macintosh SE e Macintosh II: il secondo, da 3.898 dollari, fu il primo Mac capace di usare uno schermo a colori.",
+    "descrizione": "AppleInsider torna a marzo 1987, vent'anni prima dell'iPhone. Steve Jobs era già fuori dall'azienda, John Sculley era amministratore delegato e la società si chiamava ancora Apple Computer. All'AppleWorld di Los Angeles furono presentati due Macintosh e un accessorio. Il Macintosh SE, disponibile subito, aveva un processore Motorola 68000 a 8 MHz, 1 MB di RAM e uno schermo monocromatico da 9 pollici, con due floppy o un floppy e un disco da 20 MB, a partire da 2.900 dollari. Il Macintosh II arrivò due mesi dopo in quantità limitate: processore 68020 a 16 MHz, dischi fino a 80 MB e, per la prima volta, il supporto agli schermi a colori, da 3.898 a 5.498 dollari."
+   }
+  }
+ },
+ "rapporto": {
+  "riscritti": 10,
+  "ripristinati": [],
+  "numeri_nuovi": [],
+  "formule": []
+ }
+}

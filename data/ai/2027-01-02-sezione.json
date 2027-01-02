@@ -1,0 +1,90 @@
+{
+ "ai": [
+  {
+   "id": "anthropic-sift-titoli",
+   "lab": "anthropic",
+   "kind": "regole",
+   "thread": "umber-finch",
+   "title": "Anthropic ha mandato per due anni i titoli delle chat di Claude a Sift, il suo servizio antifrode",
+   "sintesi": "Da giugno 2024 a dicembre 2026 Claude sul web e su desktop ha passato a Sift i titoli di chat, progetti e artifact, e in alcuni casi la posizione del telefono.",
+   "note": "Anthropic lo ha ammesso venerdì: «Sift doesn't need all this data, and we shouldn't have sent it». I titoli li genera quasi sempre Claude, ma possono riportare un prompt parola per parola; non sono uscite le conversazioni intere né le richieste via API. È la seconda fuga di dati in pochi giorni dopo Umber Finch: Anthropic dice di lavorare con Sift per cancellarli e di aver avviato un controllo su tutti gli altri fornitori.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge"
+  },
+  {
+   "id": "codex-desktop-diff",
+   "lab": "openai",
+   "kind": "funzione",
+   "title": "L'app desktop di ChatGPT e Codex inviava il codice locale a OpenAI anche con le analisi disattivate",
+   "sintesi": "A ogni messaggio l'app caricava su un server di analisi di OpenAI circa un megabyte di modifiche e file nuovi del progetto, in chiaro e senza filtrare le credenziali.",
+   "note": "Lo hanno documentato l'analisi di Clark Holton e una segnalazione su GitHub, partite da un'indagine di novembre di Denis Vaulin e Oleksii Mai. L'invio, un evento chiamato codex_turn_diff_event, scattava solo aprendo l'app dentro un repository Git, anche con «Improve the model for everyone» e le analisi locali spente. OpenAI ha confermato il difetto e ha disattivato la funzione.",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "attacchi-feste-agenti",
+   "lab": "altri",
+   "kind": "ricerca",
+   "title": "Microsoft: con gli agenti AI un solo attaccante lavora per giorni spendendo 30 dollari",
+   "sintesi": "Nel registro studiato da Microsoft un agente ne coordinava altri 14 per ottenere i privilegi di amministratore di un sito: 20 messaggi in 33 minuti, uno solo scritto da una persona.",
+   "note": "Fra Natale e Capodanno decine di attacchi informatici hanno colpito aziende ed enti pubblici: in Francia sono stati sospesi servizi pubblici, in diversi stati americani è stata dichiarata l'emergenza. Il ruolo dell'intelligenza artificiale nella maggior parte dei casi non è chiaro. La ricerca di Microsoft mostra però quanto costa poco: l'attaccante fissa l'obiettivo e la scadenza («Wrap up after two o'clock»), e spesso agli agenti bastano falle già note.",
+   "conto": {
+    "parte": 1,
+    "tutto": 20,
+    "etichetta": "messaggi scritti da una persona, su 20 nel registro dell'attacco",
+    "fonte": "Microsoft"
+   },
+   "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "source": "The Decoder"
+  },
+  {
+   "id": "plaud-violazione-dati",
+   "lab": "altri",
+   "kind": "affari",
+   "title": "Plaud, i registratori con l'AI: un estraneo ha avuto accesso a registrazioni e trascrizioni dei clienti",
+   "sintesi": "Plaud ha scoperto il 15 dicembre che un estraneo aveva letto registrazioni, trascrizioni e riassunti AI di una parte dei clienti, e non dice quanti.",
+   "note": "Plaud vende registratori e spille che trascrivono e riassumono le conversazioni, e dichiara oltre 3 milioni di utenti. La portavoce Stella Hall non ha voluto dire quanti clienti sono coinvolti: l'azienda promette di avvisare direttamente chi è stato colpito, indicando nell'app quali file sono stati letti, e di regalargli 90 giorni di servizio.",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge"
+  },
+  {
+   "id": "ooopsie-godbolt-claude",
+   "lab": "anthropic",
+   "kind": "demo",
+   "title": "Matt Godbolt fa scrivere a Claude OoOpsie, un simulatore che mostra come un processore esegue le istruzioni fuori ordine",
+   "note": "Godbolt, il creatore di Compiler Explorer, ha deciso cosa doveva fare il simulatore e lo ha collaudato sulle sue macchine; il codice e quasi tutti i testi li ha scritti Claude. Si segue la pipeline ciclo per ciclo, su core reali come Zen 5 e Golden Cove o inventati, con lezioni guidate su cache, predizione dei salti, Spectre e Meltdown. I conteggi dei cicli sono approssimati: è uno strumento per capire, non per ottimizzare codice vero.",
+   "prova": "Apri ooopsie.dev, scegli un core e avanza un ciclo alla volta",
+   "passi": [
+    "Apri ooopsie.dev",
+    "Scegli un core, per esempio Zen 5",
+    "Avvia una lezione guidata o incolla il tuo codice C",
+    "Avanza un ciclo alla volta e guarda la pipeline"
+   ],
+   "strumento": "Claude, con Compiler Explorer per compilare",
+   "segnale": "194 punti e 99 commenti su Hacker News",
+   "link": "https://ooopsie.dev/",
+   "source": "Hacker News"
+  },
+  {
+   "id": "willison-bilancio-2026",
+   "lab": "altri",
+   "kind": "uso",
+   "title": "Simon Willison fa i conti del suo 2026 con i modelli: 25.000 dollari di API e un modello locale preferito",
+   "note": "Nel bilancio dell'anno Willison racconta di aver pagato 200 dollari al mese sia a OpenAI sia ad Anthropic, più almeno 25.000 dollari di API su due computer secondo AgentsView. Il modello che usa di più in locale è Qwen 4 35B-A3B, 58,8 GB, che fa girare anche su un MacBook Pro M5. A ottobre ha chiesto a Claude Opus 5.5 di rendere più divertente il suo gioco di strategia: il modello ha simulato oltre mille partite in una notte.",
+   "prova": "Leggi il bilancio e prova in locale il modello che Willison usa di più",
+   "passi": [
+    "Apri il bilancio 2026 di Simon Willison",
+    "Cerca il paragrafo sui modelli locali",
+    "Scarica Qwen 4 35B-A3B, se il Mac ha la memoria"
+   ],
+   "prompt": "This game isn't fun enough yet. Make it a LOT more fun.",
+   "prompt_lingua": "en",
+   "strumento": "Claude Opus 5.5",
+   "costo": "Almeno 25.000 dollari di API nel 2026",
+   "apple": "Il modello locale preferito di Willison gira anche su un MacBook Pro M5.",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Simon Willison"
+  }
+ ],
+ "scritto": "2027-01-02"
+}
